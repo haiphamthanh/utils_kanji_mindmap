@@ -21,6 +21,7 @@
       <h1>Sơ đồ Kanji</h1>
     </div>
     <div class="header-actions">
+      <button id="tripleBtn" class="ghost-btn" title="Phân tích học 1 được 3 chữ">1→3</button>
       <button id="listBtn" class="ghost-btn" title="Danh sách Kanji">Danh sách</button>
       <button id="historyBtn" class="ghost-btn" title="Lịch sử">Lịch sử</button>
       <button id="themeBtn" class="ghost-btn" title="Đổi giao diện">🌙</button>
@@ -169,6 +170,28 @@
         <button id="listLearned" class="mark-toggle" title="Chỉ hiện đã nhớ">✓ Đã nhớ</button>
       </div>
       <div id="listBody" class="list-body"></div>
+    </div>
+  </div>
+
+  <div id="tripleModal" class="modal" hidden>
+    <div class="modal-backdrop" data-close="1"></div>
+    <div class="modal-panel triple-panel" role="dialog" aria-label="Phân tích học 1 được 3">
+      <header class="modal-head">
+        <h2>Học 1 được 3 — phân tích chữ ghép</h2>
+        <button id="tripleClose" class="icon-btn" title="Đóng">×</button>
+      </header>
+      <div class="modal-search">
+        <span class="search-icon">🔍</span>
+        <input id="tripleSearch" type="text" autocomplete="off" placeholder="Chọn chữ Hán cần phân tích…" />
+        <button id="tripleRandom" class="ghost-btn" title="Chọn ngẫu nhiên 1 chữ">Ngẫu nhiên</button>
+      </div>
+      <div id="tripleSugs" class="triple-sugs" hidden></div>
+      <div id="tripleBody" class="triple-body">
+        <div id="tripleFormula" class="triple-formula"></div>
+        <div id="tripleStory" class="triple-story"></div>
+        <div id="tripleStoryChips" class="triple-chips"></div>
+        <div id="tripleStatus" class="triple-status" aria-live="polite"></div>
+      </div>
     </div>
   </div>
 

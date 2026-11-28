@@ -1456,3 +1456,254 @@ button {
     border-radius: 0;
   }
 }
+
+/* ============================================================
+   Triple modal — Học 1 được 3
+   ============================================================ */
+.triple-panel {
+  width: min(820px, 94vw);
+}
+
+.triple-body {
+  flex: 1;
+  min-height: 260px;
+  overflow-y: auto;
+  padding: 4px 16px 16px;
+}
+
+.triple-formula {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 0 14px;
+}
+
+.t-op {
+  align-self: center;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.t-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  min-width: 150px;
+  max-width: 210px;
+  padding: 14px 12px 10px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: transform 0.12s var(--ease-out), border-color 0.12s;
+}
+
+.t-card:hover {
+  transform: translateY(-1px);
+}
+
+.t-card.is-result {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.t-card.learned .t-char {
+  border-color: #8aa0b8;
+  color: #8aa0b8;
+}
+
+.t-char {
+  display: grid;
+  place-items: center;
+  width: 74px;
+  height: 74px;
+  padding: 0;
+  border: 3px solid var(--jlpt, var(--border));
+  border-radius: 16px;
+  background: var(--bg-elev);
+  color: var(--jlpt, var(--text));
+  font-size: 38px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  transition: transform 0.12s var(--ease-out);
+}
+
+.t-char:hover {
+  transform: scale(1.05);
+}
+
+.t-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.t-meaning {
+  font-size: 11px;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.t-learned {
+  padding: 4px 10px;
+  border: 2px solid var(--border);
+  border-radius: 999px;
+  background: var(--bg-elev);
+  color: var(--text-muted);
+  font-size: 11px;
+  font-weight: 600;
+  transition: background 0.12s, color 0.12s, border-color 0.12s;
+}
+
+.t-learned:hover {
+  background: var(--accent-soft);
+}
+
+.t-learned.is-on {
+  border-color: #8aa0b8;
+  background: #8aa0b8;
+  color: #fff;
+}
+
+.t-empty {
+  padding: 30px 10px;
+  text-align: center;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.triple-story {
+  padding: 4px 0 12px;
+}
+
+.t-story-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.t-story-head h3 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.t-story-hint {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.t-story-text {
+  margin: 0;
+  padding: 12px 14px;
+  background: var(--bg-soft);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+  font-size: 14px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+
+.t-story-input {
+  width: 100%;
+  padding: 11px 13px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.6;
+  resize: vertical;
+  outline: none;
+}
+
+.t-story-input:focus {
+  border-color: var(--accent);
+  background: var(--bg-elev);
+}
+
+.t-story-actions {
+  display: flex;
+  gap: 7px;
+  margin-top: 9px;
+}
+
+.triple-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 0 10px;
+}
+
+.t-chips-label {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.t-chip {
+  width: 32px;
+  height: 32px;
+  border: 2px solid var(--jlpt, var(--border));
+  border-radius: 9px;
+  background: var(--bg-elev);
+  color: var(--jlpt, var(--text));
+  font-size: 17px;
+  font-weight: 600;
+  transition: transform 0.12s var(--ease-out);
+}
+
+.t-chip:hover {
+  transform: translateY(-1px);
+}
+
+.triple-status {
+  min-height: 18px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.triple-sugs {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  max-height: 240px;
+  overflow-y: auto;
+  padding: 0 16px 8px;
+}
+
+.t-sug-empty {
+  padding: 12px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+@media (max-width: 640px) {
+  .triple-formula {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .t-op {
+    font-size: 20px;
+  }
+
+  .t-card {
+    width: 100%;
+    max-width: 320px;
+  }
+}

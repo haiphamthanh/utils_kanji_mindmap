@@ -96,6 +96,71 @@ app.post("/api/ui", (req, res) => {
   }
 });
 
+// ---------------------------------------------------------------
+// Truyện ghi nhớ "Học 1 được 3" (stories)
+// ---------------------------------------------------------------
+
+const STORY_FILE = path.join(DATA_DIR, "stories.json");
+
+function readStories() {
+  try {
+    const data = JSON.parse(fs.readFileSync(STORY_FILE, "utf8"));
+    return data && typeof data === "object" && !Array.isArray(data) ? data : {};
+  } catch (_) {
+    return {};
+  }
+}
+
+function writeStories(stories) {
+  // Sắp theo mã ký tự để file luôn ổn định khi diff.
+  const sorted = {};
+  for (const key of Object.keys(stories).sort()) sorted[key] = stories[key];
+  fs.writeFileSync(STORY_FILE, JSON.stringify(sorted, null, 2) + "\n");
+  return sorted;
+}
+
+app.get("/api/stories", (req, res) => {
+  res.json(readStories());
+});
+
+// Lưu/xóa truyện cho 1 chữ: { character, parts?, story }
+// - story rỗng => xóa truyện của chữ đó.
+// - parts (tùy chọn): tối đa 2 ký tự, kiểu tách riêng do người dùng chọn.
+app.post("/api/stories", (req, res) => {
+  const body = req.body || {};
+  const character = body.character;
+  const story =
+    typeof body.story === "string" ? body.story.trim().slice(0, 2000) : "";
+  const parts = Array.isArray(body.parts)
+    ? body.parts
+        .filter((p) => typeof p === "string" && [...p].length === 1)
+        .slice(0, 2)
+    : [];
+
+  if (typeof character !== "string" || !character || [...character].length > 2) {
+    return res.status(400).json({ error: "character không hợp lệ." });
+  }
+  if (story && parts.length && parts.length !== 2) {
+    return res.status(400).json({ error: "parts phải có đúng 2 ký tự." });
+  }
+
+  const stories = readStories();
+  if (!story) {
+    delete stories[character];
+  } else {
+    const entry = { story };
+    if (parts.length === 2) entry.parts = parts;
+    stories[character] = entry;
+  }
+
+  try {
+    const saved = writeStories(stories);
+    res.json({ ok: true, stories: saved });
+  } catch (err) {
+    res.status(500).json({ error: "Không ghi được truyện." });
+  }
+});
+
 app.post("/api/marks/:kind", (req, res) => {
   const { kind } = req.params;
   if (!MARK_FILES[kind]) {

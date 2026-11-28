@@ -7,6 +7,7 @@ import { renderGraph, renderDetail, jlptColor } from "./render.js";
 import { playEnter, playExit } from "./animation.js";
 import { createViewport } from "./interaction.js";
 import { createHandwritingPad } from "./handwriting.js";
+import { createTripleTab } from "./triple.js";
 
 const JLPT_LEVELS = ["N5", "N4", "N3", "N2", "N1"];
 const DEFAULT_KANJI = "車";
@@ -57,6 +58,16 @@ const dom = {
   listFav: document.getElementById("listFav"),
   listLearned: document.getElementById("listLearned"),
   listBody: document.getElementById("listBody"),
+  tripleBtn: document.getElementById("tripleBtn"),
+  tripleModal: document.getElementById("tripleModal"),
+  tripleClose: document.getElementById("tripleClose"),
+  tripleSearch: document.getElementById("tripleSearch"),
+  tripleRandom: document.getElementById("tripleRandom"),
+  tripleSugs: document.getElementById("tripleSugs"),
+  tripleFormula: document.getElementById("tripleFormula"),
+  tripleStory: document.getElementById("tripleStory"),
+  tripleStoryChips: document.getElementById("tripleStoryChips"),
+  tripleStatus: document.getElementById("tripleStatus"),
 };
 
 const LIST_LEVELS = [...JLPT_LEVELS];
@@ -88,6 +99,36 @@ let currentPositions = new Map();
 let pad = null;
 
 const viewport = createViewport(dom.svg, dom.viewport);
+
+// Tab "Học 1 được 3": tách 1 chữ thành 2 phần + truyện ghi nhớ.
+const tripleTab = createTripleTab({
+  els: {
+    modal: dom.tripleModal,
+    search: dom.tripleSearch,
+    random: dom.tripleRandom,
+    sugs: dom.tripleSugs,
+    formula: dom.tripleFormula,
+    story: dom.tripleStory,
+    chips: dom.tripleStoryChips,
+    status: dom.tripleStatus,
+    body: document.getElementById("tripleBody"),
+  },
+  getData: () => state.data,
+  jlpt: () => state.jlpt,
+  isLearned: (ch) => state.learned.has(ch),
+  toggleLearned: (ch) => {
+    const saving = toggleMark("learned", ch);
+    tripleTab.refreshMarks();
+    return saving;
+  },
+  jlptColor,
+  searchKanji,
+  currentCenter: () => state.center,
+  onOpenMap: (ch) => {
+    closeTriple();
+    selectKanji(ch);
+  },
+});
 
 // =============================================================
 // Boot
@@ -918,6 +959,15 @@ function wireToolbar() {
   dom.listModal.addEventListener("click", (e) => {
     if (e.target.dataset.close) closeList();
   });
+
+  dom.tripleBtn.addEventListener("click", () => {
+    if (tripleTab.isOpen()) closeTriple();
+    else tripleTab.open();
+  });
+  dom.tripleClose.addEventListener("click", closeTriple);
+  dom.tripleModal.addEventListener("click", (e) => {
+    if (e.target.dataset.close) closeTriple();
+  });
   dom.listSearch.addEventListener("input", renderList);
   dom.listFav.addEventListener("click", () => {
     state.listFavOnly = !state.listFavOnly;
@@ -1029,6 +1079,10 @@ function openList() {
 function closeList() {
   dom.listModal.hidden = true;
   dom.listSearch.value = "";
+}
+
+function closeTriple() {
+  if (tripleTab.isOpen()) tripleTab.close();
 }
 
 function renderList() {
@@ -1315,6 +1369,10 @@ function wireKeyboard() {
     } else if (e.key === "Escape") {
       if (pad && pad.isOpen()) {
         closeHandwriting();
+        return;
+      }
+      if (!dom.tripleModal.hidden) {
+        closeTriple();
         return;
       }
       if (!dom.listModal.hidden) {

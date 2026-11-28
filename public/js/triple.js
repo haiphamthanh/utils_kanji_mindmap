@@ -1,0 +1,487 @@
+// triple.js — tab "Học 1 được 3": tách 1 chữ Hán thành 2 phần,
+// học đồng thời 3 chữ (2 phần + chữ ghép) kèm truyện ghi nhớ.
+//
+// Nguồn dữ liệu:
+// - data/final/kanji.json : components (bóc nhỏ thành phần tối thiểu)
+// - data/final/stories.json : truyện do người dùng viết (parts tùy chọn)
+
+const MAX_SUG = 8;
+
+export function createTripleTab(deps) {
+  const el = deps.els;
+
+  const tab = {
+    open,
+    close,
+    isOpen,
+    refreshMarks,
+  };
+
+  let stories = null; // cache truyện từ /data/stories.json
+  let byComponent = null; // index: thành phần -> các chữ chứa nó
+  let pool = null; // các chữ tách được đúng 2 phần
+  let current = null; // chữ đang phân tích
+  let editing = false; // đang sửa truyện?
+
+  // -------------------------------------------------------------
+  // Phân tích: tách chữ thành đúng 2 phần kanji
+  // -------------------------------------------------------------
+
+  function ensureIndexes() {
+    if (byComponent) return;
+    byComponent = new Map();
+    for (const entry of deps.getData().list) {
+      for (const c of new Set(entry.components || [])) {
+        if (!byComponent.has(c)) byComponent.set(c, []);
+        byComponent.get(c).push(entry);
+      }
+    }
+  }
+
+  function countMap(arr) {
+    const m = new Map();
+    for (const x of arr) m.set(x, (m.get(x) || 0) + 1);
+    return m;
+  }
+
+  function subsetOf(small, big) {
+    for (const [k, v] of small) {
+      if ((big.get(k) || 0) < v) return false;
+    }
+    return true;
+  }
+
+  // Tìm cặp 2 chữ kanji phủ kín đúng danh sách components của `ch`.
+  // Ưu tiên cặp ghép được nhiều nét nhất (phần to, có nghĩa) —
+  // ví dụ 貼 = 貝 + 占 thay vì 貝 + 卜 + 口.
+  function findPair(ch) {
+    ensureIndexes();
+    const entry = deps.getData().kanji[ch];
+    if (!entry) return null;
+
+    const flat = entry.components || [];
+    if (flat.length < 2) return null;
+    const flatMap = countMap(flat);
+
+    const cand = new Map();
+    for (const c of flat) {
+      for (const e of byComponent.get(c) || []) {
+        if (e.character === ch) continue;
+        const comps = e.components || [];
+        if (!comps.length) continue;
+        if (subsetOf(countMap(comps), flatMap)) cand.set(e.character, e);
+      }
+    }
+
+    const chars = [...cand.keys()];
+    let best = null;
+    let bestScore = -1;
+
+    for (let i = 0; i < chars.length; i++) {
+      for (let j = i; j < chars.length; j++) {
+        const a = cand.get(chars[i]);
+        const b = cand.get(chars[j]);
+
+        const rest = new Map(flatMap);
+        for (const x of a.components) rest.set(x, rest.get(x) - 1);
+        for (const x of b.components) rest.set(x, rest.get(x) - 1);
+
+        let covered = true;
+        for (const v of rest.values()) {
+          if (v !== 0) {
+            covered = false;
+            break;
+          }
+        }
+        if (!covered) continue;
+
+        // Cặp phủ kín: ưu tiên phần ghép được nhiều nét hơn.
+        const score = a.components.length + b.components.length;
+        if (score > bestScore) {
+          bestScore = score;
+          best = [a.character, b.character];
+        }
+      }
+    }
+
+    return best;
+  }
+
+  function ensurePool() {
+    if (pool) return;
+    pool = [];
+    for (const entry of deps.getData().list) {
+      const pair = findPair(entry.character);
+      if (pair) pool.push(entry.character);
+    }
+  }
+
+  // Kết quả phân tích đầy đủ cho 1 chữ.
+  function analyze(ch) {
+    if (!ch) return null;
+    const entry = deps.getData().kanji[ch];
+    if (!entry) return null;
+
+    const saved = stories && stories[ch];
+    let pair = findPair(ch);
+
+    // Truyện do người dùng viết có thể chỉ định kiểu tách riêng
+    // (ví dụ 眠 = 目 + 民) — dùng nếu cả 2 phần đều có trong dữ liệu.
+    if (
+      saved &&
+      Array.isArray(saved.parts) &&
+      saved.parts.length === 2 &&
+      saved.parts.every((p) => deps.getData().kanji[p])
+    ) {
+      pair = saved.parts.slice();
+    }
+
+    if (!pair) return { entry, pair: null, story: saved ? saved.story : "" };
+    return { entry, pair, story: saved ? saved.story : "" };
+  }
+
+  // -------------------------------------------------------------
+  // Truyện: tải / lưu / xóa
+  // -------------------------------------------------------------
+
+  async function ensureStories() {
+    if (stories) return stories;
+    try {
+      const res = await fetch("/data/stories.json");
+      const data = res.ok ? await res.json() : {};
+      stories = data && typeof data === "object" ? data : {};
+    } catch (_) {
+      stories = {};
+    }
+    return stories;
+  }
+
+  async function saveStory(text) {
+    if (!current) return;
+    const body = { character: current, story: text.trim() };
+    const pair = analyze(current);
+    if (pair && pair.pair) body.parts = pair.pair;
+
+    try {
+      const res = await fetch("/api/stories", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(body),
+      });
+      if (!res.ok) throw new Error("save failed");
+      const data = await res.json();
+      stories = data.stories || {};
+      editing = false;
+      setStatus(text.trim() ? `Đã lưu truyện cho ${current}.` : `Đã xóa truyện của ${current}.`);
+      render();
+    } catch (_) {
+      setStatus("Không lưu được truyện (server chưa chạy?).");
+    }
+  }
+
+  async function deleteStory() {
+    if (!current) return;
+    try {
+      const res = await fetch("/api/stories", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ character: current, story: "" }),
+      });
+      if (!res.ok) throw new Error("delete failed");
+      const data = await res.json();
+      stories = data.stories || {};
+      editing = false;
+      setStatus(`Đã xóa truyện của ${current}.`);
+      render();
+    } catch (_) {
+      setStatus("Không xóa được truyện.");
+    }
+  }
+
+  // -------------------------------------------------------------
+  // Render
+  // -------------------------------------------------------------
+
+  function cardHtml(ch, kind) {
+    const entry = deps.getData().kanji[ch] || { character: ch };
+    const learned = deps.isLearned(ch);
+    const color = learned ? "#8aa0b8" : deps.jlptColor(entry.jlpt);
+    const meanings = (entry.meanings_vi || []).slice(0, 2).join(", ");
+    return `
+      <div class="t-card${kind ? ` is-${kind}` : ""}${learned ? " learned" : ""}">
+        <button class="t-char" style="--jlpt:${color}" data-ch="${ch}" title="Mở sơ đồ chữ ${ch}">${ch}</button>
+        <div class="t-name">
+          ${entry.chosen_name || "—"}
+          ${entry.jlpt ? `<span class="detail-badge" style="--jlpt:${color}">${entry.jlpt}</span>` : ""}
+        </div>
+        <div class="t-meaning">${meanings || "—"}</div>
+        <button class="t-learned${learned ? " is-on" : ""}" data-learned="${ch}" title="Đánh dấu đã nhớ">
+          ✓ Đã nhớ
+        </button>
+      </div>`;
+  }
+
+  function renderFormula(result) {
+    const box = el.formula;
+    if (!result.pair) {
+      box.innerHTML = `
+        <div class="t-card is-result">
+          <button class="t-char" style="--jlpt:${deps.jlptColor(result.entry.jlpt)}">${result.entry.character}</button>
+          <div class="t-name">${result.entry.chosen_name || "—"}</div>
+          <div class="t-meaning">Chưa tách được đúng 2 phần theo dữ liệu hiện có.</div>
+        </div>`;
+      return;
+    }
+
+    const [a, b] = result.pair;
+    box.innerHTML = `
+      ${cardHtml(a)}
+      <span class="t-op">+</span>
+      ${cardHtml(b)}
+      <span class="t-op">=</span>
+      ${cardHtml(result.entry.character, "result")}
+    `;
+  }
+
+  function renderStory(result) {
+    const box = el.story;
+    const hasStory = Boolean(result.story);
+
+    if (editing || !hasStory) {
+      box.innerHTML = `
+        <div class="t-story-head">
+          <h3>Truyện ghi nhớ</h3>
+          <span class="t-story-hint">Ghép nghĩa 2 phần thành 1 câu chuyện để nhớ cả 3 chữ.</span>
+        </div>
+        <textarea class="t-story-input" rows="4" placeholder="Ví dụ: Có tiền (貝) mới chiếm (占) được…">${hasStory ? escapeHtml(result.story) : ""}</textarea>
+        <div class="t-story-actions">
+          <button class="primary-btn" data-action="save">Lưu truyện</button>
+          ${hasStory ? `<button class="ghost-btn" data-action="cancel">Hủy</button>` : ""}
+        </div>`;
+      const input = box.querySelector(".t-story-input");
+      input.focus();
+      return;
+    }
+
+    box.innerHTML = `
+      <div class="t-story-head">
+        <h3>Truyện ghi nhớ</h3>
+        <div class="t-story-actions">
+          <button class="ghost-btn" data-action="edit">Sửa</button>
+          <button class="ghost-btn" data-action="delete">Xóa</button>
+        </div>
+      </div>
+      <p class="t-story-text">${escapeHtml(result.story)}</p>`;
+  }
+
+  function renderChips() {
+    const box = el.chips;
+    const chars = stories ? Object.keys(stories).sort() : [];
+    if (!chars.length) {
+      box.hidden = true;
+      box.replaceChildren();
+      return;
+    }
+    box.hidden = false;
+    box.innerHTML =
+      `<span class="t-chips-label">Đã có truyện (${chars.length}):</span>` +
+      chars
+        .map((ch) => {
+          const entry = deps.getData().kanji[ch] || { character: ch };
+          return `<button class="t-chip" data-chip="${ch}" style="--jlpt:${deps.jlptColor(entry.jlpt)}" title="${escapeHtml(entry.chosen_name || "")}">${ch}</button>`;
+        })
+        .join("");
+  }
+
+  function render() {
+    const result = current ? analyze(current) : null;
+    if (!result) {
+      el.formula.innerHTML = `<div class="t-empty">Chọn một chữ Hán để phân tích,<br>hoặc bấm <b>Ngẫu nhiên</b>.</div>`;
+      el.story.innerHTML = "";
+      el.story.hidden = true;
+      renderChips();
+      return;
+    }
+
+    el.story.hidden = false;
+    renderFormula(result);
+    renderStory(result);
+    renderChips();
+  }
+
+  function renderSuggestions(q) {
+    const list = el.sugs;
+    const query = q.trim();
+    if (!query) {
+      list.hidden = true;
+      list.replaceChildren();
+      return;
+    }
+
+    const results = deps
+      .searchKanji(query, deps.getData(), 24)
+      .filter((e) => findPair(e.character) || (stories && stories[e.character]))
+      .slice(0, MAX_SUG);
+
+    list.replaceChildren();
+    if (!results.length) {
+      const empty = document.createElement("div");
+      empty.className = "t-sug-empty";
+      empty.textContent = "Không tìm thấy chữ tách được 2 phần.";
+      list.appendChild(empty);
+    } else {
+      for (const entry of results) {
+        const learned = deps.isLearned(entry.character);
+        const meaning = (entry.meanings_vi || []).slice(0, 2).join(", ");
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "list-item";
+        btn.dataset.id = entry.character;
+        btn.innerHTML = `
+          <span class="li-char" style="--jlpt:${learned ? "#8aa0b8" : deps.jlptColor(entry.jlpt)}">${entry.character}</span>
+          <span class="li-meta">
+            <span class="li-name">${entry.chosen_name || "—"}${stories && stories[entry.character] ? ' <span class="li-fav">✎</span>' : ""}</span>
+            <span class="li-meaning">${meaning || "—"}</span>
+          </span>`;
+        btn.addEventListener("click", () => {
+          el.search.value = entry.character;
+          show(entry.character);
+        });
+        list.appendChild(btn);
+      }
+    }
+    list.hidden = false;
+  }
+
+  // -------------------------------------------------------------
+  // Hành động
+  // -------------------------------------------------------------
+
+  function show(ch) {
+    current = ch;
+    editing = false;
+    el.sugs.hidden = true;
+    setStatus("");
+    render();
+  }
+
+  function randomChar() {
+    ensurePool();
+    const jlpt = deps.jlpt();
+    let candidates = pool.filter((ch) => jlpt.has(deps.getData().kanji[ch].jlpt));
+    if (!candidates.length) candidates = pool;
+    if (!candidates.length) return null;
+
+    // Ưu tiên chữ chưa nhớ để luyện thêm.
+    const fresh = candidates.filter((ch) => !deps.isLearned(ch));
+    const bag = fresh.length ? fresh : candidates;
+    return bag[Math.floor(Math.random() * bag.length)];
+  }
+
+  function openRandom() {
+    const ch = randomChar();
+    if (!ch) return;
+    el.search.value = ch;
+    show(ch);
+  }
+
+  function refreshMarks() {
+    if (isOpen()) render();
+  }
+
+  // -------------------------------------------------------------
+  // Wiring
+  // -------------------------------------------------------------
+
+  function wire() {
+    el.search.addEventListener("input", () => renderSuggestions(el.search.value));
+    el.random.addEventListener("click", openRandom);
+
+    el.modal.addEventListener("click", (e) => {
+      if (!el.search.contains(e.target) && !el.sugs.contains(e.target)) {
+        el.sugs.hidden = true;
+      }
+    });
+
+    el.body.addEventListener("click", (e) => {
+      const learnedBtn = e.target.closest("[data-learned]");
+      if (learnedBtn) {
+        deps.toggleLearned(learnedBtn.dataset.learned);
+        return;
+      }
+      const charBtn = e.target.closest(".t-char");
+      if (charBtn && charBtn.dataset.ch) {
+        deps.onOpenMap(charBtn.dataset.ch);
+        return;
+      }
+      const chip = e.target.closest("[data-chip]");
+      if (chip) {
+        el.search.value = chip.dataset.chip;
+        show(chip.dataset.chip);
+        return;
+      }
+      const action = e.target.closest("[data-action]");
+      if (!action) return;
+      if (action.dataset.action === "save") {
+        const input = el.story.querySelector(".t-story-input");
+        if (input) saveStory(input.value);
+      } else if (action.dataset.action === "edit") {
+        editing = true;
+        render();
+      } else if (action.dataset.action === "cancel") {
+        editing = false;
+        render();
+      } else if (action.dataset.action === "delete") {
+        deleteStory();
+      }
+    });
+  }
+
+  function escapeHtml(text) {
+    return String(text)
+      .replaceAll("&", "&amp;")
+      .replaceAll("<", "&lt;")
+      .replaceAll(">", "&gt;")
+      .replaceAll('"', "&quot;");
+  }
+
+  function setStatus(text) {
+    el.status.textContent = text;
+  }
+
+  async function open() {
+    if (!deps.getData()) {
+      el.modal.hidden = false;
+      setStatus("Dữ liệu chưa tải xong — thử lại trong giây lát.");
+      return;
+    }
+    el.modal.hidden = false;
+    el.search.value = "";
+    setStatus("");
+    await ensureStories();
+    editing = false;
+
+    if (!current) {
+      const center = deps.currentCenter();
+      if (center && (findPair(center) || stories[center])) current = center;
+      else openRandom();
+    } else {
+      current = deps.getData().kanji[current] ? current : randomChar();
+    }
+
+    render();
+    el.search.focus();
+  }
+
+  function close() {
+    el.modal.hidden = true;
+    el.sugs.hidden = true;
+  }
+
+  function isOpen() {
+    return !el.modal.hidden;
+  }
+
+  wire();
+  return tab;
+}

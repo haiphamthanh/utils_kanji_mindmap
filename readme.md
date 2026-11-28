@@ -1,0 +1,32 @@
+# utils_kanji_mindmap — 漢字 MAP
+
+Ứng dụng web offline (Express + static front-end) vẽ **sơ đồ quan hệ Kanji 3 cấp độ** từ bộ dữ liệu `data/final/` (2272 Hán tự): chọn 1 chữ làm trung tâm, ứng dụng bóc tách thành phần cấp dưới/cấp trên và vẽ thành mindmap (lưới / hướng tâm), kèm nhận diện **viết tay** để tìm chữ.
+
+## Chạy ứng dụng
+
+```bash
+./start.sh   # khởi động server tại http://127.0.0.1:5188 (ghi PID/port vào .server.*)
+./stop.sh    # dừng server
+```
+
+## Tính năng
+
+- **Sơ đồ Kanji**: tìm chữ (tên Hán-Việt / nghĩa tiếng Việt), chuyển trung tâm bằng double-click, breadcrumb lịch sử khám phá, lọc JLPT N5–N1, độ sâu 1–3 cấp, zoom/pan, theme sáng/tối.
+- **Viết tay**: pad viết tay nhận diện 5 chữ gần nhất (KanjiCanvas offline, Google IME fallback online).
+- **Danh sách / đánh dấu**: modal danh sách toàn bộ chữ; đánh dấu đã nhớ (✓) và yêu thích (★) lưu server-side.
+- **Học 1 được 3 (nút 1→3)**: tab phân tích kiểu mới — tách 1 chữ ghép thành đúng 2 phần kanji, hiển thị công thức `A + B = C` (3 chữ cùng lúc), kèm **truyện ghi nhớ** do người dùng viết; lưu/xóa qua `data/final/stories.json`.
+
+## Cấu trúc
+
+```
+server.js          # Express: static + API marks/ui/stories/handwriting
+public/            # front-end: index.html, style.css, js/ (app, data, graph, layout, render, animation, interaction, handwriting, triple)
+data/final/        # nguồn chuẩn: kanji.json, level.json, learned/favorites/hidden.json, stories.json, ui_setting.json
+scripts/           # script xử lý dữ liệu nguồn
+idea/              # ghi chú ý tưởng
+```
+
+## Quy ước
+
+- Dữ liệu runtime lấy trực tiếp từ `data/final/` (server không rebuild).
+- Ghi chú hoạt động vào `process.log` (`<yyyy-mm-dd>  <file>  <hành động>`), tiến độ theo ngày vào `tracking/<yyyy-mm-dd>.log`.

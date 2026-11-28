@@ -4,3 +4,10 @@
 2026-10-21  public/style.css  style panel viết tay, lưới canvas, hàng 5 gợi ý, responsive
 2026-10-21  public/vendor/  thêm KanjiCanvas + ref-patterns (MIT) để nhận diện offline
 2026-10-21  server.js  thêm POST /api/handwriting (proxy Google IME handwriting)
+2026-11-29  public/js/triple.js  thêm module tab "Học 1 được 3": tách 1 chữ ghép thành đúng 2 phần kanji (multiset cover, ưu tiên phần ghép nhiều nét), pool chữ tách được, tìm kiếm + chọn ngẫu nhiên
+2026-11-29  public/index.html  thêm nút header 1→3 + modal phân tích #tripleModal (công thức A + B = C, truyện ghi nhớ)
+2026-11-29  public/style.css  thêm style triple modal: thẻ .t-card, công thức, khung truyện, chip chữ đã có truyện, responsive
+2026-11-29  public/js/app.js  nối tab 1→3 vào app: dom refs, open/close, Escape, toggle đã nhớ, mở sơ đồ từ thẻ chữ
+2026-11-29  server.js  thêm GET/POST /api/stories lưu-xóa truyện ghi nhớ vào data/final/stories.json
+2026-11-29  data/final/stories.json  thêm dữ liệu: 2 truyện mẫu (貼 = 貝 + 占, 眠 = 目 + 民) theo ví dụ trong jobs 2026-11-29
+2026-11-29  readme.md  tạo readme project (mô tả, cách chạy, cấu trúc, quy ước)
