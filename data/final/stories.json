@@ -17917,6 +17917,31 @@
       }
     ]
   },
+  "浦": {
+    "parts": [
+      "水",
+      "甫"
+    ],
+    "story": "Chỗ nước (水) đổ ra sông lớn, người đàn ông (甫) xưng Phủ, đứng đợi khách. Thuyền ghé, người bốc hàng, kẻ lên bờ, khúc sông rộn tiếng nói. Nơi ấy là 浦 (Phổ), nghĩa là bến sông, cửa sông, ven sông, cũng là họ Phổ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chỗ nước (水) đổ ra sông lớn,"
+      },
+      {
+        "ref": "part2",
+        "text": "người đàn ông (甫) xưng Phủ, đứng đợi khách."
+      },
+      {
+        "ref": "result",
+        "text": "Thuyền ghé, người bốc hàng, kẻ lên bờ, khúc sông rộn tiếng nói."
+      },
+      {
+        "ref": "result",
+        "text": "Nơi ấy là 浦 (Phổ), nghĩa là bến sông, cửa sông, ven sông, cũng là họ Phổ."
+      }
+    ]
+  },
   "浪": {
     "parts": [
       "水",
@@ -18085,6 +18110,31 @@
       {
         "ref": "result",
         "text": "cả buổi chiều ấy thật mát mẻ, chữ 涼 (Lương)."
+      }
+    ]
+  },
+  "淡": {
+    "parts": [
+      "水",
+      "火"
+    ],
+    "story": "Chậu nước (水) pha màu để nhuộm vải, bếp lửa (火) hơ qua cho màu loãng ra. Tấm vải nhúng vào rồi vớt ra phơi, chỉ còn một sắc mờ như sương. Sắc ấy là 淡 (Đạm), nghĩa là nhạt màu, cũng là hơi hơi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chậu nước (水) pha màu để nhuộm vải,"
+      },
+      {
+        "ref": "part2",
+        "text": "bếp lửa (火) hơ qua cho màu loãng ra."
+      },
+      {
+        "ref": "result",
+        "text": "Tấm vải nhúng vào rồi vớt ra phơi, chỉ còn một sắc mờ như sương."
+      },
+      {
+        "ref": "result",
+        "text": "Sắc ấy là 淡 (Đạm), nghĩa là nhạt màu, cũng là hơi hơi."
       }
     ]
   },
@@ -18309,6 +18359,35 @@
       }
     ]
   },
+  "溺": {
+    "parts": [
+      "水",
+      "弱"
+    ],
+    "story": "Con nước (水) dâng ngập bờ, sóng đục ngầu, cậu bé yếu (弱) sức chới với giữa dòng. May có người ném dây, kéo cậu lên bờ khi nước đã ngập tới cổ. Từ đó cậu sợ nước, ngày nào cũng ra bờ tập bơi cho bằng được. Chữ 溺 (Nịch) nghĩa là chết đuối, chìm đắm, cũng là say mê.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con nước (水) dâng ngập bờ, sóng đục ngầu,"
+      },
+      {
+        "ref": "part2",
+        "text": "cậu bé yếu (弱) sức chới với giữa dòng."
+      },
+      {
+        "ref": "result",
+        "text": "May có người ném dây, kéo cậu lên bờ khi nước đã ngập tới cổ."
+      },
+      {
+        "ref": "result",
+        "text": "Từ đó cậu sợ nước, ngày nào cũng ra bờ tập bơi cho bằng được."
+      },
+      {
+        "ref": "result",
+        "text": "Chữ 溺 (Nịch) nghĩa là chết đuối, chìm đắm, cũng là say mê."
+      }
+    ]
+  },
   "滑": {
     "parts": [
       "水",
@@ -18381,6 +18460,31 @@
       {
         "ref": "result",
         "text": "chữ 漁 (Ngư) nghĩa là đánh cá, người đánh cá."
+      }
+    ]
+  },
+  "漂": {
+    "parts": [
+      "水",
+      "票"
+    ],
+    "story": "Ven bờ nước (水) đục, sóng vỗ lăn tăn, một tấm vé (票) tuột khỏi tay, trôi ra xa. Nó chìm nổi theo dòng, qua mấy khúc sông, tới chiều mới dạt vào bụi cỏ. Cảnh trôi nổi ấy là 漂 (Phiêu), nghĩa là trôi nổi, cũng là tẩy vải cho trắng, chỉ vẻ thanh lịch.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ven bờ nước (水) đục, sóng vỗ lăn tăn,"
+      },
+      {
+        "ref": "part2",
+        "text": "một tấm vé (票) tuột khỏi tay, trôi ra xa."
+      },
+      {
+        "ref": "result",
+        "text": "Nó chìm nổi theo dòng, qua mấy khúc sông, tới chiều mới dạt vào bụi cỏ."
+      },
+      {
+        "ref": "result",
+        "text": "Cảnh trôi nổi ấy là 漂 (Phiêu), nghĩa là trôi nổi, cũng là tẩy vải cho trắng, chỉ vẻ thanh lịch."
       }
     ]
   },
@@ -18484,6 +18588,81 @@
       }
     ]
   },
+  "漬": {
+    "parts": [
+      "水",
+      "貝"
+    ],
+    "story": "Thau nước (水) pha muối loãng, để qua đêm, đám sò (貝) há miệng, nhả cát xuống đáy. Nước thấm vào từng thớ thịt, con sò sạch dần, cát lắng thành một lớp mỏng. Cách ngâm ấy là 漬 (Tí), nghĩa là ngâm, tẩm, thấm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thau nước (水) pha muối loãng, để qua đêm,"
+      },
+      {
+        "ref": "part2",
+        "text": "đám sò (貝) há miệng, nhả cát xuống đáy."
+      },
+      {
+        "ref": "result",
+        "text": "Nước thấm vào từng thớ thịt, con sò sạch dần, cát lắng thành một lớp mỏng."
+      },
+      {
+        "ref": "result",
+        "text": "Cách ngâm ấy là 漬 (Tí), nghĩa là ngâm, tẩm, thấm."
+      }
+    ]
+  },
+  "漸": {
+    "parts": [
+      "水",
+      "斬"
+    ],
+    "story": "Vại nước (水) lạnh đặt cạnh bàn, lưỡi dao vừa chém (斬) đứt sợi dây. Người thợ nhúng dao vào, gỉ sắt loang ra thành quầng nâu, chậm rồi loãng dần. Màu loang ấy là 漸 (Tiệm), nghĩa là nhúng vào nước, thấm, tẩm, cũng là dần dần.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Vại nước (水) lạnh đặt cạnh bàn,"
+      },
+      {
+        "ref": "part2",
+        "text": "lưỡi dao vừa chém (斬) đứt sợi dây."
+      },
+      {
+        "ref": "result",
+        "text": "Người thợ nhúng dao vào, gỉ sắt loang ra thành quầng nâu, chậm rồi loãng dần."
+      },
+      {
+        "ref": "result",
+        "text": "Màu loang ấy là 漸 (Tiệm), nghĩa là nhúng vào nước, thấm, tẩm, cũng là dần dần."
+      }
+    ]
+  },
+  "潜": {
+    "parts": [
+      "湿",
+      "夫"
+    ],
+    "story": "Căn hầm ẩm ướt (湿) dưới gầm nhà, người chồng (夫) lặng lẽ chui vào đó. Suốt ba ngày anh ở ẩn dưới đó, chỉ nghe tiếng chân trên sàn gỗ. Việc giấu mình ấy là 潜 (Tiềm), nghĩa là giấu kín, ở ẩn, ngầm không cho ai biết.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Căn hầm ẩm ướt (湿) dưới gầm nhà,"
+      },
+      {
+        "ref": "part2",
+        "text": "người chồng (夫) lặng lẽ chui vào đó."
+      },
+      {
+        "ref": "result",
+        "text": "Suốt ba ngày anh ở ẩn dưới đó, chỉ nghe tiếng chân trên sàn gỗ."
+      },
+      {
+        "ref": "result",
+        "text": "Việc giấu mình ấy là 潜 (Tiềm), nghĩa là giấu kín, ở ẩn, ngầm không cho ai biết."
+      }
+    ]
+  },
   "潮": {
     "parts": [
       "水",
@@ -18506,6 +18685,81 @@
       {
         "ref": "result",
         "text": "chữ 潮 (Triều) nghĩa là thuỷ triều."
+      }
+    ]
+  },
+  "潰": {
+    "parts": [
+      "水",
+      "貴"
+    ],
+    "story": "Nước (水) lớn tràn qua mặt đê, cuốn sập ngôi miếu quý (貴) nhất làng. Đê vỡ ngang, nước xoáy thành vực, dân làng ôm trẻ, dắt trâu bỏ chạy tán loạn. Cảnh ấy là 潰 (Hội), nghĩa là vỡ ngang, tan lở, thua trận, bỏ chạy tán loạn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nước (水) lớn tràn qua mặt đê,"
+      },
+      {
+        "ref": "part2",
+        "text": "cuốn sập ngôi miếu quý (貴) nhất làng."
+      },
+      {
+        "ref": "result",
+        "text": "Đê vỡ ngang, nước xoáy thành vực, dân làng ôm trẻ, dắt trâu bỏ chạy tán loạn."
+      },
+      {
+        "ref": "result",
+        "text": "Cảnh ấy là 潰 (Hội), nghĩa là vỡ ngang, tan lở, thua trận, bỏ chạy tán loạn."
+      }
+    ]
+  },
+  "澄": {
+    "parts": [
+      "水",
+      "登"
+    ],
+    "story": "Dòng nước (水) sau mưa đục ngầu, người ta leo lên (登) mỏm đá nhìn xuống. Phù sa lắng dần, mặt sông trong tới đáy, thấy cả sỏi cuội và đàn cá nhỏ. Dòng nước ấy là 澄 (Trừng), nghĩa là trong, cũng là lọc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dòng nước (水) sau mưa đục ngầu,"
+      },
+      {
+        "ref": "part2",
+        "text": "người ta leo lên (登) mỏm đá nhìn xuống."
+      },
+      {
+        "ref": "result",
+        "text": "Phù sa lắng dần, mặt sông trong tới đáy, thấy cả sỏi cuội và đàn cá nhỏ."
+      },
+      {
+        "ref": "result",
+        "text": "Dòng nước ấy là 澄 (Trừng), nghĩa là trong, cũng là lọc."
+      }
+    ]
+  },
+  "濫": {
+    "parts": [
+      "水",
+      "監"
+    ],
+    "story": "Nước (水) dềnh lên qua bậc cửa, tới gối, người cai ngục (監) đứng coi, chẳng dám mở. Nước ngập quá mức, chảy giàn giụa khắp sân, không ai kịp chặn. Cảnh ấy là 濫 (Lạm), nghĩa là giàn giụa, nước tràn, nước ngập, cũng là lạm, quá, phóng túng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nước (水) dềnh lên qua bậc cửa, tới gối,"
+      },
+      {
+        "ref": "part2",
+        "text": "người cai ngục (監) đứng coi, chẳng dám mở."
+      },
+      {
+        "ref": "result",
+        "text": "Nước ngập quá mức, chảy giàn giụa khắp sân, không ai kịp chặn."
+      },
+      {
+        "ref": "result",
+        "text": "Cảnh ấy là 濫 (Lạm), nghĩa là giàn giụa, nước tràn, nước ngập, cũng là lạm, quá, phóng túng."
       }
     ]
   },
@@ -18709,6 +18963,31 @@
       }
     ]
   },
+  "烈": {
+    "parts": [
+      "列",
+      "火"
+    ],
+    "story": "Bó củi xếp thành hàng (列) ngay ngắn, châm lửa (火), ngọn lửa bén cháy mạnh. Khói cuộn lên, mùi nhựa thông nồng nặc, xộc vào mũi người đứng gần. Ngọn lửa ấy là 烈 (Liệt), nghĩa là cháy mạnh, cũng là nồng mùi, hương.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bó củi xếp thành hàng (列) ngay ngắn,"
+      },
+      {
+        "ref": "part2",
+        "text": "châm lửa (火), ngọn lửa bén cháy mạnh."
+      },
+      {
+        "ref": "result",
+        "text": "Khói cuộn lên, mùi nhựa thông nồng nặc, xộc vào mũi người đứng gần."
+      },
+      {
+        "ref": "result",
+        "text": "Ngọn lửa ấy là 烈 (Liệt), nghĩa là cháy mạnh, cũng là nồng mùi, hương."
+      }
+    ]
+  },
   "無": {
     "parts": [
       "丈",
@@ -18755,6 +19034,31 @@
       }
     ]
   },
+  "煎": {
+    "parts": [
+      "前",
+      "火"
+    ],
+    "story": "Ấm thuốc đặt trước (前) bếp, lửa (火) nhỏ liu riu suốt buổi chiều. Nước thuốc cạn dần, sôi lăn tăn, mùi thơm ngái cả gian bếp. Việc ấy là 煎 (Tiên), nghĩa là nấu, sắc, cất, cũng là ngâm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ấm thuốc đặt trước (前) bếp,"
+      },
+      {
+        "ref": "part2",
+        "text": "lửa (火) nhỏ liu riu suốt buổi chiều."
+      },
+      {
+        "ref": "result",
+        "text": "Nước thuốc cạn dần, sôi lăn tăn, mùi thơm ngái cả gian bếp."
+      },
+      {
+        "ref": "result",
+        "text": "Việc ấy là 煎 (Tiên), nghĩa là nấu, sắc, cất, cũng là ngâm."
+      }
+    ]
+  },
   "煩": {
     "parts": [
       "火",
@@ -18777,6 +19081,31 @@
       {
         "ref": "result",
         "text": "nỗi ấy là 煩 (Phiền), nghĩa là buồn rầu, phiền muộn."
+      }
+    ]
+  },
+  "煮": {
+    "parts": [
+      "暑",
+      "火"
+    ],
+    "story": "Trưa hè nóng bức (暑), nắng đổ xuống sân, bếp lửa (火) vẫn đỏ, nồi cơm sôi sùng sục. Mồ hôi ướt lưng, mẹ vẫn canh từng hạt gạo nở đều, không để cháy. Việc ấy là 煮 (Chử), nghĩa là nấu cơm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trưa hè nóng bức (暑), nắng đổ xuống sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "bếp lửa (火) vẫn đỏ, nồi cơm sôi sùng sục."
+      },
+      {
+        "ref": "result",
+        "text": "Mồ hôi ướt lưng, mẹ vẫn canh từng hạt gạo nở đều, không để cháy."
+      },
+      {
+        "ref": "result",
+        "text": "Việc ấy là 煮 (Chử), nghĩa là nấu cơm."
       }
     ]
   },
@@ -19080,6 +19409,31 @@
       }
     ]
   },
+  "狩": {
+    "parts": [
+      "犬",
+      "守"
+    ],
+    "story": "Con chó (犬) ngồi bên bếp, thở ra khói, canh giữ (守) cửa nhà suốt đêm tuyết. Sáng ra, cả làng mở lễ đi săn, trai tráng vác ná, đốt đuốc lên núi. Buổi ấy là 狩 (Thú), nghĩa là lễ đi săn vào mùa đông.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con chó (犬) ngồi bên bếp, thở ra khói,"
+      },
+      {
+        "ref": "part2",
+        "text": "canh giữ (守) cửa nhà suốt đêm tuyết."
+      },
+      {
+        "ref": "result",
+        "text": "Sáng ra, cả làng mở lễ đi săn, trai tráng vác ná, đốt đuốc lên núi."
+      },
+      {
+        "ref": "result",
+        "text": "Buổi ấy là 狩 (Thú), nghĩa là lễ đi săn vào mùa đông."
+      }
+    ]
+  },
   "独": {
     "parts": [
       "犬",
@@ -19152,6 +19506,56 @@
       {
         "ref": "result",
         "text": "nó bắt chuột rất giỏi, chữ 猫 (Miêu) nghĩa là con mèo."
+      }
+    ]
+  },
+  "献": {
+    "parts": [
+      "南",
+      "犬"
+    ],
+    "story": "Đoàn người miền nam (南) bưng lễ vật lên đền, con chó (犬) buộc dây đỏ, đứng im giữa sân. Họ cúi đầu thật sâu, dâng lễ vật và cả tấm lòng, mong mùa màng yên ổn. Việc dâng ấy là 献 (Hiến), nghĩa là dâng, tặng, hiến, cũng là bày tỏ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đoàn người miền nam (南) bưng lễ vật lên đền,"
+      },
+      {
+        "ref": "part2",
+        "text": "con chó (犬) buộc dây đỏ, đứng im giữa sân."
+      },
+      {
+        "ref": "result",
+        "text": "Họ cúi đầu thật sâu, dâng lễ vật và cả tấm lòng, mong mùa màng yên ổn."
+      },
+      {
+        "ref": "result",
+        "text": "Việc dâng ấy là 献 (Hiến), nghĩa là dâng, tặng, hiến, cũng là bày tỏ."
+      }
+    ]
+  },
+  "猶": {
+    "parts": [
+      "犬",
+      "酋"
+    ],
+    "story": "Chú chó (犬) nằm bên chân người đàn ông, vị tù trưởng (酋) nhìn lên vách đá. Nó vẫn còn đó, chưa chịu xuống, đuôi dài ve vẩy trong nắng. Con vật ấy là 猶 (Do), nghĩa là con do giống khỉ, cũng là vẫn còn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chú chó (犬) nằm bên chân người đàn ông,"
+      },
+      {
+        "ref": "part2",
+        "text": "vị tù trưởng (酋) nhìn lên vách đá."
+      },
+      {
+        "ref": "result",
+        "text": "Nó vẫn còn đó, chưa chịu xuống, đuôi dài ve vẩy trong nắng."
+      },
+      {
+        "ref": "result",
+        "text": "Con vật ấy là 猶 (Do), nghĩa là con do giống khỉ, cũng là vẫn còn."
       }
     ]
   },
