@@ -4448,6 +4448,81 @@
       }
     ]
   },
+  "呂": {
+    "parts": [
+      "口",
+      "丿"
+    ],
+    "story": "Đứa bé há miệng (口) cười, mẹ vẽ một nét phảy (丿) cong dọc sống lưng, hai đốt xương nhỏ nổi lên rõ mồn một; chữ 呂 (Lữ) nghĩa là xương sống, cũng là họ Lữ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đứa bé há miệng (口) cười,"
+      },
+      {
+        "ref": "part2",
+        "text": "mẹ vẽ một nét phảy (丿) cong dọc sống lưng,"
+      },
+      {
+        "ref": "result",
+        "text": "hai đốt xương nhỏ nổi lên rõ mồn một;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 呂 (Lữ) nghĩa là xương sống, cũng là họ Lữ."
+      }
+    ]
+  },
+  "呈": {
+    "parts": [
+      "口",
+      "玉"
+    ],
+    "story": "Buổi lễ, cái miệng (口) của sứ giả mở ra, hai tay nâng viên ngọc (玉) lên mâm son, cúi đầu kính cẩn; chữ 呈 (Trình) nghĩa là trình ra, dâng lên.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Buổi lễ, cái miệng (口) của sứ giả mở ra,"
+      },
+      {
+        "ref": "part2",
+        "text": "hai tay nâng viên ngọc (玉) lên mâm son,"
+      },
+      {
+        "ref": "result",
+        "text": "cúi đầu kính cẩn;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 呈 (Trình) nghĩa là trình ra, dâng lên."
+      }
+    ]
+  },
+  "呉": {
+    "parts": [
+      "口",
+      "八"
+    ],
+    "story": "Cả bến sông, miệng (口) người há ra hô vang, tám (八) chiếc thuyền chiến xếp hàng, tiếng dội khắp khúc sông, ấy là cảnh nước Ngô; chữ 呉 (Ngô) chỉ nước Ngô, họ Ngô, cũng nghĩa rầm rĩ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cả bến sông, miệng (口) người há ra hô vang,"
+      },
+      {
+        "ref": "part2",
+        "text": "tám (八) chiếc thuyền chiến xếp hàng,"
+      },
+      {
+        "ref": "result",
+        "text": "tiếng dội khắp khúc sông, ấy là cảnh nước Ngô;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 呉 (Ngô) chỉ nước Ngô, họ Ngô, cũng nghĩa rầm rĩ."
+      }
+    ]
+  },
   "告": {
     "parts": [
       "牛",
@@ -4553,6 +4628,31 @@
       }
     ]
   },
+  "哀": {
+    "parts": [
+      "衣",
+      "口"
+    ],
+    "story": "Chiếc áo (衣) tang trắng treo trên vách, miệng (口) ngậm lại, không nói được lời nào, người ngồi bên quan tài chỉ biết cúi đầu; chữ 哀 (Ai) nghĩa là buồn, thương cảm, tưởng nhớ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chiếc áo (衣) tang trắng treo trên vách,"
+      },
+      {
+        "ref": "part2",
+        "text": "miệng (口) ngậm lại, không nói được lời nào,"
+      },
+      {
+        "ref": "result",
+        "text": "người ngồi bên quan tài chỉ biết cúi đầu;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 哀 (Ai) nghĩa là buồn, thương cảm, tưởng nhớ."
+      }
+    ]
+  },
   "員": {
     "parts": [
       "口",
@@ -4571,6 +4671,81 @@
       {
         "ref": "result",
         "text": "đếm xong ghi tên từng người vào sổ; chữ 員 (Viên) nghĩa là người, kẻ, gã."
+      }
+    ]
+  },
+  "唄": {
+    "parts": [
+      "口",
+      "貝"
+    ],
+    "story": "Sư thầy trước bàn thờ, miệng (口) đọc đều, tay lần chuỗi hạt bằng vỏ sò (貝) quý, tiếng kinh trầm trầm suốt buổi; chữ 唄 (Bái) nghĩa là tụng kinh.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sư thầy trước bàn thờ, miệng (口) đọc đều,"
+      },
+      {
+        "ref": "part2",
+        "text": "tay lần chuỗi hạt bằng vỏ sò (貝) quý,"
+      },
+      {
+        "ref": "result",
+        "text": "tiếng kinh trầm trầm suốt buổi;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 唄 (Bái) nghĩa là tụng kinh."
+      }
+    ]
+  },
+  "唇": {
+    "parts": [
+      "辰",
+      "口"
+    ],
+    "story": "Giờ Thìn (辰) vừa điểm, cái miệng (口) mếu đi rồi bật khóc, mẹ đưa ngón tay lau hai bờ môi run run; chữ 唇 (Thần) nghĩa là môi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Giờ Thìn (辰) vừa điểm,"
+      },
+      {
+        "ref": "part2",
+        "text": "cái miệng (口) mếu đi rồi bật khóc,"
+      },
+      {
+        "ref": "result",
+        "text": "mẹ đưa ngón tay lau hai bờ môi run run;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 唇 (Thần) nghĩa là môi."
+      }
+    ]
+  },
+  "唯": {
+    "parts": [
+      "口",
+      "隹"
+    ],
+    "story": "Rừng vắng, chỉ miệng (口) nhỏ còn cất tiếng, con chim đuôi ngắn (隹) đậu trên cành khô, hót mãi mà không ai đáp lại; chữ 唯 (Duy) nghĩa là chỉ có.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Rừng vắng, chỉ miệng (口) nhỏ còn cất tiếng,"
+      },
+      {
+        "ref": "part2",
+        "text": "con chim đuôi ngắn (隹) đậu trên cành khô,"
+      },
+      {
+        "ref": "result",
+        "text": "hót mãi mà không ai đáp lại;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 唯 (Duy) nghĩa là chỉ có."
       }
     ]
   },
@@ -4670,6 +4845,31 @@
       }
     ]
   },
+  "喪": {
+    "parts": [
+      "十",
+      "哀"
+    ],
+    "story": "Mười (十) năm gắn bó, một cơn bão cuốn sạch, nỗi buồn (哀) phủ kín mặt người, cả xóm mặc áo trắng đưa nhau ra nghĩa địa; chữ 喪 (Tang) nghĩa là việc tang, lễ tang, cũng là đánh mất.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mười (十) năm gắn bó, một cơn bão cuốn sạch,"
+      },
+      {
+        "ref": "part2",
+        "text": "nỗi buồn (哀) phủ kín mặt người,"
+      },
+      {
+        "ref": "result",
+        "text": "cả xóm mặc áo trắng đưa nhau ra nghĩa địa;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 喪 (Tang) nghĩa là việc tang, lễ tang, cũng là đánh mất."
+      }
+    ]
+  },
   "喫": {
     "parts": [
       "口",
@@ -4695,6 +4895,31 @@
       }
     ]
   },
+  "嘆": {
+    "parts": [
+      "若",
+      "夫"
+    ],
+    "story": "Nhìn đống nợ, nếu (若) chẳng ai gánh, chồng (夫) cứ ngồi im, chị buông một tiếng thở dài ngân dài tận cuối ngõ; chữ 嘆 (Thán) nghĩa là kêu, than thở, cũng là tấm tắc khen.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nhìn đống nợ, nếu (若) chẳng ai gánh,"
+      },
+      {
+        "ref": "part2",
+        "text": "chồng (夫) cứ ngồi im,"
+      },
+      {
+        "ref": "result",
+        "text": "chị buông một tiếng thở dài ngân dài tận cuối ngõ;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 嘆 (Thán) nghĩa là kêu, than thở, cũng là tấm tắc khen."
+      }
+    ]
+  },
   "器": {
     "parts": [
       "口",
@@ -4717,6 +4942,56 @@
       {
         "ref": "result",
         "text": "món đồ ấy là 器 (Khí), tức đồ dùng."
+      }
+    ]
+  },
+  "嚇": {
+    "parts": [
+      "口",
+      "赤"
+    ],
+    "story": "Há miệng (口) quát to, ông bảo vệ mặt đỏ (赤) như gấc, đứa trẻ nghịch phá trong sân chạy mất dép; chữ 嚇 (Hách) nghĩa là dọa nạt, đe doạ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Há miệng (口) quát to,"
+      },
+      {
+        "ref": "part2",
+        "text": "ông bảo vệ mặt đỏ (赤) như gấc,"
+      },
+      {
+        "ref": "result",
+        "text": "đứa trẻ nghịch phá trong sân chạy mất dép;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 嚇 (Hách) nghĩa là dọa nạt, đe doạ."
+      }
+    ]
+  },
+  "囚": {
+    "parts": [
+      "囗",
+      "人"
+    ],
+    "story": "Bốn bức tường (囗) vây kín, một người (人) ngồi co ro trong góc, đếm từng vạch nắng trên nền đá, chờ ngày được ra; chữ 囚 (Tù) nghĩa là tù, giam giữ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bốn bức tường (囗) vây kín,"
+      },
+      {
+        "ref": "part2",
+        "text": "một người (人) ngồi co ro trong góc,"
+      },
+      {
+        "ref": "result",
+        "text": "đếm từng vạch nắng trên nền đá, chờ ngày được ra;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 囚 (Tù) nghĩa là tù, giam giữ."
       }
     ]
   },
@@ -5100,6 +5375,31 @@
       }
     ]
   },
+  "培": {
+    "parts": [
+      "喜",
+      "立"
+    ],
+    "story": "Mảnh vườn sau nhà, người ông vui vẻ (喜), đứng (立) giữa luống, tay xúc từng xẻng đất, vun quanh gốc cà, rắc thêm nắm phân; chữ 培 (Bồi) nghĩa là vun xới, bón.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mảnh vườn sau nhà, người ông vui vẻ (喜),"
+      },
+      {
+        "ref": "part2",
+        "text": "đứng (立) giữa luống, tay xúc từng xẻng đất,"
+      },
+      {
+        "ref": "result",
+        "text": "vun quanh gốc cà, rắc thêm nắm phân;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 培 (Bồi) nghĩa là vun xới, bón."
+      }
+    ]
+  },
   "堂": {
     "parts": [
       "尚",
@@ -5121,6 +5421,31 @@
       }
     ]
   },
+  "堆": {
+    "parts": [
+      "土",
+      "隹"
+    ],
+    "story": "Đám trẻ xúc đất (土) thành từng đống nhỏ, con chim đuôi ngắn (隹) sà xuống mổ hạt, làm cả đống đổ xuống chân tường; chữ 堆 (Đôi) nghĩa là đắp, đống.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đám trẻ xúc đất (土) thành từng đống nhỏ,"
+      },
+      {
+        "ref": "part2",
+        "text": "con chim đuôi ngắn (隹) sà xuống mổ hạt,"
+      },
+      {
+        "ref": "result",
+        "text": "làm cả đống đổ xuống chân tường;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 堆 (Đôi) nghĩa là đắp, đống."
+      }
+    ]
+  },
   "場": {
     "parts": [
       "壇",
@@ -5139,6 +5464,31 @@
       {
         "ref": "result",
         "text": "cả khoảng ấy là cái sân chung; chữ 場 (Tràng) nghĩa là cái sân, vùng."
+      }
+    ]
+  },
+  "塊": {
+    "parts": [
+      "土",
+      "鬼"
+    ],
+    "story": "Cuốc trúng một tảng đất (土) cứng, bên dưới lộ ra hình thù như mặt ma quỷ (鬼), ai cũng sợ, không dám đào tiếp; chữ 塊 (Khối) nghĩa là hòn, khối, đống.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cuốc trúng một tảng đất (土) cứng,"
+      },
+      {
+        "ref": "part2",
+        "text": "bên dưới lộ ra hình thù như mặt ma quỷ (鬼),"
+      },
+      {
+        "ref": "result",
+        "text": "ai cũng sợ, không dám đào tiếp;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 塊 (Khối) nghĩa là hòn, khối, đống."
       }
     ]
   },
@@ -5189,6 +5539,56 @@
       {
         "ref": "result",
         "text": "đống đất ấy là 墓 (Mộ), tức nấm mồ, ngôi mộ."
+      }
+    ]
+  },
+  "壁": {
+    "parts": [
+      "辛",
+      "土"
+    ],
+    "story": "Thợ nề nhọc nhằn (辛) trộn vôi với nước, đắp từng bao đất (土), xếp gạch thẳng đứng, cho tới khi thành bức vách cao ngang mái nhà; chữ 壁 (Bích) nghĩa là bức tường, bức vách, thành.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thợ nề nhọc nhằn (辛) trộn vôi với nước,"
+      },
+      {
+        "ref": "part2",
+        "text": "đắp từng bao đất (土), xếp gạch thẳng đứng,"
+      },
+      {
+        "ref": "result",
+        "text": "cho tới khi thành bức vách cao ngang mái nhà;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 壁 (Bích) nghĩa là bức tường, bức vách, thành."
+      }
+    ]
+  },
+  "壮": {
+    "parts": [
+      "爿",
+      "士"
+    ],
+    "story": "Vác tấm ván gỗ (爿) nặng trên vai, học trò (士) bước qua sân đình không nghỉ, cơ tay nổi rõ từng thớ; chữ 壮 (Tráng) nghĩa là mạnh mẽ, cũng chỉ người đến ba mươi tuổi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Vác tấm ván gỗ (爿) nặng trên vai,"
+      },
+      {
+        "ref": "part2",
+        "text": "học trò (士) bước qua sân đình không nghỉ,"
+      },
+      {
+        "ref": "result",
+        "text": "cơ tay nổi rõ từng thớ;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 壮 (Tráng) nghĩa là mạnh mẽ, cũng chỉ người đến ba mươi tuổi."
       }
     ]
   },
