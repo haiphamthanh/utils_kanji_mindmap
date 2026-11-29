@@ -174,6 +174,27 @@
       }
     ]
   },
+  "体": {
+    "parts": [
+      "人",
+      "木"
+    ],
+    "story": "Người (人) đứng nghiêng, bóng in lên thân cây (木) thẳng tắp, nhìn vào thấy rõ hình thể; chữ 体 (Thể) nghĩa là thân, mình, hình thể.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) đứng nghiêng,"
+      },
+      {
+        "ref": "part2",
+        "text": "bóng in lên thân cây (木) thẳng tắp,"
+      },
+      {
+        "ref": "result",
+        "text": "nhìn vào thấy rõ hình thể; chữ 体 (Thể) nghĩa là thân, mình, hình thể."
+      }
+    ]
+  },
   "何": {
     "parts": [
       "人",
@@ -192,6 +213,94 @@
       {
         "ref": "result",
         "text": "chữ 何 (Hà) nghĩa là nào, dùng để hỏi."
+      }
+    ]
+  },
+  "作": {
+    "parts": [
+      "人",
+      "丿"
+    ],
+    "story": "Người (人) thợ mộc cầm bút, nét phảy (丿) đầu tiên vẽ lên tấm gỗ, rồi cưa đục cả ngày để làm ra cái bàn; chữ 作 (Tác) nghĩa là làm, tạo nên.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) thợ mộc cầm bút,"
+      },
+      {
+        "ref": "part2",
+        "text": "nét phảy (丿) đầu tiên vẽ lên tấm gỗ,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi cưa đục cả ngày để làm ra cái bàn; chữ 作 (Tác) nghĩa là làm, tạo nên."
+      }
+    ]
+  },
+  "元": {
+    "parts": [
+      "二",
+      "八"
+    ],
+    "story": "Hai (二) người góp tám (八) đồng, gom lại thành số tiền đầu tiên để mở quán, đó là vốn căn bản lúc khởi đầu; chữ 元 (Nguyên) nghĩa là bắt đầu, thứ nhất, cũng là đơn vị tiền tệ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Hai (二) người góp"
+      },
+      {
+        "ref": "part2",
+        "text": "tám (八) đồng, gom lại"
+      },
+      {
+        "ref": "result",
+        "text": "thành số tiền đầu tiên để mở quán, đó là vốn căn bản lúc khởi đầu;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 元 (Nguyên) nghĩa là bắt đầu, thứ nhất, cũng là đơn vị tiền tệ."
+      }
+    ]
+  },
+  "兄": {
+    "parts": [
+      "口",
+      "八"
+    ],
+    "story": "Anh cả đứng giữa sân, mở miệng (口) gọi một hơi, tám (八) đứa em chạy ra xếp thành hàng; người sai bảo ấy là anh trai, chữ 兄 (Huynh) nghĩa là anh trai.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Anh cả đứng giữa sân, mở miệng (口)"
+      },
+      {
+        "ref": "part2",
+        "text": "gọi một hơi, tám (八) đứa em chạy ra"
+      },
+      {
+        "ref": "result",
+        "text": "xếp thành hàng; người sai bảo ấy là anh trai, chữ 兄 (Huynh) nghĩa là anh trai."
+      }
+    ]
+  },
+  "公": {
+    "parts": [
+      "八",
+      "厶"
+    ],
+    "story": "Tám (八) cái bánh đặt lên mâm, một nét khư (厶) gạch chéo chia đôi thật đều, ai cũng nhận phần bằng nhau; chữ 公 (Công) nghĩa là cân bằng, chung, cũng dùng gọi cụ, ông.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tám (八) cái bánh đặt lên mâm,"
+      },
+      {
+        "ref": "part2",
+        "text": "một nét khư (厶) gạch chéo chia đôi thật đều,"
+      },
+      {
+        "ref": "result",
+        "text": "ai cũng nhận phần bằng nhau; chữ 公 (Công) nghĩa là cân bằng, chung, cũng dùng gọi cụ, ông."
       }
     ]
   },
@@ -333,6 +442,69 @@
       }
     ]
   },
+  "古": {
+    "parts": [
+      "十",
+      "口"
+    ],
+    "story": "Mười (十) người ngồi quây quần bên bếp, mở miệng (口) kể chuyện làng từ đời nào, càng kể càng thấy cũ; chữ 古 (Cổ) nghĩa là cũ, xưa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mười (十) người ngồi quây quần"
+      },
+      {
+        "ref": "part2",
+        "text": "bên bếp, mở miệng (口) kể chuyện làng"
+      },
+      {
+        "ref": "result",
+        "text": "từ đời nào, càng kể càng thấy cũ; chữ 古 (Cổ) nghĩa là cũ, xưa."
+      }
+    ]
+  },
+  "台": {
+    "parts": [
+      "厶",
+      "口"
+    ],
+    "story": "Một nét khư (厶) gác lên cái miệng (口) rộng, ghép lại thành bệ đỡ vững chãi để đặt bàn; chữ 台 (Thai) nghĩa là cái đài, lầu, cũng là cái bàn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một nét khư (厶) gác lên"
+      },
+      {
+        "ref": "part2",
+        "text": "cái miệng (口) rộng, ghép lại"
+      },
+      {
+        "ref": "result",
+        "text": "thành bệ đỡ vững chãi để đặt bàn; chữ 台 (Thai) nghĩa là cái đài, lầu, cũng là cái bàn."
+      }
+    ]
+  },
+  "同": {
+    "parts": [
+      "冂",
+      "号"
+    ],
+    "story": "Ngoài đồng (冂) xa, hai người lạ giơ cùng một dấu hiệu (号), nhìn thấy nhau là biết chung một phe; chữ 同 (Đồng) nghĩa là cùng nhau.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ngoài đồng (冂) xa,"
+      },
+      {
+        "ref": "part2",
+        "text": "hai người lạ giơ cùng một dấu hiệu (号),"
+      },
+      {
+        "ref": "result",
+        "text": "nhìn thấy nhau là biết chung một phe; chữ 同 (Đồng) nghĩa là cùng nhau."
+      }
+    ]
+  },
   "名": {
     "parts": [
       "夕",
@@ -383,6 +555,27 @@
       }
     ]
   },
+  "図": {
+    "parts": [
+      "囗",
+      "小"
+    ],
+    "story": "Lấy bút vây quanh (囗) mảnh đất rồi chấm mấy chấm nhỏ (小) đánh dấu từng cái cây, tờ giấy ấy thành bản vẽ; chữ 図 (Đồ) nghĩa là vẽ, cũng là mưu toan.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lấy bút vây quanh (囗) mảnh đất"
+      },
+      {
+        "ref": "part2",
+        "text": "rồi chấm mấy chấm nhỏ (小) đánh dấu"
+      },
+      {
+        "ref": "result",
+        "text": "từng cái cây, tờ giấy ấy thành bản vẽ; chữ 図 (Đồ) nghĩa là vẽ, cũng là mưu toan."
+      }
+    ]
+  },
   "国": {
     "parts": [
       "囗",
@@ -401,6 +594,27 @@
       {
         "ref": "result",
         "text": "cả vùng đất ấy là một nước; chữ 国 (Quốc) nghĩa là đất nước, quốc gia."
+      }
+    ]
+  },
+  "売": {
+    "parts": [
+      "土",
+      "㓁"
+    ],
+    "story": "Trên mảnh đất (土) trước chợ, căng tấm lưới võng (㓁) làm mái che, dưới ấy bày hàng ra rao bán; chữ 売 (Mại) nghĩa là bán.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trên mảnh đất (土) trước chợ,"
+      },
+      {
+        "ref": "part2",
+        "text": "căng tấm lưới võng (㓁) làm mái che,"
+      },
+      {
+        "ref": "result",
+        "text": "dưới ấy bày hàng ra rao bán; chữ 売 (Mại) nghĩa là bán."
       }
     ]
   },
@@ -450,6 +664,48 @@
       }
     ]
   },
+  "妹": {
+    "parts": [
+      "女",
+      "木"
+    ],
+    "story": "Cô con gái (女) ngồi bên hiên, dưới gốc cây (木) vá lại chiếc áo, dáng nhỏ nhắn ấy là em gái; chữ 妹 (Muội) nghĩa là em gái.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cô con gái (女) ngồi bên hiên,"
+      },
+      {
+        "ref": "part2",
+        "text": "dưới gốc cây (木) vá lại chiếc áo,"
+      },
+      {
+        "ref": "result",
+        "text": "dáng nhỏ nhắn ấy là em gái; chữ 妹 (Muội) nghĩa là em gái."
+      }
+    ]
+  },
+  "字": {
+    "parts": [
+      "宀",
+      "子"
+    ],
+    "story": "Mái nhà (宀) che mát cho đứa con (子) ngồi tập viết từng nét, những nét ấy ghép lại thành chữ; chữ 字 (Tự) nghĩa là chữ, cũng là giấy tờ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mái nhà (宀) che mát"
+      },
+      {
+        "ref": "part2",
+        "text": "cho đứa con (子) ngồi tập viết từng nét,"
+      },
+      {
+        "ref": "result",
+        "text": "những nét ấy ghép lại thành chữ; chữ 字 (Tự) nghĩa là chữ, cũng là giấy tờ."
+      }
+    ]
+  },
   "宗": {
     "parts": [
       "宀",
@@ -472,6 +728,27 @@
       {
         "ref": "result",
         "text": "gọi là tông (宗) — dòng họ"
+      }
+    ]
+  },
+  "室": {
+    "parts": [
+      "宀",
+      "至"
+    ],
+    "story": "Mái nhà (宀) ken kín, bước chân đi đến (至) đâu cũng thấy vách, trong cùng là một gian phòng kín đáo; chữ 室 (Thất) nghĩa là nhà, cũng chỉ huyệt chôn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mái nhà (宀) ken kín,"
+      },
+      {
+        "ref": "part2",
+        "text": "bước chân đi đến (至) đâu cũng thấy vách,"
+      },
+      {
+        "ref": "result",
+        "text": "trong cùng là một gian phòng kín đáo; chữ 室 (Thất) nghĩa là nhà, cũng chỉ huyệt chôn."
       }
     ]
   },
@@ -522,6 +799,27 @@
       {
         "ref": "result",
         "text": "chữ 年 (Niên) nghĩa là năm, tuổi, được mùa."
+      }
+    ]
+  },
+  "早": {
+    "parts": [
+      "日",
+      "十"
+    ],
+    "story": "Mặt trời (日) chưa ló khỏi rặng tre, bác cuốc xong mười (十) luống rau, khi trời mới tang tảng sáng; chữ 早 (Tảo) nghĩa là buổi sáng, sớm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mặt trời (日) chưa ló khỏi rặng tre,"
+      },
+      {
+        "ref": "part2",
+        "text": "bác cuốc xong mười (十) luống rau,"
+      },
+      {
+        "ref": "result",
+        "text": "khi trời mới tang tảng sáng; chữ 早 (Tảo) nghĩa là buổi sáng, sớm."
       }
     ]
   },
@@ -606,6 +904,27 @@
       {
         "ref": "result",
         "text": "nơi ấy là trường học; chữ 校 (Giáo) nghĩa là trường học, cũng là xét, sửa chữa."
+      }
+    ]
+  },
+  "正": {
+    "parts": [
+      "一",
+      "止"
+    ],
+    "story": "Đặt một (一) thanh gỗ thẳng rồi bảo mọi người dừng (止) tay, ai cũng ngắm theo mép gỗ và thấy hàng cột đứng ngay ngắn; chữ 正 (Chính) nghĩa là giữa, chính, ngay thẳng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đặt một (一) thanh gỗ thẳng"
+      },
+      {
+        "ref": "part2",
+        "text": "rồi bảo mọi người dừng (止) tay,"
+      },
+      {
+        "ref": "result",
+        "text": "ai cũng ngắm theo mép gỗ và thấy hàng cột đứng ngay ngắn; chữ 正 (Chính) nghĩa là giữa, chính, ngay thẳng."
       }
     ]
   },
@@ -727,6 +1046,27 @@
       {
         "ref": "result",
         "text": "dùng chữ miên (眠) để mô tả giấc ngủ dài miên man"
+      }
+    ]
+  },
+  "空": {
+    "parts": [
+      "穴",
+      "工"
+    ],
+    "story": "Trong hang (穴) sâu hun hút, người thợ (工) cặm cụi đào, đến khi xe cuối cùng chở hết ra ngoài, trong ấy chỉ còn khoảng trống; chữ 空 (Không) nghĩa là trống rỗng, không gian.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trong hang (穴) sâu hun hút,"
+      },
+      {
+        "ref": "part2",
+        "text": "người thợ (工) cặm cụi đào,"
+      },
+      {
+        "ref": "result",
+        "text": "đến khi xe cuối cùng chở hết ra ngoài, trong ấy chỉ còn khoảng trống; chữ 空 (Không) nghĩa là trống rỗng, không gian."
       }
     ]
   },
