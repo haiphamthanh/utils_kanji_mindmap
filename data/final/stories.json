@@ -900,6 +900,31 @@
       }
     ]
   },
+  "仮": {
+    "parts": [
+      "人",
+      "反"
+    ],
+    "story": "Gã đàn ông (人) đứng ở cổng chợ, tay ôm cặp, kể ngược (反) sự thật, nhận quen vay tiền; chủ nợ tin, đưa tiền rồi gã biến mất, chữ 仮 (Giả) nghĩa là dối trá, cũng là mượn, vay.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Gã đàn ông (人) đứng ở cổng chợ, tay ôm cặp,"
+      },
+      {
+        "ref": "part2",
+        "text": "kể ngược (反) sự thật, nhận quen vay tiền;"
+      },
+      {
+        "ref": "result",
+        "text": "chủ nợ tin, đưa tiền rồi gã biến mất,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 仮 (Giả) nghĩa là dối trá, cũng là mượn, vay."
+      }
+    ]
+  },
   "仰": {
     "parts": [
       "人",
@@ -1935,6 +1960,31 @@
       }
     ]
   },
+  "健": {
+    "parts": [
+      "人",
+      "建"
+    ],
+    "story": "Người (人) trong làng gánh đá cả mùa nắng, để xây (建) bờ kè chắn lũ cho cả xóm; vai anh cháy nâu mà vẫn cười, bảo khoẻ là nhờ vận động; chữ 健 (Kiện) nghĩa là khoẻ mạnh, sức khoẻ, cũng là giỏi giang.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) trong làng gánh đá cả mùa nắng,"
+      },
+      {
+        "ref": "part2",
+        "text": "để xây (建) bờ kè chắn lũ cho cả xóm;"
+      },
+      {
+        "ref": "result",
+        "text": "vai anh cháy nâu mà vẫn cười, bảo khoẻ là nhờ vận động;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 健 (Kiện) nghĩa là khoẻ mạnh, sức khoẻ, cũng là giỏi giang."
+      }
+    ]
+  },
   "側": {
     "parts": [
       "人",
@@ -2416,6 +2466,31 @@
       {
         "ref": "result",
         "text": "món nào cũng cần cho chuyến đi; chữ 具 (Cụ) nghĩa là đồ dùng."
+      }
+    ]
+  },
+  "典": {
+    "parts": [
+      "昔",
+      "八"
+    ],
+    "story": "Sách của người xưa (昔) để lại trên kệ gỗ, đếm được tám (八) pho, giấy đã ngả vàng; ông đồ chép ra cho con cháu noi theo từng lời; chữ 典 (Điển) nghĩa là chuẩn mực, mẫu mực.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sách của người xưa (昔) để lại trên kệ gỗ,"
+      },
+      {
+        "ref": "part2",
+        "text": "đếm được tám (八) pho, giấy đã ngả vàng;"
+      },
+      {
+        "ref": "result",
+        "text": "ông đồ chép ra cho con cháu noi theo từng lời;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 典 (Điển) nghĩa là chuẩn mực, mẫu mực."
       }
     ]
   },
@@ -7632,6 +7707,31 @@
       }
     ]
   },
+  "巣": {
+    "parts": [
+      "巛",
+      "果"
+    ],
+    "story": "Bên bờ sông (巛) có cây vải chín đỏ, cành sai quả (果), chim mẹ tha rơm kết tổ; mùa mưa nước dâng, cả nhà chim vẫn ấm; chữ 巣 (Sào) nghĩa là tổ chim, cái ổ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bên bờ sông (巛) có cây vải chín đỏ,"
+      },
+      {
+        "ref": "part2",
+        "text": "cành sai quả (果), chim mẹ tha rơm kết tổ;"
+      },
+      {
+        "ref": "result",
+        "text": "mùa mưa nước dâng, cả nhà chim vẫn ấm;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 巣 (Sào) nghĩa là tổ chim, cái ổ."
+      }
+    ]
+  },
   "巧": {
     "parts": [
       "工",
@@ -12328,6 +12428,31 @@
       }
     ]
   },
+  "松": {
+    "parts": [
+      "木",
+      "公"
+    ],
+    "story": "Một cây thông (木) mọc trước sân đình, do cụ già (公) trong làng trồng từ thuở trẻ; cành xoè như mái nhà, ai họp làng cũng ngồi dưới gốc; chữ 松 (Tùng) nghĩa là cây tùng, cây thông.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một cây thông (木) mọc trước sân đình,"
+      },
+      {
+        "ref": "part2",
+        "text": "do cụ già (公) trong làng trồng từ thuở trẻ;"
+      },
+      {
+        "ref": "result",
+        "text": "cành xoè như mái nhà, ai họp làng cũng ngồi dưới gốc;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 松 (Tùng) nghĩa là cây tùng, cây thông."
+      }
+    ]
+  },
   "板": {
     "parts": [
       "木",
@@ -12699,6 +12824,31 @@
       }
     ]
   },
+  "案": {
+    "parts": [
+      "安",
+      "木"
+    ],
+    "story": "Gian nhà yên tĩnh (安), người thư sinh kê tấm gỗ (木) dài làm bàn, bày nghiên mực; đọc sách tới khuya, đèn dầu cháy cạn; chữ 案 (Án) nghĩa là cái bàn dài, cũng là bản án.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Gian nhà yên tĩnh (安), người thư sinh kê"
+      },
+      {
+        "ref": "part2",
+        "text": "tấm gỗ (木) dài làm bàn, bày nghiên mực;"
+      },
+      {
+        "ref": "result",
+        "text": "đọc sách tới khuya, đèn dầu cháy cạn;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 案 (Án) nghĩa là cái bàn dài, cũng là bản án."
+      }
+    ]
+  },
   "桑": {
     "parts": [
       "友",
@@ -12746,6 +12896,56 @@
       {
         "ref": "result",
         "text": "loài hoa ấy là 桜 (Anh), tức hoa anh đào."
+      }
+    ]
+  },
+  "梅": {
+    "parts": [
+      "木",
+      "毎"
+    ],
+    "story": "Cây (木) trước ngõ nhà bà cành khẳng khiu, mỗi (毎) độ xuân về lại bung cánh trắng; hương bay khắp xóm, bà hái vài cành cắm lọ; chữ 梅 (Mai) nghĩa là cây hoa mai.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cây (木) trước ngõ nhà bà cành khẳng khiu,"
+      },
+      {
+        "ref": "part2",
+        "text": "mỗi (毎) độ xuân về lại bung cánh trắng;"
+      },
+      {
+        "ref": "result",
+        "text": "hương bay khắp xóm, bà hái vài cành cắm lọ;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 梅 (Mai) nghĩa là cây hoa mai."
+      }
+    ]
+  },
+  "梨": {
+    "parts": [
+      "利",
+      "木"
+    ],
+    "story": "Giống lê này có lợi (利) vì quả ngọt, cây (木) sai trĩu cành, quả bán đắt, chữa ho; bà hái đầy sọt, chia cho cả xóm; chữ 梨 (Lê) nghĩa là cây lê, quả lê.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Giống lê này có lợi (利) vì quả ngọt,"
+      },
+      {
+        "ref": "part2",
+        "text": "cây (木) sai trĩu cành, quả bán đắt, chữa ho;"
+      },
+      {
+        "ref": "result",
+        "text": "bà hái đầy sọt, chia cho cả xóm;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 梨 (Lê) nghĩa là cây lê, quả lê."
       }
     ]
   },
@@ -12971,6 +13171,31 @@
       {
         "ref": "result",
         "text": "cũng là mẫu."
+      }
+    ]
+  },
+  "標": {
+    "parts": [
+      "木",
+      "票"
+    ],
+    "story": "Đầu làng, người ta cắm một cọc gỗ (木) cao, trên đỉnh buộc tấm phiếu (票) đỏ ghi tên hội; ai đi qua cũng thấy, biết đường vào đình; chữ 標 (Tiêu) nghĩa là cái nêu, nêu lên, cũng là ngọn nguồn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đầu làng, người ta cắm một cọc gỗ (木) cao,"
+      },
+      {
+        "ref": "part2",
+        "text": "trên đỉnh buộc tấm phiếu (票) đỏ ghi tên hội;"
+      },
+      {
+        "ref": "result",
+        "text": "ai đi qua cũng thấy, biết đường vào đình;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 標 (Tiêu) nghĩa là cái nêu, nêu lên, cũng là ngọn nguồn."
       }
     ]
   },
@@ -13572,6 +13797,31 @@
       {
         "ref": "result",
         "text": "chữ 沈 (Trầm) nghĩa là chìm, lặn, ném xuống nước."
+      }
+    ]
+  },
+  "沖": {
+    "parts": [
+      "水",
+      "中"
+    ],
+    "story": "Giữa dòng nước (水) chảy xiết, mấy chàng trai bơi ngược lên, rẽ sóng ngay giữa (中) sông; họ bảo dân vùng sông nước lội mãi nên người rắn rỏi, chẳng ngại va chạm; chữ 沖 (Trùng) nghĩa là khoẻ, mạnh, cũng là xung đột, đụng chạm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Giữa dòng nước (水) chảy xiết, mấy chàng trai"
+      },
+      {
+        "ref": "part2",
+        "text": "bơi ngược lên, rẽ sóng ngay giữa (中) sông;"
+      },
+      {
+        "ref": "result",
+        "text": "họ bảo dân vùng sông nước lội mãi nên người rắn rỏi, chẳng ngại va chạm;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 沖 (Trùng) nghĩa là khoẻ, mạnh, cũng là xung đột, đụng chạm."
       }
     ]
   },
@@ -14873,6 +15123,31 @@
       {
         "ref": "result",
         "text": "nỗi ấy là 煩 (Phiền), nghĩa là buồn rầu, phiền muộn."
+      }
+    ]
+  },
+  "熊": {
+    "parts": [
+      "匕",
+      "火"
+    ],
+    "story": "Con thú rừng thò thìa (匕) vào chum mật, bếp lửa (火) bập bùng hắt bóng lên vách đất, nó liếm mật rồi lùi vào bóng tối; thú ấy là 熊 (Hùng), nghĩa là con gấu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con thú rừng thò thìa (匕) vào chum mật,"
+      },
+      {
+        "ref": "part2",
+        "text": "bếp lửa (火) bập bùng hắt bóng lên vách đất,"
+      },
+      {
+        "ref": "result",
+        "text": "nó liếm mật rồi lùi vào bóng tối;"
+      },
+      {
+        "ref": "result",
+        "text": "thú ấy là 熊 (Hùng), nghĩa là con gấu."
       }
     ]
   },
@@ -17508,6 +17783,31 @@
       }
     ]
   },
+  "節": {
+    "parts": [
+      "竹",
+      "即"
+    ],
+    "story": "Bụi trúc (竹) sau nhà, thân chia từng đốt, gần (即) tết, bà chặt vài đốt gói bánh; mỗi đốt là một đoạn, nhìn lá rụng mà biết tiết trời sang đông; chữ 節 (Tiết) nghĩa là đốt, đoạn, tiết trời, ngày tết, tiết tháo.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bụi trúc (竹) sau nhà, thân chia từng đốt,"
+      },
+      {
+        "ref": "part2",
+        "text": "gần (即) tết, bà chặt vài đốt gói bánh;"
+      },
+      {
+        "ref": "result",
+        "text": "mỗi đốt là một đoạn, nhìn lá rụng mà biết tiết trời sang đông;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 節 (Tiết) nghĩa là đốt, đoạn, tiết trời, ngày tết, tiết tháo."
+      }
+    ]
+  },
   "篤": {
     "parts": [
       "竹",
@@ -19830,6 +20130,31 @@
       }
     ]
   },
+  "茨": {
+    "parts": [
+      "艸",
+      "次"
+    ],
+    "story": "Mái nhà lợp bằng cỏ (艸) phơi khô, vàng óng, lớp này xếp tiếp (次) lớp kia, dày gang tay; mùa đông gió lùa qua kẽ lá gai mà trong nhà vẫn ấm, cỏ ấy là 茨 (Tì), nghĩa là lợp cỏ tranh, cũng là thứ cỏ có gai.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mái nhà lợp bằng cỏ (艸) phơi khô, vàng óng,"
+      },
+      {
+        "ref": "part2",
+        "text": "lớp này xếp tiếp (次) lớp kia, dày gang tay;"
+      },
+      {
+        "ref": "result",
+        "text": "mùa đông gió lùa qua kẽ lá gai mà trong nhà vẫn ấm,"
+      },
+      {
+        "ref": "result",
+        "text": "cỏ ấy là 茨 (Tì), nghĩa là lợp cỏ tranh, cũng là thứ cỏ có gai."
+      }
+    ]
+  },
   "茶": {
     "parts": [
       "艸",
@@ -20152,6 +20477,31 @@
       {
         "ref": "result",
         "text": "chữ 術 (Thuật) nghĩa là kỹ thuật, học thuật, phương pháp."
+      }
+    ]
+  },
+  "街": {
+    "parts": [
+      "行",
+      "土"
+    ],
+    "story": "Người đi (行) bộ chen với xe bò trên đường, đất (土) đỏ chạy xuyên qua làng tới ngã tư; hai bên mọc lên quán xá, hàng rong bán tới khuya, chữ 街 (Nhai) nghĩa là ngã tư, đường phố.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người đi (行) bộ chen với xe bò trên đường,"
+      },
+      {
+        "ref": "part2",
+        "text": "đất (土) đỏ chạy xuyên qua làng tới ngã tư;"
+      },
+      {
+        "ref": "result",
+        "text": "hai bên mọc lên quán xá, hàng rong bán tới khuya,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 街 (Nhai) nghĩa là ngã tư, đường phố."
       }
     ]
   },
@@ -20960,6 +21310,31 @@
       }
     ]
   },
+  "詩": {
+    "parts": [
+      "言",
+      "寺"
+    ],
+    "story": "Lời nói (言) của người làng ngân dài, được khắc lên vách chùa (寺) từng câu, trẻ con đọc thuộc, người già ngâm nga mỗi chiều; chữ 詩 (Thi) nghĩa là thơ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lời nói (言) của người làng ngân dài,"
+      },
+      {
+        "ref": "part2",
+        "text": "được khắc lên vách chùa (寺) từng câu,"
+      },
+      {
+        "ref": "result",
+        "text": "trẻ con đọc thuộc, người già ngâm nga mỗi chiều;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 詩 (Thi) nghĩa là thơ."
+      }
+    ]
+  },
   "話": {
     "parts": [
       "言",
@@ -21570,6 +21945,31 @@
       {
         "ref": "result",
         "text": "việc trao đổi ấy là mậu dịch, chữ 貿 (Mậu)."
+      }
+    ]
+  },
+  "賀": {
+    "parts": [
+      "力",
+      "員"
+    ],
+    "story": "Đàn ông trong xóm gồng sức (力) khiêng mâm, mỗi người (員) một tay, cả xóm kéo tới phụ, trống rộn rã, ai cũng mang phong tiền mừng, việc ấy là 賀 (Hạ), nghĩa là đưa đồ mừng, chúc tụng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đàn ông trong xóm gồng sức (力) khiêng mâm,"
+      },
+      {
+        "ref": "part2",
+        "text": "mỗi người (員) một tay, cả xóm kéo tới phụ,"
+      },
+      {
+        "ref": "result",
+        "text": "trống rộn rã, ai cũng mang phong tiền mừng,"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là 賀 (Hạ), nghĩa là đưa đồ mừng, chúc tụng."
       }
     ]
   },
