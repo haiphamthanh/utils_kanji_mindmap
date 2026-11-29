@@ -21515,6 +21515,31 @@
       }
     ]
   },
+  "辱": {
+    "parts": [
+      "辰",
+      "寸"
+    ],
+    "story": "Ngày Thìn 辰 (Thần), anh bị kéo ra đình, bắt quỳ đo đất bằng tấc 寸 (Thốn), dân làng đứng nhìn, mặt cúi gằm, chẳng ai nói một lời; nỗi ấy là 辱 (Nhục), nghĩa là xấu hổ, làm nhục, chịu khuất.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ngày Thìn 辰 (Thần), anh bị kéo ra đình,"
+      },
+      {
+        "ref": "part2",
+        "text": "bắt quỳ đo đất bằng tấc 寸 (Thốn),"
+      },
+      {
+        "ref": "result",
+        "text": "dân làng đứng nhìn, mặt cúi gằm, chẳng ai nói một lời;"
+      },
+      {
+        "ref": "result",
+        "text": "nỗi ấy là 辱 (Nhục), nghĩa là xấu hổ, làm nhục, chịu khuất."
+      }
+    ]
+  },
   "農": {
     "parts": [
       "昔",
@@ -21661,6 +21686,31 @@
       }
     ]
   },
+  "迫": {
+    "parts": [
+      "白",
+      "辵"
+    ],
+    "story": "Trời trắng 白 (Bạch) xóa như tờ giấy mới, bước chân 辵 (Sước) bụi mù dẫn sát chân núi; đoàn người đi mãi, bóng tối phía sau bám riết, hơi thở dồn dập; cảnh ấy là 迫 (Bách), nghĩa là gần, sát, cũng là bức bách, đè ép, thúc giục.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trời trắng 白 (Bạch) xóa như tờ giấy mới,"
+      },
+      {
+        "ref": "part2",
+        "text": "bước chân 辵 (Sước) bụi mù dẫn sát chân núi;"
+      },
+      {
+        "ref": "result",
+        "text": "đoàn người đi mãi, bóng tối phía sau bám riết, hơi thở dồn dập;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy là 迫 (Bách), nghĩa là gần, sát, cũng là bức bách, đè ép, thúc giục."
+      }
+    ]
+  },
   "迷": {
     "parts": [
       "米",
@@ -21775,6 +21825,31 @@
       {
         "ref": "result",
         "text": "thế ấy là trái ngược, chữ 逆 (Nghịch) nghĩa là trái ngược."
+      }
+    ]
+  },
+  "逐": {
+    "parts": [
+      "豕",
+      "辵"
+    ],
+    "story": "Con lợn 豕 (Thỉ) sổng chuồng, chạy ra vườn, chủ nhà đuổi theo, bước 辵 (Sước) không rời. Tới bờ ao mới tóm được, nó kêu ầm ĩ, giãy đành đạch; việc ấy là 逐 (Trục), nghĩa là đuổi theo, đuổi đi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con lợn 豕 (Thỉ) sổng chuồng, chạy ra vườn,"
+      },
+      {
+        "ref": "part2",
+        "text": "chủ nhà đuổi theo, bước 辵 (Sước) không rời."
+      },
+      {
+        "ref": "result",
+        "text": "Tới bờ ao mới tóm được, nó kêu ầm ĩ, giãy đành đạch;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là 逐 (Trục), nghĩa là đuổi theo, đuổi đi."
       }
     ]
   },
@@ -21895,6 +21970,31 @@
       }
     ]
   },
+  "逮": {
+    "parts": [
+      "隶",
+      "辵"
+    ],
+    "story": "Kẻ trộm lệ thuộc 隶 (Đãi) vào sợi dây, lính tuần bước 辵 (Sước) đuổi riết. Sợi dây thắt vào cổ tay, hắn lết từng bước, ngã gục bên bờ tre; bắt theo kịp như thế là 逮 (Đãi), nghĩa là theo kịp, đuổi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Kẻ trộm lệ thuộc 隶 (Đãi) vào sợi dây,"
+      },
+      {
+        "ref": "part2",
+        "text": "lính tuần bước 辵 (Sước) đuổi riết."
+      },
+      {
+        "ref": "result",
+        "text": "Sợi dây thắt vào cổ tay, hắn lết từng bước, ngã gục bên bờ tre;"
+      },
+      {
+        "ref": "result",
+        "text": "bắt theo kịp như thế là 逮 (Đãi), nghĩa là theo kịp, đuổi."
+      }
+    ]
+  },
   "進": {
     "parts": [
       "隹",
@@ -21913,6 +22013,31 @@
       {
         "ref": "result",
         "text": "cứ thế mà đi lên; chữ 進 (Tiến) nghĩa là đi lên, tiến lên."
+      }
+    ]
+  },
+  "遂": {
+    "parts": [
+      "豕",
+      "辵"
+    ],
+    "story": "Con lợn 豕 (Thỉ) lạc vào ngõ, thấy cổng mở, bước 辵 (Sước) vào sân, nằm dưới chõng. Thấy vậy, ông chủ bèn đóng cổng lại, cười khà; chữ 遂 (Toại) nghĩa là bèn, một trợ từ nối ý trước với ý sau.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con lợn 豕 (Thỉ) lạc vào ngõ, thấy cổng mở,"
+      },
+      {
+        "ref": "part2",
+        "text": "bước 辵 (Sước) vào sân, nằm dưới chõng."
+      },
+      {
+        "ref": "result",
+        "text": "Thấy vậy, ông chủ bèn đóng cổng lại, cười khà;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 遂 (Toại) nghĩa là bèn, một trợ từ nối ý trước với ý sau."
       }
     ]
   },
@@ -21983,6 +22108,81 @@
       }
     ]
   },
+  "避": {
+    "parts": [
+      "辛",
+      "辵"
+    ],
+    "story": "Rổ ớt cay 辛 (Tân) đổ tung, hăng xộc lên mũi, bà cụ bước 辵 (Sước) sang lối khác, tránh bụi. Đứa cháu ho sặc, ôm mặt chạy ra đầu ngõ, tránh xa cả rổ; né như thế là 避 (Tị), nghĩa là tránh né, lánh, trốn, cũng là phòng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Rổ ớt cay 辛 (Tân) đổ tung, hăng xộc lên mũi,"
+      },
+      {
+        "ref": "part2",
+        "text": "bà cụ bước 辵 (Sước) sang lối khác, tránh bụi."
+      },
+      {
+        "ref": "result",
+        "text": "Đứa cháu ho sặc, ôm mặt chạy ra đầu ngõ, tránh xa cả rổ;"
+      },
+      {
+        "ref": "result",
+        "text": "né như thế là 避 (Tị), nghĩa là tránh né, lánh, trốn, cũng là phòng."
+      }
+    ]
+  },
+  "那": {
+    "parts": [
+      "二",
+      "邑"
+    ],
+    "story": "Hai 二 (Nhị) thửa ruộng nhỏ nằm ven sông, mỗi mảnh là một ấp 邑 (Ấp) riêng, có tre. Dân hai ấp sống an nhàn, sáng cày tối nghỉ, chẳng ai tranh giành; vùng ấy là 那 (Na), nghĩa là nhiều, an nhàn, cũng là nào, gì, đó.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Hai 二 (Nhị) thửa ruộng nhỏ nằm ven sông,"
+      },
+      {
+        "ref": "part2",
+        "text": "mỗi mảnh là một ấp 邑 (Ấp) riêng, có tre."
+      },
+      {
+        "ref": "result",
+        "text": "Dân hai ấp sống an nhàn, sáng cày tối nghỉ, chẳng ai tranh giành;"
+      },
+      {
+        "ref": "result",
+        "text": "vùng ấy là 那 (Na), nghĩa là nhiều, an nhàn, cũng là nào, gì, đó."
+      }
+    ]
+  },
+  "邪": {
+    "parts": [
+      "牙",
+      "邑"
+    ],
+    "story": "Lão lang băm lấy răng 牙 (Nha) cắn thử tiền, rồi gạ dân trong ấp 邑 (Ấp) mua thuốc dỏm. Ai cũng biết lão gian, chỉ dám lắc đầu rồi bỏ đi; kẻ như lão là 邪 (Tà), nghĩa là không ngay thẳng, bất chính.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lão lang băm lấy răng 牙 (Nha) cắn thử tiền,"
+      },
+      {
+        "ref": "part2",
+        "text": "rồi gạ dân trong ấp 邑 (Ấp) mua thuốc dỏm."
+      },
+      {
+        "ref": "result",
+        "text": "Ai cũng biết lão gian, chỉ dám lắc đầu rồi bỏ đi;"
+      },
+      {
+        "ref": "result",
+        "text": "kẻ như lão là 邪 (Tà), nghĩa là không ngay thẳng, bất chính."
+      }
+    ]
+  },
   "郊": {
     "parts": [
       "交",
@@ -22005,6 +22205,31 @@
       {
         "ref": "result",
         "text": "vùng đất ngoài thành ấy là 郊 (Giao), tức ngoại thành, ngoại ô."
+      }
+    ]
+  },
+  "郎": {
+    "parts": [
+      "艮",
+      "邑"
+    ],
+    "story": "Quẻ Cấn 艮 (Cấn) tượng núi, chỉ con trai út, chàng lớn lên giữa ấp 邑 (Ấp) nhỏ ven sông. Sáng nào chàng cũng gánh nước, lưng áo ướt đẫm, ai nhìn cũng thương; chàng được gọi là 郎 (Lang), nghĩa là chàng trai, cũng là một chức quan.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Quẻ Cấn 艮 (Cấn) tượng núi, chỉ con trai út,"
+      },
+      {
+        "ref": "part2",
+        "text": "chàng lớn lên giữa ấp 邑 (Ấp) nhỏ ven sông."
+      },
+      {
+        "ref": "result",
+        "text": "Sáng nào chàng cũng gánh nước, lưng áo ướt đẫm, ai nhìn cũng thương;"
+      },
+      {
+        "ref": "result",
+        "text": "chàng được gọi là 郎 (Lang), nghĩa là chàng trai, cũng là một chức quan."
       }
     ]
   },
@@ -22079,6 +22304,31 @@
       }
     ]
   },
+  "酎": {
+    "parts": [
+      "酉",
+      "寸"
+    ],
+    "story": "Giờ Dậu 酉 (Dậu), nắng ngả, chủ bưng vò rượu, rót đúng một tấc 寸 (Thốn) vào chén đầy. Rượu sánh vàng, thơm nồng, khách nhấp một hớp là ấm cả cổ; thứ rượu ấy là 酎 (Trữu), nghĩa là rượu ngon, rượu nặng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Giờ Dậu 酉 (Dậu), nắng ngả, chủ bưng vò rượu,"
+      },
+      {
+        "ref": "part2",
+        "text": "rót đúng một tấc 寸 (Thốn) vào chén đầy."
+      },
+      {
+        "ref": "result",
+        "text": "Rượu sánh vàng, thơm nồng, khách nhấp một hớp là ấm cả cổ;"
+      },
+      {
+        "ref": "result",
+        "text": "thứ rượu ấy là 酎 (Trữu), nghĩa là rượu ngon, rượu nặng."
+      }
+    ]
+  },
   "酒": {
     "parts": [
       "水",
@@ -22097,6 +22347,81 @@
       {
         "ref": "result",
         "text": "cả xóm ngửi thấy mùi nồng; chữ 酒 (Tửu) nghĩa là rượu."
+      }
+    ]
+  },
+  "酢": {
+    "parts": [
+      "酉",
+      "丿"
+    ],
+    "story": "Khách ngồi quanh vò 酉 (Dậu) giữa chiếu, nét phảy 丿 (Phiệt) rót đầy chén cho chủ. Chủ đỡ chén bằng hai tay, cúi đầu cảm ơn, cả bàn vỗ tay; tục ấy là 酢 (Tạc), nghĩa là khách rót rượu cho chủ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Khách ngồi quanh vò 酉 (Dậu) giữa chiếu,"
+      },
+      {
+        "ref": "part2",
+        "text": "nét phảy 丿 (Phiệt) rót đầy chén cho chủ."
+      },
+      {
+        "ref": "result",
+        "text": "Chủ đỡ chén bằng hai tay, cúi đầu cảm ơn, cả bàn vỗ tay;"
+      },
+      {
+        "ref": "result",
+        "text": "tục ấy là 酢 (Tạc), nghĩa là khách rót rượu cho chủ."
+      }
+    ]
+  },
+  "醜": {
+    "parts": [
+      "酉",
+      "鬼"
+    ],
+    "story": "Chum rượu 酉 (Dậu) dưới bếp sôi lục bục, ma 鬼 (Quỷ) hiện ra, tóc xõa che mắt. Cả nhà hét lên, đèn dầu tắt phụt, mùi rượu chua lẫn mùi ẩm mốc; cảnh ấy là 醜 (Xú), nghĩa là xấu xa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chum rượu 酉 (Dậu) dưới bếp sôi lục bục,"
+      },
+      {
+        "ref": "part2",
+        "text": "ma 鬼 (Quỷ) hiện ra, tóc xõa che mắt."
+      },
+      {
+        "ref": "result",
+        "text": "Cả nhà hét lên, đèn dầu tắt phụt, mùi rượu chua lẫn mùi ẩm mốc;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy là 醜 (Xú), nghĩa là xấu xa."
+      }
+    ]
+  },
+  "采": {
+    "parts": [
+      "爪",
+      "木"
+    ],
+    "story": "Móng 爪 (Trảo) của con sóc bám chặt cành, cây 木 (Mộc) sai quả chín đỏ, mọng nước. Nó hái từng quả, chọn quả to nhất, ngắt nhẹ rồi ôm về tổ; vườn ấy là 采 (Thải), nghĩa là hái, ngắt, chọn nhặt, cũng là màu mỡ, đẹp đẽ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Móng 爪 (Trảo) của con sóc bám chặt cành,"
+      },
+      {
+        "ref": "part2",
+        "text": "cây 木 (Mộc) sai quả chín đỏ, mọng nước."
+      },
+      {
+        "ref": "result",
+        "text": "Nó hái từng quả, chọn quả to nhất, ngắt nhẹ rồi ôm về tổ;"
+      },
+      {
+        "ref": "result",
+        "text": "vườn ấy là 采 (Thải), nghĩa là hái, ngắt, chọn nhặt, cũng là màu mỡ, đẹp đẽ."
       }
     ]
   },
@@ -22171,6 +22496,31 @@
       }
     ]
   },
+  "釜": {
+    "parts": [
+      "父",
+      "金"
+    ],
+    "story": "Cha 父 (Phụ) đặt chiếc nồi gang lên bếp than, số tiền 金 (Kim) vừa đủ mua ở chợ phiên. Nước sôi, cá và rau thả vào, hơi nóng bốc lên nghi ngút, cả nhà quây quanh; chiếc ấy là 釜 (Phủ), nghĩa là cái nồi, chảo.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cha 父 (Phụ) đặt chiếc nồi gang lên bếp than,"
+      },
+      {
+        "ref": "part2",
+        "text": "số tiền 金 (Kim) vừa đủ mua ở chợ phiên."
+      },
+      {
+        "ref": "result",
+        "text": "Nước sôi, cá và rau thả vào, hơi nóng bốc lên nghi ngút, cả nhà quây quanh;"
+      },
+      {
+        "ref": "result",
+        "text": "chiếc ấy là 釜 (Phủ), nghĩa là cái nồi, chảo."
+      }
+    ]
+  },
   "針": {
     "parts": [
       "金",
@@ -22218,6 +22568,56 @@
       {
         "ref": "result",
         "text": "chém không đứt nổi sợi dây, chữ 鈍 (Độn) nghĩa là cùn, nhụt, không sắc."
+      }
+    ]
+  },
+  "鉛": {
+    "parts": [
+      "金",
+      "兄"
+    ],
+    "story": "Bác thợ rèn xếp thỏi kim 金 (Kim) lên bàn, anh trai 兄 (Huynh) cầm búa, đập đều tay. Miếng chì mềm, dễ uốn, được nung chảy rồi đổ vào khuôn; thứ kim loại ấy là 鉛 (Duyên), nghĩa là chì, Pb.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bác thợ rèn xếp thỏi kim 金 (Kim) lên bàn,"
+      },
+      {
+        "ref": "part2",
+        "text": "anh trai 兄 (Huynh) cầm búa, đập đều tay."
+      },
+      {
+        "ref": "result",
+        "text": "Miếng chì mềm, dễ uốn, được nung chảy rồi đổ vào khuôn;"
+      },
+      {
+        "ref": "result",
+        "text": "thứ kim loại ấy là 鉛 (Duyên), nghĩa là chì, Pb."
+      }
+    ]
+  },
+  "鉢": {
+    "parts": [
+      "金",
+      "木"
+    ],
+    "story": "Chú tiểu lau bát, vành đồng ánh vàng 金 (Kim), rồi đặt lên khay 木 (Mộc) cạnh cổng chùa. Sáng nào sư cũng bưng bát đi khất thực, cơm đầy tới miệng, không rơi hạt nào; chiếc bát ấy là 鉢 (Bát), nghĩa là bát xin ăn của sư.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chú tiểu lau bát, vành đồng ánh vàng 金 (Kim),"
+      },
+      {
+        "ref": "part2",
+        "text": "rồi đặt lên khay 木 (Mộc) cạnh cổng chùa."
+      },
+      {
+        "ref": "result",
+        "text": "Sáng nào sư cũng bưng bát đi khất thực, cơm đầy tới miệng, không rơi hạt nào;"
+      },
+      {
+        "ref": "result",
+        "text": "chiếc bát ấy là 鉢 (Bát), nghĩa là bát xin ăn của sư."
       }
     ]
   },
