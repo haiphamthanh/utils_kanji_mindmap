@@ -256,6 +256,7 @@ export function createTripleTab(deps) {
   let current = null; // chữ đang phân tích
   let editing = false; // đang sửa truyện?
   let expanded = false; // đoạn văn đang mở rộng? (mặc định thu gọn)
+  let formulaExpanded = false; // khối công thức đang mở rộng? (mặc định thu gọn)
 
   // -------------------------------------------------------------
   // Phân tích: tách chữ thành đúng 2 phần kanji
@@ -543,22 +544,47 @@ export function createTripleTab(deps) {
     const box = el.formula;
     if (!result.pair) {
       box.innerHTML = `
-        <div class="t-card is-result">
-          <button class="t-char" style="--jlpt:${deps.jlptColor(result.entry.jlpt)}">${result.entry.character}</button>
-          <div class="t-name">${result.entry.chosen_name || "—"}</div>
-          <div class="t-meaning">Chưa tách được đúng 2 phần theo dữ liệu hiện có.</div>
+        <div class="tf-cards">
+          <div class="t-card is-result">
+            <button class="t-char" style="--jlpt:${deps.jlptColor(result.entry.jlpt)}">${result.entry.character}</button>
+            <div class="t-name">${result.entry.chosen_name || "—"}</div>
+            <div class="t-meaning">Chưa tách được đúng 2 phần theo dữ liệu hiện có.</div>
+          </div>
         </div>`;
       return;
     }
 
     const [a, b] = result.pair;
+    const composite = result.entry.character;
+    const info = (ch) => deps.getData().kanji[ch] || { character: ch };
+    const color = (ch) => deps.jlptColor(info(ch).jlpt);
+
+    // Tóm tắt gọn luôn hiển thị; bấm để mở rộng ra 3 thẻ đầy đủ.
     box.innerHTML = `
-      ${cardHtml(a)}
-      <span class="t-op">+</span>
-      ${cardHtml(b)}
-      <span class="t-op">=</span>
-      ${cardHtml(result.entry.character, "result")}
-    `;
+      <div class="tf-head">
+        <div class="tf-summary">
+          <span class="tf-char" style="--jlpt:${color(a)}">${a}</span>
+          <span class="tf-op">+</span>
+          <span class="tf-char" style="--jlpt:${color(b)}">${b}</span>
+          <span class="tf-op">=</span>
+          <span class="tf-char is-result" style="--jlpt:${color(composite)}">${composite}</span>
+          <span class="tf-name">${escapeHtml(result.entry.chosen_name || "")}</span>
+        </div>
+        <button class="ghost-btn tf-toggle" data-action="toggle-formula">${
+          formulaExpanded ? "Thu gọn" : "Mở rộng"
+        }</button>
+      </div>
+      ${
+        formulaExpanded
+          ? `<div class="tf-cards">
+              ${cardHtml(a)}
+              <span class="t-op">+</span>
+              ${cardHtml(b)}
+              <span class="t-op">=</span>
+              ${cardHtml(composite, "result")}
+            </div>`
+          : ""
+      }`;
   }
 
   // Graph liên kết dựng từ story: tối đa 4 lớp, nhãn cạnh là các nhịp truyện.
@@ -857,6 +883,7 @@ export function createTripleTab(deps) {
     current = ch;
     editing = false;
     expanded = false;
+    formulaExpanded = false;
     el.sugs.hidden = true;
     setStatus("");
     render();
@@ -935,6 +962,10 @@ export function createTripleTab(deps) {
       if (action.dataset.action === "save") {
         const input = el.story.querySelector(".t-story-input");
         if (input) saveStory(input.value, collectBeats());
+      } else if (action.dataset.action === "toggle-formula") {
+        formulaExpanded = !formulaExpanded;
+        const result = current ? analyze(current) : null;
+        if (result) renderFormula(result);
       } else if (action.dataset.action === "toggle-story") {
         expanded = !expanded;
         render();
@@ -981,6 +1012,7 @@ export function createTripleTab(deps) {
     await ensureStories();
     editing = false;
     expanded = false;
+    formulaExpanded = false;
 
     // Mở dock thì bám theo chữ đang xem trên sơ đồ.
     const center = deps.currentCenter();
@@ -999,6 +1031,7 @@ export function createTripleTab(deps) {
     setStatus("");
     editing = false;
     expanded = false;
+    formulaExpanded = false;
     current = ch;
     el.search.value = "";
     render();
@@ -1014,6 +1047,7 @@ export function createTripleTab(deps) {
     await ensureStories();
     editing = false;
     expanded = false;
+    formulaExpanded = false;
     current = ch;
     render();
     el.search.focus();
