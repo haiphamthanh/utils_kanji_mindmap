@@ -19584,6 +19584,31 @@
       }
     ]
   },
+  "玩": {
+    "parts": [
+      "玉",
+      "元"
+    ],
+    "story": "Đứa trẻ ôm viên ngọc (玉) chạy ra sân, ngay từ giây phút đầu (元) của buổi chiều. Nó nâng lên ngắm, lại lăn trên cỏ, cười khanh khách chẳng chịu vào nhà. Cách cầm ngọc mà đùa như thế là 玩 (Ngoạn), nghĩa là chơi đùa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đứa trẻ ôm viên ngọc (玉) chạy ra sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "ngay từ giây phút đầu (元) của buổi chiều."
+      },
+      {
+        "ref": "result",
+        "text": "Nó nâng lên ngắm, lại lăn trên cỏ, cười khanh khách chẳng chịu vào nhà."
+      },
+      {
+        "ref": "result",
+        "text": "Cách cầm ngọc mà đùa như thế là 玩 (Ngoạn), nghĩa là chơi đùa."
+      }
+    ]
+  },
   "珍": {
     "parts": [
       "全",
@@ -19606,6 +19631,31 @@
       {
         "ref": "result",
         "text": "vật ấy quý báu vô cùng, chữ 珍 (Trân)."
+      }
+    ]
+  },
+  "珠": {
+    "parts": [
+      "玉",
+      "未"
+    ],
+    "story": "Người thợ lặn nâng viên ngọc (玉) từ đáy biển, con trai chưa (未) hé miệng đã bị gỡ ra. Trong ruột nó có hạt tròn óng ánh, đem mài đi thì thành hạt ngọc trai. Hạt ấy là 珠 (Châu), nghĩa là châu, ngọc trai.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người thợ lặn nâng viên ngọc (玉) từ đáy biển,"
+      },
+      {
+        "ref": "part2",
+        "text": "con trai chưa (未) hé miệng đã bị gỡ ra."
+      },
+      {
+        "ref": "result",
+        "text": "Trong ruột nó có hạt tròn óng ánh, đem mài đi thì thành hạt ngọc trai."
+      },
+      {
+        "ref": "result",
+        "text": "Hạt ấy là 珠 (Châu), nghĩa là châu, ngọc trai."
       }
     ]
   },
@@ -19702,6 +19752,31 @@
       {
         "ref": "result",
         "text": "rồi mài sửa sang lại; chữ 理 (Lí) nghĩa là đường vân, lý lẽ, sửa sang."
+      }
+    ]
+  },
+  "琴": {
+    "parts": [
+      "玉",
+      "今"
+    ],
+    "story": "Khúc gỗ quý như viên ngọc (玉) được đẽo gọt, bây giờ (今) đặt lên bàn, căng bảy sợi tơ. Ngón tay gảy nhẹ, tiếng ngân trong gian nhà gỗ, ai cũng nín thở. Cây đàn ấy là 琴 (Cầm), nghĩa là cái đàn cầm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Khúc gỗ quý như viên ngọc (玉) được đẽo gọt,"
+      },
+      {
+        "ref": "part2",
+        "text": "bây giờ (今) đặt lên bàn, căng bảy sợi tơ."
+      },
+      {
+        "ref": "result",
+        "text": "Ngón tay gảy nhẹ, tiếng ngân trong gian nhà gỗ, ai cũng nín thở."
+      },
+      {
+        "ref": "result",
+        "text": "Cây đàn ấy là 琴 (Cầm), nghĩa là cái đàn cầm."
       }
     ]
   },
@@ -20106,6 +20181,31 @@
       }
     ]
   },
+  "疎": {
+    "parts": [
+      "疋",
+      "味"
+    ],
+    "story": "Bàn chân (疋) ông cụ bước qua bậc thềm, mùi (味) trà trong ấm đã nhạt từ sáng. Hai người họ xa ngồi cách nhau một chiếc chiếu, hỏi nhau vài câu rồi im. Tình cảm nhạt như thế là 疎 (Sơ), nghĩa là không thân thiết, họ xa; cũng là thưa, ít, sơ xuất.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bàn chân (疋) ông cụ bước qua bậc thềm,"
+      },
+      {
+        "ref": "part2",
+        "text": "mùi (味) trà trong ấm đã nhạt từ sáng."
+      },
+      {
+        "ref": "result",
+        "text": "Hai người họ xa ngồi cách nhau một chiếc chiếu, hỏi nhau vài câu rồi im."
+      },
+      {
+        "ref": "result",
+        "text": "Tình cảm nhạt như thế là 疎 (Sơ), nghĩa là không thân thiết, họ xa; cũng là thưa, ít, sơ xuất."
+      }
+    ]
+  },
   "疫": {
     "parts": [
       "疒",
@@ -20181,6 +20281,31 @@
       }
     ]
   },
+  "症": {
+    "parts": [
+      "疒",
+      "止"
+    ],
+    "story": "Bộ nạch (疒) trùm lên giường như mái nhà, cơn đau tái mãi, chẳng chịu dừng (止). Thầy thuốc bắt mạch, ghi ra giấy mấy chữ, bảo phải uống thuốc đều. Căn bệnh có tên riêng như thế là 症 (Chứng), nghĩa là chứng bệnh.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bộ nạch (疒) trùm lên giường như mái nhà,"
+      },
+      {
+        "ref": "part2",
+        "text": "cơn đau tái mãi, chẳng chịu dừng (止)."
+      },
+      {
+        "ref": "result",
+        "text": "Thầy thuốc bắt mạch, ghi ra giấy mấy chữ, bảo phải uống thuốc đều."
+      },
+      {
+        "ref": "result",
+        "text": "Căn bệnh có tên riêng như thế là 症 (Chứng), nghĩa là chứng bệnh."
+      }
+    ]
+  },
   "痕": {
     "parts": [
       "疒",
@@ -20253,6 +20378,56 @@
       {
         "ref": "result",
         "text": "chữ 痛 (Thống) nghĩa là đau đớn, quá mức."
+      }
+    ]
+  },
+  "痢": {
+    "parts": [
+      "疒",
+      "利"
+    ],
+    "story": "Tờ giấy khám ghi vội chữ bộ nạch (疒), vị thuốc lợi (利) chưa kịp thấm, bụng đã quặn. Người bệnh ôm bụng chạy ra sau vườn, mặt tái mét, mồ hôi ướt lưng. Bệnh ấy là 痢 (Lị), nghĩa là bệnh kiết lị.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tờ giấy khám ghi vội chữ bộ nạch (疒),"
+      },
+      {
+        "ref": "part2",
+        "text": "vị thuốc lợi (利) chưa kịp thấm, bụng đã quặn."
+      },
+      {
+        "ref": "result",
+        "text": "Người bệnh ôm bụng chạy ra sau vườn, mặt tái mét, mồ hôi ướt lưng."
+      },
+      {
+        "ref": "result",
+        "text": "Bệnh ấy là 痢 (Lị), nghĩa là bệnh kiết lị."
+      }
+    ]
+  },
+  "痴": {
+    "parts": [
+      "疾",
+      "口"
+    ],
+    "story": "Cơn bệnh tật (疾) hành anh mấy tháng liền, miệng (口) cứ lẩm bẩm một câu suốt ngày. Hàng xóm gọi không thưa, anh chỉ ngồi cười với bóng nắng trên thềm. Dáng vẻ ngây ngô ấy là 痴 (Si), nghĩa là ngớ ngẩn, bị điên; cũng là si mê.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cơn bệnh tật (疾) hành anh mấy tháng liền,"
+      },
+      {
+        "ref": "part2",
+        "text": "miệng (口) cứ lẩm bẩm một câu suốt ngày."
+      },
+      {
+        "ref": "result",
+        "text": "Hàng xóm gọi không thưa, anh chỉ ngồi cười với bóng nắng trên thềm."
+      },
+      {
+        "ref": "result",
+        "text": "Dáng vẻ ngây ngô ấy là 痴 (Si), nghĩa là ngớ ngẩn, bị điên; cũng là si mê."
       }
     ]
   },
@@ -20402,6 +20577,31 @@
       }
     ]
   },
+  "盆": {
+    "parts": [
+      "分",
+      "皿"
+    ],
+    "story": "Chị phân (分) đều tro bếp sang một bên, rồi đặt lên miệng mâm (皿) sành đã rửa. Đổ nước vào, cái chậu tròn căng, chị xách ra sân tưới mấy luống rau. Vật ấy là 盆 (Bồn), nghĩa là cái chậu sành.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chị phân (分) đều tro bếp sang một bên,"
+      },
+      {
+        "ref": "part2",
+        "text": "rồi đặt lên miệng mâm (皿) sành đã rửa."
+      },
+      {
+        "ref": "result",
+        "text": "Đổ nước vào, cái chậu tròn căng, chị xách ra sân tưới mấy luống rau."
+      },
+      {
+        "ref": "result",
+        "text": "Vật ấy là 盆 (Bồn), nghĩa là cái chậu sành."
+      }
+    ]
+  },
   "益": {
     "parts": [
       "八",
@@ -20524,6 +20724,56 @@
       {
         "ref": "result",
         "text": "chữ 監 (Giam) nghĩa là giam cầm, nhà tù, cũng là xem, coi."
+      }
+    ]
+  },
+  "盤": {
+    "parts": [
+      "般",
+      "皿"
+    ],
+    "story": "Con đường quanh co (般) dẫn tới sân nhà, trên mâm (皿) gỗ bày sẵn mấy đĩa cỗ. Khách đi một vòng núi mới quay về, ngồi xuống quanh chiếc mâm tròn. Chiếc mâm ấy là 盤 (Bàn), nghĩa là cái mâm, cũng là cái chậu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con đường quanh co (般) dẫn tới sân nhà,"
+      },
+      {
+        "ref": "part2",
+        "text": "trên mâm (皿) gỗ bày sẵn mấy đĩa cỗ."
+      },
+      {
+        "ref": "result",
+        "text": "Khách đi một vòng núi mới quay về, ngồi xuống quanh chiếc mâm tròn."
+      },
+      {
+        "ref": "result",
+        "text": "Chiếc mâm ấy là 盤 (Bàn), nghĩa là cái mâm, cũng là cái chậu."
+      }
+    ]
+  },
+  "盲": {
+    "parts": [
+      "亡",
+      "目"
+    ],
+    "story": "Bà cụ mất (亡) dần ánh sáng từ năm ngoái, đôi mắt (目) vẫn mở mà chẳng thấy gì. Bà đi lại trong nhà phải men theo vách, chạm tay vào từng cánh cửa. Cảnh ấy là 盲 (Manh), nghĩa là mù loà.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bà cụ mất (亡) dần ánh sáng từ năm ngoái,"
+      },
+      {
+        "ref": "part2",
+        "text": "đôi mắt (目) vẫn mở mà chẳng thấy gì."
+      },
+      {
+        "ref": "result",
+        "text": "Bà đi lại trong nhà phải men theo vách, chạm tay vào từng cánh cửa."
+      },
+      {
+        "ref": "result",
+        "text": "Cảnh ấy là 盲 (Manh), nghĩa là mù loà."
       }
     ]
   },
@@ -20744,6 +20994,31 @@
       }
     ]
   },
+  "眺": {
+    "parts": [
+      "目",
+      "兆"
+    ],
+    "story": "Đôi mắt (目) nheo lại vì nắng, một điềm (兆) lạ hiện trên chân trời. Anh đứng trên đồi, nhìn về phía đoàn tàu nhỏ xíu đang bò qua cánh đồng. Cái nhìn xa ấy là 眺 (Thiếu), nghĩa là trông, ngắm từ xa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đôi mắt (目) nheo lại vì nắng,"
+      },
+      {
+        "ref": "part2",
+        "text": "một điềm (兆) lạ hiện trên chân trời."
+      },
+      {
+        "ref": "result",
+        "text": "Anh đứng trên đồi, nhìn về phía đoàn tàu nhỏ xíu đang bò qua cánh đồng."
+      },
+      {
+        "ref": "result",
+        "text": "Cái nhìn xa ấy là 眺 (Thiếu), nghĩa là trông, ngắm từ xa."
+      }
+    ]
+  },
   "眼": {
     "parts": [
       "目",
@@ -20844,6 +21119,31 @@
       }
     ]
   },
+  "瞳": {
+    "parts": [
+      "目",
+      "童"
+    ],
+    "story": "Thằng bé có cặp mắt (目) đen láy, đứa trẻ (童) ngồi im trên lòng mẹ. Mẹ cúi xuống nhìn, thấy trong con ngươi ấy có cả bóng đèn và khuôn mặt mình. Điểm tròn giữa mắt ấy là 瞳 (Đồng), nghĩa là con ngươi mắt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thằng bé có cặp mắt (目) đen láy,"
+      },
+      {
+        "ref": "part2",
+        "text": "đứa trẻ (童) ngồi im trên lòng mẹ."
+      },
+      {
+        "ref": "result",
+        "text": "Mẹ cúi xuống nhìn, thấy trong con ngươi ấy có cả bóng đèn và khuôn mặt mình."
+      },
+      {
+        "ref": "result",
+        "text": "Điểm tròn giữa mắt ấy là 瞳 (Đồng), nghĩa là con ngươi mắt."
+      }
+    ]
+  },
   "知": {
     "parts": [
       "矢",
@@ -20936,6 +21236,31 @@
       }
     ]
   },
+  "砲": {
+    "parts": [
+      "石",
+      "包"
+    ],
+    "story": "Những hòn đá (石) to được chất đầy xe, bọc (包) trong bao vải thô rồi buộc chặt. Chúng được kéo lên thành, nạp vào miệng ống gỗ, chờ hiệu lệnh. Cỗ máy bắn đá ấy là 砲 (Pháo), nghĩa là máy bắn đá, cũng là pháo, mìn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Những hòn đá (石) to được chất đầy xe,"
+      },
+      {
+        "ref": "part2",
+        "text": "bọc (包) trong bao vải thô rồi buộc chặt."
+      },
+      {
+        "ref": "result",
+        "text": "Chúng được kéo lên thành, nạp vào miệng ống gỗ, chờ hiệu lệnh."
+      },
+      {
+        "ref": "result",
+        "text": "Cỗ máy bắn đá ấy là 砲 (Pháo), nghĩa là máy bắn đá, cũng là pháo, mìn."
+      }
+    ]
+  },
   "破": {
     "parts": [
       "石",
@@ -20961,6 +21286,56 @@
       }
     ]
   },
+  "碁": {
+    "parts": [
+      "其",
+      "石"
+    ],
+    "story": "Kẻ ấy (其) ngồi khoanh chân trên chiếu, nhặt từng viên đá (石) trắng đen đặt xuống. Bàn cờ kẻ ô, hai người im lặng, chỉ nghe tiếng quân gõ lạch cạch. Trò ấy là 碁 (Kì), nghĩa là cờ, một lối chơi cờ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Kẻ ấy (其) ngồi khoanh chân trên chiếu,"
+      },
+      {
+        "ref": "part2",
+        "text": "nhặt từng viên đá (石) trắng đen đặt xuống."
+      },
+      {
+        "ref": "result",
+        "text": "Bàn cờ kẻ ô, hai người im lặng, chỉ nghe tiếng quân gõ lạch cạch."
+      },
+      {
+        "ref": "result",
+        "text": "Trò ấy là 碁 (Kì), nghĩa là cờ, một lối chơi cờ."
+      }
+    ]
+  },
+  "碑": {
+    "parts": [
+      "石",
+      "卑"
+    ],
+    "story": "Giữa nghĩa trang có tảng đá (石) dựng đứng, thấp (卑) hơn những cây thông quanh đó. Trên mặt đá khắc tên người đã khuất, mấy dòng chữ son còn đỏ. Tấm đá ấy là 碑 (Bi), nghĩa là cái bia, đài bia, cũng là cột mốc, ca tụng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Giữa nghĩa trang có tảng đá (石) dựng đứng,"
+      },
+      {
+        "ref": "part2",
+        "text": "thấp (卑) hơn những cây thông quanh đó."
+      },
+      {
+        "ref": "result",
+        "text": "Trên mặt đá khắc tên người đã khuất, mấy dòng chữ son còn đỏ."
+      },
+      {
+        "ref": "result",
+        "text": "Tấm đá ấy là 碑 (Bi), nghĩa là cái bia, đài bia, cũng là cột mốc, ca tụng."
+      }
+    ]
+  },
   "磨": {
     "parts": [
       "麻",
@@ -20983,6 +21358,31 @@
       {
         "ref": "result",
         "text": "chữ 磨 (Ma) nghĩa là mài, còn dùng nói xay gạo."
+      }
+    ]
+  },
+  "礁": {
+    "parts": [
+      "石",
+      "焦"
+    ],
+    "story": "Mặt biển nổi những tảng đá (石) đen, nắng cháy (焦) làm đá khô ran, rong bạc phếch. Thuyền phải bẻ lái vòng ra xa, vì dưới nước còn cả một rặng ngầm. Rặng ấy là 礁 (Tiều), nghĩa là đá ngầm, cũng là san hô.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mặt biển nổi những tảng đá (石) đen,"
+      },
+      {
+        "ref": "part2",
+        "text": "nắng cháy (焦) làm đá khô ran, rong bạc phếch."
+      },
+      {
+        "ref": "result",
+        "text": "Thuyền phải bẻ lái vòng ra xa, vì dưới nước còn cả một rặng ngầm."
+      },
+      {
+        "ref": "result",
+        "text": "Rặng ấy là 礁 (Tiều), nghĩa là đá ngầm, cũng là san hô."
       }
     ]
   },
