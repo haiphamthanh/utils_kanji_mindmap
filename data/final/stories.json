@@ -27431,6 +27431,56 @@
       }
     ]
   },
+  "諦": {
+    "parts": [
+      "言",
+      "帝"
+    ],
+    "story": "Lời nói (言) dâng lên giữa triều, vua (帝) nghe xong không vội phán. Ngài cho chép lại từng chữ, đem đối chiếu với sổ sách, hỏi đi hỏi lại ba lần cho rõ. Xét kỹ như thế là 諦 (Đế), nghĩa là xét kỹ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lời nói (言) dâng lên giữa triều,"
+      },
+      {
+        "ref": "part2",
+        "text": "vua (帝) nghe xong không vội phán."
+      },
+      {
+        "ref": "result",
+        "text": "Ngài cho chép lại từng chữ, đem đối chiếu với sổ sách, hỏi đi hỏi lại ba lần cho rõ."
+      },
+      {
+        "ref": "result",
+        "text": "Xét kỹ như thế là 諦 (Đế), nghĩa là xét kỹ."
+      }
+    ]
+  },
+  "諧": {
+    "parts": [
+      "言",
+      "皆"
+    ],
+    "story": "Cả dàn đồng ca cùng mở lời (言), ai cũng (皆) hát đúng một nhịp. Không ai cao giọng hơn ai, tiếng nọ nâng tiếng kia thành một khối mềm. Nghe êm như thế là 諧 (Hài), nghĩa là hoà hợp, hài hoà.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cả dàn đồng ca cùng mở lời (言),"
+      },
+      {
+        "ref": "part2",
+        "text": "ai cũng (皆) hát đúng một nhịp."
+      },
+      {
+        "ref": "result",
+        "text": "Không ai cao giọng hơn ai, tiếng nọ nâng tiếng kia thành một khối mềm."
+      },
+      {
+        "ref": "result",
+        "text": "Nghe êm như thế là 諧 (Hài), nghĩa là hoà hợp, hài hoà."
+      }
+    ]
+  },
   "諸": {
     "parts": [
       "言",
@@ -27453,6 +27503,81 @@
       {
         "ref": "result",
         "text": "người sau ghi chữ 諸 (Chư), gọi đó là hợp thanh."
+      }
+    ]
+  },
+  "謀": {
+    "parts": [
+      "言",
+      "某"
+    ],
+    "story": "Mấy câu nói (言) bàn ra giữa bàn trà, người nào đó (某) gật gù tính trước. Họ chia việc, định ngày, chuẩn bị cả tiền lẫn xe, chưa làm đã lo xa. Sắp đặt trước như thế là 謀 (Mưu), nghĩa là lo liệu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mấy câu nói (言) bàn ra giữa bàn trà,"
+      },
+      {
+        "ref": "part2",
+        "text": "người nào đó (某) gật gù tính trước."
+      },
+      {
+        "ref": "result",
+        "text": "Họ chia việc, định ngày, chuẩn bị cả tiền lẫn xe, chưa làm đã lo xa."
+      },
+      {
+        "ref": "result",
+        "text": "Sắp đặt trước như thế là 謀 (Mưu), nghĩa là lo liệu."
+      }
+    ]
+  },
+  "謎": {
+    "parts": [
+      "言",
+      "迷"
+    ],
+    "story": "Trên tấm bảng, một câu nói (言) cụt lủn, đọc xong ai cũng lạc (迷) trong mê cung. Trẻ con ngồi cả buổi, đoán già đoán non, có đứa bỏ về vì nghĩ mãi không ra. Câu làm người ta lạc lối ấy là 謎 (Mê), nghĩa là câu đố.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trên tấm bảng, một câu nói (言) cụt lủn,"
+      },
+      {
+        "ref": "part2",
+        "text": "đọc xong ai cũng lạc (迷) trong mê cung."
+      },
+      {
+        "ref": "result",
+        "text": "Trẻ con ngồi cả buổi, đoán già đoán non, có đứa bỏ về vì nghĩ mãi không ra."
+      },
+      {
+        "ref": "result",
+        "text": "Câu làm người ta lạc lối ấy là 謎 (Mê), nghĩa là câu đố."
+      }
+    ]
+  },
+  "謙": {
+    "parts": [
+      "言",
+      "兼"
+    ],
+    "story": "Anh nói (言) chuyện gì cũng cúi đầu, dù đang kiêm (兼) hai việc trong xóm. Ai khen, anh chỉ cười, bảo phần lớn là nhờ người khác giúp. Cách nói nhún như thế là 謙 (Khiêm), nghĩa là nhún nhường.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Anh nói (言) chuyện gì cũng cúi đầu,"
+      },
+      {
+        "ref": "part2",
+        "text": "dù đang kiêm (兼) hai việc trong xóm."
+      },
+      {
+        "ref": "result",
+        "text": "Ai khen, anh chỉ cười, bảo phần lớn là nhờ người khác giúp."
+      },
+      {
+        "ref": "result",
+        "text": "Cách nói nhún như thế là 謙 (Khiêm), nghĩa là nhún nhường."
       }
     ]
   },
@@ -27727,6 +27852,31 @@
       }
     ]
   },
+  "貪": {
+    "parts": [
+      "今",
+      "貝"
+    ],
+    "story": "Bây giờ (今) chưa tối, cửa còn mở, hắn đã nhìn túi tiền (貝) của khách. Đưa bao nhiêu cũng nhận, nhét vào túi áo rồi cười, hôm sau lại đứng đó. Thói ấy là 貪 (Tham), nghĩa là tham, ham, ăn của đút.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bây giờ (今) chưa tối, cửa còn mở,"
+      },
+      {
+        "ref": "part2",
+        "text": "hắn đã nhìn túi tiền (貝) của khách."
+      },
+      {
+        "ref": "result",
+        "text": "Đưa bao nhiêu cũng nhận, nhét vào túi áo rồi cười, hôm sau lại đứng đó."
+      },
+      {
+        "ref": "result",
+        "text": "Thói ấy là 貪 (Tham), nghĩa là tham, ham, ăn của đút."
+      }
+    ]
+  },
   "貫": {
     "parts": [
       "母",
@@ -27874,6 +28024,31 @@
       {
         "ref": "result",
         "text": "việc ấy là 賀 (Hạ), nghĩa là đưa đồ mừng, chúc tụng."
+      }
+    ]
+  },
+  "賂": {
+    "parts": [
+      "貝",
+      "各"
+    ],
+    "story": "Tiền (貝) xếp trong phong bì đỏ, mỗi người (各) một phong, không thiếu ai. Người ta lặng lẽ đặt lên bàn rồi đi ra, không nói một câu. Đem của đi lót như thế là 賂 (Lộ), nghĩa là đem của đút lót.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tiền (貝) xếp trong phong bì đỏ,"
+      },
+      {
+        "ref": "part2",
+        "text": "mỗi người (各) một phong, không thiếu ai."
+      },
+      {
+        "ref": "result",
+        "text": "Người ta lặng lẽ đặt lên bàn rồi đi ra, không nói một câu."
+      },
+      {
+        "ref": "result",
+        "text": "Đem của đi lót như thế là 賂 (Lộ), nghĩa là đem của đút lót."
       }
     ]
   },
@@ -28027,6 +28202,31 @@
       }
     ]
   },
+  "賦": {
+    "parts": [
+      "貝",
+      "武"
+    ],
+    "story": "Sau trận, tiền (貝) trong kho được mở, lính (武) xếp hàng nhận phần thưởng. Mỗi người một túi, còn dân thì phải nộp thêm thuế cho đủ. Việc ban phát ấy là 賦 (Phú), nghĩa là cho, ban cho, cũng là thuế.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sau trận, tiền (貝) trong kho được mở,"
+      },
+      {
+        "ref": "part2",
+        "text": "lính (武) xếp hàng nhận phần thưởng."
+      },
+      {
+        "ref": "result",
+        "text": "Mỗi người một túi, còn dân thì phải nộp thêm thuế cho đủ."
+      },
+      {
+        "ref": "result",
+        "text": "Việc ban phát ấy là 賦 (Phú), nghĩa là cho, ban cho, cũng là thuế."
+      }
+    ]
+  },
   "質": {
     "parts": [
       "斤",
@@ -28045,6 +28245,31 @@
       {
         "ref": "result",
         "text": "nhìn ra chất bên trong; chữ 質 (Chất) nghĩa là thể chất, tư chất, cũng là chất phác."
+      }
+    ]
+  },
+  "賭": {
+    "parts": [
+      "貝",
+      "暑"
+    ],
+    "story": "Trong nhà, tiền (貝) đặt giữa chiếu, ngoài sân, trưa nắng (暑) chang chang. Mấy con xúc xắc lăn, người thắng reo, kẻ thua vét túi, mồ hôi ướt mặt. Cuộc chơi ấy là 賭 (Đổ), nghĩa là đánh bạc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trong nhà, tiền (貝) đặt giữa chiếu,"
+      },
+      {
+        "ref": "part2",
+        "text": "ngoài sân, trưa nắng (暑) chang chang."
+      },
+      {
+        "ref": "result",
+        "text": "Mấy con xúc xắc lăn, người thắng reo, kẻ thua vét túi, mồ hôi ướt mặt."
+      },
+      {
+        "ref": "result",
+        "text": "Cuộc chơi ấy là 賭 (Đổ), nghĩa là đánh bạc."
       }
     ]
   },
@@ -28148,6 +28373,31 @@
       }
     ]
   },
+  "趣": {
+    "parts": [
+      "走",
+      "取"
+    ],
+    "story": "Cậu bé chạy (走) băng qua vườn, giơ tay lấy (取) quả bóng trên bụi. Có bóng trong tay, nó chơi mãi đến tối, quên cả cơm. Niềm vui ấy là 趣 (Thú), nghĩa là thú vui, ham thích.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cậu bé chạy (走) băng qua vườn,"
+      },
+      {
+        "ref": "part2",
+        "text": "giơ tay lấy (取) quả bóng trên bụi."
+      },
+      {
+        "ref": "result",
+        "text": "Có bóng trong tay, nó chơi mãi đến tối, quên cả cơm."
+      },
+      {
+        "ref": "result",
+        "text": "Niềm vui ấy là 趣 (Thú), nghĩa là thú vui, ham thích."
+      }
+    ]
+  },
   "跡": {
     "parts": [
       "足",
@@ -28198,6 +28448,31 @@
       }
     ]
   },
+  "跳": {
+    "parts": [
+      "足",
+      "兆"
+    ],
+    "story": "Đôi chân (足) lấy đà trên bậc đá, một điềm (兆) vui vừa lóe trong mắt. Nó bật lên, người cong như cánh cung rồi đáp xuống thềm. Động tác ấy là 跳 (Khiêu), nghĩa là nhảy.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đôi chân (足) lấy đà trên bậc đá,"
+      },
+      {
+        "ref": "part2",
+        "text": "một điềm (兆) vui vừa lóe trong mắt."
+      },
+      {
+        "ref": "result",
+        "text": "Nó bật lên, người cong như cánh cung rồi đáp xuống thềm."
+      },
+      {
+        "ref": "result",
+        "text": "Động tác ấy là 跳 (Khiêu), nghĩa là nhảy."
+      }
+    ]
+  },
   "踊": {
     "parts": [
       "足",
@@ -28245,6 +28520,56 @@
       {
         "ref": "result",
         "text": "động tác ấy là 踏 (Đạp), nghĩa là đạp, dẫm lên, cũng chỉ tại chỗ, hiện trường."
+      }
+    ]
+  },
+  "踪": {
+    "parts": [
+      "足",
+      "宗"
+    ],
+    "story": "Dấu chân (足) in trên đất mềm, men theo lối về nhà thờ họ (宗). Người đi tìm lần theo từng vết, qua bờ ao, tới cánh cổng gỗ. Vết ấy là 踪 (Tung), nghĩa là vết chân, tung tích, dấu vết.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dấu chân (足) in trên đất mềm,"
+      },
+      {
+        "ref": "part2",
+        "text": "men theo lối về nhà thờ họ (宗)."
+      },
+      {
+        "ref": "result",
+        "text": "Người đi tìm lần theo từng vết, qua bờ ao, tới cánh cổng gỗ."
+      },
+      {
+        "ref": "result",
+        "text": "Vết ấy là 踪 (Tung), nghĩa là vết chân, tung tích, dấu vết."
+      }
+    ]
+  },
+  "軌": {
+    "parts": [
+      "車",
+      "乙"
+    ],
+    "story": "Bánh xe (車) lăn qua con đường đất, in vệt cong như nét Ất (乙). Người ta men theo vệt ấy mà đặt ray sắt, cho tàu chạy thẳng một đường. Vệt bánh và đường ray ấy là 軌 (Quỹ), nghĩa là vết bánh xe, cỡ bánh xe, cũng là đường ray.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bánh xe (車) lăn qua con đường đất,"
+      },
+      {
+        "ref": "part2",
+        "text": "in vệt cong như nét Ất (乙)."
+      },
+      {
+        "ref": "result",
+        "text": "Người ta men theo vệt ấy mà đặt ray sắt, cho tàu chạy thẳng một đường."
+      },
+      {
+        "ref": "result",
+        "text": "Vệt bánh và đường ray ấy là 軌 (Quỹ), nghĩa là vết bánh xe, cỡ bánh xe, cũng là đường ray."
       }
     ]
   },
@@ -28344,6 +28669,56 @@
       }
     ]
   },
+  "軸": {
+    "parts": [
+      "車",
+      "由"
+    ],
+    "story": "Cái xe (車) ì ra giữa đường, bánh quay không nổi, do (由) một thanh gãy. Người thợ gõ thử, thay thanh sắt nằm giữa hai bánh, xe lại lăn êm. Thanh ấy là 軸 (Trục), nghĩa là cái trục xe.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cái xe (車) ì ra giữa đường,"
+      },
+      {
+        "ref": "part2",
+        "text": "bánh quay không nổi, do (由) một thanh gãy."
+      },
+      {
+        "ref": "result",
+        "text": "Người thợ gõ thử, thay thanh sắt nằm giữa hai bánh, xe lại lăn êm."
+      },
+      {
+        "ref": "result",
+        "text": "Thanh ấy là 軸 (Trục), nghĩa là cái trục xe."
+      }
+    ]
+  },
+  "較": {
+    "parts": [
+      "車",
+      "交"
+    ],
+    "story": "Hai cái xe (車) gặp nhau ở ngã ba, người đánh xe giao (交) nhau cái nhìn. Họ dừng lại, so chiếc nào chắc hơn, càng xe nào bóng hơn, rồi cười. Việc đem ra so như thế là 較 (Giác), nghĩa là so với, cũng là càng xe.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Hai cái xe (車) gặp nhau ở ngã ba,"
+      },
+      {
+        "ref": "part2",
+        "text": "người đánh xe giao (交) nhau cái nhìn."
+      },
+      {
+        "ref": "result",
+        "text": "Họ dừng lại, so chiếc nào chắc hơn, càng xe nào bóng hơn, rồi cười."
+      },
+      {
+        "ref": "result",
+        "text": "Việc đem ra so như thế là 較 (Giác), nghĩa là so với, cũng là càng xe."
+      }
+    ]
+  },
   "輩": {
     "parts": [
       "非",
@@ -28391,6 +28766,31 @@
       {
         "ref": "result",
         "text": "vật ấy là cái bánh xe, cũng là vòng, vành, chữ 輪 (Luân)."
+      }
+    ]
+  },
+  "轄": {
+    "parts": [
+      "車",
+      "官"
+    ],
+    "story": "Cái xe (車) chở muối lên đèo, viên quan (官) đứng ở cổng kiểm soát. Ông cắm chốt sắt vào bánh, bảo phải giữ cho thật chặt rồi mới cho qua. Cái chốt ấy là 轄 (Hạt), nghĩa là chốt giữ bánh xe, cũng là cai quản.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cái xe (車) chở muối lên đèo,"
+      },
+      {
+        "ref": "part2",
+        "text": "viên quan (官) đứng ở cổng kiểm soát."
+      },
+      {
+        "ref": "result",
+        "text": "Ông cắm chốt sắt vào bánh, bảo phải giữ cho thật chặt rồi mới cho qua."
+      },
+      {
+        "ref": "result",
+        "text": "Cái chốt ấy là 轄 (Hạt), nghĩa là chốt giữ bánh xe, cũng là cai quản."
       }
     ]
   },
