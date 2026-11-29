@@ -11,3 +11,4 @@
 2026-11-29  done  Ghi quy ước visualize vào readme: không cắt "…", hiển thị đủ nội dung, wrap gọn và khung tự giãn — áp dụng cho các mẫu tạo sau này.
 2026-11-29  done  Dựng pipeline sinh truyện: spec + batch + validate + merge (scripts/), tạo batch N5 (32) + N4 (112), viết pilot 6 truyện chuẩn đã validate; bắt đầu giao subagent viết theo lô.
 2026-11-29  done  Batch-002 N5 (16 truyện) validate pass + merge vào stories.json; giao subagent batch-003/004 (N4).
+2026-11-29  done  Batch-001 N5 (16 truyện) validate pass + merge; N5 hoàn tất 32/32 chữ tách được.

@@ -1,4 +1,129 @@
 {
+  "七": {
+    "parts": [
+      "一",
+      "乙"
+    ],
+    "story": "Một nét ngang (一, Nhất) bẻ móc thành ất (乙, Ất), cong như lưỡi câu, câu liền bảy con cá; chữ 七 (Thất) nghĩa là bảy, số 7.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một nét ngang (一, Nhất)"
+      },
+      {
+        "ref": "part2",
+        "text": "bẻ móc thành ất (乙, Ất),"
+      },
+      {
+        "ref": "result",
+        "text": "cong như lưỡi câu, câu liền bảy con cá;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 七 (Thất) nghĩa là bảy, số 7."
+      }
+    ]
+  },
+  "上": {
+    "parts": [
+      "卜",
+      "一"
+    ],
+    "story": "Thầy bói (卜, Bặc) gieo quẻ, kẻ một vạch (一, Nhất) làm mốc, quẻ tốt nên bảo bước lên; chữ 上 (Thượng) nghĩa là đi lên, ở phía trên.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thầy bói (卜, Bặc) gieo quẻ,"
+      },
+      {
+        "ref": "part2",
+        "text": "kẻ một vạch (一, Nhất) làm mốc,"
+      },
+      {
+        "ref": "result",
+        "text": "quẻ tốt nên bảo bước lên;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 上 (Thượng) nghĩa là đi lên, ở phía trên."
+      }
+    ]
+  },
+  "下": {
+    "parts": [
+      "一",
+      "卜"
+    ],
+    "story": "Một vạch ngang (一, Nhất) làm nắp, thầy bói (卜, Bặc) ngồi tụt xuống dưới, như tuột khỏi bậc thềm; chữ 下 (Hạ) nghĩa là đi xuống, ở bên dưới.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một vạch ngang (一, Nhất) làm nắp,"
+      },
+      {
+        "ref": "part2",
+        "text": "thầy bói (卜, Bặc) ngồi tụt xuống dưới,"
+      },
+      {
+        "ref": "result",
+        "text": "như tuột khỏi bậc thềm;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 下 (Hạ) nghĩa là đi xuống, ở bên dưới."
+      }
+    ]
+  },
+  "中": {
+    "parts": [
+      "口",
+      "丨"
+    ],
+    "story": "Cái miệng (口, Khẩu) há rộng, một nét sổ (丨, Cổn) chạy thẳng qua giữa, cắm phập vào chính tâm; chữ 中 (Trung) nghĩa là ở giữa, ở bên trong.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cái miệng (口, Khẩu) há rộng,"
+      },
+      {
+        "ref": "part2",
+        "text": "một nét sổ (丨, Cổn) chạy thẳng qua giữa,"
+      },
+      {
+        "ref": "result",
+        "text": "cắm phập vào chính tâm;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 中 (Trung) nghĩa là ở giữa, ở bên trong."
+      }
+    ]
+  },
+  "九": {
+    "parts": [
+      "丿",
+      "乙"
+    ],
+    "story": "Nét phảy (丿, Phiệt) vung lên, ất (乙, Ất) nghiêng mình né sang, hai nét ghép lại thành con số cuối trước khi tròn mười; chữ 九 (Cửu) nghĩa là chín, số 9.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nét phảy (丿, Phiệt) vung lên,"
+      },
+      {
+        "ref": "part2",
+        "text": "ất (乙, Ất) nghiêng mình né sang,"
+      },
+      {
+        "ref": "result",
+        "text": "hai nét ghép lại thành con số cuối trước khi tròn mười;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 九 (Cửu) nghĩa là chín, số 9."
+      }
+    ]
+  },
   "今": {
     "parts": [
       "人",
@@ -24,6 +149,31 @@
       }
     ]
   },
+  "休": {
+    "parts": [
+      "人",
+      "木"
+    ],
+    "story": "Người (人, Nhân) đi rẫy cả buổi, ghé vào bóng cây (木, Mộc) ngồi bệt, chẳng buồn nói một câu; chữ 休 (Hưu) nghĩa là nghỉ ngơi, thôi dừng, tốt lành.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人, Nhân) đi rẫy cả buổi,"
+      },
+      {
+        "ref": "part2",
+        "text": "ghé vào bóng cây (木, Mộc) ngồi bệt,"
+      },
+      {
+        "ref": "result",
+        "text": "chẳng buồn nói một câu;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 休 (Hưu) nghĩa là nghỉ ngơi, thôi dừng, tốt lành."
+      }
+    ]
+  },
   "何": {
     "parts": [
       "人",
@@ -42,6 +192,56 @@
       {
         "ref": "result",
         "text": "chữ 何 (Hà) nghĩa là nào, dùng để hỏi."
+      }
+    ]
+  },
+  "六": {
+    "parts": [
+      "亠",
+      "八"
+    ],
+    "story": "Cái đầu (亠, Đầu) đội mũ nhọn, hai chân xoè ra như tám (八, Bát) hướng, vậy mà đếm mãi chỉ được sáu; chữ 六 (Lục) nghĩa là sáu, số 6.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cái đầu (亠, Đầu) đội mũ nhọn,"
+      },
+      {
+        "ref": "part2",
+        "text": "hai chân xoè ra như tám (八, Bát) hướng,"
+      },
+      {
+        "ref": "result",
+        "text": "vậy mà đếm mãi chỉ được sáu;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 六 (Lục) nghĩa là sáu, số 6."
+      }
+    ]
+  },
+  "出": {
+    "parts": [
+      "山",
+      "凵"
+    ],
+    "story": "Quả núi (山, Sơn) chồi lên, từ cái miệng (凵, Khảm) đang há rộng, như muốn bước hẳn ra ngoài; chữ 出 (Xuất) nghĩa là ra ngoài, đi ra.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Quả núi (山, Sơn) chồi lên,"
+      },
+      {
+        "ref": "part2",
+        "text": "từ cái miệng (凵, Khảm) đang há rộng,"
+      },
+      {
+        "ref": "result",
+        "text": "như muốn bước hẳn ra ngoài;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 出 (Xuất) nghĩa là ra ngoài, đi ra."
       }
     ]
   },
@@ -87,6 +287,31 @@
       }
     ]
   },
+  "千": {
+    "parts": [
+      "丿",
+      "十"
+    ],
+    "story": "Một nét phảy (丿, Phiệt) nghiêng xuống, cộng với thập (十, Thập) là mười, nhân lên một trăm lần thành nghìn; chữ 千 (Thiên) nghĩa là nghìn, 1000.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một nét phảy (丿, Phiệt) nghiêng xuống,"
+      },
+      {
+        "ref": "part2",
+        "text": "cộng với thập (十, Thập) là mười,"
+      },
+      {
+        "ref": "result",
+        "text": "nhân lên một trăm lần thành nghìn;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 千 (Thiên) nghĩa là nghìn, 1000."
+      }
+    ]
+  },
   "午": {
     "parts": [
       "丿",
@@ -105,6 +330,56 @@
       {
         "ref": "result",
         "text": "chữ 午 (Ngọ) nghĩa là buổi trưa, cũng là ngôi Ngọ trong hàng Chi."
+      }
+    ]
+  },
+  "名": {
+    "parts": [
+      "夕",
+      "口"
+    ],
+    "story": "Chiều buông (夕, Tịch) đầu xóm, bà ngoại mở miệng (口, Khẩu) gọi réo, gọi đúng cái tên của từng đứa; chữ 名 (Danh) nghĩa là tên, danh tiếng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chiều buông (夕, Tịch) đầu xóm,"
+      },
+      {
+        "ref": "part2",
+        "text": "bà ngoại mở miệng (口, Khẩu) gọi réo,"
+      },
+      {
+        "ref": "result",
+        "text": "gọi đúng cái tên của từng đứa;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 名 (Danh) nghĩa là tên, danh tiếng."
+      }
+    ]
+  },
+  "四": {
+    "parts": [
+      "囗",
+      "八"
+    ],
+    "story": "Bức rào (囗, Vi) quây kín sân, tám (八, Bát) đứa trẻ chia nhau bốn góc, mỗi góc hai đứa; chữ 四 (Tứ) nghĩa là bốn, số 4.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bức rào (囗, Vi) quây kín sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "tám (八, Bát) đứa trẻ chia nhau bốn góc,"
+      },
+      {
+        "ref": "result",
+        "text": "mỗi góc hai đứa;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 四 (Tứ) nghĩa là bốn, số 4."
       }
     ]
   },
@@ -147,6 +422,31 @@
       {
         "ref": "result",
         "text": "phải bước ra bên ngoài mới thấy đường; chữ 外 (Ngoại) nghĩa là bên ngoài."
+      }
+    ]
+  },
+  "天": {
+    "parts": [
+      "一",
+      "大"
+    ],
+    "story": "Trên đầu là một (一, Nhất) khoảng không rộng, dưới chân người lớn (大, Đại) dang tay, cả cái vòm che ấy là bầu trời; chữ 天 (Thiên) nghĩa là trời, tự nhiên, ngày.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trên đầu là một (一, Nhất) khoảng không rộng,"
+      },
+      {
+        "ref": "part2",
+        "text": "dưới chân người lớn (大, Đại) dang tay,"
+      },
+      {
+        "ref": "result",
+        "text": "cả cái vòm che ấy là bầu trời;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 天 (Thiên) nghĩa là trời, tự nhiên, ngày."
       }
     ]
   },
@@ -197,6 +497,31 @@
       {
         "ref": "result",
         "text": "chữ 崇 (Sùng) nghĩa là cao, tôn sùng"
+      }
+    ]
+  },
+  "年": {
+    "parts": [
+      "丿",
+      "平"
+    ],
+    "story": "Nét phảy (丿, Phiệt) cắt ngang, thửa ruộng bằng phẳng (平, Bình), gặt xong một vụ là tròn một năm; chữ 年 (Niên) nghĩa là năm, tuổi, được mùa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nét phảy (丿, Phiệt) cắt ngang,"
+      },
+      {
+        "ref": "part2",
+        "text": "thửa ruộng bằng phẳng (平, Bình),"
+      },
+      {
+        "ref": "result",
+        "text": "gặt xong một vụ là tròn một năm;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 年 (Niên) nghĩa là năm, tuổi, được mùa."
       }
     ]
   },
@@ -302,6 +627,81 @@
       {
         "ref": "result",
         "text": "chữ 毎 (Mỗi) nghĩa là mỗi một."
+      }
+    ]
+  },
+  "気": {
+    "parts": [
+      "气",
+      "丿"
+    ],
+    "story": "Luồng khí (气, Khí) bốc lên khỏi nồi cơm, gặp nét phảy (丿, Phiệt) của cánh cửa, liền tan ra thành hơi nước; chữ 気 (Khí) nghĩa là khí, hơi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Luồng khí (气, Khí) bốc lên khỏi nồi cơm,"
+      },
+      {
+        "ref": "part2",
+        "text": "gặp nét phảy (丿, Phiệt) của cánh cửa,"
+      },
+      {
+        "ref": "result",
+        "text": "liền tan ra thành hơi nước;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 気 (Khí) nghĩa là khí, hơi."
+      }
+    ]
+  },
+  "男": {
+    "parts": [
+      "田",
+      "力"
+    ],
+    "story": "Mảnh ruộng (田, Điền) sau nhà còn gốc rạ, đứa con trai dồn sức lực (力, Lực) xuống cày, mỗi nhát một thước đất lật lên; chữ 男 (Nam) nghĩa là đàn ông, con trai.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mảnh ruộng (田, Điền) sau nhà còn gốc rạ,"
+      },
+      {
+        "ref": "part2",
+        "text": "đứa con trai dồn sức lực (力, Lực) xuống cày,"
+      },
+      {
+        "ref": "result",
+        "text": "mỗi nhát một thước đất lật lên;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 男 (Nam) nghĩa là đàn ông, con trai."
+      }
+    ]
+  },
+  "百": {
+    "parts": [
+      "一",
+      "白"
+    ],
+    "story": "Một nét ngang (一, Nhất) đè lên, tấm vải trắng (白, Bạch) phơi ngoài sân, thế là kín cả trăm tấm; chữ 百 (Bách) nghĩa là trăm, 100, rất nhiều.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một nét ngang (一, Nhất) đè lên,"
+      },
+      {
+        "ref": "part2",
+        "text": "tấm vải trắng (白, Bạch) phơi ngoài sân,"
+      },
+      {
+        "ref": "result",
+        "text": "thế là kín cả trăm tấm;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 百 (Bách) nghĩa là trăm, 100, rất nhiều."
       }
     ]
   },
