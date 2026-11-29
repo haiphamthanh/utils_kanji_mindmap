@@ -11934,6 +11934,31 @@
       }
     ]
   },
+  "戯": {
+    "parts": [
+      "虚",
+      "戈"
+    ],
+    "story": "Tấm phông vẽ cảnh không có thực (虚), diễn viên vung cây mác gỗ (戈) múa may. Khán giả dưới sân cười nghiêng ngả, vỗ tay đòi diễn lại màn ấy. Trò đùa trên sân khấu là 戯 (Hí), nghĩa là đùa, vui chơi, trò diễn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm phông vẽ cảnh không có thực (虚),"
+      },
+      {
+        "ref": "part2",
+        "text": "diễn viên vung cây mác gỗ (戈) múa may."
+      },
+      {
+        "ref": "result",
+        "text": "Khán giả dưới sân cười nghiêng ngả, vỗ tay đòi diễn lại màn ấy."
+      },
+      {
+        "ref": "result",
+        "text": "Trò đùa trên sân khấu là 戯 (Hí), nghĩa là đùa, vui chơi, trò diễn."
+      }
+    ]
+  },
   "戻": {
     "parts": [
       "戶",
@@ -12109,6 +12134,31 @@
       }
     ]
   },
+  "扱": {
+    "parts": [
+      "手",
+      "及"
+    ],
+    "story": "Bàn tay (手) bé thò xuống đám lá khô, với tới (及) mấy hạt dẻ vương bên gốc. Nhặt được hạt nào bỏ vào giỏ hạt ấy, đến khi giỏ đầy mới đứng lên. Động tác ấy là 扱 (Tráp), nghĩa là lượm nhặt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bàn tay (手) bé thò xuống đám lá khô,"
+      },
+      {
+        "ref": "part2",
+        "text": "với tới (及) mấy hạt dẻ vương bên gốc."
+      },
+      {
+        "ref": "result",
+        "text": "Nhặt được hạt nào bỏ vào giỏ hạt ấy, đến khi giỏ đầy mới đứng lên."
+      },
+      {
+        "ref": "result",
+        "text": "Động tác ấy là 扱 (Tráp), nghĩa là lượm nhặt."
+      }
+    ]
+  },
   "扶": {
     "parts": [
       "手",
@@ -12206,6 +12256,31 @@
       {
         "ref": "result",
         "text": "nghề ấy là kỹ thuật, chữ 技 (Kĩ) nghĩa là kỹ thuật, tài năng."
+      }
+    ]
+  },
+  "抄": {
+    "parts": [
+      "手",
+      "少"
+    ],
+    "story": "Cô giáo đặt tay (手) lên trang giấy, chỉ còn ít ỏi (少) mấy dòng thơ. Ngón tay đưa chậm theo từng nét, chép lại cho học trò, mực loang một chấm nhỏ. Việc chép lại ấy là 抄 (Sao), nghĩa là sao, chép lại.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cô giáo đặt tay (手) lên trang giấy,"
+      },
+      {
+        "ref": "part2",
+        "text": "chỉ còn ít ỏi (少) mấy dòng thơ."
+      },
+      {
+        "ref": "result",
+        "text": "Ngón tay đưa chậm theo từng nét, chép lại cho học trò, mực loang một chấm nhỏ."
+      },
+      {
+        "ref": "result",
+        "text": "Việc chép lại ấy là 抄 (Sao), nghĩa là sao, chép lại."
       }
     ]
   },
@@ -12334,6 +12409,31 @@
       }
     ]
   },
+  "択": {
+    "parts": [
+      "手",
+      "尺"
+    ],
+    "story": "Bà bán vải đưa tay (手) vuốt từng tấm, lấy thước (尺) đo lên vai khách. Tấm ngắn, tấm dài, bà lắc đầu rồi rút ra một tấm vừa ý. Sự kén chọn ấy là 択 (Trạch), nghĩa là chọn lựa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bà bán vải đưa tay (手) vuốt từng tấm,"
+      },
+      {
+        "ref": "part2",
+        "text": "lấy thước (尺) đo lên vai khách."
+      },
+      {
+        "ref": "result",
+        "text": "Tấm ngắn, tấm dài, bà lắc đầu rồi rút ra một tấm vừa ý."
+      },
+      {
+        "ref": "result",
+        "text": "Sự kén chọn ấy là 択 (Trạch), nghĩa là chọn lựa."
+      }
+    ]
+  },
   "披": {
     "parts": [
       "手",
@@ -12431,6 +12531,31 @@
       {
         "ref": "result",
         "text": "chữ 押 (Áp) nghĩa là cầm cố, nợ, cược, đặt cọc, cũng là ký tên, đóng dấu, áp giải."
+      }
+    ]
+  },
+  "抽": {
+    "parts": [
+      "手",
+      "由"
+    ],
+    "story": "Ngăn kéo kẹt cứng, tay (手) anh giật mạnh, do (由) cái chốt gỗ bị ẩm nên khó mở. Một cái giật, ngăn kéo bật ra, giấy tờ xô cả xuống sàn. Động tác ấy là 抽 (Trừu), nghĩa là rút ra, rút lại.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ngăn kéo kẹt cứng, tay (手) anh giật mạnh,"
+      },
+      {
+        "ref": "part2",
+        "text": "do (由) cái chốt gỗ bị ẩm nên khó mở."
+      },
+      {
+        "ref": "result",
+        "text": "Một cái giật, ngăn kéo bật ra, giấy tờ xô cả xuống sàn."
+      },
+      {
+        "ref": "result",
+        "text": "Động tác ấy là 抽 (Trừu), nghĩa là rút ra, rút lại."
       }
     ]
   },
@@ -12559,6 +12684,56 @@
       }
     ]
   },
+  "拘": {
+    "parts": [
+      "手",
+      "句"
+    ],
+    "story": "Bà hàng xóm nắm tay (手) tôi, buông một câu (句) đồn nhà bên kia bán đất. Tôi tin ngay, về kể khắp xóm, đến lúc bị cười mới biết là chuyện nhảm. Thói hay tin nhảm, câu nệ ấy là 拘 (Câu).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bà hàng xóm nắm tay (手) tôi,"
+      },
+      {
+        "ref": "part2",
+        "text": "buông một câu (句) đồn nhà bên kia bán đất."
+      },
+      {
+        "ref": "result",
+        "text": "Tôi tin ngay, về kể khắp xóm, đến lúc bị cười mới biết là chuyện nhảm."
+      },
+      {
+        "ref": "result",
+        "text": "Thói hay tin nhảm, câu nệ ấy là 拘 (Câu)."
+      }
+    ]
+  },
+  "拙": {
+    "parts": [
+      "手",
+      "出"
+    ],
+    "story": "Chàng rể mới bưng mâm, tay (手) run lẩy bẩy, bước ra (出) giữa sân thì vấp thềm. Bát đĩa nghiêng ngả, canh đổ ra chiếu, cả nhà cười, anh chỉ biết cúi đầu. Dáng điệu ấy là 拙 (Chuyết), nghĩa là vụng về.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chàng rể mới bưng mâm, tay (手) run lẩy bẩy,"
+      },
+      {
+        "ref": "part2",
+        "text": "bước ra (出) giữa sân thì vấp thềm."
+      },
+      {
+        "ref": "result",
+        "text": "Bát đĩa nghiêng ngả, canh đổ ra chiếu, cả nhà cười, anh chỉ biết cúi đầu."
+      },
+      {
+        "ref": "result",
+        "text": "Dáng điệu ấy là 拙 (Chuyết), nghĩa là vụng về."
+      }
+    ]
+  },
   "招": {
     "parts": [
       "手",
@@ -12581,6 +12756,31 @@
       {
         "ref": "result",
         "text": "chữ 招 (Chiêu) nghĩa là mời, vẫy tay gọi."
+      }
+    ]
+  },
+  "拠": {
+    "parts": [
+      "手",
+      "処"
+    ],
+    "story": "Đám lính kéo tới, tay (手) đặt lên cổng làng, chiếm lấy cái nơi (処) đầu xóm. Họ dựng cọc, cắm cờ, lấy đó làm chỗ đóng quân. Việc ấy là 拠 (Cứ), nghĩa là chiếm giữ, cũng là căn cứ, bằng cứ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đám lính kéo tới, tay (手) đặt lên cổng làng,"
+      },
+      {
+        "ref": "part2",
+        "text": "chiếm lấy cái nơi (処) đầu xóm."
+      },
+      {
+        "ref": "result",
+        "text": "Họ dựng cọc, cắm cờ, lấy đó làm chỗ đóng quân."
+      },
+      {
+        "ref": "result",
+        "text": "Việc ấy là 拠 (Cứ), nghĩa là chiếm giữ, cũng là căn cứ, bằng cứ."
       }
     ]
   },
@@ -12631,6 +12831,31 @@
       {
         "ref": "result",
         "text": "chữ 括 (Quát) nghĩa là bao quát, cũng là buộc lại, bó lại."
+      }
+    ]
+  },
+  "拭": {
+    "parts": [
+      "手",
+      "式"
+    ],
+    "story": "Người phụ trách cầm khăn, tay (手) lau chậm, theo đúng cách thức (式) đã dặn từ sáng. Bàn thờ được lau từ trong ra ngoài, từng góc một, không bỏ sót chỗ nào. Động tác ấy là 拭 (Thức), nghĩa là lau chùi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người phụ trách cầm khăn, tay (手) lau chậm,"
+      },
+      {
+        "ref": "part2",
+        "text": "theo đúng cách thức (式) đã dặn từ sáng."
+      },
+      {
+        "ref": "result",
+        "text": "Bàn thờ được lau từ trong ra ngoài, từng góc một, không bỏ sót chỗ nào."
+      },
+      {
+        "ref": "result",
+        "text": "Động tác ấy là 拭 (Thức), nghĩa là lau chùi."
       }
     ]
   },
@@ -12727,6 +12952,31 @@
       {
         "ref": "result",
         "text": "chữ 指 (Chỉ) nghĩa là ngón tay, cũng là chỉ, trỏ."
+      }
+    ]
+  },
+  "挑": {
+    "parts": [
+      "手",
+      "兆"
+    ],
+    "story": "Tay (手) ai cũng giơ lên khều nhẹ, xin một điềm (兆) lành trước cổng chùa. Người gánh đôi quang, kẻ đứng xem, kén chọn mãi mới chịu bước vào lễ. Việc kén chọn, gánh gồng, khều chọc ấy là 挑 (Thiêu).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tay (手) ai cũng giơ lên khều nhẹ,"
+      },
+      {
+        "ref": "part2",
+        "text": "xin một điềm (兆) lành trước cổng chùa."
+      },
+      {
+        "ref": "result",
+        "text": "Người gánh đôi quang, kẻ đứng xem, kén chọn mãi mới chịu bước vào lễ."
+      },
+      {
+        "ref": "result",
+        "text": "Việc kén chọn, gánh gồng, khều chọc ấy là 挑 (Thiêu)."
       }
     ]
   },
@@ -12855,6 +13105,31 @@
       }
     ]
   },
+  "掌": {
+    "parts": [
+      "尚",
+      "手"
+    ],
+    "story": "Đứa trẻ vẫn còn (尚) mê trò bắt bướm, chìa bàn tay (手) ra đợi giữa nắng. Con bướm đậu xuống, nằm gọn trong lòng bàn tay rồi vỗ cánh bay mất. Chỗ ấy là 掌 (Chưởng), nghĩa là lòng bàn tay, cũng là tát, vả.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đứa trẻ vẫn còn (尚) mê trò bắt bướm,"
+      },
+      {
+        "ref": "part2",
+        "text": "chìa bàn tay (手) ra đợi giữa nắng."
+      },
+      {
+        "ref": "result",
+        "text": "Con bướm đậu xuống, nằm gọn trong lòng bàn tay rồi vỗ cánh bay mất."
+      },
+      {
+        "ref": "result",
+        "text": "Chỗ ấy là 掌 (Chưởng), nghĩa là lòng bàn tay, cũng là tát, vả."
+      }
+    ]
+  },
   "排": {
     "parts": [
       "手",
@@ -12930,6 +13205,31 @@
       }
     ]
   },
+  "控": {
+    "parts": [
+      "手",
+      "空"
+    ],
+    "story": "Anh đặt tay (手) lên cần gạt của cỗ máy, giữa phòng trống rỗng (空), chỉ mình anh. Cần ghì chặt, bánh răng chạy đều, không ai tự ý mở được. Việc ấy là 控 (Khống), nghĩa là điều khiển, khống chế, cũng là tố giác.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Anh đặt tay (手) lên cần gạt của cỗ máy,"
+      },
+      {
+        "ref": "part2",
+        "text": "giữa phòng trống rỗng (空), chỉ mình anh."
+      },
+      {
+        "ref": "result",
+        "text": "Cần ghì chặt, bánh răng chạy đều, không ai tự ý mở được."
+      },
+      {
+        "ref": "result",
+        "text": "Việc ấy là 控 (Khống), nghĩa là điều khiển, khống chế, cũng là tố giác."
+      }
+    ]
+  },
   "推": {
     "parts": [
       "手",
@@ -12955,6 +13255,56 @@
       }
     ]
   },
+  "措": {
+    "parts": [
+      "手",
+      "昔"
+    ],
+    "story": "Sáng chủ nhật, anh xắn tay (手) dọn đống đồ, mớ cũ (昔) chất đầy góc sân. Cái nào hỏng thì bãi bỏ, cái còn dùng được thì xếp gọn lên kệ. Cách bắt tay lo liệu ấy là 措 (Thố), nghĩa là lo liệu, thi thố ra, cũng là bãi bỏ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sáng chủ nhật, anh xắn tay (手) dọn đống đồ,"
+      },
+      {
+        "ref": "part2",
+        "text": "mớ cũ (昔) chất đầy góc sân."
+      },
+      {
+        "ref": "result",
+        "text": "Cái nào hỏng thì bãi bỏ, cái còn dùng được thì xếp gọn lên kệ."
+      },
+      {
+        "ref": "result",
+        "text": "Cách bắt tay lo liệu ấy là 措 (Thố), nghĩa là lo liệu, thi thố ra, cũng là bãi bỏ."
+      }
+    ]
+  },
+  "描": {
+    "parts": [
+      "手",
+      "苗"
+    ],
+    "story": "Cô bé ngồi bên bờ ruộng, tay (手) cầm bút, vẽ lại mấy mầm lúa non (苗) mới nhú. Cọng mầm cong cong, giọt sương trên lá, tất cả hiện lên trên giấy. Việc ấy là 描 (Miêu), nghĩa là phỏng vẽ, miêu tả.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cô bé ngồi bên bờ ruộng, tay (手) cầm bút,"
+      },
+      {
+        "ref": "part2",
+        "text": "vẽ lại mấy mầm lúa non (苗) mới nhú."
+      },
+      {
+        "ref": "result",
+        "text": "Cọng mầm cong cong, giọt sương trên lá, tất cả hiện lên trên giấy."
+      },
+      {
+        "ref": "result",
+        "text": "Việc ấy là 描 (Miêu), nghĩa là phỏng vẽ, miêu tả."
+      }
+    ]
+  },
   "提": {
     "parts": [
       "手",
@@ -12977,6 +13327,31 @@
       {
         "ref": "result",
         "text": "Chữ 提 (Đề) nghĩa là bày ra, kể ra, cũng là nắm lấy, mang, nhấc lên."
+      }
+    ]
+  },
+  "握": {
+    "parts": [
+      "手",
+      "屋"
+    ],
+    "story": "Ông nội đưa bàn tay (手) ram ráp ra, ngay trước hiên nhà (屋), đợi đứa cháu. Bàn tay ông ấm, nắm chặt không cho cháu chạy ra đường. Cái nắm chặt ấy là 握 (Ác), nghĩa là cầm, nắm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ông nội đưa bàn tay (手) ram ráp ra,"
+      },
+      {
+        "ref": "part2",
+        "text": "ngay trước hiên nhà (屋), đợi đứa cháu."
+      },
+      {
+        "ref": "result",
+        "text": "Bàn tay ông ấm, nắm chặt không cho cháu chạy ra đường."
+      },
+      {
+        "ref": "result",
+        "text": "Cái nắm chặt ấy là 握 (Ác), nghĩa là cầm, nắm."
       }
     ]
   },
@@ -13027,6 +13402,31 @@
       {
         "ref": "result",
         "text": "chữ 損 (Tổn) nghĩa là tốn, mất."
+      }
+    ]
+  },
+  "搬": {
+    "parts": [
+      "手",
+      "般"
+    ],
+    "story": "Cả nhà xúm tay (手) dọn kho cuối tháng, chở đồ theo đường quanh co (般) ra bến. Người khuân, kẻ quét, chẳng mấy chốc sân đã sạch trơn. Việc chuyển đi, dọn sạch ấy là 搬 (Bàn).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cả nhà xúm tay (手) dọn kho cuối tháng,"
+      },
+      {
+        "ref": "part2",
+        "text": "chở đồ theo đường quanh co (般) ra bến."
+      },
+      {
+        "ref": "result",
+        "text": "Người khuân, kẻ quét, chẳng mấy chốc sân đã sạch trơn."
+      },
+      {
+        "ref": "result",
+        "text": "Việc chuyển đi, dọn sạch ấy là 搬 (Bàn)."
       }
     ]
   },
@@ -13102,6 +13502,56 @@
       {
         "ref": "result",
         "text": "chữ 撃 (Kích) nghĩa là đánh mạnh, gõ mạnh."
+      }
+    ]
+  },
+  "撲": {
+    "parts": [
+      "手",
+      "僕"
+    ],
+    "story": "Bàn tay (手) chai sạn của người ở, người đầy tớ (僕) vung mạnh xuống, đập tắt ngọn đèn dầu rồi quật ngã tên trộm giữa sân; chữ 撲 (Phác) nghĩa là đánh, dập tắt, cũng là đánh trượng, đổ ngã.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bàn tay (手) chai sạn của người ở,"
+      },
+      {
+        "ref": "part2",
+        "text": "người đầy tớ (僕) vung mạnh xuống,"
+      },
+      {
+        "ref": "result",
+        "text": "đập tắt ngọn đèn dầu rồi quật ngã tên trộm giữa sân;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 撲 (Phác) nghĩa là đánh, dập tắt, cũng là đánh trượng, đổ ngã."
+      }
+    ]
+  },
+  "擬": {
+    "parts": [
+      "手",
+      "疑"
+    ],
+    "story": "Đưa tay (手) sờ lên vết nứt trên vách, lòng vẫn nghi (疑) có kẻ đã đụng vào, anh phỏng theo đúng hình ấy, nặn một bản sao bằng đất sét; chữ 擬 (Nghĩ) nghĩa là định, phỏng theo.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đưa tay (手) sờ lên vết nứt trên vách,"
+      },
+      {
+        "ref": "part2",
+        "text": "lòng vẫn nghi (疑) có kẻ đã đụng vào,"
+      },
+      {
+        "ref": "result",
+        "text": "anh phỏng theo đúng hình ấy, nặn một bản sao bằng đất sét;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 擬 (Nghĩ) nghĩa là định, phỏng theo."
       }
     ]
   },
@@ -13223,6 +13673,31 @@
       {
         "ref": "result",
         "text": "Chữ 故 (Cố) nghĩa là cũ, cũng là cho nên, lý do, cố ý, cố tình."
+      }
+    ]
+  },
+  "敏": {
+    "parts": [
+      "毎",
+      "攴"
+    ],
+    "story": "Mỗi (毎) lần thầy gõ nhẹ thước xuống bàn, cái gõ khẽ (攴) chưa dứt tiếng, cậu học trò đã đứng dậy đáp lời, mắt sáng, tay thoăn thoắt; chữ 敏 (Mẫn) nghĩa là nhanh nhẹn, sáng suốt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mỗi (毎) lần thầy gõ nhẹ thước xuống bàn,"
+      },
+      {
+        "ref": "part2",
+        "text": "cái gõ khẽ (攴) chưa dứt tiếng,"
+      },
+      {
+        "ref": "result",
+        "text": "cậu học trò đã đứng dậy đáp lời, mắt sáng, tay thoăn thoắt;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 敏 (Mẫn) nghĩa là nhanh nhẹn, sáng suốt."
       }
     ]
   },
@@ -13440,6 +13915,31 @@
       {
         "ref": "result",
         "text": "mỗi lần đong một đấu là một liều nấu; chữ 料 (Liêu) nghĩa là đo lường, cũng là vật liệu."
+      }
+    ]
+  },
+  "斜": {
+    "parts": [
+      "余",
+      "斗"
+    ],
+    "story": "Đấu gạo đong đầy, thừa (余) ra một nắm, người bán nghiêng cái đấu (斗) đổ bớt, miệng đấu lệch hẳn sang một bên, nhìn là thấy vẹo; chữ 斜 (Tà) nghĩa là lệch, nghiêng, xiên, chéo.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đấu gạo đong đầy, thừa (余) ra một nắm,"
+      },
+      {
+        "ref": "part2",
+        "text": "người bán nghiêng cái đấu (斗) đổ bớt,"
+      },
+      {
+        "ref": "result",
+        "text": "miệng đấu lệch hẳn sang một bên, nhìn là thấy vẹo;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 斜 (Tà) nghĩa là lệch, nghiêng, xiên, chéo."
       }
     ]
   },
@@ -14265,6 +14765,31 @@
       }
     ]
   },
+  "暫": {
+    "parts": [
+      "斬",
+      "日"
+    ],
+    "story": "Lưỡi dao chém (斬) ngang rặng tre, che khuất mặt trời (日) giữa trưa, sân nhà tối sầm một lát rồi sáng lại, chỉ tạm thời thế thôi; chữ 暫 (Tạm) nghĩa là tạm thời.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lưỡi dao chém (斬) ngang rặng tre,"
+      },
+      {
+        "ref": "part2",
+        "text": "che khuất mặt trời (日) giữa trưa,"
+      },
+      {
+        "ref": "result",
+        "text": "sân nhà tối sầm một lát rồi sáng lại, chỉ tạm thời thế thôi;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 暫 (Tạm) nghĩa là tạm thời."
+      }
+    ]
+  },
   "暮": {
     "parts": [
       "英",
@@ -14308,6 +14833,31 @@
       {
         "ref": "result",
         "text": "cơn ấy là giông bão, chữ 暴 (Bạo) nghĩa là giông bão, to, mạnh, tàn ác, hấp tấp nóng nảy."
+      }
+    ]
+  },
+  "曖": {
+    "parts": [
+      "日",
+      "愛"
+    ],
+    "story": "Nắng (日) cuối chiều chỉ còn quầng nhợt nhạt, như tình thương (愛) chẳng nói ra được, cả cánh đồng chìm trong sương, người ngồi đối diện mà không rõ mặt; chữ 曖 (Ái) nghĩa là u ám, mờ mịt, việc gì không rõ ràng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nắng (日) cuối chiều chỉ còn quầng nhợt nhạt,"
+      },
+      {
+        "ref": "part2",
+        "text": "như tình thương (愛) chẳng nói ra được,"
+      },
+      {
+        "ref": "result",
+        "text": "cả cánh đồng chìm trong sương, người ngồi đối diện mà không rõ mặt;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 曖 (Ái) nghĩa là u ám, mờ mịt, việc gì không rõ ràng."
       }
     ]
   },
@@ -15003,6 +15553,31 @@
       }
     ]
   },
+  "架": {
+    "parts": [
+      "力",
+      "味"
+    ],
+    "story": "Hai người dồn hết sức (力) nâng tấm ván lên, mùi (味) mắm kho trong bếp theo gió bay ra, họ kê ván thành cái giá, xếp nồi niêu, chum vại lên trên; chữ 架 (Giá) nghĩa là cái giá, gác để đặt đồ vật.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Hai người dồn hết sức (力) nâng tấm ván lên,"
+      },
+      {
+        "ref": "part2",
+        "text": "mùi (味) mắm kho trong bếp theo gió bay ra,"
+      },
+      {
+        "ref": "result",
+        "text": "họ kê ván thành cái giá, xếp nồi niêu, chum vại lên trên;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 架 (Giá) nghĩa là cái giá, gác để đặt đồ vật."
+      }
+    ]
+  },
   "某": {
     "parts": [
       "甘",
@@ -15053,6 +15628,56 @@
       }
     ]
   },
+  "柳": {
+    "parts": [
+      "木",
+      "卯"
+    ],
+    "story": "Cây (木) trồng bên bờ ao, đúng năm Mão (卯) đã vươn cao quá mái nhà, cành rủ xuống mặt nước, gió thổi là lao xao cả buổi chiều; chữ 柳 (Liễu) nghĩa là cây liễu, cũng là sao Liễu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cây (木) trồng bên bờ ao,"
+      },
+      {
+        "ref": "part2",
+        "text": "đúng năm Mão (卯) đã vươn cao quá mái nhà,"
+      },
+      {
+        "ref": "result",
+        "text": "cành rủ xuống mặt nước, gió thổi là lao xao cả buổi chiều;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 柳 (Liễu) nghĩa là cây liễu, cũng là sao Liễu."
+      }
+    ]
+  },
+  "柵": {
+    "parts": [
+      "木",
+      "冊"
+    ],
+    "story": "Những tấm gỗ (木) được chẻ đều nhau, dựng đứng cạnh nhau như sách (冊) trên kệ, đóng thành hàng rào quanh vườn rau, bò huých mãi cũng không lọt; chữ 柵 (Sách) nghĩa là hàng rào, rào chắn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Những tấm gỗ (木) được chẻ đều nhau,"
+      },
+      {
+        "ref": "part2",
+        "text": "dựng đứng cạnh nhau như sách (冊) trên kệ,"
+      },
+      {
+        "ref": "result",
+        "text": "đóng thành hàng rào quanh vườn rau, bò huých mãi cũng không lọt;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 柵 (Sách) nghĩa là hàng rào, rào chắn."
+      }
+    ]
+  },
   "査": {
     "parts": [
       "木",
@@ -15075,6 +15700,56 @@
       {
         "ref": "result",
         "text": "việc lần theo manh mối ấy là điều tra, chữ 査 (Tra), cũng là kiểm tra."
+      }
+    ]
+  },
+  "柿": {
+    "parts": [
+      "木",
+      "市"
+    ],
+    "story": "Cây (木) sau nhà năm nay trĩu quả, sáng sớm bà gánh ra chợ (市) bán, những quả hồng chín đỏ, ai đi ngang cũng dừng lại hỏi mua; chữ 柿 (Thị) nghĩa là cây hồng, quả hồng, cũng là cây thị.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cây (木) sau nhà năm nay trĩu quả,"
+      },
+      {
+        "ref": "part2",
+        "text": "sáng sớm bà gánh ra chợ (市) bán,"
+      },
+      {
+        "ref": "result",
+        "text": "những quả hồng chín đỏ, ai đi ngang cũng dừng lại hỏi mua;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 柿 (Thị) nghĩa là cây hồng, quả hồng, cũng là cây thị."
+      }
+    ]
+  },
+  "栓": {
+    "parts": [
+      "休",
+      "玉"
+    ],
+    "story": "Đêm xuống, cả nhà đi nghỉ (休), ông vẫn cài then, thanh gỗ quý như ngọc (玉), cửa đóng im, chốt chặt, ngoài sân chỉ còn tiếng chó sủa xa; chữ 栓 (Xuyên) nghĩa là cái then cài cửa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đêm xuống, cả nhà đi nghỉ (休),"
+      },
+      {
+        "ref": "part2",
+        "text": "ông vẫn cài then, thanh gỗ quý như ngọc (玉),"
+      },
+      {
+        "ref": "result",
+        "text": "cửa đóng im, chốt chặt, ngoài sân chỉ còn tiếng chó sủa xa;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 栓 (Xuyên) nghĩa là cái then cài cửa."
       }
     ]
   },
@@ -15224,6 +15899,31 @@
       }
     ]
   },
+  "桃": {
+    "parts": [
+      "木",
+      "兆"
+    ],
+    "story": "Cây (木) trước cổng bỗng nở hoa sớm, ông bảo đó là điềm (兆) lành, quả nhiên tháng sau cô con gái út làm lễ cưới, sân đỏ rợp cánh hoa; chữ 桃 (Đào) nghĩa là cây hoa đào, cũng là lễ cưới.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cây (木) trước cổng bỗng nở hoa sớm,"
+      },
+      {
+        "ref": "part2",
+        "text": "ông bảo đó là điềm (兆) lành,"
+      },
+      {
+        "ref": "result",
+        "text": "quả nhiên tháng sau cô con gái út làm lễ cưới, sân đỏ rợp cánh hoa;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 桃 (Đào) nghĩa là cây hoa đào, cũng là lễ cưới."
+      }
+    ]
+  },
   "案": {
     "parts": [
       "安",
@@ -15324,6 +16024,31 @@
       }
     ]
   },
+  "梗": {
+    "parts": [
+      "東",
+      "乂"
+    ],
+    "story": "Bờ phía đông (東) cỏ mọc quá đầu gối, người ta cầm liềm cắt cỏ (乂) từ tờ mờ sáng, vấp phải một cành cây cứng, thẳng đơ, chặt mãi mới đứt; chữ 梗 (Ngạnh) nghĩa là cành cây, cũng là ngang ngạnh, ngay thẳng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bờ phía đông (東) cỏ mọc quá đầu gối,"
+      },
+      {
+        "ref": "part2",
+        "text": "người ta cầm liềm cắt cỏ (乂) từ tờ mờ sáng,"
+      },
+      {
+        "ref": "result",
+        "text": "vấp phải một cành cây cứng, thẳng đơ, chặt mãi mới đứt;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 梗 (Ngạnh) nghĩa là cành cây, cũng là ngang ngạnh, ngay thẳng."
+      }
+    ]
+  },
   "梨": {
     "parts": [
       "利",
@@ -15374,6 +16099,31 @@
       }
     ]
   },
+  "棋": {
+    "parts": [
+      "木",
+      "其"
+    ],
+    "story": "Bàn cờ làm bằng gỗ (木) quý, ông đặt quân vào đúng ô ấy (其) rồi gõ nhẹ, hai người ngồi tới tối, nước cờ hiểm tới mức hàng xóm bu lại xem; chữ 棋 (Kì) nghĩa là cờ, thứ dùng để chơi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bàn cờ làm bằng gỗ (木) quý,"
+      },
+      {
+        "ref": "part2",
+        "text": "ông đặt quân vào đúng ô ấy (其) rồi gõ nhẹ,"
+      },
+      {
+        "ref": "result",
+        "text": "hai người ngồi tới tối, nước cờ hiểm tới mức hàng xóm bu lại xem;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 棋 (Kì) nghĩa là cờ, thứ dùng để chơi."
+      }
+    ]
+  },
   "棒": {
     "parts": [
       "木",
@@ -15421,6 +16171,56 @@
       {
         "ref": "result",
         "text": "cái gác ấy là 棚 (Bằng), nghĩa là gác, nhà rạp, cũng là đơn vị quân gồm mười bốn lính."
+      }
+    ]
+  },
+  "棟": {
+    "parts": [
+      "木",
+      "日"
+    ],
+    "story": "Cột gỗ (木) dựng giữa nhà, nắng (日) xuyên khe liếp chiếu thẳng vào cột, cả mái ngói nặng đè lên một mình nó, qua bao mùa mưa vẫn đứng vững; chữ 棟 (Đống) nghĩa là cái cột.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cột gỗ (木) dựng giữa nhà,"
+      },
+      {
+        "ref": "part2",
+        "text": "nắng (日) xuyên khe liếp chiếu thẳng vào cột,"
+      },
+      {
+        "ref": "result",
+        "text": "cả mái ngói nặng đè lên một mình nó, qua bao mùa mưa vẫn đứng vững;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 棟 (Đống) nghĩa là cái cột."
+      }
+    ]
+  },
+  "棺": {
+    "parts": [
+      "木",
+      "官"
+    ],
+    "story": "Đóng bộ ván gỗ (木) thật dày, quan (官) trong làng đứng ra lo liệu, đám tang hôm ấy, cỗ áo quan được khiêng qua sân chùa, cả xóm cúi đầu; chữ 棺 (Quan) nghĩa là áo quan cho người chết.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đóng bộ ván gỗ (木) thật dày,"
+      },
+      {
+        "ref": "part2",
+        "text": "quan (官) trong làng đứng ra lo liệu,"
+      },
+      {
+        "ref": "result",
+        "text": "đám tang hôm ấy, cỗ áo quan được khiêng qua sân chùa, cả xóm cúi đầu;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 棺 (Quan) nghĩa là áo quan cho người chết."
       }
     ]
   },
