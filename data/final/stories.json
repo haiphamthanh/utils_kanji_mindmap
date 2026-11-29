@@ -191,6 +191,31 @@
       }
     ]
   },
+  "亡": {
+    "parts": [
+      "亠",
+      "巨"
+    ],
+    "story": "Trên đầu (亠) đội chiếc mũ rộng vành, to (巨) quá cỡ, che kín cả mặt, người ấy đi mãi vào sương rồi biến mất; chữ 亡 (Vong) nghĩa là mất đi, chết, mất.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trên đầu (亠) đội chiếc mũ rộng vành,"
+      },
+      {
+        "ref": "part2",
+        "text": "to (巨) quá cỡ, che kín cả mặt,"
+      },
+      {
+        "ref": "result",
+        "text": "người ấy đi mãi vào sương rồi biến mất;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 亡 (Vong) nghĩa là mất đi, chết, mất."
+      }
+    ]
+  },
   "交": {
     "parts": [
       "亠",
@@ -544,6 +569,31 @@
       {
         "ref": "result",
         "text": "rồi cưa đục cả ngày để làm ra cái bàn; chữ 作 (Tác) nghĩa là làm, tạo nên."
+      }
+    ]
+  },
+  "供": {
+    "parts": [
+      "人",
+      "八"
+    ],
+    "story": "Một người (人) đứng ra sắp mâm cỗ, đếm đủ tám (八) phần rồi bưng lên bàn thờ, dâng hết cho làng; việc ấy là cung cấp, chữ 供 (Cung) nghĩa là cung cấp, tặng, cũng là lời khai, khẩu cung.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một người (人) đứng ra sắp mâm cỗ,"
+      },
+      {
+        "ref": "part2",
+        "text": "đếm đủ tám (八) phần rồi bưng lên bàn thờ,"
+      },
+      {
+        "ref": "result",
+        "text": "dâng hết cho làng; việc ấy là cung cấp,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 供 (Cung) nghĩa là cung cấp, tặng, cũng là lời khai, khẩu cung."
       }
     ]
   },
@@ -3779,6 +3829,81 @@
       }
     ]
   },
+  "犯": {
+    "parts": [
+      "犬",
+      "卩"
+    ],
+    "story": "Con chó (犬) hoang luồn qua khe cửa, vượt nét bộ Tiết (卩) cong như tấm chắn, rồi cắn nát vườn rau nhà bên; nó đã xâm phạm đất người, chữ 犯 (Phạm) nghĩa là xâm phạm, phạm phải, cũng chỉ phạm nhân.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con chó (犬) hoang luồn qua khe cửa,"
+      },
+      {
+        "ref": "part2",
+        "text": "vượt nét bộ Tiết (卩) cong như tấm chắn,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi cắn nát vườn rau nhà bên; nó đã xâm phạm đất người,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 犯 (Phạm) nghĩa là xâm phạm, phạm phải, cũng chỉ phạm nhân."
+      }
+    ]
+  },
+  "状": {
+    "parts": [
+      "爿",
+      "犬"
+    ],
+    "story": "Tấm ván gỗ (爿) dựng trước sân, con chó (犬) ngồi nghiêng bên cạnh, cái bóng đổ xuống đất thành một hình dáng rõ rệt; chữ 状 (Trạng) nghĩa là hình dáng, cũng chỉ người đỗ đầu kỳ thi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm ván gỗ (爿) dựng trước sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "con chó (犬) ngồi nghiêng bên cạnh,"
+      },
+      {
+        "ref": "result",
+        "text": "cái bóng đổ xuống đất thành một hình dáng rõ rệt;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 状 (Trạng) nghĩa là hình dáng, cũng chỉ người đỗ đầu kỳ thi."
+      }
+    ]
+  },
+  "現": {
+    "parts": [
+      "玉",
+      "見"
+    ],
+    "story": "Viên ngọc (玉) rơi xuống mâm, người thợ cúi xuống nhìn thấy (見) ánh xanh; từ trong bóng tối nó bỗng xuất hiện rõ ràng, chữ 現 (Hiện) nghĩa là xuất hiện, tồn tại, cũng là bây giờ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Viên ngọc (玉) rơi xuống mâm,"
+      },
+      {
+        "ref": "part2",
+        "text": "người thợ cúi xuống nhìn thấy (見) ánh xanh;"
+      },
+      {
+        "ref": "result",
+        "text": "từ trong bóng tối nó bỗng xuất hiện rõ ràng,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 現 (Hiện) nghĩa là xuất hiện, tồn tại, cũng là bây giờ."
+      }
+    ]
+  },
   "理": {
     "parts": [
       "玉",
@@ -4181,6 +4306,31 @@
       }
     ]
   },
+  "破": {
+    "parts": [
+      "石",
+      "皮"
+    ],
+    "story": "Tảng đá (石) rơi trúng quả bóng, lớp da (皮) nứt toác, hơi bên trong xì ra; bị đập mạnh tới vậy là rách nát, chữ 破 (Phá) nghĩa là rách nát, phá vỡ, bổ ra.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tảng đá (石) rơi trúng quả bóng,"
+      },
+      {
+        "ref": "part2",
+        "text": "lớp da (皮) nứt toác, hơi bên trong xì ra;"
+      },
+      {
+        "ref": "result",
+        "text": "bị đập mạnh tới vậy là rách nát,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 破 (Phá) nghĩa là rách nát, phá vỡ, bổ ra."
+      }
+    ]
+  },
   "礼": {
     "parts": [
       "示",
@@ -4378,6 +4528,56 @@
       }
     ]
   },
+  "絶": {
+    "parts": [
+      "糸",
+      "色"
+    ],
+    "story": "Cuộn tơ (糸) đỏ căng trên khung cửi, nhuộm đủ màu sắc (色) óng ánh, rồi đứt phựt giữa chừng, sợi chỉ lìa hẳn; chữ 絶 (Tuyệt) nghĩa là cắt đứt, chấm dứt, tuyệt diệt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cuộn tơ (糸) đỏ căng trên khung cửi,"
+      },
+      {
+        "ref": "part2",
+        "text": "nhuộm đủ màu sắc (色) óng ánh,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi đứt phựt giữa chừng, sợi chỉ lìa hẳn;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 絶 (Tuyệt) nghĩa là cắt đứt, chấm dứt, tuyệt diệt."
+      }
+    ]
+  },
+  "罪": {
+    "parts": [
+      "网",
+      "非"
+    ],
+    "story": "Tấm lưới (网) giăng ngang lối đi, kẻ trộm vướng vào, chối không phải (非), rồi mắc kẹt, tang vật còn trong tay; đó là tội lỗi, chữ 罪 (Tội) nghĩa là tội lỗi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm lưới (网) giăng ngang lối đi,"
+      },
+      {
+        "ref": "part2",
+        "text": "kẻ trộm vướng vào, chối không phải (非),"
+      },
+      {
+        "ref": "result",
+        "text": "rồi mắc kẹt, tang vật còn trong tay; đó là tội lỗi,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 罪 (Tội) nghĩa là tội lỗi."
+      }
+    ]
+  },
   "美": {
     "parts": [
       "羊",
@@ -4495,6 +4695,31 @@
       }
     ]
   },
+  "能": {
+    "parts": [
+      "厶",
+      "背"
+    ],
+    "story": "Nét bộ Khư (厶) nhỏ xíu nằm trên vai, tấm lưng (背) còng xuống vì gánh nặng, thế mà người ấy vẫn nhấc được bao gạo lên; chữ 能 (Năng) nghĩa là khả năng, có thể.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nét bộ Khư (厶) nhỏ xíu nằm trên vai,"
+      },
+      {
+        "ref": "part2",
+        "text": "tấm lưng (背) còng xuống vì gánh nặng,"
+      },
+      {
+        "ref": "result",
+        "text": "thế mà người ấy vẫn nhấc được bao gạo lên;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 能 (Năng) nghĩa là khả năng, có thể."
+      }
+    ]
+  },
   "船": {
     "parts": [
       "舟",
@@ -4583,6 +4808,31 @@
       }
     ]
   },
+  "術": {
+    "parts": [
+      "桁",
+      "丶"
+    ],
+    "story": "Trên cái dầm gỗ (桁) của mái nhà, người thợ đánh một nét chấm (丶) làm dấu, chỗ nào cong thì nắn lại; cách làm tỉ mỉ ấy là kỹ thuật, chữ 術 (Thuật) nghĩa là kỹ thuật, học thuật, phương pháp.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trên cái dầm gỗ (桁) của mái nhà,"
+      },
+      {
+        "ref": "part2",
+        "text": "người thợ đánh một nét chấm (丶) làm dấu,"
+      },
+      {
+        "ref": "result",
+        "text": "chỗ nào cong thì nắn lại; cách làm tỉ mỉ ấy là kỹ thuật,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 術 (Thuật) nghĩa là kỹ thuật, học thuật, phương pháp."
+      }
+    ]
+  },
   "要": {
     "parts": [
       "襾",
@@ -4605,6 +4855,31 @@
       {
         "ref": "result",
         "text": "chữ 要 (Yếu) nghĩa là đòi hỏi, quan trọng, nhất định phải."
+      }
+    ]
+  },
+  "規": {
+    "parts": [
+      "大",
+      "見"
+    ],
+    "story": "Đứng giữa sân, người lớn (大) giơ tay đo, mắt nhìn thấy (見) từng đường kẻ thẳng tắp, ai cũng phải theo đúng vòng ấy; chữ 規 (Quy) nghĩa là quy tắc, quy chế, cũng là cái compa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đứng giữa sân, người lớn (大) giơ tay đo,"
+      },
+      {
+        "ref": "part2",
+        "text": "mắt nhìn thấy (見) từng đường kẻ thẳng tắp,"
+      },
+      {
+        "ref": "result",
+        "text": "ai cũng phải theo đúng vòng ấy;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 規 (Quy) nghĩa là quy tắc, quy chế, cũng là cái compa."
       }
     ]
   },
@@ -4738,6 +5013,31 @@
       }
     ]
   },
+  "財": {
+    "parts": [
+      "貝",
+      "手"
+    ],
+    "story": "Vỏ sò (貝) quý đặt gọn trong rương, bàn tay (手) giữ chặt không chịu rời, gom đầy cả góc nhà; những thứ ấy là của cải, chữ 財 (Tài) nghĩa là của cải.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Vỏ sò (貝) quý đặt gọn trong rương,"
+      },
+      {
+        "ref": "part2",
+        "text": "bàn tay (手) giữ chặt không chịu rời,"
+      },
+      {
+        "ref": "result",
+        "text": "gom đầy cả góc nhà; những thứ ấy là của cải,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 財 (Tài) nghĩa là của cải."
+      }
+    ]
+  },
   "買": {
     "parts": [
       "网",
@@ -4810,6 +5110,31 @@
       {
         "ref": "result",
         "text": "(dùng chữ 貼 để mô tả ý nghĩa này - đọc là Thiếp)"
+      }
+    ]
+  },
+  "賛": {
+    "parts": [
+      "夫",
+      "貝"
+    ],
+    "story": "Người chồng (夫) gom hết tiền trong nhà, đem vỏ sò (貝) quý giúp xóm dựng lại mái, cả xóm đứng ra khen ngợi; chữ 賛 (Tán) nghĩa là khen ngợi, cũng là văn tán dương công đức và sự giúp đỡ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người chồng (夫) gom hết tiền trong nhà,"
+      },
+      {
+        "ref": "part2",
+        "text": "đem vỏ sò (貝) quý giúp xóm dựng lại mái,"
+      },
+      {
+        "ref": "result",
+        "text": "cả xóm đứng ra khen ngợi;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 賛 (Tán) nghĩa là khen ngợi, cũng là văn tán dương công đức và sự giúp đỡ."
       }
     ]
   },
@@ -4923,6 +5248,31 @@
       {
         "ref": "result",
         "text": "chẳng phải đi xa; chữ 近 (Cận) nghĩa là gần, bên cạnh."
+      }
+    ]
+  },
+  "迷": {
+    "parts": [
+      "米",
+      "辵"
+    ],
+    "story": "Người ấy đánh rơi túi gạo (米) giữa đồng, bước (辵) mãi theo lối mòn, quên cả đường về; càng đi càng lạc, chữ 迷 (Mê) nghĩa là lạc, mất, cũng là mê say, ham.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người ấy đánh rơi túi gạo (米) giữa đồng,"
+      },
+      {
+        "ref": "part2",
+        "text": "bước (辵) mãi theo lối mòn, quên cả đường về;"
+      },
+      {
+        "ref": "result",
+        "text": "càng đi càng lạc,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 迷 (Mê) nghĩa là lạc, mất, cũng là mê say, ham."
       }
     ]
   },
@@ -5204,6 +5554,56 @@
       {
         "ref": "result",
         "text": "khoảng trống ấy là gian, chữ 間 (Gian) nghĩa là khoảng không gian, kẽ hở."
+      }
+    ]
+  },
+  "限": {
+    "parts": [
+      "阜",
+      "艮"
+    ],
+    "story": "Bên gò đất (阜) cao, khách dừng đúng chỗ khắc quẻ Cấn (艮), không ai bước quá vạch ấy; chữ 限 (Hạn) nghĩa là giới hạn, cũng là bậc cửa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bên gò đất (阜) cao,"
+      },
+      {
+        "ref": "part2",
+        "text": "khách dừng đúng chỗ khắc quẻ Cấn (艮),"
+      },
+      {
+        "ref": "result",
+        "text": "không ai bước quá vạch ấy;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 限 (Hạn) nghĩa là giới hạn, cũng là bậc cửa."
+      }
+    ]
+  },
+  "険": {
+    "parts": [
+      "阜",
+      "合"
+    ],
+    "story": "Con đường men theo gò đất (阜) dựng đứng, hai vách đá hợp (合) sát vào nhau, chỉ còn một lối hẹp, đi qua rất nguy hiểm; chữ 険 (Hiểm) nghĩa là nguy hiểm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con đường men theo gò đất (阜) dựng đứng,"
+      },
+      {
+        "ref": "part2",
+        "text": "hai vách đá hợp (合) sát vào nhau,"
+      },
+      {
+        "ref": "result",
+        "text": "chỉ còn một lối hẹp, đi qua rất nguy hiểm;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 険 (Hiểm) nghĩa là nguy hiểm."
       }
     ]
   },
