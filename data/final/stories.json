@@ -2467,6 +2467,31 @@
       }
     ]
   },
+  "卵": {
+    "parts": [
+      "乏",
+      "卩"
+    ],
+    "story": "Chuồng gà thiếu (乏) rơm lót ổ, chủ đóng dấu bộ tiết (卩) lên khay gỗ, quả tròn lăn ra nền gạch, vỏ trắng phủ bụi; quả ấy là trứng, chữ 卵 (Noãn).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chuồng gà thiếu (乏) rơm lót ổ,"
+      },
+      {
+        "ref": "part2",
+        "text": "chủ đóng dấu bộ tiết (卩) lên khay gỗ,"
+      },
+      {
+        "ref": "result",
+        "text": "quả tròn lăn ra nền gạch, vỏ trắng phủ bụi;"
+      },
+      {
+        "ref": "result",
+        "text": "quả ấy là trứng, chữ 卵 (Noãn)."
+      }
+    ]
+  },
   "去": {
     "parts": [
       "土",
@@ -4386,6 +4411,31 @@
       }
     ]
   },
+  "尊": {
+    "parts": [
+      "八",
+      "酎"
+    ],
+    "story": "Tám (八) người lớn ngồi quây quanh mâm, chai rượu nặng (酎) được rót ra từng chén, người trẻ nhất nâng bằng hai tay mời các cụ trước; cách ấy là tôn trọng, kính, chữ 尊 (Tôn), cũng chỉ cái chén.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tám (八) người lớn ngồi quây quanh mâm,"
+      },
+      {
+        "ref": "part2",
+        "text": "chai rượu nặng (酎) được rót ra từng chén,"
+      },
+      {
+        "ref": "result",
+        "text": "người trẻ nhất nâng bằng hai tay mời các cụ trước;"
+      },
+      {
+        "ref": "result",
+        "text": "cách ấy là tôn trọng, kính, chữ 尊 (Tôn), cũng chỉ cái chén."
+      }
+    ]
+  },
   "導": {
     "parts": [
       "道",
@@ -4483,6 +4533,31 @@
       {
         "ref": "result",
         "text": "chữ 居 (Cư) nghĩa là ở, cư trú."
+      }
+    ]
+  },
+  "届": {
+    "parts": [
+      "尸",
+      "由"
+    ],
+    "story": "Đám tang quàn giữa sân, thây (尸) người chết, mọi việc đều do (由) ông trưởng họ sắp đặt; đến đúng giờ đã hẹn, kèn trống nổi lên, ấy là lúc đưa tiễn; chữ 届 (Giới) nghĩa là đến lúc, tới lúc, cũng là lần, khoá, kỳ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đám tang quàn giữa sân, thây (尸) người chết,"
+      },
+      {
+        "ref": "part2",
+        "text": "mọi việc đều do (由) ông trưởng họ sắp đặt;"
+      },
+      {
+        "ref": "result",
+        "text": "đến đúng giờ đã hẹn, kèn trống nổi lên, ấy là lúc đưa tiễn;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 届 (Giới) nghĩa là đến lúc, tới lúc, cũng là lần, khoá, kỳ."
       }
     ]
   },
@@ -4821,6 +4896,31 @@
       {
         "ref": "result",
         "text": "chữ 幾 (Ki) nghĩa là hầu như, gần như, cũng là bao nhiêu."
+      }
+    ]
+  },
+  "庁": {
+    "parts": [
+      "广",
+      "丁"
+    ],
+    "story": "Dưới mái nhà (广) rộng, cậu con trai (丁) bày bàn ghế tiếp khách, quét sạch nền đá, đặt thêm bình trà bên cửa; khách ngồi chờ ở đó, chỗ ấy là phòng khách, cũng là chỗ quan làm việc, chữ 庁 (Sảnh).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dưới mái nhà (广) rộng,"
+      },
+      {
+        "ref": "part2",
+        "text": "cậu con trai (丁) bày bàn ghế tiếp khách,"
+      },
+      {
+        "ref": "result",
+        "text": "quét sạch nền đá, đặt thêm bình trà bên cửa;"
+      },
+      {
+        "ref": "result",
+        "text": "khách ngồi chờ ở đó, chỗ ấy là phòng khách, cũng là chỗ quan làm việc, chữ 庁 (Sảnh)."
       }
     ]
   },
@@ -5784,6 +5884,31 @@
       }
     ]
   },
+  "承": {
+    "parts": [
+      "打",
+      "水"
+    ],
+    "story": "Một cú đánh (打) mạnh xuống mặt hồ, nước (水) bắn tung lên, cậu bé đưa tay hứng, nước mát chảy tràn qua kẽ ngón; động tác ấy là đón lấy, nhận lấy, cũng là vâng theo, chữ 承 (Thừa).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một cú đánh (打) mạnh xuống mặt hồ,"
+      },
+      {
+        "ref": "part2",
+        "text": "nước (水) bắn tung lên, cậu bé đưa tay hứng,"
+      },
+      {
+        "ref": "result",
+        "text": "nước mát chảy tràn qua kẽ ngón;"
+      },
+      {
+        "ref": "result",
+        "text": "động tác ấy là đón lấy, nhận lấy, cũng là vâng theo, chữ 承 (Thừa)."
+      }
+    ]
+  },
   "技": {
     "parts": [
       "手",
@@ -5931,6 +6056,31 @@
       {
         "ref": "result",
         "text": "chữ 押 (Áp) nghĩa là cầm cố, nợ, cược, đặt cọc, cũng là ký tên, đóng dấu, áp giải."
+      }
+    ]
+  },
+  "担": {
+    "parts": [
+      "手",
+      "旦"
+    ],
+    "story": "Hai bàn tay (手) giữ chặt đòn gánh trên vai, tờ mờ sáng (旦) đã bước ra đồng, đôi thúng nặng trĩu, mồ hôi ướt lưng áo; việc ấy là khiêng, mang, vác, chữ 担 (Đam), cũng chỉ đồ để mang vác.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Hai bàn tay (手) giữ chặt đòn gánh trên vai,"
+      },
+      {
+        "ref": "part2",
+        "text": "tờ mờ sáng (旦) đã bước ra đồng,"
+      },
+      {
+        "ref": "result",
+        "text": "đôi thúng nặng trĩu, mồ hôi ướt lưng áo;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là khiêng, mang, vác, chữ 担 (Đam), cũng chỉ đồ để mang vác."
       }
     ]
   },
@@ -7346,6 +7496,31 @@
       {
         "ref": "result",
         "text": "những thứ ấy là đồ khí giới, chữ 械 (Giới)."
+      }
+    ]
+  },
+  "棒": {
+    "parts": [
+      "木",
+      "丨"
+    ],
+    "story": "Khúc gỗ (木) được vót tròn, thợ kẻ nét xổ (丨) dọc thân rồi bào theo, cây gậy dài chừng một sải tay, đầu nhỏ đầu to; vật ấy là gậy ngắn, côn, chữ 棒 (Bổng), cũng để khen ai đó cừ, giỏi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Khúc gỗ (木) được vót tròn,"
+      },
+      {
+        "ref": "part2",
+        "text": "thợ kẻ nét xổ (丨) dọc thân rồi bào theo,"
+      },
+      {
+        "ref": "result",
+        "text": "cây gậy dài chừng một sải tay, đầu nhỏ đầu to;"
+      },
+      {
+        "ref": "result",
+        "text": "vật ấy là gậy ngắn, côn, chữ 棒 (Bổng), cũng để khen ai đó cừ, giỏi."
       }
     ]
   },
@@ -10642,6 +10817,31 @@
       }
     ]
   },
+  "耕": {
+    "parts": [
+      "耒",
+      "井"
+    ],
+    "story": "Cái cày (耒) nặng kéo ngang thửa ruộng, con trâu được dắt tới bờ giếng (井) uống nước, nghỉ một lát rồi quay lại cày tiếp cho đất tơi ra; việc ấy là cày ruộng, chữ 耕 (Canh).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cái cày (耒) nặng kéo ngang thửa ruộng,"
+      },
+      {
+        "ref": "part2",
+        "text": "con trâu được dắt tới bờ giếng (井) uống nước,"
+      },
+      {
+        "ref": "result",
+        "text": "nghỉ một lát rồi quay lại cày tiếp cho đất tơi ra;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là cày ruộng, chữ 耕 (Canh)."
+      }
+    ]
+  },
   "聞": {
     "parts": [
       "門",
@@ -11247,6 +11447,31 @@
       }
     ]
   },
+  "複": {
+    "parts": [
+      "衣",
+      "复"
+    ],
+    "story": "Chiếc áo (衣) cũ được mang ra hiệu may, thợ lộn lại (复) lớp vải, khâu thêm một lượt, thành hai lớp chồng lên nhau, mặc ấm hơn hẳn; áo ấy là áo kép, chữ 複 (Phức), cũng là kép, ghép, phức.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chiếc áo (衣) cũ được mang ra hiệu may,"
+      },
+      {
+        "ref": "part2",
+        "text": "thợ lộn lại (复) lớp vải, khâu thêm một lượt,"
+      },
+      {
+        "ref": "result",
+        "text": "thành hai lớp chồng lên nhau, mặc ấm hơn hẳn;"
+      },
+      {
+        "ref": "result",
+        "text": "áo ấy là áo kép, chữ 複 (Phức), cũng là kép, ghép, phức."
+      }
+    ]
+  },
   "要": {
     "parts": [
       "襾",
@@ -11652,6 +11877,31 @@
       }
     ]
   },
+  "豊": {
+    "parts": [
+      "昔",
+      "豆"
+    ],
+    "story": "Từ xưa (昔) đến nay, ruộng nhà ông sai quả, giàn đậu (豆) buông từng chùm xuống sát đất, mỗi vụ thu về đầy bồ, hạt căng tròn, ai qua cũng khen đẹp; cảnh ấy là được mùa, đầy đủ, thịnh vượng, chữ 豊 (Phong).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Từ xưa (昔) đến nay, ruộng nhà ông sai quả,"
+      },
+      {
+        "ref": "part2",
+        "text": "giàn đậu (豆) buông từng chùm xuống sát đất,"
+      },
+      {
+        "ref": "result",
+        "text": "mỗi vụ thu về đầy bồ, hạt căng tròn, ai qua cũng khen đẹp;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy là được mùa, đầy đủ, thịnh vượng, chữ 豊 (Phong)."
+      }
+    ]
+  },
   "象": {
     "parts": [
       "勹",
@@ -11848,6 +12098,31 @@
       }
     ]
   },
+  "貿": {
+    "parts": [
+      "卩",
+      "貝"
+    ],
+    "story": "Trên thẻ tre khắc dấu bộ tiết (卩), bên cạnh vẽ một vỏ sò (貝) quý, hai người cầm thẻ đổi gạo lấy muối giữa chợ; việc trao đổi ấy là mậu dịch, chữ 貿 (Mậu).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trên thẻ tre khắc dấu bộ tiết (卩),"
+      },
+      {
+        "ref": "part2",
+        "text": "bên cạnh vẽ một vỏ sò (貝) quý,"
+      },
+      {
+        "ref": "result",
+        "text": "hai người cầm thẻ đổi gạo lấy muối giữa chợ;"
+      },
+      {
+        "ref": "result",
+        "text": "việc trao đổi ấy là mậu dịch, chữ 貿 (Mậu)."
+      }
+    ]
+  },
   "資": {
     "parts": [
       "次",
@@ -11895,6 +12170,31 @@
       {
         "ref": "result",
         "text": "chữ 賛 (Tán) nghĩa là khen ngợi, cũng là văn tán dương công đức và sự giúp đỡ."
+      }
+    ]
+  },
+  "賞": {
+    "parts": [
+      "尚",
+      "貝"
+    ],
+    "story": "Dân làng vẫn còn (尚) đứng đợi bên đường, tay nâng xâu tiền (貝) trao người thắng, ai cũng nán lại ngắm nhìn thật kỹ; việc ấy là khen thưởng, cũng là xem, ngắm, chữ 賞 (Thưởng).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dân làng vẫn còn (尚) đứng đợi bên đường,"
+      },
+      {
+        "ref": "part2",
+        "text": "tay nâng xâu tiền (貝) trao người thắng,"
+      },
+      {
+        "ref": "result",
+        "text": "ai cũng nán lại ngắm nhìn thật kỹ;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là khen thưởng, cũng là xem, ngắm, chữ 賞 (Thưởng)."
       }
     ]
   },
@@ -12474,6 +12774,31 @@
       }
     ]
   },
+  "造": {
+    "parts": [
+      "告",
+      "辵"
+    ],
+    "story": "Người thợ báo (告) chủ nhà hôm nay sẽ xong tủ, rồi bước (辵) ra sân, cưa đục suốt buổi, đến chiều, món đồ đã thành hình, vuông vức; việc ấy là làm, chế tạo, chữ 造 (Tạo), cũng có nghĩa là bịa đặt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người thợ báo (告) chủ nhà hôm nay sẽ xong tủ,"
+      },
+      {
+        "ref": "part2",
+        "text": "rồi bước (辵) ra sân, cưa đục suốt buổi,"
+      },
+      {
+        "ref": "result",
+        "text": "đến chiều, món đồ đã thành hình, vuông vức;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là làm, chế tạo, chữ 造 (Tạo), cũng có nghĩa là bịa đặt."
+      }
+    ]
+  },
   "連": {
     "parts": [
       "車",
@@ -12746,6 +13071,31 @@
       }
     ]
   },
+  "鉱": {
+    "parts": [
+      "金",
+      "広"
+    ],
+    "story": "Mỏ vàng (金) nằm sâu trong lòng núi, hang rộng (広) mở ra như cái miệng lớn, thợ đào từng tảng đá nặng, chở về nung lấy kim loại; đá ấy là quặng, khoáng sản, chữ 鉱 (Khoáng).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mỏ vàng (金) nằm sâu trong lòng núi,"
+      },
+      {
+        "ref": "part2",
+        "text": "hang rộng (広) mở ra như cái miệng lớn,"
+      },
+      {
+        "ref": "result",
+        "text": "thợ đào từng tảng đá nặng, chở về nung lấy kim loại;"
+      },
+      {
+        "ref": "result",
+        "text": "đá ấy là quặng, khoáng sản, chữ 鉱 (Khoáng)."
+      }
+    ]
+  },
   "銀": {
     "parts": [
       "金",
@@ -12768,6 +13118,31 @@
       {
         "ref": "result",
         "text": "thứ ấy là bạc, chữ 銀 (Ngân) nghĩa là bạc, kim loại Ag."
+      }
+    ]
+  },
+  "銅": {
+    "parts": [
+      "金",
+      "同"
+    ],
+    "story": "Thỏi vàng (金) đặt cạnh một thỏi kim loại, cả hai cùng (同) ánh lên màu đỏ sẫm, người thợ nấu chảy rồi đổ vào khuôn, đúc thành cái chuông; chuông ngân dài, vật ấy làm bằng đồng, chữ 銅 (Đồng).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thỏi vàng (金) đặt cạnh một thỏi kim loại,"
+      },
+      {
+        "ref": "part2",
+        "text": "cả hai cùng (同) ánh lên màu đỏ sẫm,"
+      },
+      {
+        "ref": "result",
+        "text": "người thợ nấu chảy rồi đổ vào khuôn, đúc thành cái chuông;"
+      },
+      {
+        "ref": "result",
+        "text": "chuông ngân dài, vật ấy làm bằng đồng, chữ 銅 (Đồng)."
       }
     ]
   },
@@ -13381,6 +13756,31 @@
       {
         "ref": "result",
         "text": "chữ 順 (Thuận) nghĩa là suôn sẻ, thuận theo, xuôi."
+      }
+    ]
+  },
+  "領": {
+    "parts": [
+      "今",
+      "頁"
+    ],
+    "story": "Hôm nay (今), người thư ký mở sổ ra, lật từng trang giấy (頁) ghi tên người đến, rồi đứng ở cửa phát áo, ai nhận cũng cúi đầu; chỗ cổ áo ấy là lĩnh, việc nhận cũng gọi là lĩnh, chữ 領 (Lĩnh).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Hôm nay (今), người thư ký mở sổ ra,"
+      },
+      {
+        "ref": "part2",
+        "text": "lật từng trang giấy (頁) ghi tên người đến,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi đứng ở cửa phát áo, ai nhận cũng cúi đầu;"
+      },
+      {
+        "ref": "result",
+        "text": "chỗ cổ áo ấy là lĩnh, việc nhận cũng gọi là lĩnh, chữ 領 (Lĩnh)."
       }
     ]
   },
