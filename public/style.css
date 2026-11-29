@@ -1632,13 +1632,13 @@ button {
   line-height: 1.6;
 }
 
-/* Storyboard: các nhịp truyện thành timeline gắn chữ. */
-.t-board {
+/* Graph liên kết dựng từ truyện. */
+.t-graph {
   margin: 4px 0 10px;
 }
 
-.t-board-title {
-  margin: 10px 0 6px;
+.t-graph-title {
+  margin: 10px 0 2px;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.5px;
@@ -1646,7 +1646,7 @@ button {
   color: var(--text-muted);
 }
 
-.t-board-title span {
+.t-graph-title span {
   margin-left: 6px;
   font-weight: 500;
   letter-spacing: 0;
@@ -1655,62 +1655,25 @@ button {
   opacity: 0.75;
 }
 
-.bd-step {
-  position: relative;
-  display: flex;
-  align-items: flex-start;
-  gap: 9px;
-  padding: 5px 0;
+.t-graph-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
 }
 
-.bd-step::before {
-  content: "";
-  position: absolute;
-  left: 11px;
-  top: 30px;
-  bottom: -5px;
-  width: 2px;
-  background: var(--border);
+.t-graph-svg .t-g-label {
+  font-weight: 500;
 }
 
-.bd-step:last-child::before {
-  display: none;
-}
+@media (max-width: 640px) {
+  .t-graph {
+    overflow-x: auto;
+  }
 
-.bd-num {
-  position: relative;
-  z-index: 1;
-  display: grid;
-  place-items: center;
-  flex: none;
-  width: 24px;
-  height: 24px;
-  margin-top: 3px;
-  border: 1px solid var(--border);
-  border-radius: 50%;
-  background: var(--bg-elev);
-  color: var(--text-muted);
-  font-size: 11px;
-}
-
-.bd-char {
-  display: grid;
-  place-items: center;
-  flex: none;
-  width: 32px;
-  height: 32px;
-  border: 2px solid var(--jlpt, var(--border));
-  border-radius: 9px;
-  background: var(--bg-elev);
-  color: var(--jlpt, var(--text));
-  font-size: 17px;
-  font-weight: 600;
-}
-
-.bd-text {
-  padding-top: 5px;
-  font-size: 13.5px;
-  line-height: 1.6;
+  .t-graph-svg {
+    min-width: 560px;
+  }
 }
 
 /* Editor các nhịp truyện. */

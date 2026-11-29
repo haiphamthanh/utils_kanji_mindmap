@@ -20,3 +20,6 @@
 2026-11-29  public/js/triple.js  layout lại khối truyện: mặc định thu gọn + preview 2 dòng, nút Mở rộng/Thu gọn, storyboard timeline các nhịp gắn chữ, editor nhịp (thêm/xóa/đổi ref/tự tách từ đoạn văn)
 2026-11-29  public/style.css  style preview truyện, storyboard .t-board/.bd-*, editor nhịp .be-*
 2026-11-29  readme.md  cập nhật mô tả tính năng truyện + storyboard
+2026-11-29  public/js/triple.js  thay storyboard timeline bằng graph liên kết dựng từ story (SVG: 2 chữ phần → chữ ghép, nhãn cạnh = nhịp truyện, mũi tên đứt nét = thứ tự kể, nhịp kết quả dưới chữ ghép); tách buildStoryGraphSvg thành hàm thuần export để test/render
+2026-11-29  public/style.css  thay style storyboard bằng .t-graph/.t-graph-svg/.t-g-label (responsive cuộn ngang trên mobile)
+2026-11-29  readme.md  cập nhật mô tả graph liên kết

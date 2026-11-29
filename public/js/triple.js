@@ -7,6 +7,144 @@
 
 const MAX_SUG = 8;
 
+// -------------------------------------------------------------
+// Graph liên kết dựng từ truyện (hàm thuần — test/render được)
+// -------------------------------------------------------------
+
+function esc(text) {
+  return String(text)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
+}
+
+function wrapSvgLines(text, perLine, maxLines) {
+  const words = String(text || "").trim().split(/\s+/).filter(Boolean);
+  const all = [];
+  let line = "";
+  for (const word of words) {
+    const next = line ? `${line} ${word}` : word;
+    if (next.length > perLine && line) {
+      all.push(line);
+      line = word;
+    } else {
+      line = next;
+    }
+  }
+  if (line) all.push(line);
+
+  let truncated = false;
+  if (all.length > maxLines) {
+    all.length = maxLines;
+    truncated = true;
+  }
+  if (truncated && all.length) all[all.length - 1] += "…";
+  return all;
+}
+
+export function buildStoryGraphSvg({ beats, pair, composite, kanji, colorOf }) {
+  if (!pair || pair.length !== 2) return "";
+  const list = (beats || []).filter((b) => b && b.text);
+  if (!list.length) return "";
+
+  const [a, b] = pair;
+  const info = (ch) => kanji[ch] || { character: ch };
+  const color = (ch) => colorOf(info(ch).jlpt);
+
+  const groups = { part1: [], part2: [], result: [] };
+  for (const beat of list) {
+    const key = groups[beat.ref] ? beat.ref : "result";
+    groups[key].push(beat.text);
+  }
+
+  const p1 = { x: 120, y: 86, r: 38 };
+  const p2 = { x: 120, y: 224, r: 38 };
+  const res = { x: 610, y: 155, r: 42 };
+
+  const block = (lines, x, y, fill) =>
+    lines.length
+      ? `<text class="t-g-label" x="${x}" y="${y}" text-anchor="middle" font-size="11.5" fill="${fill}">${lines
+          .map(
+            (line, i) =>
+              `<tspan x="${x}" dy="${i === 0 ? 0 : 14}">${esc(line)}</tspan>`
+          )
+          .join("")}</text>`
+      : "";
+
+  const edge = (from, to) => {
+    // Điểm cắt trên viền 2 hình tròn theo hướng nối.
+    const dx = to.x - from.x;
+    const dy = to.y - from.y;
+    const dist = Math.hypot(dx, dy) || 1;
+    const ux = dx / dist;
+    const uy = dy / dist;
+    return {
+      x1: from.x + ux * from.r,
+      y1: from.y + uy * from.r,
+      x2: to.x - ux * to.r,
+      y2: to.y - uy * to.r,
+    };
+  };
+
+  const edge1 = edge(p1, res);
+  const edge2 = edge(p2, res);
+
+  const l1 = wrapSvgLines(groups.part1.join(" "), 26, 3);
+  const l2 = wrapSvgLines(groups.part2.join(" "), 26, 3);
+  const lr = wrapSvgLines(groups.result.join(" "), 30, 4);
+
+  const mid1 = { x: (edge1.x1 + edge1.x2) / 2, y: (edge1.y1 + edge1.y2) / 2 };
+  const mid2 = { x: (edge2.x1 + edge2.x2) / 2, y: (edge2.y1 + edge2.y2) / 2 };
+
+  // Thứ tự kể chuyện giữa phần 1 và phần 2 (mũi tên đứt nét).
+  const i1 = list.findIndex((bt) => bt.ref === "part1");
+  const i2 = list.findIndex((bt) => bt.ref === "part2");
+  let orderArrow = "";
+  if (i1 >= 0 && i2 >= 0) {
+    const downFirst = i1 < i2;
+    const yTop = 132;
+    const yBottom = 178;
+    orderArrow = `<line x1="120" y1="${downFirst ? yTop : yBottom}" x2="120" y2="${
+      downFirst ? yBottom : yTop
+    }" stroke="var(--text-muted)" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#t-graph-arrow)"/>`;
+  }
+
+  const node = (point, ch, charSize, nameSize) => {
+    const entry = info(ch);
+    return `
+      <g class="t-g-node" transform="translate(${point.x} ${point.y})">
+        <circle r="${point.r}" fill="var(--bg-elev)" stroke="${color(ch)}" stroke-width="2.5"/>
+        <text y="-6" text-anchor="middle" dominant-baseline="central" font-size="${charSize}" font-weight="600" fill="${color(ch)}">${esc(ch)}</text>
+        <text y="16" text-anchor="middle" font-size="${nameSize}" fill="var(--text-muted)">${esc(entry.chosen_name || "")}</text>
+      </g>`;
+  };
+
+  return `
+    <div class="t-graph">
+      <div class="t-graph-title">Liên kết từ truyện <span>cạnh nối = nhịp truyện</span></div>
+      <svg class="t-graph-svg" viewBox="0 0 760 300" role="img" aria-label="Sơ đồ liên kết dựng từ truyện">
+        <defs>
+          <marker id="t-graph-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M 0 0 L 10 5 L 0 10 z" fill="var(--edge-strong)"/>
+          </marker>
+        </defs>
+
+        <line x1="${edge1.x1}" y1="${edge1.y1}" x2="${edge1.x2}" y2="${edge1.y2}" stroke="var(--edge-strong)" stroke-width="2" marker-end="url(#t-graph-arrow)"/>
+        <line x1="${edge2.x1}" y1="${edge2.y1}" x2="${edge2.x2}" y2="${edge2.y2}" stroke="var(--edge-strong)" stroke-width="2" marker-end="url(#t-graph-arrow)"/>
+        ${orderArrow}
+
+        ${block(l1, mid1.x, mid1.y - 34, color(a))}
+        ${block(l2, mid2.x, mid2.y + 28, color(b))}
+        ${block(lr, res.x, res.y + res.r + 24, "var(--text-muted)")}
+
+        ${node(p1, a, 26, 9.5)}
+        ${node(p2, b, 26, 9.5)}
+        ${node(res, composite, 28, 10)}
+      </svg>
+    </div>`;
+}
+
 export function createTripleTab(deps) {
   const el = deps.els;
 
@@ -216,14 +354,6 @@ export function createTripleTab(deps) {
     }));
   }
 
-  function refChar(ref, pair, composite) {
-    if (pair && pair.length === 2) {
-      if (ref === "part1") return pair[0];
-      if (ref === "part2") return pair[1];
-    }
-    return composite;
-  }
-
   // -------------------------------------------------------------
   // Truyện: tải / lưu / xóa
   // -------------------------------------------------------------
@@ -327,30 +457,15 @@ export function createTripleTab(deps) {
     `;
   }
 
-  // Storyboard: các nhịp truyện xếp thành từng bước, gắn chữ tương ứng.
-  function boardHtml(result) {
-    const beats = result.beats || [];
-    if (!beats.length) return "";
-    const composite = result.entry.character;
-
-    const steps = beats
-      .map((beat, i) => {
-        const ch = refChar(beat.ref, result.pair, composite);
-        const info = deps.getData().kanji[ch] || { character: ch };
-        return `
-          <div class="bd-step" style="--jlpt:${deps.jlptColor(info.jlpt)}">
-            <span class="bd-num">${i + 1}</span>
-            <span class="bd-char" title="${escapeHtml(info.chosen_name || ch)}">${ch}</span>
-            <span class="bd-text">${escapeHtml(beat.text)}</span>
-          </div>`;
-      })
-      .join("");
-
-    return `
-      <div class="t-board">
-        <div class="t-board-title">Diễn biến <span>nhìn theo từng bước</span></div>
-        ${steps}
-      </div>`;
+  // Graph liên kết dựng từ story: 2 chữ phần → chữ ghép, nhãn cạnh là các nhịp truyện.
+  function storyGraphHtml(result) {
+    return buildStoryGraphSvg({
+      beats: result.beats || [],
+      pair: result.pair,
+      composite: result.entry.character,
+      kanji: deps.getData().kanji,
+      colorOf: deps.jlptColor,
+    });
   }
 
   function beatOptions(ref, pair, composite) {
@@ -432,7 +547,7 @@ export function createTripleTab(deps) {
               result.story
             )}</p>`
       }
-      ${boardHtml(result)}`;
+      ${storyGraphHtml(result)}`;
   }
 
   // Đọc các nhịp đang soạn trong DOM (bỏ nhịp rỗng).
