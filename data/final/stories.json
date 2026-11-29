@@ -752,6 +752,56 @@
       }
     ]
   },
+  "家": {
+    "parts": [
+      "宀",
+      "豕"
+    ],
+    "story": "Mái lợp trùm kín (宀) cả nóc nhà, phía dưới là chuồng con lợn (豕); đó là nhà của người nông dân; chữ 家 (Gia) nghĩa là nhà, cũng là tiếng vợ gọi chồng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mái lợp trùm kín (宀) cả nóc nhà,"
+      },
+      {
+        "ref": "part2",
+        "text": "phía dưới là chuồng con lợn (豕);"
+      },
+      {
+        "ref": "result",
+        "text": "đó là nhà của người nông dân;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 家 (Gia) nghĩa là nhà, cũng là tiếng vợ gọi chồng."
+      }
+    ]
+  },
+  "少": {
+    "parts": [
+      "小",
+      "丿"
+    ],
+    "story": "Trên bàn, vật nhỏ bé (小) bị nét phảy (丿) gạt đi một phần, chẳng còn đủ dùng mà chỉ còn ít ỏi; chữ 少 (Thiểu) nghĩa là kém, không đủ, ít ỏi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trên bàn, vật nhỏ bé (小)"
+      },
+      {
+        "ref": "part2",
+        "text": "bị nét phảy (丿) gạt đi một phần,"
+      },
+      {
+        "ref": "result",
+        "text": "chẳng còn đủ dùng mà chỉ còn ít ỏi;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 少 (Thiểu) nghĩa là kém, không đủ, ít ỏi."
+      }
+    ]
+  },
   "崇": {
     "parts": [
       "山",
@@ -802,6 +852,69 @@
       }
     ]
   },
+  "広": {
+    "parts": [
+      "广",
+      "厶"
+    ],
+    "story": "Mái nhà (广) kéo rộng ra, bộ khư (厶) đặt thêm ở góc, cả khoảng sân hóa rộng lớn; chữ 広 (Quảng) nghĩa là rộng lớn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mái nhà (广) kéo rộng ra,"
+      },
+      {
+        "ref": "part2",
+        "text": "bộ khư (厶) đặt thêm ở góc,"
+      },
+      {
+        "ref": "result",
+        "text": "cả khoảng sân hóa rộng lớn; chữ 広 (Quảng) nghĩa là rộng lớn."
+      }
+    ]
+  },
+  "思": {
+    "parts": [
+      "田",
+      "心"
+    ],
+    "story": "Cày xong thửa ruộng (田), người nông dân ngồi bên bờ, trong lòng (心) cứ nhớ tới người ở xa; chữ 思 (Tư) nghĩa là nhớ, mong.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cày xong thửa ruộng (田),"
+      },
+      {
+        "ref": "part2",
+        "text": "người nông dân ngồi bên bờ, trong lòng (心)"
+      },
+      {
+        "ref": "result",
+        "text": "cứ nhớ tới người ở xa; chữ 思 (Tư) nghĩa là nhớ, mong."
+      }
+    ]
+  },
+  "新": {
+    "parts": [
+      "立",
+      "析"
+    ],
+    "story": "Đứng thẳng (立) trước khúc gỗ, chẻ (析) đôi, mặt gỗ còn thơm nhựa; khúc gỗ vừa tách ra tươi mới; chữ 新 (Tân) nghĩa là mới mẻ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đứng thẳng (立) trước khúc gỗ,"
+      },
+      {
+        "ref": "part2",
+        "text": "chẻ (析) đôi, mặt gỗ còn thơm nhựa;"
+      },
+      {
+        "ref": "result",
+        "text": "khúc gỗ vừa tách ra tươi mới; chữ 新 (Tân) nghĩa là mới mẻ."
+      }
+    ]
+  },
   "早": {
     "parts": [
       "日",
@@ -820,6 +933,31 @@
       {
         "ref": "result",
         "text": "khi trời mới tang tảng sáng; chữ 早 (Tảo) nghĩa là buổi sáng, sớm."
+      }
+    ]
+  },
+  "明": {
+    "parts": [
+      "日",
+      "月"
+    ],
+    "story": "Đêm tàn, mặt trời (日) lên thay cho mặt trăng (月) vừa lặn, cả gian phòng bỗng sáng; chữ 明 (Minh) nghĩa là sáng, cũng là tên đời nhà Minh.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đêm tàn, mặt trời (日) lên"
+      },
+      {
+        "ref": "part2",
+        "text": "thay cho mặt trăng (月) vừa lặn,"
+      },
+      {
+        "ref": "result",
+        "text": "cả gian phòng bỗng sáng; chữ 明 (Minh) nghĩa là sáng,"
+      },
+      {
+        "ref": "result",
+        "text": "cũng là tên đời nhà Minh."
       }
     ]
   },
@@ -974,6 +1112,27 @@
       }
     ]
   },
+  "理": {
+    "parts": [
+      "玉",
+      "里"
+    ],
+    "story": "Viên ngọc (玉) mang đường vân, người trong làng (里) xem vân mà đoán chỗ nứt, rồi mài sửa sang lại; chữ 理 (Lí) nghĩa là đường vân, lý lẽ, sửa sang.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Viên ngọc (玉) mang đường vân,"
+      },
+      {
+        "ref": "part2",
+        "text": "người trong làng (里) xem vân mà đoán chỗ nứt,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi mài sửa sang lại; chữ 理 (Lí) nghĩa là đường vân, lý lẽ, sửa sang."
+      }
+    ]
+  },
   "男": {
     "parts": [
       "田",
@@ -1049,6 +1208,77 @@
       }
     ]
   },
+  "知": {
+    "parts": [
+      "矢",
+      "口"
+    ],
+    "story": "Mũi tên (矢) cắm phập xuống đất, người bắn mở miệng (口) nói ngay điều mình vừa biết; chữ 知 (Tri) nghĩa là biết, quen nhau.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mũi tên (矢) cắm phập xuống đất,"
+      },
+      {
+        "ref": "part2",
+        "text": "người bắn mở miệng (口) nói ngay"
+      },
+      {
+        "ref": "result",
+        "text": "điều mình vừa biết; chữ 知 (Tri) nghĩa là biết, quen nhau."
+      }
+    ]
+  },
+  "社": {
+    "parts": [
+      "示",
+      "土"
+    ],
+    "story": "Bàn thờ (示) dựng ngay trên nền đất (土) giữa làng, hương khói quanh năm; chỗ ấy là đền thờ thần đất, chữ 社 (Xã) nghĩa là thần đất, đền thờ thần đất.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bàn thờ (示) dựng ngay"
+      },
+      {
+        "ref": "part2",
+        "text": "trên nền đất (土) giữa làng,"
+      },
+      {
+        "ref": "result",
+        "text": "hương khói quanh năm; chỗ ấy là đền thờ thần đất,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 社 (Xã) nghĩa là thần đất, đền thờ thần đất."
+      }
+    ]
+  },
+  "秋": {
+    "parts": [
+      "禾",
+      "火"
+    ],
+    "story": "Lúa (禾) gặt đầy sân, người ta đốt lửa (火) sưởi ấm, phơi rơm cho khô, tiết trời se lạnh ấy là mùa thu; chữ 秋 (Thu) nghĩa là mùa thu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lúa (禾) gặt đầy sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "người ta đốt lửa (火) sưởi ấm,"
+      },
+      {
+        "ref": "result",
+        "text": "phơi rơm cho khô, tiết trời se lạnh ấy là mùa thu;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 秋 (Thu) nghĩa là mùa thu."
+      }
+    ]
+  },
   "空": {
     "parts": [
       "穴",
@@ -1067,6 +1297,52 @@
       {
         "ref": "result",
         "text": "đến khi xe cuối cùng chở hết ra ngoài, trong ấy chỉ còn khoảng trống; chữ 空 (Không) nghĩa là trống rỗng, không gian."
+      }
+    ]
+  },
+  "紙": {
+    "parts": [
+      "糸",
+      "氏"
+    ],
+    "story": "Sợi tơ (糸) đem giã nhuyễn, cả họ (氏) quây quần xeo thành tấm, phơi khô thành tờ để viết; chữ 紙 (Chỉ) nghĩa là giấy viết.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sợi tơ (糸) đem giã nhuyễn,"
+      },
+      {
+        "ref": "part2",
+        "text": "cả họ (氏) quây quần xeo thành tấm,"
+      },
+      {
+        "ref": "result",
+        "text": "phơi khô thành tờ để viết; chữ 紙 (Chỉ) nghĩa là giấy viết."
+      }
+    ]
+  },
+  "考": {
+    "parts": [
+      "老",
+      "丿"
+    ],
+    "story": "Ông lão (老) ngồi bên án, nét phảy (丿) của ngòi bút đưa đều, rồi chấm từng bài thi; chữ 考 (Khảo) nghĩa là khảo xét, thi cử, cũng là già, thọ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ông lão (老) ngồi bên án,"
+      },
+      {
+        "ref": "part2",
+        "text": "nét phảy (丿) của ngòi bút đưa đều,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi chấm từng bài thi; chữ 考 (Khảo) nghĩa là khảo xét, thi cử,"
+      },
+      {
+        "ref": "result",
+        "text": "cũng là già, thọ."
       }
     ]
   },
@@ -1091,6 +1367,56 @@
       }
     ]
   },
+  "茶": {
+    "parts": [
+      "艸",
+      "休"
+    ],
+    "story": "Bụi cỏ (艸) xanh trên đồi, người hái lá về ngồi nghỉ (休) bên hiên, thả lá vào ấm nước sôi; thức uống ấy là chè, chữ 茶 (Trà) nghĩa là chè.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bụi cỏ (艸) xanh trên đồi,"
+      },
+      {
+        "ref": "part2",
+        "text": "người hái lá về ngồi nghỉ (休) bên hiên,"
+      },
+      {
+        "ref": "result",
+        "text": "thả lá vào ấm nước sôi; thức uống ấy là chè,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 茶 (Trà) nghĩa là chè."
+      }
+    ]
+  },
+  "計": {
+    "parts": [
+      "言",
+      "十"
+    ],
+    "story": "Nói (言) đi nói lại đúng mười (十) lần với cả nhà, cân nhắc từng bước rồi mới chốt; cách ấy là kế sách, chữ 計 (Kế) nghĩa là mưu kế, kế sách.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nói (言) đi nói lại"
+      },
+      {
+        "ref": "part2",
+        "text": "đúng mười (十) lần với cả nhà,"
+      },
+      {
+        "ref": "result",
+        "text": "cân nhắc từng bước rồi mới chốt; cách ấy là kế sách,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 計 (Kế) nghĩa là mưu kế, kế sách."
+      }
+    ]
+  },
   "話": {
     "parts": [
       "言",
@@ -1109,6 +1435,31 @@
       {
         "ref": "result",
         "text": "hai người ngồi lại nói chuyện với nhau; chữ 話 (Thoại) nghĩa là nói."
+      }
+    ]
+  },
+  "買": {
+    "parts": [
+      "网",
+      "貝"
+    ],
+    "story": "Xách lưới (网) ra chợ, lấy vỏ sò làm tiền (貝) mà đổi gạo; đưa tiền nhận hàng như thế là mua, chữ 買 (Mãi) nghĩa là mua, sắm, tậu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Xách lưới (网) ra chợ,"
+      },
+      {
+        "ref": "part2",
+        "text": "lấy vỏ sò làm tiền (貝) mà đổi gạo;"
+      },
+      {
+        "ref": "result",
+        "text": "đưa tiền nhận hàng như thế là mua,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 買 (Mãi) nghĩa là mua, sắm, tậu."
       }
     ]
   },
@@ -1138,6 +1489,27 @@
       {
         "ref": "result",
         "text": "(dùng chữ 貼 để mô tả ý nghĩa này - đọc là Thiếp)"
+      }
+    ]
+  },
+  "近": {
+    "parts": [
+      "斤",
+      "辵"
+    ],
+    "story": "Vác cái rìu (斤) bước thêm vài bước (辵) là tới bìa rừng, chẳng phải đi xa; chữ 近 (Cận) nghĩa là gần, bên cạnh.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Vác cái rìu (斤) bước thêm"
+      },
+      {
+        "ref": "part2",
+        "text": "vài bước (辵) là tới bìa rừng,"
+      },
+      {
+        "ref": "result",
+        "text": "chẳng phải đi xa; chữ 近 (Cận) nghĩa là gần, bên cạnh."
       }
     ]
   },
