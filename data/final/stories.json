@@ -287,6 +287,27 @@
       }
     ]
   },
+  "住": {
+    "parts": [
+      "全",
+      "丶"
+    ],
+    "story": "Cả nhà (全) ngồi quây quần, chấm một dấu (丶) lên tấm bản đồ, đánh dấu chỗ mình ở lại lâu dài; chữ 住 (Trụ) nghĩa là ở, thôi dừng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cả nhà (全) ngồi quây quần,"
+      },
+      {
+        "ref": "part2",
+        "text": "chấm một dấu (丶) lên tấm bản đồ,"
+      },
+      {
+        "ref": "result",
+        "text": "đánh dấu chỗ mình ở lại lâu dài; chữ 住 (Trụ) nghĩa là ở, thôi dừng."
+      }
+    ]
+  },
   "体": {
     "parts": [
       "人",
@@ -552,6 +573,27 @@
       {
         "ref": "result",
         "text": "trang đã qua luôn nằm phía trước mặt; chữ 前 (Tiền) nghĩa là phía trước."
+      }
+    ]
+  },
+  "勉": {
+    "parts": [
+      "免",
+      "力"
+    ],
+    "story": "Muốn thoát khỏi (免) cảnh nghèo, phải dồn hết sức (力) mà làm, cố mãi rồi cũng nên; chữ 勉 (Miễn) nghĩa là cố sức, cố gắng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Muốn thoát khỏi (免) cảnh nghèo,"
+      },
+      {
+        "ref": "part2",
+        "text": "phải dồn hết sức (力) mà làm,"
+      },
+      {
+        "ref": "result",
+        "text": "cố mãi rồi cũng nên; chữ 勉 (Miễn) nghĩa là cố sức, cố gắng."
       }
     ]
   },
@@ -949,6 +991,27 @@
       }
     ]
   },
+  "始": {
+    "parts": [
+      "女",
+      "台"
+    ],
+    "story": "Cô gái (女) đứng dậy, bước lên đài (台) trước sân chùa, cất tiếng hát câu đầu tiên; chữ 始 (Thuỷ) nghĩa là bắt đầu, mới, trước.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cô gái (女) đứng dậy,"
+      },
+      {
+        "ref": "part2",
+        "text": "bước lên đài (台) trước sân chùa,"
+      },
+      {
+        "ref": "result",
+        "text": "cất tiếng hát câu đầu tiên; chữ 始 (Thuỷ) nghĩa là bắt đầu, mới, trước."
+      }
+    ]
+  },
   "字": {
     "parts": [
       "宀",
@@ -1179,6 +1242,27 @@
       }
     ]
   },
+  "待": {
+    "parts": [
+      "彳",
+      "寺"
+    ],
+    "story": "Một bước chân (彳) ngập ngừng trước cổng chùa (寺) chờ ai, người trong chùa ra tiếp đãi tử tế; chữ 待 (Đãi) nghĩa là đối xử, tiếp đãi, cũng là đợi chờ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một bước chân (彳) ngập ngừng"
+      },
+      {
+        "ref": "part2",
+        "text": "trước cổng chùa (寺) chờ ai,"
+      },
+      {
+        "ref": "result",
+        "text": "người trong chùa ra tiếp đãi tử tế; chữ 待 (Đãi) nghĩa là đối xử, tiếp đãi, cũng là đợi chờ."
+      }
+    ]
+  },
   "思": {
     "parts": [
       "田",
@@ -1200,6 +1284,27 @@
       }
     ]
   },
+  "悪": {
+    "parts": [
+      "亜",
+      "心"
+    ],
+    "story": "Kẻ đứng hàng thứ hai (亜) mà trong lòng (心) toàn mưu mẹo, khuôn mặt hiện ra xấu xí, độc địa; chữ 悪 (Ác) nghĩa là ác độc, xấu xí.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Kẻ đứng hàng thứ hai (亜)"
+      },
+      {
+        "ref": "part2",
+        "text": "mà trong lòng (心) toàn mưu mẹo,"
+      },
+      {
+        "ref": "result",
+        "text": "khuôn mặt hiện ra xấu xí, độc địa; chữ 悪 (Ác) nghĩa là ác độc, xấu xí."
+      }
+    ]
+  },
   "意": {
     "parts": [
       "音",
@@ -1218,6 +1323,27 @@
       {
         "ref": "result",
         "text": "một ý nghĩ muốn chạy ùa ra sân; chữ 意 (Ý) nghĩa là ý, ý nghĩ, lòng dạ."
+      }
+    ]
+  },
+  "持": {
+    "parts": [
+      "手",
+      "寺"
+    ],
+    "story": "Bàn tay (手) nắm chặt then cửa chùa (寺) không rời, giữ mãi vật ấy bên mình; chữ 持 (Trì) nghĩa là cầm, giữ, nắm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bàn tay (手) nắm chặt"
+      },
+      {
+        "ref": "part2",
+        "text": "then cửa chùa (寺) không rời,"
+      },
+      {
+        "ref": "result",
+        "text": "giữ mãi vật ấy bên mình; chữ 持 (Trì) nghĩa là cầm, giữ, nắm."
       }
     ]
   },
@@ -1439,6 +1565,27 @@
       }
     ]
   },
+  "歩": {
+    "parts": [
+      "止",
+      "少"
+    ],
+    "story": "Dừng lại (止) một nhịp rồi bước tiếp dù chỉ ít ỏi (少) vài bước, cứ thế mà thành đường đi; chữ 歩 (Bộ) nghĩa là đi chân, bước.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dừng lại (止) một nhịp"
+      },
+      {
+        "ref": "part2",
+        "text": "rồi bước tiếp dù chỉ ít ỏi (少) vài bước,"
+      },
+      {
+        "ref": "result",
+        "text": "cứ thế mà thành đường đi; chữ 歩 (Bộ) nghĩa là đi chân, bước."
+      }
+    ]
+  },
   "死": {
     "parts": [
       "歹",
@@ -1510,6 +1657,27 @@
       }
     ]
   },
+  "注": {
+    "parts": [
+      "氷",
+      "玉"
+    ],
+    "story": "Cục nước đá (氷) tan dần, nhỏ từng giọt vào chén ngọc (玉), rót đầy rồi còn ghi chú bên cạnh; chữ 注 (Chú) nghĩa là rót nước, chú thích, chú ý.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cục nước đá (氷) tan dần,"
+      },
+      {
+        "ref": "part2",
+        "text": "nhỏ từng giọt vào chén ngọc (玉),"
+      },
+      {
+        "ref": "result",
+        "text": "rót đầy rồi còn ghi chú bên cạnh; chữ 注 (Chú) nghĩa là rót nước, chú thích, chú ý."
+      }
+    ]
+  },
   "洋": {
     "parts": [
       "水",
@@ -1532,6 +1700,27 @@
       {
         "ref": "result",
         "text": "vùng nước ấy là biển, cũng là sự tràn trề, phong phú của chữ 洋 (Dương)."
+      }
+    ]
+  },
+  "海": {
+    "parts": [
+      "水",
+      "毎"
+    ],
+    "story": "Nước (水) từ sông ùa ra mỗi (毎) ngày một rộng thêm, đến khi mênh mông tới chân trời; chữ 海 (Hải) nghĩa là biển.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nước (水) từ sông ùa ra"
+      },
+      {
+        "ref": "part2",
+        "text": "mỗi (毎) ngày một rộng thêm,"
+      },
+      {
+        "ref": "result",
+        "text": "đến khi mênh mông tới chân trời; chữ 海 (Hải) nghĩa là biển."
       }
     ]
   },
@@ -1631,6 +1820,48 @@
       }
     ]
   },
+  "画": {
+    "parts": [
+      "凸",
+      "田"
+    ],
+    "story": "Mô đất lồi (凸) nhô lên giữa thửa ruộng (田) phẳng lì, hoạ sĩ ngồi phác lại thành bức tranh; chữ 画 (Hoạ) nghĩa là vẽ, bức tranh.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mô đất lồi (凸) nhô lên"
+      },
+      {
+        "ref": "part2",
+        "text": "giữa thửa ruộng (田) phẳng lì,"
+      },
+      {
+        "ref": "result",
+        "text": "hoạ sĩ ngồi phác lại thành bức tranh; chữ 画 (Hoạ) nghĩa là vẽ, bức tranh."
+      }
+    ]
+  },
+  "界": {
+    "parts": [
+      "田",
+      "介"
+    ],
+    "story": "Thửa ruộng (田) chia đôi, một người đứng giữa (介) làm mốc, hai bên không lấn qua vạch; chữ 界 (Giới) nghĩa là ranh giới, giới hạn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thửa ruộng (田) chia đôi,"
+      },
+      {
+        "ref": "part2",
+        "text": "một người đứng giữa (介) làm mốc,"
+      },
+      {
+        "ref": "result",
+        "text": "hai bên không lấn qua vạch; chữ 界 (Giới) nghĩa là ranh giới, giới hạn."
+      }
+    ]
+  },
   "発": {
     "parts": [
       "癶",
@@ -1678,6 +1909,27 @@
       {
         "ref": "result",
         "text": "chữ 百 (Bách) nghĩa là trăm, 100, rất nhiều."
+      }
+    ]
+  },
+  "真": {
+    "parts": [
+      "十",
+      "具"
+    ],
+    "story": "Đếm đủ mười (十) lần, từng món đồ (具) bày trên bàn, không thiếu thứ nào, tất cả đều thật; chữ 真 (Chân) nghĩa là thật, thực.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đếm đủ mười (十) lần,"
+      },
+      {
+        "ref": "part2",
+        "text": "từng món đồ (具) bày trên bàn,"
+      },
+      {
+        "ref": "result",
+        "text": "không thiếu thứ nào, tất cả đều thật; chữ 真 (Chân) nghĩa là thật, thực."
       }
     ]
   },
@@ -1752,6 +2004,27 @@
       }
     ]
   },
+  "研": {
+    "parts": [
+      "石",
+      "平"
+    ],
+    "story": "Cầm viên đá (石) áp xuống mặt phẳng (平) rồi xoay tròn, mài mãi cho nhẵn bóng, còn tìm tòi từng thớ; chữ 研 (Nghiên) nghĩa là nghiền, mài, tìm tòi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cầm viên đá (石) áp xuống"
+      },
+      {
+        "ref": "part2",
+        "text": "mặt phẳng (平) rồi xoay tròn,"
+      },
+      {
+        "ref": "result",
+        "text": "mài mãi cho nhẵn bóng, còn tìm tòi từng thớ; chữ 研 (Nghiên) nghĩa là nghiền, mài, tìm tòi."
+      }
+    ]
+  },
   "社": {
     "parts": [
       "示",
@@ -1802,6 +2075,27 @@
       }
     ]
   },
+  "究": {
+    "parts": [
+      "穴",
+      "乙"
+    ],
+    "story": "Chui vào hang (穴) sâu, lần theo dấu thứ hai (乙) in trên vách, đi tới tận cùng mới rõ kết cục; chữ 究 (Cứu) nghĩa là kết cục, suy xét tỉ mỉ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chui vào hang (穴) sâu,"
+      },
+      {
+        "ref": "part2",
+        "text": "lần theo dấu thứ hai (乙) in trên vách,"
+      },
+      {
+        "ref": "result",
+        "text": "đi tới tận cùng mới rõ kết cục; chữ 究 (Cứu) nghĩa là kết cục, suy xét tỉ mỉ."
+      }
+    ]
+  },
   "空": {
     "parts": [
       "穴",
@@ -1820,6 +2114,27 @@
       {
         "ref": "result",
         "text": "đến khi xe cuối cùng chở hết ra ngoài, trong ấy chỉ còn khoảng trống; chữ 空 (Không) nghĩa là trống rỗng, không gian."
+      }
+    ]
+  },
+  "答": {
+    "parts": [
+      "竹",
+      "合"
+    ],
+    "story": "Ống trúc (竹) khía từng nấc rồi khớp (合) lại thành thẻ, mỗi thẻ ghi một câu trả lời; chữ 答 (Đáp) nghĩa là trả lời, báo đáp.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ống trúc (竹) khía từng nấc"
+      },
+      {
+        "ref": "part2",
+        "text": "rồi khớp (合) lại thành thẻ,"
+      },
+      {
+        "ref": "result",
+        "text": "mỗi thẻ ghi một câu trả lời; chữ 答 (Đáp) nghĩa là trả lời, báo đáp."
       }
     ]
   },
@@ -2150,6 +2465,27 @@
       {
         "ref": "result",
         "text": "đi mãi giữa ruộng thành con đường; chữ 道 (Đạo) nghĩa là đường, tia, đạo, nói."
+      }
+    ]
+  },
+  "野": {
+    "parts": [
+      "里",
+      "了"
+    ],
+    "story": "Đi hết làng (里) là hết (了) nhà, mở ra khoảng không, cỏ mọc chen nhau, chẳng thuần một loại; chữ 野 (Dã) nghĩa là đồng nội.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đi hết làng (里)"
+      },
+      {
+        "ref": "part2",
+        "text": "là hết (了) nhà, mở ra khoảng không,"
+      },
+      {
+        "ref": "result",
+        "text": "cỏ mọc chen nhau, chẳng thuần một loại; chữ 野 (Dã) nghĩa là đồng nội."
       }
     ]
   },
