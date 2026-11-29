@@ -625,6 +625,31 @@
       }
     ]
   },
+  "仲": {
+    "parts": [
+      "人",
+      "中"
+    ],
+    "story": "Người (人) đứng giữa hai bên, tay cầm gậy, chỗ ấy là khoảng trong (中) của sân đình, ai cãi nhau cũng kéo đến nhờ anh phân xử; vị trí ấy là ở giữa, chữ 仲 (Trọng), cũng là đương lúc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) đứng giữa hai bên, tay cầm gậy,"
+      },
+      {
+        "ref": "part2",
+        "text": "chỗ ấy là khoảng trong (中) của sân đình,"
+      },
+      {
+        "ref": "result",
+        "text": "ai cãi nhau cũng kéo đến nhờ anh phân xử;"
+      },
+      {
+        "ref": "result",
+        "text": "vị trí ấy là ở giữa, chữ 仲 (Trọng), cũng là đương lúc."
+      }
+    ]
+  },
   "件": {
     "parts": [
       "人",
@@ -1235,6 +1260,31 @@
       }
     ]
   },
+  "億": {
+    "parts": [
+      "人",
+      "意"
+    ],
+    "story": "Người (人) chủ quán ngồi tính từng món, trong ý (意) ông đã lường sẵn số hàng, ông đếm tới mười vạn, ghi một con số dài trên trang giấy; số ấy là ức, chữ 億 (Ức), cũng có nghĩa liệu lường, yên ổn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) chủ quán ngồi tính từng món,"
+      },
+      {
+        "ref": "part2",
+        "text": "trong ý (意) ông đã lường sẵn số hàng,"
+      },
+      {
+        "ref": "result",
+        "text": "ông đếm tới mười vạn, ghi một con số dài trên trang giấy;"
+      },
+      {
+        "ref": "result",
+        "text": "số ấy là ức, chữ 億 (Ức), cũng có nghĩa liệu lường, yên ổn."
+      }
+    ]
+  },
   "優": {
     "parts": [
       "人",
@@ -1356,6 +1406,31 @@
       }
     ]
   },
+  "児": {
+    "parts": [
+      "由",
+      "八"
+    ],
+    "story": "Đứa bé sinh ra do (由) mẹ mang nặng đẻ đau, chưa đầy tám (八) tháng, nó đã biết bò, nó bám thành giường, miệng ê a gọi mẹ; đứa nhỏ ấy là đứa trẻ, chữ 児 (Nhi).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đứa bé sinh ra do (由) mẹ mang nặng đẻ đau,"
+      },
+      {
+        "ref": "part2",
+        "text": "chưa đầy tám (八) tháng, nó đã biết bò,"
+      },
+      {
+        "ref": "result",
+        "text": "nó bám thành giường, miệng ê a gọi mẹ;"
+      },
+      {
+        "ref": "result",
+        "text": "đứa nhỏ ấy là đứa trẻ, chữ 児 (Nhi)."
+      }
+    ]
+  },
   "全": {
     "parts": [
       "人",
@@ -1420,6 +1495,31 @@
       {
         "ref": "result",
         "text": "chữ 六 (Lục) nghĩa là sáu, số 6."
+      }
+    ]
+  },
+  "兵": {
+    "parts": [
+      "丘",
+      "八"
+    ],
+    "story": "Gò đất (丘) cao sau làng là chỗ đóng quân, tám (八) người lính đứng thành một hàng, sáng sớm họ tập múa, tiếng thép va nhau lanh lảnh; người ấy là lính, gươm giáo là vũ khí, chữ 兵 (Binh).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Gò đất (丘) cao sau làng là chỗ đóng quân,"
+      },
+      {
+        "ref": "part2",
+        "text": "tám (八) người lính đứng thành một hàng,"
+      },
+      {
+        "ref": "result",
+        "text": "sáng sớm họ tập múa, tiếng thép va nhau lanh lảnh;"
+      },
+      {
+        "ref": "result",
+        "text": "người ấy là lính, gươm giáo là vũ khí, chữ 兵 (Binh)."
       }
     ]
   },
@@ -1955,6 +2055,31 @@
       {
         "ref": "result",
         "text": "nhờ thế mà việc xong, chữ 努 (Nỗ) nghĩa là cố gắng."
+      }
+    ]
+  },
+  "勇": {
+    "parts": [
+      "田",
+      "力"
+    ],
+    "story": "Cánh đồng (田) ngập lũ, anh lội xuống, anh dồn sức lực (力) bê tảng đá chặn dòng, nước rút dần, mấy chục nóc nhà thoát cảnh ngập; việc ấy là dũng mạnh, chữ 勇 (Dũng).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cánh đồng (田) ngập lũ, anh lội xuống,"
+      },
+      {
+        "ref": "part2",
+        "text": "anh dồn sức lực (力) bê tảng đá chặn dòng,"
+      },
+      {
+        "ref": "result",
+        "text": "nước rút dần, mấy chục nóc nhà thoát cảnh ngập;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là dũng mạnh, chữ 勇 (Dũng)."
       }
     ]
   },
@@ -3062,6 +3187,31 @@
       }
     ]
   },
+  "固": {
+    "parts": [
+      "回",
+      "十"
+    ],
+    "story": "Đi chợ về (回), bà tựa lưng vào tường đá, mười (十) năm trước ông xếp từng viên đá, mưa gió thế nào cũng không lung lay một viên; tường ấy vững chắc, chữ 固 (Cố), cũng là vốn có.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đi chợ về (回), bà tựa lưng vào tường đá,"
+      },
+      {
+        "ref": "part2",
+        "text": "mười (十) năm trước ông xếp từng viên đá,"
+      },
+      {
+        "ref": "result",
+        "text": "mưa gió thế nào cũng không lung lay một viên;"
+      },
+      {
+        "ref": "result",
+        "text": "tường ấy vững chắc, chữ 固 (Cố), cũng là vốn có."
+      }
+    ]
+  },
   "国": {
     "parts": [
       "囗",
@@ -3222,6 +3372,31 @@
       {
         "ref": "result",
         "text": "nghĩa là chôn, vùi, che lấp."
+      }
+    ]
+  },
+  "城": {
+    "parts": [
+      "土",
+      "成"
+    ],
+    "story": "Đất (土) đỏ đắp thành từng bức tường dày, dân làng làm xong (成) trước mùa nước lớn, cổng gỗ đóng lại, trên mặt thành có lính canh; công trình ấy là thành trì, chữ 城 (Thành).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đất (土) đỏ đắp thành từng bức tường dày,"
+      },
+      {
+        "ref": "part2",
+        "text": "dân làng làm xong (成) trước mùa nước lớn,"
+      },
+      {
+        "ref": "result",
+        "text": "cổng gỗ đóng lại, trên mặt thành có lính canh;"
+      },
+      {
+        "ref": "result",
+        "text": "công trình ấy là thành trì, chữ 城 (Thành)."
       }
     ]
   },
@@ -3703,6 +3878,31 @@
       {
         "ref": "result",
         "text": "chữ 季 (Quý) nghĩa là mùa, tháng cuối một quý."
+      }
+    ]
+  },
+  "孫": {
+    "parts": [
+      "子",
+      "系"
+    ],
+    "story": "Đứa con (子) nhỏ được mẹ cõng trên lưng, dây vải (系) buộc chéo ngực giữ nó khỏi ngã, ông ngồi bên thềm nhìn, đứa nhỏ vươn tay đòi bế; đứa ấy là cháu của ông, chữ 孫 (Tôn).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đứa con (子) nhỏ được mẹ cõng trên lưng,"
+      },
+      {
+        "ref": "part2",
+        "text": "dây vải (系) buộc chéo ngực giữ nó khỏi ngã,"
+      },
+      {
+        "ref": "result",
+        "text": "ông ngồi bên thềm nhìn, đứa nhỏ vươn tay đòi bế;"
+      },
+      {
+        "ref": "result",
+        "text": "đứa ấy là cháu của ông, chữ 孫 (Tôn)."
       }
     ]
   },
@@ -6899,6 +7099,31 @@
       }
     ]
   },
+  "植": {
+    "parts": [
+      "木",
+      "直"
+    ],
+    "story": "Mảnh vườn sau nhà, cây (木) non mới trồng, được anh làm vườn dựng thẳng (直) từng hàng, rễ bám đất, mấy tháng sau thành luống xanh rì; những sinh vật mọc từ đất ấy gọi là thực vật, chữ 植 (Thực).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mảnh vườn sau nhà, cây (木) non mới trồng,"
+      },
+      {
+        "ref": "part2",
+        "text": "được anh làm vườn dựng thẳng (直) từng hàng,"
+      },
+      {
+        "ref": "result",
+        "text": "rễ bám đất, mấy tháng sau thành luống xanh rì;"
+      },
+      {
+        "ref": "result",
+        "text": "những sinh vật mọc từ đất ấy gọi là thực vật, chữ 植 (Thực)."
+      }
+    ]
+  },
   "極": {
     "parts": [
       "桑",
@@ -7372,6 +7597,31 @@
       {
         "ref": "result",
         "text": "chữ 沈 (Trầm) nghĩa là chìm, lặn, ném xuống nước."
+      }
+    ]
+  },
+  "油": {
+    "parts": [
+      "水",
+      "由"
+    ],
+    "story": "Ép hạt mè vàng, nước (水) vàng óng chảy ra, thứ nước ấy do (由) bà ép từng mẻ nhỏ, mùi thơm nồng lan khắp bếp, đựng đầy lọ thủy tinh; chất lỏng sánh ấy là tinh dầu, chữ 油 (Du).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ép hạt mè vàng, nước (水) vàng óng chảy ra,"
+      },
+      {
+        "ref": "part2",
+        "text": "thứ nước ấy do (由) bà ép từng mẻ nhỏ,"
+      },
+      {
+        "ref": "result",
+        "text": "mùi thơm nồng lan khắp bếp, đựng đầy lọ thủy tinh;"
+      },
+      {
+        "ref": "result",
+        "text": "chất lỏng sánh ấy là tinh dầu, chữ 油 (Du)."
       }
     ]
   },
@@ -7877,6 +8127,31 @@
       {
         "ref": "result",
         "text": "đống ấy là tro, chữ 灰 (Hôi)."
+      }
+    ]
+  },
+  "炭": {
+    "parts": [
+      "山",
+      "灰"
+    ],
+    "story": "Sườn núi (山) sau làng có lò đất nung, củi cháy rụi, tro (灰) xám phủ kín đáy lò, gắp ra từng khúc đen bóng, còn nóng hổi; khúc ấy là than củi, chữ 炭 (Thán).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sườn núi (山) sau làng có lò đất nung,"
+      },
+      {
+        "ref": "part2",
+        "text": "củi cháy rụi, tro (灰) xám phủ kín đáy lò,"
+      },
+      {
+        "ref": "result",
+        "text": "gắp ra từng khúc đen bóng, còn nóng hổi;"
+      },
+      {
+        "ref": "result",
+        "text": "khúc ấy là than củi, chữ 炭 (Thán)."
       }
     ]
   },
@@ -8987,6 +9262,31 @@
       }
     ]
   },
+  "秒": {
+    "parts": [
+      "秀",
+      "小"
+    ],
+    "story": "Bông lúa nở (秀), tua mảnh vươn ra nắng, từng sợi tua nhỏ (小) xíu rung trong gió, người cắt lúa đếm, một nhịp thở trôi qua cũng đủ dài; sợi tua ấy là tua lúa, còn đơn vị ngắn ấy là giây, chữ 秒 (Miểu).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bông lúa nở (秀), tua mảnh vươn ra nắng,"
+      },
+      {
+        "ref": "part2",
+        "text": "từng sợi tua nhỏ (小) xíu rung trong gió,"
+      },
+      {
+        "ref": "result",
+        "text": "người cắt lúa đếm, một nhịp thở trôi qua cũng đủ dài;"
+      },
+      {
+        "ref": "result",
+        "text": "sợi tua ấy là tua lúa, còn đơn vị ngắn ấy là giây, chữ 秒 (Miểu)."
+      }
+    ]
+  },
   "程": {
     "parts": [
       "和",
@@ -9101,6 +9401,31 @@
       {
         "ref": "result",
         "text": "chữ 突 (Đột) nghĩa là phá tung, đột ngột bỗng nhiên, cũng chỉ ống khói."
+      }
+    ]
+  },
+  "章": {
+    "parts": [
+      "音",
+      "十"
+    ],
+    "story": "Tiếng (音) thầy đồ ngân đều từng câu chữ, đọc liền mười (十) trang sách không vấp, mỗi đoạn chia rõ ràng, đầu đề ghi ngay ngắn; đoạn ấy là một chương, chữ 章 (Chương), cũng là con dấu, huy chương.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tiếng (音) thầy đồ ngân đều từng câu chữ,"
+      },
+      {
+        "ref": "part2",
+        "text": "đọc liền mười (十) trang sách không vấp,"
+      },
+      {
+        "ref": "result",
+        "text": "mỗi đoạn chia rõ ràng, đầu đề ghi ngay ngắn;"
+      },
+      {
+        "ref": "result",
+        "text": "đoạn ấy là một chương, chữ 章 (Chương), cũng là con dấu, huy chương."
       }
     ]
   },
@@ -9493,6 +9818,31 @@
       {
         "ref": "result",
         "text": "chữ 線 (Tuyến) nghĩa là đường, tia."
+      }
+    ]
+  },
+  "練": {
+    "parts": [
+      "糸",
+      "東"
+    ],
+    "story": "Sợi tơ (糸) trắng được chải cho thật mượt, người thợ ngồi quay về phía đông (東), tấm vải dệt mãi cho tới khi mềm và dai, đường chỉ không rối; tấm ấy là lụa trắng, chữ 練 (Luyện), còn nghĩa khác là rèn luyện.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sợi tơ (糸) trắng được chải cho thật mượt,"
+      },
+      {
+        "ref": "part2",
+        "text": "người thợ ngồi quay về phía đông (東),"
+      },
+      {
+        "ref": "result",
+        "text": "tấm vải dệt mãi cho tới khi mềm và dai, đường chỉ không rối;"
+      },
+      {
+        "ref": "result",
+        "text": "tấm ấy là lụa trắng, chữ 練 (Luyện), còn nghĩa khác là rèn luyện."
       }
     ]
   },
@@ -11040,6 +11390,31 @@
       }
     ]
   },
+  "農": {
+    "parts": [
+      "昔",
+      "辰"
+    ],
+    "story": "Thuở xưa (昔), ông cha đã cày thửa đất, đêm tháng Thìn (辰), họ thức giữ nước đồng, sáng ra lúa non đã xanh, bùn còn dính ống chân; người ấy là người làm ruộng, chữ 農 (Nông).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thuở xưa (昔), ông cha đã cày thửa đất,"
+      },
+      {
+        "ref": "part2",
+        "text": "đêm tháng Thìn (辰), họ thức giữ nước đồng,"
+      },
+      {
+        "ref": "result",
+        "text": "sáng ra lúa non đã xanh, bùn còn dính ống chân;"
+      },
+      {
+        "ref": "result",
+        "text": "người ấy là người làm ruộng, chữ 農 (Nông)."
+      }
+    ]
+  },
   "辺": {
     "parts": [
       "刀",
@@ -11835,6 +12210,31 @@
       {
         "ref": "result",
         "text": "chữ 険 (Hiểm) nghĩa là nguy hiểm."
+      }
+    ]
+  },
+  "階": {
+    "parts": [
+      "阜",
+      "皆"
+    ],
+    "story": "Gò đất (阜) trước cổng đắp cao thêm, mọi người (皆) cùng góp tay xếp đá lát, bước lên ba bậc mới tới sân, bậc nào cũng phẳng; bậc ấy là bậc thềm, chữ 階 (Giai), cũng chỉ cấp bậc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Gò đất (阜) trước cổng đắp cao thêm,"
+      },
+      {
+        "ref": "part2",
+        "text": "mọi người (皆) cùng góp tay xếp đá lát,"
+      },
+      {
+        "ref": "result",
+        "text": "bước lên ba bậc mới tới sân, bậc nào cũng phẳng;"
+      },
+      {
+        "ref": "result",
+        "text": "bậc ấy là bậc thềm, chữ 階 (Giai), cũng chỉ cấp bậc."
       }
     ]
   },
