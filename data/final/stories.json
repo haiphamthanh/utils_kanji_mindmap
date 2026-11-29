@@ -3662,6 +3662,31 @@
       }
     ]
   },
+  "剛": {
+    "parts": [
+      "岡",
+      "刀"
+    ],
+    "story": "Dưới sườn núi (岡), người thợ mài con dao (刀) trên phiến đá. Thép gặp đá kêu lanh canh, lưỡi dao càng mài càng cứng, chém thử cành cây gãy gọn. Chữ 剛 (Cương) nghĩa là cứng, rắn, cũng là vừa mới qua, vừa xong.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dưới sườn núi (岡),"
+      },
+      {
+        "ref": "part2",
+        "text": "người thợ mài con dao (刀) trên phiến đá."
+      },
+      {
+        "ref": "result",
+        "text": "Thép gặp đá kêu lanh canh, lưỡi dao càng mài càng cứng, chém thử cành cây gãy gọn."
+      },
+      {
+        "ref": "result",
+        "text": "Chữ 剛 (Cương) nghĩa là cứng, rắn, cũng là vừa mới qua, vừa xong."
+      }
+    ]
+  },
   "剣": {
     "parts": [
       "今",
@@ -3833,6 +3858,31 @@
       }
     ]
   },
+  "劣": {
+    "parts": [
+      "少",
+      "力"
+    ],
+    "story": "Đứa bé ít ỏi (少) trong xóm, lại gầy, sức lực (力) chỉ đủ gánh nửa thùng nước. Bạn bè vác đôi bồ đầy, nó cúi đầu nhìn vai mình mỏng. Kẻ thua thiệt như thế gọi là 劣 (Liệt), nghĩa là kém, ít hơn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đứa bé ít ỏi (少) trong xóm, lại gầy,"
+      },
+      {
+        "ref": "part2",
+        "text": "sức lực (力) chỉ đủ gánh nửa thùng nước."
+      },
+      {
+        "ref": "result",
+        "text": "Bạn bè vác đôi bồ đầy, nó cúi đầu nhìn vai mình mỏng."
+      },
+      {
+        "ref": "result",
+        "text": "Kẻ thua thiệt như thế gọi là 劣 (Liệt), nghĩa là kém, ít hơn."
+      }
+    ]
+  },
   "助": {
     "parts": [
       "且",
@@ -3905,6 +3955,31 @@
       {
         "ref": "result",
         "text": "việc làm ấy thật có công hiệu, chữ 効 (Hiệu)."
+      }
+    ]
+  },
+  "勅": {
+    "parts": [
+      "木",
+      "加"
+    ],
+    "story": "Tấm ván gỗ (木) dựng giữa sân đình, viên quan đọc thêm (加) mấy điều răn. Dân làng cúi rạp, không ai dám ho một tiếng. Tờ giấy ấy là 勅 (Sắc), tức sắc lệnh, lời răn bảo của vua.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm ván gỗ (木) dựng giữa sân đình,"
+      },
+      {
+        "ref": "part2",
+        "text": "viên quan đọc thêm (加) mấy điều răn."
+      },
+      {
+        "ref": "result",
+        "text": "Dân làng cúi rạp, không ai dám ho một tiếng."
+      },
+      {
+        "ref": "result",
+        "text": "Tờ giấy ấy là 勅 (Sắc), tức sắc lệnh, lời răn bảo của vua."
       }
     ]
   },
@@ -4317,6 +4392,31 @@
       }
     ]
   },
+  "卓": {
+    "parts": [
+      "卜",
+      "早"
+    ],
+    "story": "Thầy bói (卜) ngồi trước sân từ tinh mơ, trời còn sớm (早), sương đọng trên lá. Quẻ bảo hôm nay dựng cột thì nhà sẽ cao hơn mọi mái gianh trong xóm. Cái cao chót vót ấy là 卓 (Trác), nghĩa là cao chót.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thầy bói (卜) ngồi trước sân từ tinh mơ,"
+      },
+      {
+        "ref": "part2",
+        "text": "trời còn sớm (早), sương đọng trên lá."
+      },
+      {
+        "ref": "result",
+        "text": "Quẻ bảo hôm nay dựng cột thì nhà sẽ cao hơn mọi mái gianh trong xóm."
+      },
+      {
+        "ref": "result",
+        "text": "Cái cao chót vót ấy là 卓 (Trác), nghĩa là cao chót."
+      }
+    ]
+  },
   "協": {
     "parts": [
       "十",
@@ -4464,6 +4564,31 @@
       {
         "ref": "result",
         "text": "việc ấy là 即 (Tức), nghĩa là tới gần, ngay, tức thì."
+      }
+    ]
+  },
+  "却": {
+    "parts": [
+      "去",
+      "卩"
+    ],
+    "story": "Anh khách đưa tay định đi (去) vào nhà, chủ nhà lắc đầu, chắn như nét 卩 (Tiết). Anh lùi một bước, cúi chào rồi quay ra, bóng đổ dài trên đường. Động tác lùi ấy là 却 (Khước), nghĩa là lùi bước, từ chối, mất đi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Anh khách đưa tay định đi (去) vào nhà,"
+      },
+      {
+        "ref": "part2",
+        "text": "chủ nhà lắc đầu, chắn như nét 卩 (Tiết)."
+      },
+      {
+        "ref": "result",
+        "text": "Anh lùi một bước, cúi chào rồi quay ra, bóng đổ dài trên đường."
+      },
+      {
+        "ref": "result",
+        "text": "Động tác lùi ấy là 却 (Khước), nghĩa là lùi bước, từ chối, mất đi."
       }
     ]
   },
@@ -4648,6 +4773,31 @@
       {
         "ref": "result",
         "text": "rồi mỗi người cầm lấy một chiếc; chữ 取 (Thủ) nghĩa là lấy."
+      }
+    ]
+  },
+  "叙": {
+    "parts": [
+      "余",
+      "友"
+    ],
+    "story": "Bữa cơm còn thừa (余) vài chén, bạn bè (友) kéo nhau ra hiên ngồi. Chén rượu cạn dần, người kể chuyện cũ, kẻ gật gù, tiếng cười vang tới khuya. Chuyện được thuật lại như thế là 叙 (Tự), nghĩa là kể lại, thuật lại.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bữa cơm còn thừa (余) vài chén,"
+      },
+      {
+        "ref": "part2",
+        "text": "bạn bè (友) kéo nhau ra hiên ngồi."
+      },
+      {
+        "ref": "result",
+        "text": "Chén rượu cạn dần, người kể chuyện cũ, kẻ gật gù, tiếng cười vang tới khuya."
+      },
+      {
+        "ref": "result",
+        "text": "Chuyện được thuật lại như thế là 叙 (Tự), nghĩa là kể lại, thuật lại."
       }
     ]
   },
@@ -5002,6 +5152,31 @@
       }
     ]
   },
+  "吏": {
+    "parts": [
+      "号",
+      "乂"
+    ],
+    "story": "Tấm biển hiệu (号) treo cao trước cổng huyện, chàng áo xanh cắt cỏ (乂) giúp dân làng. Chiều xuống, chàng ngồi ghi chép sổ sách việc công, ai hỏi gì cũng trả lời rành rọt. Người như thế là 吏 (Lại), tức viên quan, người làm việc cho nhà nước.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm biển hiệu (号) treo cao trước cổng huyện,"
+      },
+      {
+        "ref": "part2",
+        "text": "chàng áo xanh cắt cỏ (乂) giúp dân làng."
+      },
+      {
+        "ref": "result",
+        "text": "Chiều xuống, chàng ngồi ghi chép sổ sách việc công, ai hỏi gì cũng trả lời rành rọt."
+      },
+      {
+        "ref": "result",
+        "text": "Người như thế là 吏 (Lại), tức viên quan, người làm việc cho nhà nước."
+      }
+    ]
+  },
   "吐": {
     "parts": [
       "口",
@@ -5070,6 +5245,31 @@
       {
         "ref": "result",
         "text": "chữ 君 (Quân) nghĩa là vua, cũng chỉ người con trai, người chồng."
+      }
+    ]
+  },
+  "吟": {
+    "parts": [
+      "口",
+      "今"
+    ],
+    "story": "Miệng (口) há ra, ông ngân nga mấy câu thơ, đêm nay (今) trăng sáng, cả xóm im nghe. Giọng trầm ngân dài, đứa trẻ bên nhà cũng quên khóc. Việc ngân nga như thế là 吟 (Ngâm), nghĩa là ngâm thơ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Miệng (口) há ra, ông ngân nga mấy câu thơ,"
+      },
+      {
+        "ref": "part2",
+        "text": "đêm nay (今) trăng sáng, cả xóm im nghe."
+      },
+      {
+        "ref": "result",
+        "text": "Giọng trầm ngân dài, đứa trẻ bên nhà cũng quên khóc."
+      },
+      {
+        "ref": "result",
+        "text": "Việc ngân nga như thế là 吟 (Ngâm), nghĩa là ngâm thơ."
       }
     ]
   },
@@ -5269,6 +5469,31 @@
       }
     ]
   },
+  "呪": {
+    "parts": [
+      "口",
+      "八"
+    ],
+    "story": "Bà đồng đứng giữa sân, miệng (口) lẩm bẩm, tay rắc tám (八) nắm gạo muối quanh chân. Gió lạnh thổi qua, đứa bé run lên, bà vỗ lưng đọc tiếp. Những lời lẩm bẩm ấy là 呪 (Chú), tức thần chú, cũng là nguyền rủa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bà đồng đứng giữa sân, miệng (口) lẩm bẩm,"
+      },
+      {
+        "ref": "part2",
+        "text": "tay rắc tám (八) nắm gạo muối quanh chân."
+      },
+      {
+        "ref": "result",
+        "text": "Gió lạnh thổi qua, đứa bé run lên, bà vỗ lưng đọc tiếp."
+      },
+      {
+        "ref": "result",
+        "text": "Những lời lẩm bẩm ấy là 呪 (Chú), tức thần chú, cũng là nguyền rủa."
+      }
+    ]
+  },
   "味": {
     "parts": [
       "口",
@@ -5353,6 +5578,31 @@
       }
     ]
   },
+  "咽": {
+    "parts": [
+      "口",
+      "因"
+    ],
+    "story": "Đứa bé ngậm miệng (口), nhất định không uống, nguyên nhân (因) là vị thuốc quá đắng. Mẹ dỗ mãi, nó mới nuốt xuống, cổ nghẹn lại, mắt rơm rớm. Cái nghẹn nơi cổ ấy là 咽 (Yết), nghĩa là nuốt xuống, cuống họng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đứa bé ngậm miệng (口), nhất định không uống,"
+      },
+      {
+        "ref": "part2",
+        "text": "nguyên nhân (因) là vị thuốc quá đắng."
+      },
+      {
+        "ref": "result",
+        "text": "Mẹ dỗ mãi, nó mới nuốt xuống, cổ nghẹn lại, mắt rơm rớm."
+      },
+      {
+        "ref": "result",
+        "text": "Cái nghẹn nơi cổ ấy là 咽 (Yết), nghĩa là nuốt xuống, cuống họng."
+      }
+    ]
+  },
   "哀": {
     "parts": [
       "衣",
@@ -5396,6 +5646,56 @@
       {
         "ref": "result",
         "text": "đếm xong ghi tên từng người vào sổ; chữ 員 (Viên) nghĩa là người, kẻ, gã."
+      }
+    ]
+  },
+  "哲": {
+    "parts": [
+      "折",
+      "口"
+    ],
+    "story": "Ông già ngồi bẻ (折) cành củi khô, miệng (口) nói chậm rãi từng câu một. Đứa cháu hỏi chuyện đời, ông bảo cái gì gãy thì gấp lại, cái gì khó thì nghĩ lâu. Người nói được như thế là 哲 (Triết), nghĩa là khôn, trí tuệ, cũng là triết học.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ông già ngồi bẻ (折) cành củi khô,"
+      },
+      {
+        "ref": "part2",
+        "text": "miệng (口) nói chậm rãi từng câu một."
+      },
+      {
+        "ref": "result",
+        "text": "Đứa cháu hỏi chuyện đời, ông bảo cái gì gãy thì gấp lại, cái gì khó thì nghĩ lâu."
+      },
+      {
+        "ref": "result",
+        "text": "Người nói được như thế là 哲 (Triết), nghĩa là khôn, trí tuệ, cũng là triết học."
+      }
+    ]
+  },
+  "哺": {
+    "parts": [
+      "口",
+      "甫"
+    ],
+    "story": "Miệng (口) đứa nhỏ há ra đòi bú, người đàn ông (甫) bế con ngồi bên võng. Anh pha sữa, thổi cho nguội, đưa bình lên, nó mút chùn chụt rồi ngủ. Giờ ấy là 哺 (Bộ), nghĩa là bú sữa, cũng là bữa ăn quá trưa, xế chiều.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Miệng (口) đứa nhỏ há ra đòi bú,"
+      },
+      {
+        "ref": "part2",
+        "text": "người đàn ông (甫) bế con ngồi bên võng."
+      },
+      {
+        "ref": "result",
+        "text": "Anh pha sữa, thổi cho nguội, đưa bình lên, nó mút chùn chụt rồi ngủ."
+      },
+      {
+        "ref": "result",
+        "text": "Giờ ấy là 哺 (Bộ), nghĩa là bú sữa, cũng là bữa ăn quá trưa, xế chiều."
       }
     ]
   },
@@ -5545,6 +5845,31 @@
       }
     ]
   },
+  "喉": {
+    "parts": [
+      "口",
+      "侯"
+    ],
+    "story": "Miệng (口) há ra, tiếng tắc lại giữa chừng, vị hầu (侯) áo gấm ôm lấy cổ. Chén rượu vừa cạn, ông nghẹn ngang, gia nhân vội dâng nước, mắt đỏ hoe. Chỗ bị nghẹn ấy là 喉 (Hầu), tức cái họng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Miệng (口) há ra, tiếng tắc lại giữa chừng,"
+      },
+      {
+        "ref": "part2",
+        "text": "vị hầu (侯) áo gấm ôm lấy cổ."
+      },
+      {
+        "ref": "result",
+        "text": "Chén rượu vừa cạn, ông nghẹn ngang, gia nhân vội dâng nước, mắt đỏ hoe."
+      },
+      {
+        "ref": "result",
+        "text": "Chỗ bị nghẹn ấy là 喉 (Hầu), tức cái họng."
+      }
+    ]
+  },
   "喜": {
     "parts": [
       "土",
@@ -5567,6 +5892,31 @@
       {
         "ref": "result",
         "text": "chữ 喜 (Hỉ) nghĩa là thích, ưa thích, vui vẻ."
+      }
+    ]
+  },
+  "喩": {
+    "parts": [
+      "口",
+      "兪"
+    ],
+    "story": "Miệng (口) bà bảo mây như đống bông gòn, đứa bé hỏi lại, bà đáp: phải (兪). Đứa bé cười, hiểu ngay, chạy đi khoe khắp xóm. Cách nói như thế là 喩 (Dụ), nghĩa là ví von, tỉ dụ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Miệng (口) bà bảo mây như đống bông gòn,"
+      },
+      {
+        "ref": "part2",
+        "text": "đứa bé hỏi lại, bà đáp: phải (兪)."
+      },
+      {
+        "ref": "result",
+        "text": "Đứa bé cười, hiểu ngay, chạy đi khoe khắp xóm."
+      },
+      {
+        "ref": "result",
+        "text": "Cách nói như thế là 喩 (Dụ), nghĩa là ví von, tỉ dụ."
       }
     ]
   },
@@ -5642,6 +5992,31 @@
       {
         "ref": "result",
         "text": "chữ 嘆 (Thán) nghĩa là kêu, than thở, cũng là tấm tắc khen."
+      }
+    ]
+  },
+  "嘲": {
+    "parts": [
+      "口",
+      "月"
+    ],
+    "story": "Miệng (口) cả bọn cười nói oang oang, đêm rằm trăng (月) lên tròn vành vạnh. Một người vụng về bưng mâm, cả bọn vỗ tay cười nhạo, anh đỏ mặt. Tiếng cười ấy là 嘲 (Trào), nghĩa là chế nhạo, cười nhạo.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Miệng (口) cả bọn cười nói oang oang,"
+      },
+      {
+        "ref": "part2",
+        "text": "đêm rằm trăng (月) lên tròn vành vạnh."
+      },
+      {
+        "ref": "result",
+        "text": "Một người vụng về bưng mâm, cả bọn vỗ tay cười nhạo, anh đỏ mặt."
+      },
+      {
+        "ref": "result",
+        "text": "Tiếng cười ấy là 嘲 (Trào), nghĩa là chế nhạo, cười nhạo."
       }
     ]
   },
@@ -5930,6 +6305,31 @@
       {
         "ref": "result",
         "text": "cả vùng đất ấy là một nước; chữ 国 (Quốc) nghĩa là đất nước, quốc gia."
+      }
+    ]
+  },
+  "圏": {
+    "parts": [
+      "囗",
+      "己"
+    ],
+    "story": "Người chăn quây (囗) một vòng dây thật tròn, mỗi (己) con bò đứng gọn một chỗ bên trong. Cọc đóng sâu, dây căng, không con nào lách ra được. Cái vòng ấy là 圏 (Quyển), nghĩa là cái vòng, vành, cũng là chuồng nuôi gia súc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người chăn quây (囗) một vòng dây thật tròn,"
+      },
+      {
+        "ref": "part2",
+        "text": "mỗi (己) con bò đứng gọn một chỗ bên trong."
+      },
+      {
+        "ref": "result",
+        "text": "Cọc đóng sâu, dây căng, không con nào lách ra được."
+      },
+      {
+        "ref": "result",
+        "text": "Cái vòng ấy là 圏 (Quyển), nghĩa là cái vòng, vành, cũng là chuồng nuôi gia súc."
       }
     ]
   },
