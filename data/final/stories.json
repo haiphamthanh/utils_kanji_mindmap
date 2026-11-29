@@ -521,6 +521,31 @@
       }
     ]
   },
+  "伝": {
+    "parts": [
+      "人",
+      "云"
+    ],
+    "story": "Qua bao mùa, người (人) vẫn kể chuyện cũ, giọng chậm rãi như đám mây (云) lững lờ, câu chuyện đi từ đời này sang đời khác; lời ấy được truyền mãi, chữ 伝 (Truyền) nghĩa là truyền, cũng là truyện.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Qua bao mùa, người (人) vẫn kể chuyện cũ,"
+      },
+      {
+        "ref": "part2",
+        "text": "giọng chậm rãi như đám mây (云) lững lờ,"
+      },
+      {
+        "ref": "result",
+        "text": "câu chuyện đi từ đời này sang đời khác;"
+      },
+      {
+        "ref": "result",
+        "text": "lời ấy được truyền mãi, chữ 伝 (Truyền) nghĩa là truyền, cũng là truyện."
+      }
+    ]
+  },
   "位": {
     "parts": [
       "人",
@@ -644,6 +669,31 @@
       {
         "ref": "result",
         "text": "rồi cưa đục cả ngày để làm ra cái bàn; chữ 作 (Tác) nghĩa là làm, tạo nên."
+      }
+    ]
+  },
+  "例": {
+    "parts": [
+      "人",
+      "列"
+    ],
+    "story": "Trong đám cưới làng, người (人) lớn xếp thành hàng ngang (列) trước sân đình, ai đứng đúng chỗ nấy, chẳng ai lấn; năm nào cũng vậy, thành ra lệ thường, chữ 例 (Lệ) nghĩa là lệ thường.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trong đám cưới làng, người (人) lớn"
+      },
+      {
+        "ref": "part2",
+        "text": "xếp thành hàng ngang (列) trước sân đình,"
+      },
+      {
+        "ref": "result",
+        "text": "ai đứng đúng chỗ nấy, chẳng ai lấn;"
+      },
+      {
+        "ref": "result",
+        "text": "năm nào cũng vậy, thành ra lệ thường, chữ 例 (Lệ) nghĩa là lệ thường."
       }
     ]
   },
@@ -807,6 +857,31 @@
       {
         "ref": "result",
         "text": "chữ 偉 (Vĩ) nghĩa là cao to."
+      }
+    ]
+  },
+  "側": {
+    "parts": [
+      "人",
+      "則"
+    ],
+    "story": "Bên mép sân, người (人) đứng im, theo đúng quy tắc (則) của lớp võ, không ai được bước sang nửa kia; chỗ đứng ấy là một bên, chữ 側 (Trắc) nghĩa là một bên.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bên mép sân, người (人) đứng im,"
+      },
+      {
+        "ref": "part2",
+        "text": "theo đúng quy tắc (則) của lớp võ,"
+      },
+      {
+        "ref": "result",
+        "text": "không ai được bước sang nửa kia;"
+      },
+      {
+        "ref": "result",
+        "text": "chỗ đứng ấy là một bên, chữ 側 (Trắc) nghĩa là một bên."
       }
     ]
   },
@@ -1008,6 +1083,31 @@
       {
         "ref": "result",
         "text": "cô giáo gõ thước bảo chép lại bài; chữ 写 (Tả) nghĩa là viết, chép."
+      }
+    ]
+  },
+  "冷": {
+    "parts": [
+      "人",
+      "一"
+    ],
+    "story": "Một người (人) ngồi lại bên bếp đã tắt, chỉ còn một (一) tấm chăn mỏng phủ trên vai, hơi thở thành khói trắng, căn nhà vắng tới mức lạnh lẽo; chữ 冷 (Lãnh) nghĩa là lạnh lẽo, lặng lẽ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một người (人) ngồi lại bên bếp đã tắt,"
+      },
+      {
+        "ref": "part2",
+        "text": "chỉ còn một (一) tấm chăn mỏng phủ trên vai,"
+      },
+      {
+        "ref": "result",
+        "text": "hơi thở thành khói trắng, căn nhà vắng tới mức lạnh lẽo;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 冷 (Lãnh) nghĩa là lạnh lẽo, lặng lẽ."
       }
     ]
   },
@@ -1280,6 +1380,31 @@
       {
         "ref": "result",
         "text": "chữ 助 (Trợ) nghĩa là trợ giúp."
+      }
+    ]
+  },
+  "努": {
+    "parts": [
+      "奴",
+      "力"
+    ],
+    "story": "Đứa ở (奴) gánh đá lên đồi, mồ hôi ướt lưng, vẫn gồng hết sức lực (力), từng bước một, không dừng lại giữa dốc; nhờ thế mà việc xong, chữ 努 (Nỗ) nghĩa là cố gắng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đứa ở (奴) gánh đá lên đồi,"
+      },
+      {
+        "ref": "part2",
+        "text": "mồ hôi ướt lưng, vẫn gồng hết sức lực (力),"
+      },
+      {
+        "ref": "result",
+        "text": "từng bước một, không dừng lại giữa dốc;"
+      },
+      {
+        "ref": "result",
+        "text": "nhờ thế mà việc xong, chữ 努 (Nỗ) nghĩa là cố gắng."
       }
     ]
   },
@@ -2063,6 +2188,31 @@
       }
     ]
   },
+  "変": {
+    "parts": [
+      "亦",
+      "麦"
+    ],
+    "story": "Năm nay trời lại (亦) trở gió, ruộng lúa tẻ (麦) ngập nước, hạt thối dần, cả làng xáo trộn, mọi thứ đổi khác; chữ 変 (Biến) nghĩa là thay đổi, biến đổi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Năm nay trời lại (亦) trở gió,"
+      },
+      {
+        "ref": "part2",
+        "text": "ruộng lúa tẻ (麦) ngập nước, hạt thối dần,"
+      },
+      {
+        "ref": "result",
+        "text": "cả làng xáo trộn, mọi thứ đổi khác;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 変 (Biến) nghĩa là thay đổi, biến đổi."
+      }
+    ]
+  },
   "外": {
     "parts": [
       "夕",
@@ -2373,6 +2523,31 @@
       }
     ]
   },
+  "完": {
+    "parts": [
+      "宀",
+      "元"
+    ],
+    "story": "Mái nhà (宀) tranh được lợp kín, từ đầu (元) này tới cuối vách kia, mưa xuống không lọt một giọt nào; việc dựng nhà đã xong, chữ 完 (Hoàn) nghĩa là hết, xong, cũng là vẹn, đủ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mái nhà (宀) tranh được lợp kín,"
+      },
+      {
+        "ref": "part2",
+        "text": "từ đầu (元) này tới cuối vách kia,"
+      },
+      {
+        "ref": "result",
+        "text": "mưa xuống không lọt một giọt nào;"
+      },
+      {
+        "ref": "result",
+        "text": "việc dựng nhà đã xong, chữ 完 (Hoàn) nghĩa là hết, xong, cũng là vẹn, đủ."
+      }
+    ]
+  },
   "宗": {
     "parts": [
       "宀",
@@ -2562,6 +2737,31 @@
       {
         "ref": "result",
         "text": "chữ 富 (Phú) nghĩa là giàu có, dồi dào."
+      }
+    ]
+  },
+  "察": {
+    "parts": [
+      "宗",
+      "月"
+    ],
+    "story": "Đêm rằm, cả dòng họ (宗) quây quần, dưới ánh trăng (月) treo giữa sân, ông trưởng tộc cầm đèn soi từng chân dung trên vách; ông xem kỹ từng nét, chữ 察 (Sát) nghĩa là xem kỹ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đêm rằm, cả dòng họ (宗) quây quần,"
+      },
+      {
+        "ref": "part2",
+        "text": "dưới ánh trăng (月) treo giữa sân,"
+      },
+      {
+        "ref": "result",
+        "text": "ông trưởng tộc cầm đèn soi từng chân dung trên vách;"
+      },
+      {
+        "ref": "result",
+        "text": "ông xem kỹ từng nét, chữ 察 (Sát) nghĩa là xem kỹ."
       }
     ]
   },
@@ -3047,6 +3247,31 @@
       {
         "ref": "result",
         "text": "chữ 必 (Tất) nghĩa là tất yếu, nhất định, cần phải."
+      }
+    ]
+  },
+  "念": {
+    "parts": [
+      "今",
+      "心"
+    ],
+    "story": "Ngồi trong căn phòng hôm nay (今), tay đặt lên ngực, nghe rõ nhịp tim (心), lòng nhớ người ở xa, mong họ trở về; chữ 念 (Niệm) nghĩa là mong mỏi, nhớ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ngồi trong căn phòng hôm nay (今),"
+      },
+      {
+        "ref": "part2",
+        "text": "tay đặt lên ngực, nghe rõ nhịp tim (心),"
+      },
+      {
+        "ref": "result",
+        "text": "lòng nhớ người ở xa, mong họ trở về;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 念 (Niệm) nghĩa là mong mỏi, nhớ."
       }
     ]
   },
@@ -3787,6 +4012,31 @@
       {
         "ref": "result",
         "text": "tiếng chuông ngân báo một lúc trong ngày đã hết; chữ 時 (Thì) nghĩa là lúc, thời gian."
+      }
+    ]
+  },
+  "景": {
+    "parts": [
+      "日",
+      "京"
+    ],
+    "story": "Mặt trời (日) vừa lên khỏi mái thành, nắng trải vàng trên nóc kinh đô (京), hàng cây ven hồ in bóng xuống mặt nước; cả khung ấy là một bức phong cảnh, chữ 景 (Cảnh) nghĩa là cảnh vật, phong cảnh.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mặt trời (日) vừa lên khỏi mái thành,"
+      },
+      {
+        "ref": "part2",
+        "text": "nắng trải vàng trên nóc kinh đô (京),"
+      },
+      {
+        "ref": "result",
+        "text": "hàng cây ven hồ in bóng xuống mặt nước;"
+      },
+      {
+        "ref": "result",
+        "text": "cả khung ấy là một bức phong cảnh, chữ 景 (Cảnh) nghĩa là cảnh vật, phong cảnh."
       }
     ]
   },
@@ -5747,6 +5997,31 @@
       }
     ]
   },
+  "薬": {
+    "parts": [
+      "艸",
+      "楽"
+    ],
+    "story": "Trên bãi cỏ (艸) sau nhà, bà hái lá, miệng ngân nga khúc hát vui (楽); nồi thuốc sắc xong, người ốm uống vào khỏe hẳn; đó là cây thuốc chữa bệnh, chữ 薬 (Dược).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trên bãi cỏ (艸) sau nhà,"
+      },
+      {
+        "ref": "part2",
+        "text": "bà hái lá, miệng ngân nga khúc hát vui (楽);"
+      },
+      {
+        "ref": "result",
+        "text": "nồi thuốc sắc xong, người ốm uống vào khỏe hẳn;"
+      },
+      {
+        "ref": "result",
+        "text": "đó là cây thuốc chữa bệnh, chữ 薬 (Dược)."
+      }
+    ]
+  },
   "術": {
     "parts": [
       "桁",
@@ -5977,6 +6252,31 @@
       }
     ]
   },
+  "談": {
+    "parts": [
+      "言",
+      "火"
+    ],
+    "story": "Lời nói (言) qua lại không dứt, bên bếp lửa (火) cuối chiều, mấy người trong xóm ngồi lại bàn chuyện mùa màng; họ bàn bạc tới khi trăng lên, chữ 談 (Đàm) nghĩa là bàn bạc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lời nói (言) qua lại không dứt,"
+      },
+      {
+        "ref": "part2",
+        "text": "bên bếp lửa (火) cuối chiều,"
+      },
+      {
+        "ref": "result",
+        "text": "mấy người trong xóm ngồi lại bàn chuyện mùa màng;"
+      },
+      {
+        "ref": "result",
+        "text": "họ bàn bạc tới khi trăng lên, chữ 談 (Đàm) nghĩa là bàn bạc."
+      }
+    ]
+  },
   "負": {
     "parts": [
       "勹",
@@ -6169,6 +6469,31 @@
       }
     ]
   },
+  "路": {
+    "parts": [
+      "足",
+      "各"
+    ],
+    "story": "Đôi chân (足) của lữ khách bước đều, mỗi người (各) chọn một lối riêng, nhưng cuối cùng đều gặp nhau ở đầu làng; lối mòn nối các thửa ruộng ấy là đường đi, chữ 路 (Lộ) nghĩa là đường đi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đôi chân (足) của lữ khách bước đều,"
+      },
+      {
+        "ref": "part2",
+        "text": "mỗi người (各) chọn một lối riêng,"
+      },
+      {
+        "ref": "result",
+        "text": "nhưng cuối cùng đều gặp nhau ở đầu làng;"
+      },
+      {
+        "ref": "result",
+        "text": "lối mòn nối các thửa ruộng ấy là đường đi, chữ 路 (Lộ) nghĩa là đường đi."
+      }
+    ]
+  },
   "転": {
     "parts": [
       "車",
@@ -6286,6 +6611,31 @@
       }
     ]
   },
+  "返": {
+    "parts": [
+      "反",
+      "辵"
+    ],
+    "story": "Chợt nhận ra mình đi ngược (反) hướng, bèn bước (辵) trở lại theo lối cũ, trả lại chiếc nón đã cầm nhầm; chữ 返 (Phản) nghĩa là ngược, trở lại, trả lại.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chợt nhận ra mình đi ngược (反) hướng,"
+      },
+      {
+        "ref": "part2",
+        "text": "bèn bước (辵) trở lại theo lối cũ,"
+      },
+      {
+        "ref": "result",
+        "text": "trả lại chiếc nón đã cầm nhầm;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 返 (Phản) nghĩa là ngược, trở lại, trả lại."
+      }
+    ]
+  },
   "迷": {
     "parts": [
       "米",
@@ -6371,6 +6721,31 @@
       {
         "ref": "result",
         "text": "cuối cùng chui tọt sang bên kia núi; chữ 通 (Thông) nghĩa là xuyên qua."
+      }
+    ]
+  },
+  "速": {
+    "parts": [
+      "味",
+      "辵"
+    ],
+    "story": "Mùi (味) canh nóng bay ra từ bếp, đứa bé bước (辵) vội qua sân, chân thoăn thoắt, chạy nhanh tới mức chỉ còn thấy bóng; chữ 速 (Tốc) nghĩa là nhanh chóng, tốc độ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mùi (味) canh nóng bay ra từ bếp,"
+      },
+      {
+        "ref": "part2",
+        "text": "đứa bé bước (辵) vội qua sân,"
+      },
+      {
+        "ref": "result",
+        "text": "chân thoăn thoắt, chạy nhanh tới mức chỉ còn thấy bóng;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 速 (Tốc) nghĩa là nhanh chóng, tốc độ."
       }
     ]
   },
@@ -6480,6 +6855,31 @@
       {
         "ref": "result",
         "text": "chữ 違 (Vi) nghĩa là không theo, làm trái, cũng là xa nhau."
+      }
+    ]
+  },
+  "都": {
+    "parts": [
+      "暑",
+      "邑"
+    ],
+    "story": "Giữa trưa nắng (暑) gay gắt, cả vùng đất (邑) nhỏ ven sông im phăng phắc, ai cũng trốn trong nhà chờ cho cơn nóng qua; nơi ấy về sau thành thủ đô, chữ 都 (Đô) nghĩa là thủ đô, cũng là tất cả, toàn bộ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Giữa trưa nắng (暑) gay gắt,"
+      },
+      {
+        "ref": "part2",
+        "text": "cả vùng đất (邑) nhỏ ven sông im phăng phắc,"
+      },
+      {
+        "ref": "result",
+        "text": "ai cũng trốn trong nhà chờ cho cơn nóng qua;"
+      },
+      {
+        "ref": "result",
+        "text": "nơi ấy về sau thành thủ đô, chữ 都 (Đô) nghĩa là thủ đô, cũng là tất cả, toàn bộ."
       }
     ]
   },
