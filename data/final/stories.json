@@ -818,6 +818,31 @@
       }
     ]
   },
+  "倒": {
+    "parts": [
+      "人",
+      "到"
+    ],
+    "story": "Một người (人) khệ nệ bê chồng ghế, vừa đến nơi (到) thì vấp phải thềm, cả chồng ghế lật ngược, đổ rầm xuống sân; chữ 倒 (Đảo) nghĩa là lật ngược, đổ, ngã, cũng là đổi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một người (人) khệ nệ bê chồng ghế,"
+      },
+      {
+        "ref": "part2",
+        "text": "vừa đến nơi (到) thì vấp phải thềm,"
+      },
+      {
+        "ref": "result",
+        "text": "cả chồng ghế lật ngược, đổ rầm xuống sân;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 倒 (Đảo) nghĩa là lật ngược, đổ, ngã, cũng là đổi."
+      }
+    ]
+  },
   "候": {
     "parts": [
       "侯",
@@ -3174,6 +3199,31 @@
       }
     ]
   },
+  "幾": {
+    "parts": [
+      "幺",
+      "伐"
+    ],
+    "story": "Sợi dây nhỏ bé (幺) căng ngang lối đi, toán lính đi chinh phạt (伐) chặt đứt phăng, con đường gần như trống trơn, chẳng ai đếm nổi bao nhiêu người đã qua; chữ 幾 (Ki) nghĩa là hầu như, gần như, cũng là bao nhiêu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sợi dây nhỏ bé (幺) căng ngang lối đi,"
+      },
+      {
+        "ref": "part2",
+        "text": "toán lính đi chinh phạt (伐) chặt đứt phăng,"
+      },
+      {
+        "ref": "result",
+        "text": "con đường gần như trống trơn, chẳng ai đếm nổi bao nhiêu người đã qua;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 幾 (Ki) nghĩa là hầu như, gần như, cũng là bao nhiêu."
+      }
+    ]
+  },
   "広": {
     "parts": [
       "广",
@@ -3425,6 +3475,31 @@
       }
     ]
   },
+  "御": {
+    "parts": [
+      "彳",
+      "卸"
+    ],
+    "story": "Bước chân trái (彳) đưa ra chắn ngang cửa, người lính vừa tháo (卸) dây buộc cổng, cánh cổng bật mở, hắn vẫn dang tay ngăn lại không cho ai vào; chữ 御 (Ngự) nghĩa là ngăn lại, chống lại.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bước chân trái (彳) đưa ra chắn ngang cửa,"
+      },
+      {
+        "ref": "part2",
+        "text": "người lính vừa tháo (卸) dây buộc cổng,"
+      },
+      {
+        "ref": "result",
+        "text": "cánh cổng bật mở, hắn vẫn dang tay ngăn lại không cho ai vào;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 御 (Ngự) nghĩa là ngăn lại, chống lại."
+      }
+    ]
+  },
   "必": {
     "parts": [
       "心",
@@ -3450,6 +3525,31 @@
       }
     ]
   },
+  "忙": {
+    "parts": [
+      "心",
+      "亡"
+    ],
+    "story": "Trong lòng (心) rối như tơ vò, mọi thứ cứ mất đi (亡) dần trong ngày, việc nọ chưa xong việc kia đã tới, bát cơm nguội trên bàn; chữ 忙 (Mang) nghĩa là bận rộn, bề bộn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trong lòng (心) rối như tơ vò,"
+      },
+      {
+        "ref": "part2",
+        "text": "mọi thứ cứ mất đi (亡) dần trong ngày,"
+      },
+      {
+        "ref": "result",
+        "text": "việc nọ chưa xong việc kia đã tới, bát cơm nguội trên bàn;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 忙 (Mang) nghĩa là bận rộn, bề bộn."
+      }
+    ]
+  },
   "念": {
     "parts": [
       "今",
@@ -3472,6 +3572,31 @@
       {
         "ref": "result",
         "text": "chữ 念 (Niệm) nghĩa là mong mỏi, nhớ."
+      }
+    ]
+  },
+  "怒": {
+    "parts": [
+      "奴",
+      "心"
+    ],
+    "story": "Người đầy tớ (奴) làm vỡ chén, trong lòng (心) ông chủ bốc lửa, mặt đỏ gay, ông đập tay xuống bàn, quát cả nhà im; cơn ấy là giận, chữ 怒 (Nộ) nghĩa là giận, nổi cáu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người đầy tớ (奴) làm vỡ chén,"
+      },
+      {
+        "ref": "part2",
+        "text": "trong lòng (心) ông chủ bốc lửa,"
+      },
+      {
+        "ref": "result",
+        "text": "mặt đỏ gay, ông đập tay xuống bàn, quát cả nhà im;"
+      },
+      {
+        "ref": "result",
+        "text": "cơn ấy là giận, chữ 怒 (Nộ) nghĩa là giận, nổi cáu."
       }
     ]
   },
@@ -3909,6 +4034,81 @@
       }
     ]
   },
+  "抜": {
+    "parts": [
+      "手",
+      "友"
+    ],
+    "story": "Bàn tay (手) nắm chặt cổ cây, người bạn (友) đứng sau ghì vai, hai người ra sức nhổ bật cả gốc, rồi rút cây ra khỏi đất; chữ 抜 (Bạt) nghĩa là cạy, nạy, đẩy, gảy, nhổ cây, rút ra, cũng là đề bạt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bàn tay (手) nắm chặt cổ cây,"
+      },
+      {
+        "ref": "part2",
+        "text": "người bạn (友) đứng sau ghì vai,"
+      },
+      {
+        "ref": "result",
+        "text": "hai người ra sức nhổ bật cả gốc, rồi rút cây ra khỏi đất;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 抜 (Bạt) nghĩa là cạy, nạy, đẩy, gảy, nhổ cây, rút ra, cũng là đề bạt."
+      }
+    ]
+  },
+  "抱": {
+    "parts": [
+      "手",
+      "包"
+    ],
+    "story": "Đôi tay (手) vòng ra trước, chiếc túi vải (包) bọc trọn đứa bé, mẹ bế con vào lòng, ấp ủ hơi ấm suốt đêm; chữ 抱 (Bão) nghĩa là ôm ấp, bế, cũng là ấp ủ, vừa khít.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đôi tay (手) vòng ra trước,"
+      },
+      {
+        "ref": "part2",
+        "text": "chiếc túi vải (包) bọc trọn đứa bé,"
+      },
+      {
+        "ref": "result",
+        "text": "mẹ bế con vào lòng, ấp ủ hơi ấm suốt đêm;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 抱 (Bão) nghĩa là ôm ấp, bế, cũng là ấp ủ, vừa khít."
+      }
+    ]
+  },
+  "押": {
+    "parts": [
+      "手",
+      "由"
+    ],
+    "story": "Bàn tay (手) đặt lên tờ giấy, do (由) thiếu tiền nên phải ghi tên, người ấy ký nhận, đóng dấu, lấy chiếc xe làm vật cầm cố; chữ 押 (Áp) nghĩa là cầm cố, nợ, cược, đặt cọc, cũng là ký tên, đóng dấu, áp giải.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bàn tay (手) đặt lên tờ giấy,"
+      },
+      {
+        "ref": "part2",
+        "text": "do (由) thiếu tiền nên phải ghi tên,"
+      },
+      {
+        "ref": "result",
+        "text": "người ấy ký nhận, đóng dấu, lấy chiếc xe làm vật cầm cố;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 押 (Áp) nghĩa là cầm cố, nợ, cược, đặt cọc, cũng là ký tên, đóng dấu, áp giải."
+      }
+    ]
+  },
   "招": {
     "parts": [
       "手",
@@ -3977,6 +4177,31 @@
       {
         "ref": "result",
         "text": "chữ 指 (Chỉ) nghĩa là ngón tay, cũng là chỉ, trỏ."
+      }
+    ]
+  },
+  "捕": {
+    "parts": [
+      "手",
+      "甫"
+    ],
+    "story": "Năm ngón tay (手) thò xuống chậu nước, người đàn ông tự xưng Phủ (甫) rồi khom lưng, chụp đúng con cá to, giữ chặt trong lòng bàn tay; chữ 捕 (Bộ) nghĩa là bắt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Năm ngón tay (手) thò xuống chậu nước,"
+      },
+      {
+        "ref": "part2",
+        "text": "người đàn ông tự xưng Phủ (甫) rồi khom lưng,"
+      },
+      {
+        "ref": "result",
+        "text": "chụp đúng con cá to, giữ chặt trong lòng bàn tay;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 捕 (Bộ) nghĩa là bắt."
       }
     ]
   },
@@ -4390,6 +4615,31 @@
       }
     ]
   },
+  "晩": {
+    "parts": [
+      "日",
+      "免"
+    ],
+    "story": "Mặt trời (日) ngả sang màu đỏ, lũ trâu được miễn (免) cày ruộng, thong thả kéo nhau về chuồng, khói bếp bay lên trên mái lá; lúc ấy là buổi chiều, chữ 晩 (Vãn) nghĩa là buổi chiều.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mặt trời (日) ngả sang màu đỏ,"
+      },
+      {
+        "ref": "part2",
+        "text": "lũ trâu được miễn (免) cày ruộng,"
+      },
+      {
+        "ref": "result",
+        "text": "thong thả kéo nhau về chuồng, khói bếp bay lên trên mái lá;"
+      },
+      {
+        "ref": "result",
+        "text": "lúc ấy là buổi chiều, chữ 晩 (Vãn) nghĩa là buổi chiều."
+      }
+    ]
+  },
   "景": {
     "parts": [
       "日",
@@ -4629,6 +4879,31 @@
       {
         "ref": "result",
         "text": "chữ 束 (Thúc) nghĩa là bó, buộc."
+      }
+    ]
+  },
+  "杯": {
+    "parts": [
+      "木",
+      "不"
+    ],
+    "story": "Khúc gỗ (木) tròn được tiện nhẵn, không (不) mấy ai để ý nó đã thành hình, chỉ thấy một chiếc cốc nhỏ đặt trên mâm, rót đầy nước; chữ 杯 (Bôi) nghĩa là cái cốc, cái chén.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Khúc gỗ (木) tròn được tiện nhẵn,"
+      },
+      {
+        "ref": "part2",
+        "text": "không (不) mấy ai để ý nó đã thành hình,"
+      },
+      {
+        "ref": "result",
+        "text": "chỉ thấy một chiếc cốc nhỏ đặt trên mâm, rót đầy nước;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 杯 (Bôi) nghĩa là cái cốc, cái chén."
       }
     ]
   },
@@ -6563,6 +6838,31 @@
       }
     ]
   },
+  "腹": {
+    "parts": [
+      "肉",
+      "复"
+    ],
+    "story": "Miếng thịt (肉) nướng thơm lừng, ăn hết lại muốn phục (复) thêm một lượt, no căng, cái bụng tròn vo như quả bí; chữ 腹 (Phúc) nghĩa là bụng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Miếng thịt (肉) nướng thơm lừng,"
+      },
+      {
+        "ref": "part2",
+        "text": "ăn hết lại muốn phục (复) thêm một lượt,"
+      },
+      {
+        "ref": "result",
+        "text": "no căng, cái bụng tròn vo như quả bí;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 腹 (Phúc) nghĩa là bụng."
+      }
+    ]
+  },
   "舞": {
     "parts": [
       "丈",
@@ -6977,6 +7277,31 @@
       }
     ]
   },
+  "誤": {
+    "parts": [
+      "言",
+      "兄"
+    ],
+    "story": "Lời nói (言) vang lên giữa sân, anh trai (兄) đứng bên cạnh nghe nhầm tên, tưởng người khác gọi mình nên vội vàng chạy đi; nhầm lẫn như thế, chữ 誤 (Ngộ) nghĩa là nhầm, cũng là làm mê hoặc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lời nói (言) vang lên giữa sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "anh trai (兄) đứng bên cạnh nghe nhầm tên,"
+      },
+      {
+        "ref": "result",
+        "text": "tưởng người khác gọi mình nên vội vàng chạy đi;"
+      },
+      {
+        "ref": "result",
+        "text": "nhầm lẫn như thế, chữ 誤 (Ngộ) nghĩa là nhầm, cũng là làm mê hoặc."
+      }
+    ]
+  },
   "誰": {
     "parts": [
       "言",
@@ -7024,6 +7349,31 @@
       {
         "ref": "result",
         "text": "họ bàn bạc tới khi trăng lên, chữ 談 (Đàm) nghĩa là bàn bạc."
+      }
+    ]
+  },
+  "論": {
+    "parts": [
+      "言",
+      "倫"
+    ],
+    "story": "Các cụ quây chiếu rượu, lời nói (言) vang lên, chuyện luân thường (倫) được đem ra mổ xẻ, mỗi người một ý, cả buổi chiều vẫn chưa ngã ngũ; bàn bạc như vậy, chữ 論 (Luận) nghĩa là bàn bạc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Các cụ quây chiếu rượu, lời nói (言) vang lên,"
+      },
+      {
+        "ref": "part2",
+        "text": "chuyện luân thường (倫) được đem ra mổ xẻ,"
+      },
+      {
+        "ref": "result",
+        "text": "mỗi người một ý, cả buổi chiều vẫn chưa ngã ngũ;"
+      },
+      {
+        "ref": "result",
+        "text": "bàn bạc như vậy, chữ 論 (Luận) nghĩa là bàn bạc."
       }
     ]
   },
@@ -7863,6 +8213,31 @@
       }
     ]
   },
+  "除": {
+    "parts": [
+      "阜",
+      "余"
+    ],
+    "story": "Gò đất (阜) trước nhà cao dần, chỗ đất thừa (余) được đắp thành bậc, bước lên ba bậc là tới thềm, còn bao nhiêu rác thì gạt bỏ hết; chữ 除 (Trừ) nghĩa là thềm, cũng là loại bỏ, phép trừ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Gò đất (阜) trước nhà cao dần,"
+      },
+      {
+        "ref": "part2",
+        "text": "chỗ đất thừa (余) được đắp thành bậc,"
+      },
+      {
+        "ref": "result",
+        "text": "bước lên ba bậc là tới thềm, còn bao nhiêu rác thì gạt bỏ hết;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 除 (Trừ) nghĩa là thềm, cũng là loại bỏ, phép trừ."
+      }
+    ]
+  },
   "険": {
     "parts": [
       "阜",
@@ -8006,6 +8381,31 @@
       {
         "ref": "result",
         "text": "chữ 静 (Tĩnh) nghĩa là yên lặng, yên ổn."
+      }
+    ]
+  },
+  "頂": {
+    "parts": [
+      "丁",
+      "頁"
+    ],
+    "story": "Cậu con trai (丁) đứng dưới chân núi, tờ giấy (頁) vẽ đường lên tận nóc, cậu leo mãi, tới chỗ cao nhất thì đội tờ giấy lên đầu; chỗ ấy là đỉnh đầu, chữ 頂 (Đính) nghĩa là đỉnh đầu, chỗ cao nhất.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cậu con trai (丁) đứng dưới chân núi,"
+      },
+      {
+        "ref": "part2",
+        "text": "tờ giấy (頁) vẽ đường lên tận nóc,"
+      },
+      {
+        "ref": "result",
+        "text": "cậu leo mãi, tới chỗ cao nhất thì đội tờ giấy lên đầu;"
+      },
+      {
+        "ref": "result",
+        "text": "chỗ ấy là đỉnh đầu, chữ 頂 (Đính) nghĩa là đỉnh đầu, chỗ cao nhất."
       }
     ]
   },
