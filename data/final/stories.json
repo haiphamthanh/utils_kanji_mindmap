@@ -1743,6 +1743,31 @@
       }
     ]
   },
+  "俵": {
+    "parts": [
+      "仁",
+      "衣"
+    ],
+    "story": "Người giữ lòng thương (仁) mở rương áo cũ, lần lượt trao từng cái áo (衣) cho trẻ lạnh, mỗi nhà một phần, không ai bị bỏ sót; chữ 俵 (Biểu) nghĩa là ban phát, phân chia.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người giữ lòng thương (仁) mở rương áo cũ,"
+      },
+      {
+        "ref": "part2",
+        "text": "lần lượt trao từng cái áo (衣) cho trẻ lạnh,"
+      },
+      {
+        "ref": "result",
+        "text": "mỗi nhà một phần, không ai bị bỏ sót;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 俵 (Biểu) nghĩa là ban phát, phân chia."
+      }
+    ]
+  },
   "俺": {
     "parts": [
       "人",
@@ -3234,6 +3259,31 @@
       {
         "ref": "result",
         "text": "nhát cắt dứt khoát ấy là cắt đứt, chữ 割 (Cát) nghĩa là cắt đứt."
+      }
+    ]
+  },
+  "創": {
+    "parts": [
+      "人",
+      "召"
+    ],
+    "story": "Người (人) đứng giữa sân gọi lớn, kêu gọi (召) hàng xóm mang nước tới, vết dao cứa còn rỉ máu, người bị thương ngồi tựa cột; chữ 創 (Sang) nghĩa là đau, bị thương, cũng là mới.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) đứng giữa sân gọi lớn,"
+      },
+      {
+        "ref": "part2",
+        "text": "kêu gọi (召) hàng xóm mang nước tới,"
+      },
+      {
+        "ref": "result",
+        "text": "vết dao cứa còn rỉ máu, người bị thương ngồi tựa cột;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 創 (Sang) nghĩa là đau, bị thương, cũng là mới."
       }
     ]
   },
@@ -5500,6 +5550,31 @@
       }
     ]
   },
+  "垂": {
+    "parts": [
+      "千",
+      "土"
+    ],
+    "story": "Nghìn (千) cành liễu già bên bờ rủ xuống sát mặt đất (土) ẩm, gió thổi qua, cả hàng lá quét lên mặt sông; chữ 垂 (Thuỳ) nghĩa là rủ xuống.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nghìn (千) cành liễu già bên bờ"
+      },
+      {
+        "ref": "part2",
+        "text": "rủ xuống sát mặt đất (土) ẩm,"
+      },
+      {
+        "ref": "result",
+        "text": "gió thổi qua, cả hàng lá quét lên mặt sông;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 垂 (Thuỳ) nghĩa là rủ xuống."
+      }
+    ]
+  },
   "埋": {
     "parts": [
       "土",
@@ -5980,6 +6055,31 @@
       }
     ]
   },
+  "奏": {
+    "parts": [
+      "僕",
+      "大"
+    ],
+    "story": "Người đầy tớ (僕) ôm đàn quỳ trước điện, gảy khúc nhạc tâu lên vua lớn (大), tiếng đàn vang khắp sân, quần thần nín thở nghe; chữ 奏 (Tấu) nghĩa là tâu lên, cũng là tấu nhạc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người đầy tớ (僕) ôm đàn quỳ trước điện,"
+      },
+      {
+        "ref": "part2",
+        "text": "gảy khúc nhạc tâu lên vua lớn (大),"
+      },
+      {
+        "ref": "result",
+        "text": "tiếng đàn vang khắp sân, quần thần nín thở nghe;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 奏 (Tấu) nghĩa là tâu lên, cũng là tấu nhạc."
+      }
+    ]
+  },
   "契": {
     "parts": [
       "刀",
@@ -6339,6 +6439,31 @@
       }
     ]
   },
+  "姿": {
+    "parts": [
+      "次",
+      "女"
+    ],
+    "story": "Người đứng sau (次) khẽ vén rèm, một cô gái (女) bước ra dưới nắng, dáng đứng nghiêng nghiêng, tay khép trước ngực, ai nhìn cũng thấy dịu dàng; chữ 姿 (Tư) nghĩa là dáng dấp thuỳ mị, dáng vẻ, tư thế.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người đứng sau (次) khẽ vén rèm,"
+      },
+      {
+        "ref": "part2",
+        "text": "một cô gái (女) bước ra dưới nắng,"
+      },
+      {
+        "ref": "result",
+        "text": "dáng đứng nghiêng nghiêng, tay khép trước ngực, ai nhìn cũng thấy dịu dàng;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 姿 (Tư) nghĩa là dáng dấp thuỳ mị, dáng vẻ, tư thế."
+      }
+    ]
+  },
   "娘": {
     "parts": [
       "女",
@@ -6670,6 +6795,31 @@
       {
         "ref": "result",
         "text": "chữ 官 (Quan) nghĩa là quan, người làm việc cho nhà nước."
+      }
+    ]
+  },
+  "宙": {
+    "parts": [
+      "宀",
+      "由"
+    ],
+    "story": "Mái nhà (宀) trùm kín cả trong lẫn ngoài, bởi vì (由) thế, mưa gió chẳng lọt vào, ngôi nhà đứng đó từ đời ông bà tới nay, vẫn nguyên vẹn; chữ 宙 (Trụ) nghĩa là từ xưa tới nay.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mái nhà (宀) trùm kín cả trong lẫn ngoài,"
+      },
+      {
+        "ref": "part2",
+        "text": "bởi vì (由) thế, mưa gió chẳng lọt vào,"
+      },
+      {
+        "ref": "result",
+        "text": "ngôi nhà đứng đó từ đời ông bà tới nay, vẫn nguyên vẹn;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 宙 (Trụ) nghĩa là từ xưa tới nay."
       }
     ]
   },
@@ -7183,6 +7333,31 @@
       {
         "ref": "result",
         "text": "chữ 少 (Thiểu) nghĩa là kém, không đủ, ít ỏi."
+      }
+    ]
+  },
+  "就": {
+    "parts": [
+      "京",
+      "尤"
+    ],
+    "story": "Kinh đô (京) sáng đèn, xe ngựa nối đuôi, càng (尤) về khuya càng đông người tới, ai cũng theo dòng người ấy mà vào thành, chẳng ai đứng lại; chữ 就 (Tựu) nghĩa là nên, hay là, cũng là tới, theo.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Kinh đô (京) sáng đèn, xe ngựa nối đuôi,"
+      },
+      {
+        "ref": "part2",
+        "text": "càng (尤) về khuya càng đông người tới,"
+      },
+      {
+        "ref": "result",
+        "text": "ai cũng theo dòng người ấy mà vào thành, chẳng ai đứng lại;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 就 (Tựu) nghĩa là nên, hay là, cũng là tới, theo."
       }
     ]
   },
@@ -8950,6 +9125,31 @@
       }
     ]
   },
+  "忠": {
+    "parts": [
+      "中",
+      "心"
+    ],
+    "story": "Ở giữa (中) sân đình, một tấm bia đá, lòng (心) người dân khắc sâu tên vị quan, ông giữ đất này suốt bốn chục năm, chưa một lần bỏ việc; chữ 忠 (Trung) nghĩa là trung thành, làm hết bổn phận.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ở giữa (中) sân đình, một tấm bia đá,"
+      },
+      {
+        "ref": "part2",
+        "text": "lòng (心) người dân khắc sâu tên vị quan,"
+      },
+      {
+        "ref": "result",
+        "text": "ông giữ đất này suốt bốn chục năm, chưa một lần bỏ việc;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 忠 (Trung) nghĩa là trung thành, làm hết bổn phận."
+      }
+    ]
+  },
   "快": {
     "parts": [
       "心",
@@ -9193,6 +9393,31 @@
       {
         "ref": "result",
         "text": "cảm giác ấy là 恨 (Hận), nghĩa là giận, ghét."
+      }
+    ]
+  },
+  "恩": {
+    "parts": [
+      "因",
+      "心"
+    ],
+    "story": "Bởi một nguyên nhân (因) rất nhỏ, mà lòng (心) tôi nhớ mãi, bà hàng xóm đội mưa mang cho bát cháo khi tôi sốt, chẳng đòi gì; chữ 恩 (Ân) nghĩa là ơn huệ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bởi một nguyên nhân (因) rất nhỏ,"
+      },
+      {
+        "ref": "part2",
+        "text": "mà lòng (心) tôi nhớ mãi,"
+      },
+      {
+        "ref": "result",
+        "text": "bà hàng xóm đội mưa mang cho bát cháo khi tôi sốt, chẳng đòi gì;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 恩 (Ân) nghĩa là ơn huệ."
       }
     ]
   },
@@ -10259,6 +10484,31 @@
       }
     ]
   },
+  "拡": {
+    "parts": [
+      "手",
+      "広"
+    ],
+    "story": "Bàn tay (手) nắm lấy tấm vải bạt, kéo cho thật rộng (広) khắp mặt sân, cột dây bốn góc, cái lều phình ra, che được cả đám đông; chữ 拡 (Khuếch) nghĩa là mở rộng ra, nới rộng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bàn tay (手) nắm lấy tấm vải bạt,"
+      },
+      {
+        "ref": "part2",
+        "text": "kéo cho thật rộng (広) khắp mặt sân,"
+      },
+      {
+        "ref": "result",
+        "text": "cột dây bốn góc, cái lều phình ra, che được cả đám đông;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 拡 (Khuếch) nghĩa là mở rộng ra, nới rộng."
+      }
+    ]
+  },
   "括": {
     "parts": [
       "手",
@@ -10627,6 +10877,31 @@
       {
         "ref": "result",
         "text": "Chữ 提 (Đề) nghĩa là bày ra, kể ra, cũng là nắm lấy, mang, nhấc lên."
+      }
+    ]
+  },
+  "揮": {
+    "parts": [
+      "手",
+      "軍"
+    ],
+    "story": "Một bàn tay (手) giơ cao giữa trời, ra hiệu cho quân (軍) phía sau dừng lại, rồi phất mạnh, cờ phần phật, cả hàng ngũ quay đầu; chữ 揮 (Huy) nghĩa là xua, huơ, múa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một bàn tay (手) giơ cao giữa trời,"
+      },
+      {
+        "ref": "part2",
+        "text": "ra hiệu cho quân (軍) phía sau dừng lại,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi phất mạnh, cờ phần phật, cả hàng ngũ quay đầu;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 揮 (Huy) nghĩa là xua, huơ, múa."
       }
     ]
   },
@@ -12724,6 +12999,31 @@
       }
     ]
   },
+  "株": {
+    "parts": [
+      "木",
+      "未"
+    ],
+    "story": "Dưới gốc cây (木) già bên vệ đường, một mầm non chưa (未) nhú khỏi đất, người làm vườn đếm từng gốc, ghi vào sổ, cây nào cũng có tên; chữ 株 (Chu) nghĩa là gốc cây, cũng là gốc để đếm cây.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dưới gốc cây (木) già bên vệ đường,"
+      },
+      {
+        "ref": "part2",
+        "text": "một mầm non chưa (未) nhú khỏi đất,"
+      },
+      {
+        "ref": "result",
+        "text": "người làm vườn đếm từng gốc, ghi vào sổ, cây nào cũng có tên;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 株 (Chu) nghĩa là gốc cây, cũng là gốc để đếm cây."
+      }
+    ]
+  },
   "核": {
     "parts": [
       "休",
@@ -14655,6 +14955,31 @@
       }
     ]
   },
+  "源": {
+    "parts": [
+      "水",
+      "原"
+    ],
+    "story": "Dòng nước (水) rỉ ra từ vách núi, chảy xuống cánh đồng (原) khô nứt, mạch nhỏ thành suối, suối thành sông, cả làng đắp đập giữ lại; chữ 源 (Nguyên) nghĩa là nguồn nước, nguồn gốc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dòng nước (水) rỉ ra từ vách núi,"
+      },
+      {
+        "ref": "part2",
+        "text": "chảy xuống cánh đồng (原) khô nứt,"
+      },
+      {
+        "ref": "result",
+        "text": "mạch nhỏ thành suối, suối thành sông, cả làng đắp đập giữ lại;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 源 (Nguyên) nghĩa là nguồn nước, nguồn gốc."
+      }
+    ]
+  },
   "溶": {
     "parts": [
       "水",
@@ -14852,6 +15177,31 @@
       {
         "ref": "result",
         "text": "dòng sông ấy mang tên Hán, chữ 漢 (Hán) chỉ đời nhà Hán, sông Hán, sông Ngân Hà và người Trung Quốc nói chung."
+      }
+    ]
+  },
+  "潮": {
+    "parts": [
+      "水",
+      "月"
+    ],
+    "story": "Nước (水) ngoài cửa sông rút dần, khi mặt trăng (月) lên tới đỉnh cột buồm, rồi nước lại dâng, đẩy thuyền lên bãi, để lại vỏ sò trắng; chữ 潮 (Triều) nghĩa là thuỷ triều.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nước (水) ngoài cửa sông rút dần,"
+      },
+      {
+        "ref": "part2",
+        "text": "khi mặt trăng (月) lên tới đỉnh cột buồm,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi nước lại dâng, đẩy thuyền lên bãi, để lại vỏ sò trắng;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 潮 (Triều) nghĩa là thuỷ triều."
       }
     ]
   },
@@ -16391,6 +16741,56 @@
       {
         "ref": "result",
         "text": "chữ 盗 (Đạo) nghĩa là ăn trộm, ăn cắp, kẻ trộm."
+      }
+    ]
+  },
+  "盛": {
+    "parts": [
+      "成",
+      "皿"
+    ],
+    "story": "Cơm nấu xong (成), khói còn nghi ngút, bà bày lên mâm (皿) từng bát đầy, cá, canh, rau, món nào cũng đầy ắp, cả nhà ngồi quây quanh; chữ 盛 (Thịnh) nghĩa là có nhiều, đầy đủ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cơm nấu xong (成), khói còn nghi ngút,"
+      },
+      {
+        "ref": "part2",
+        "text": "bà bày lên mâm (皿) từng bát đầy,"
+      },
+      {
+        "ref": "result",
+        "text": "cá, canh, rau, món nào cũng đầy ắp, cả nhà ngồi quây quanh;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 盛 (Thịnh) nghĩa là có nhiều, đầy đủ."
+      }
+    ]
+  },
+  "盟": {
+    "parts": [
+      "明",
+      "皿"
+    ],
+    "story": "Trời sáng (明) rõ, cả bọn quỳ giữa sân, rót máu vào mâm (皿) đồng, chuyền tay nhau, ai cũng uống một ngụm, rồi đặt tay lên vai nhau thề không phản bội; chữ 盟 (Minh) nghĩa là uống máu thề, cũng là liên minh.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trời sáng (明) rõ, cả bọn quỳ giữa sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "rót máu vào mâm (皿) đồng, chuyền tay nhau,"
+      },
+      {
+        "ref": "result",
+        "text": "ai cũng uống một ngụm, rồi đặt tay lên vai nhau thề không phản bội;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 盟 (Minh) nghĩa là uống máu thề, cũng là liên minh."
       }
     ]
   },
