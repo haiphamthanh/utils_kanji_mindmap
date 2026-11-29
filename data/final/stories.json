@@ -546,6 +546,31 @@
       }
     ]
   },
+  "似": {
+    "parts": [
+      "人",
+      "丶"
+    ],
+    "story": "Một người (人) khách ngồi bên bến sông, chấm (丶) một nét mực lên tờ giấy ký, nét ấy giống hệt chữ ký của anh trai, ai nhìn cũng tưởng cùng một người; chữ 似 (Tự) nghĩa là như, giống như.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một người (人) khách ngồi bên bến sông,"
+      },
+      {
+        "ref": "part2",
+        "text": "chấm (丶) một nét mực lên tờ giấy ký,"
+      },
+      {
+        "ref": "result",
+        "text": "nét ấy giống hệt chữ ký của anh trai, ai nhìn cũng tưởng cùng một người;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 似 (Tự) nghĩa là như, giống như."
+      }
+    ]
+  },
   "位": {
     "parts": [
       "人",
@@ -1995,6 +2020,31 @@
       }
     ]
   },
+  "喜": {
+    "parts": [
+      "土",
+      "口"
+    ],
+    "story": "Mảnh đất (土) sau nhà vừa được san phẳng, mọi người mở miệng (口) nói cười rôm rả, đứa trẻ được quà cười toe, lòng ai cũng vui vẻ, ưa thích; chữ 喜 (Hỉ) nghĩa là thích, ưa thích, vui vẻ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mảnh đất (土) sau nhà vừa được san phẳng,"
+      },
+      {
+        "ref": "part2",
+        "text": "mọi người mở miệng (口) nói cười rôm rả,"
+      },
+      {
+        "ref": "result",
+        "text": "đứa trẻ được quà cười toe, lòng ai cũng vui vẻ, ưa thích;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 喜 (Hỉ) nghĩa là thích, ưa thích, vui vẻ."
+      }
+    ]
+  },
   "四": {
     "parts": [
       "囗",
@@ -2936,6 +2986,31 @@
       }
     ]
   },
+  "居": {
+    "parts": [
+      "尸",
+      "古"
+    ],
+    "story": "Phiến đá khắc hình thây người (尸) bên sân, cạnh gốc cây cổ (古) đã mấy trăm năm, vẫn có người dọn vào ở, tối tối thắp đèn bên cửa; chữ 居 (Cư) nghĩa là ở, cư trú.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Phiến đá khắc hình thây người (尸) bên sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "cạnh gốc cây cổ (古) đã mấy trăm năm,"
+      },
+      {
+        "ref": "result",
+        "text": "vẫn có người dọn vào ở, tối tối thắp đèn bên cửa;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 居 (Cư) nghĩa là ở, cư trú."
+      }
+    ]
+  },
   "屋": {
     "parts": [
       "尸",
@@ -3563,6 +3638,31 @@
       }
     ]
   },
+  "情": {
+    "parts": [
+      "心",
+      "月"
+    ],
+    "story": "Trong lòng (心) người mẹ nặng trĩu, khi mặt trăng (月) lên sau mái nhà, đứa con đi xa chưa về, nỗi nhớ dâng lên thành tình cảm khó nói; chữ 情 (Tình) nghĩa là tình cảm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trong lòng (心) người mẹ nặng trĩu,"
+      },
+      {
+        "ref": "part2",
+        "text": "khi mặt trăng (月) lên sau mái nhà,"
+      },
+      {
+        "ref": "result",
+        "text": "đứa con đi xa chưa về, nỗi nhớ dâng lên thành tình cảm khó nói;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 情 (Tình) nghĩa là tình cảm."
+      }
+    ]
+  },
   "想": {
     "parts": [
       "相",
@@ -3606,6 +3706,31 @@
       {
         "ref": "result",
         "text": "một ý nghĩ muốn chạy ùa ra sân; chữ 意 (Ý) nghĩa là ý, ý nghĩ, lòng dạ."
+      }
+    ]
+  },
+  "慣": {
+    "parts": [
+      "心",
+      "貫"
+    ],
+    "story": "Lòng (心) đứa bé còn lạ lẫm, ngày ngày qua sợi dây xâu tiền (貫) treo trước quán, lâu dần thành nếp, chẳng còn bỡ ngỡ; chữ 慣 (Quán) nghĩa là quen, nuông chiều.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lòng (心) đứa bé còn lạ lẫm,"
+      },
+      {
+        "ref": "part2",
+        "text": "ngày ngày qua sợi dây xâu tiền (貫)"
+      },
+      {
+        "ref": "result",
+        "text": "treo trước quán, lâu dần thành nếp, chẳng còn bỡ ngỡ;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 慣 (Quán) nghĩa là quen, nuông chiều."
       }
     ]
   },
@@ -3784,6 +3909,31 @@
       }
     ]
   },
+  "招": {
+    "parts": [
+      "手",
+      "召"
+    ],
+    "story": "Bàn tay (手) giơ cao trước cổng chợ, miệng gọi to mời (召) khách ghé vào, người bán hàng vẫy tay, khách dừng chân, cả quán rộn lên; chữ 招 (Chiêu) nghĩa là mời, vẫy tay gọi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bàn tay (手) giơ cao trước cổng chợ,"
+      },
+      {
+        "ref": "part2",
+        "text": "miệng gọi to mời (召) khách ghé vào,"
+      },
+      {
+        "ref": "result",
+        "text": "người bán hàng vẫy tay, khách dừng chân, cả quán rộn lên;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 招 (Chiêu) nghĩa là mời, vẫy tay gọi."
+      }
+    ]
+  },
   "持": {
     "parts": [
       "手",
@@ -3848,6 +3998,31 @@
       {
         "ref": "result",
         "text": "để nó phi nước đại; chữ 放 (Phóng) nghĩa là phóng, phi ngựa."
+      }
+    ]
+  },
+  "政": {
+    "parts": [
+      "止",
+      "攴"
+    ],
+    "story": "Giữa sân đình, trống đánh dừng (止) lại, ông lý đập nhẹ (攴) thước gỗ xuống bàn, rồi tuyên bố việc làng, việc của nhà nước phải theo lệ; chữ 政 (Chính) nghĩa là việc của nhà nước, chính trị.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Giữa sân đình, trống đánh dừng (止) lại,"
+      },
+      {
+        "ref": "part2",
+        "text": "ông lý đập nhẹ (攴) thước gỗ xuống bàn,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi tuyên bố việc làng, việc của nhà nước phải theo lệ;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 政 (Chính) nghĩa là việc của nhà nước, chính trị."
       }
     ]
   },
@@ -4382,6 +4557,31 @@
       }
     ]
   },
+  "最": {
+    "parts": [
+      "曰",
+      "取"
+    ],
+    "story": "Ông trưởng thôn đứng lên nói rằng (曰) ai muốn lấy (取) phần thóc cuối cùng thì phải đến sớm nhất, vì đó là chỗ hơn nhất, chót cùng; chữ 最 (Tối) nghĩa là cực kỳ, hơn nhất, chót.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ông trưởng thôn đứng lên nói rằng (曰)"
+      },
+      {
+        "ref": "part2",
+        "text": "ai muốn lấy (取) phần thóc cuối cùng"
+      },
+      {
+        "ref": "result",
+        "text": "thì phải đến sớm nhất, vì đó là chỗ hơn nhất, chót cùng;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 最 (Tối) nghĩa là cực kỳ, hơn nhất, chót."
+      }
+    ]
+  },
   "期": {
     "parts": [
       "其",
@@ -4772,6 +4972,56 @@
       {
         "ref": "result",
         "text": "chữ 決 (Quyết) nghĩa là khơi, tháo, vỡ đê, cũng là quyết tâm."
+      }
+    ]
+  },
+  "治": {
+    "parts": [
+      "水",
+      "台"
+    ],
+    "story": "Dòng nước (水) dẫn từ mương vào đồng, chảy qua cái đài (台) đá giữa sân, người ta đắp đê, chia nước cho từng thửa, cai trị cả vùng; chữ 治 (Trì) nghĩa là cai trị.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dòng nước (水) dẫn từ mương vào đồng,"
+      },
+      {
+        "ref": "part2",
+        "text": "chảy qua cái đài (台) đá giữa sân,"
+      },
+      {
+        "ref": "result",
+        "text": "người ta đắp đê, chia nước cho từng thửa, cai trị cả vùng;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 治 (Trì) nghĩa là cai trị."
+      }
+    ]
+  },
+  "法": {
+    "parts": [
+      "水",
+      "去"
+    ],
+    "story": "Nước (水) trong chum đặt trước sân đình, ai làm sai thì bị bỏ (去) ra ngoài, làng lập ra phép tắc, ai cũng theo khuôn phép ấy; chữ 法 (Pháp) nghĩa là phép tắc, khuôn phép, khuôn mẫu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nước (水) trong chum đặt trước sân đình,"
+      },
+      {
+        "ref": "part2",
+        "text": "ai làm sai thì bị bỏ (去) ra ngoài,"
+      },
+      {
+        "ref": "result",
+        "text": "làng lập ra phép tắc, ai cũng theo khuôn phép ấy;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 法 (Pháp) nghĩa là phép tắc, khuôn phép, khuôn mẫu."
       }
     ]
   },
@@ -5812,6 +6062,31 @@
       }
     ]
   },
+  "積": {
+    "parts": [
+      "禾",
+      "貝"
+    ],
+    "story": "Đồng lúa (禾) chín vàng trải tới chân núi, từng bao thóc đổi thành tiền (貝) xếp góc nhà, mỗi mùa lại dồn thêm một ít, chẳng mấy năm đã đầy kho; chữ 積 (Tích) nghĩa là chứa chất, dồn lại, cũng là tích của phép nhân.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đồng lúa (禾) chín vàng trải tới chân núi,"
+      },
+      {
+        "ref": "part2",
+        "text": "từng bao thóc đổi thành tiền (貝) xếp góc nhà,"
+      },
+      {
+        "ref": "result",
+        "text": "mỗi mùa lại dồn thêm một ít, chẳng mấy năm đã đầy kho;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 積 (Tích) nghĩa là chứa chất, dồn lại, cũng là tích của phép nhân."
+      }
+    ]
+  },
   "究": {
     "parts": [
       "穴",
@@ -5876,6 +6151,31 @@
       {
         "ref": "result",
         "text": "chữ 突 (Đột) nghĩa là phá tung, đột ngột bỗng nhiên, cũng chỉ ống khói."
+      }
+    ]
+  },
+  "笑": {
+    "parts": [
+      "竹",
+      "失"
+    ],
+    "story": "Bụi trúc (竹) sau nhà rung trong gió, đứa bé lỡ (失) tay làm rơi chiếc nón, cả nhà nhìn nhau rồi bật cười, tiếng cười vang khắp sân; chữ 笑 (Tiếu) nghĩa là cười.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bụi trúc (竹) sau nhà rung trong gió,"
+      },
+      {
+        "ref": "part2",
+        "text": "đứa bé lỡ (失) tay làm rơi chiếc nón,"
+      },
+      {
+        "ref": "result",
+        "text": "cả nhà nhìn nhau rồi bật cười, tiếng cười vang khắp sân;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 笑 (Tiếu) nghĩa là cười."
       }
     ]
   },
@@ -5996,6 +6296,31 @@
       }
     ]
   },
+  "給": {
+    "parts": [
+      "糸",
+      "合"
+    ],
+    "story": "Cuộn tơ (糸) mảnh vừa se xong, được gộp (合) chung với mấy cuộn khác, mang ra chợ chia cho từng nhà, ai cũng vừa đủ dùng; chữ 給 (Cấp) nghĩa là đủ dùng, cấp phát.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cuộn tơ (糸) mảnh vừa se xong,"
+      },
+      {
+        "ref": "part2",
+        "text": "được gộp (合) chung với mấy cuộn khác,"
+      },
+      {
+        "ref": "result",
+        "text": "mang ra chợ chia cho từng nhà, ai cũng vừa đủ dùng;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 給 (Cấp) nghĩa là đủ dùng, cấp phát."
+      }
+    ]
+  },
   "絶": {
     "parts": [
       "糸",
@@ -6043,6 +6368,31 @@
       {
         "ref": "result",
         "text": "chữ 罪 (Tội) nghĩa là tội lỗi."
+      }
+    ]
+  },
+  "置": {
+    "parts": [
+      "网",
+      "直"
+    ],
+    "story": "Tấm lưới (网) cũ được phơi trên cọc, kéo thẳng (直) cho khỏi rối, rồi đặt ngay ngắn xuống góc sân, để dành cho mùa cá tới; chữ 置 (Trí) nghĩa là đặt, để, bày.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm lưới (网) cũ được phơi trên cọc,"
+      },
+      {
+        "ref": "part2",
+        "text": "kéo thẳng (直) cho khỏi rối,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi đặt ngay ngắn xuống góc sân, để dành cho mùa cá tới;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 置 (Trí) nghĩa là đặt, để, bày."
       }
     ]
   },
@@ -7634,6 +7984,31 @@
       }
     ]
   },
+  "静": {
+    "parts": [
+      "月",
+      "争"
+    ],
+    "story": "Mặt trăng (月) lên khỏi rặng tre, hai nhà bên sông thôi tranh (争) giành nhau, ngõ xóm không còn tiếng nói, chỉ nghe tiếng chó sủa xa xa; chữ 静 (Tĩnh) nghĩa là yên lặng, yên ổn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mặt trăng (月) lên khỏi rặng tre,"
+      },
+      {
+        "ref": "part2",
+        "text": "hai nhà bên sông thôi tranh (争) giành nhau,"
+      },
+      {
+        "ref": "result",
+        "text": "ngõ xóm không còn tiếng nói, chỉ nghe tiếng chó sủa xa xa;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 静 (Tĩnh) nghĩa là yên lặng, yên ổn."
+      }
+    ]
+  },
   "頭": {
     "parts": [
       "豆",
@@ -7673,6 +8048,31 @@
       {
         "ref": "result",
         "text": "rồi treo trước lớp, học trò nhìn thấy như in trên trán; chữ 題 (Đề) nghĩa là trán, cũng là đề bài, tiêu đề."
+      }
+    ]
+  },
+  "願": {
+    "parts": [
+      "原",
+      "頁"
+    ],
+    "story": "Cánh đồng (原) mênh mông trước cổng làng, một trang giấy (頁) nhỏ kẹp trong sổ, trong đó ghi điều mong muốn của cả nhà, cầu mùa màng tốt tươi; chữ 願 (Nguyện) nghĩa là mong muốn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cánh đồng (原) mênh mông trước cổng làng,"
+      },
+      {
+        "ref": "part2",
+        "text": "một trang giấy (頁) nhỏ kẹp trong sổ,"
+      },
+      {
+        "ref": "result",
+        "text": "trong đó ghi điều mong muốn của cả nhà, cầu mùa màng tốt tươi;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 願 (Nguyện) nghĩa là mong muốn."
       }
     ]
   },
