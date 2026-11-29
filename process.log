@@ -40,3 +40,4 @@
 2026-11-29  public/js/triple.js  thêm expand/collapse cho khối công thức (tóm tắt 1 hàng A + B = C, mặc định thu gọn, reset khi đổi chữ)
 2026-11-29  public/style.css  style tóm tắt công thức .tf-head/.tf-summary/.tf-char, chuyển flex 3 thẻ sang .tf-cards
 2026-11-29  readme.md  cập nhật mô tả công thức thu gọn/mở rộng
+2026-11-29  public/js/triple.js  graph: hiển thị đầy đủ nội dung kết quả (bỏ giới hạn 3 dòng gây "…"), wrap 26 ký tự và tự nới chiều cao SVG

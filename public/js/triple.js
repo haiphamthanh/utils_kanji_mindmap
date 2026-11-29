@@ -188,13 +188,14 @@ export function buildStoryGraphSvg({
     )}</text>`);
   })(root);
 
+  // Kết quả hiển thị đầy đủ (không cắt "…"), xuống dòng gọn trong cột phải.
   const resultLines = wrapSvgLines(
     rootBeats
       .filter((b) => b.ref === "result")
       .map((b) => b.text)
       .join(" "),
-    22,
-    3
+    26,
+    10
   );
 
   // Kết quả đặt dưới node gốc, nhưng tránh đè lên nhãn cạnh gần cột phải.
@@ -215,7 +216,9 @@ export function buildStoryGraphSvg({
 
   const height = Math.max(
     leafY + 10,
-    resultLines.length ? resultY + 16 : 0,
+    resultLines.length
+      ? resultY + (resultLines.length - 1) * 12.5 + 16
+      : 0,
     300
   );
 
