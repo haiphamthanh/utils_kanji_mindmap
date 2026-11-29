@@ -18971,6 +18971,31 @@
       }
     ]
   },
+  "致": {
+    "parts": [
+      "至",
+      "攴"
+    ],
+    "story": "Người thư lại đi đến (至) cuối con đường đất, cúi xuống đánh khẽ (攴) vào vai người đưa thư, rồi mở túi, đếm từng phong thư, ghi từng dòng, không sót một chữ; làm tới nơi tới chốn như thế là 致 (Trí), nghĩa là suy cho đến cùng, đem lại, đưa đến, cũng là tỉ mỉ, kỹ càng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người thư lại đi đến (至) cuối con đường đất,"
+      },
+      {
+        "ref": "part2",
+        "text": "cúi xuống đánh khẽ (攴) vào vai người đưa thư,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi mở túi, đếm từng phong thư, ghi từng dòng, không sót một chữ;"
+      },
+      {
+        "ref": "result",
+        "text": "làm tới nơi tới chốn như thế là 致 (Trí), nghĩa là suy cho đến cùng, đem lại, đưa đến, cũng là tỉ mỉ, kỹ càng."
+      }
+    ]
+  },
   "舞": {
     "parts": [
       "丈",
@@ -19021,6 +19046,56 @@
       }
     ]
   },
+  "舶": {
+    "parts": [
+      "舟",
+      "白"
+    ],
+    "story": "Con thuyền (舟) gỗ nặng nề cập bến, cánh buồm (白) trắng căng phồng trong nắng, khoang chứa đầy hàng, thủy thủ buộc dây quanh cọc; chiếc ấy là 舶 (Bạc), nghĩa là thuyền lớn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con thuyền (舟) gỗ nặng nề cập bến,"
+      },
+      {
+        "ref": "part2",
+        "text": "cánh buồm (白) trắng căng phồng trong nắng,"
+      },
+      {
+        "ref": "result",
+        "text": "khoang chứa đầy hàng, thủy thủ buộc dây quanh cọc;"
+      },
+      {
+        "ref": "result",
+        "text": "chiếc ấy là 舶 (Bạc), nghĩa là thuyền lớn."
+      }
+    ]
+  },
+  "舷": {
+    "parts": [
+      "舟",
+      "玄"
+    ],
+    "story": "Mạn thuyền (舟) gỗ được sơn bóng, một lớp màu đen (玄) phủ kín thành gỗ, sóng vỗ ì ầm, người lái tựa lưng giữ bánh lái; bên hông ấy của con thuyền là 舷 (Huyền), nghĩa là mạn thuyền.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mạn thuyền (舟) gỗ được sơn bóng,"
+      },
+      {
+        "ref": "part2",
+        "text": "một lớp màu đen (玄) phủ kín thành gỗ,"
+      },
+      {
+        "ref": "result",
+        "text": "sóng vỗ ì ầm, người lái tựa lưng giữ bánh lái;"
+      },
+      {
+        "ref": "result",
+        "text": "bên hông ấy của con thuyền là 舷 (Huyền), nghĩa là mạn thuyền."
+      }
+    ]
+  },
   "船": {
     "parts": [
       "舟",
@@ -19042,6 +19117,56 @@
       }
     ]
   },
+  "芝": {
+    "parts": [
+      "艸",
+      "丶"
+    ],
+    "story": "Bụi cỏ (艸) mọc um tùm ven bãi, người hái thuốc chấm (丶) một dấu đỏ vào gốc, rồi ngắt lá đưa lên mũi, mùi thơm dịu lan ra; loài ấy là 芝 (Chi), một loại cỏ thơm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bụi cỏ (艸) mọc um tùm ven bãi,"
+      },
+      {
+        "ref": "part2",
+        "text": "người hái thuốc chấm (丶) một dấu đỏ vào gốc,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi ngắt lá đưa lên mũi, mùi thơm dịu lan ra;"
+      },
+      {
+        "ref": "result",
+        "text": "loài ấy là 芝 (Chi), một loại cỏ thơm."
+      }
+    ]
+  },
+  "芯": {
+    "parts": [
+      "艸",
+      "心"
+    ],
+    "story": "Đám cỏ (艸) khô bện lại, luồn qua lỗ đồng, ngâm dầu, lửa bén, tim (心) đèn đỏ rực, soi tỏ mặt bà đang khâu áo bên khung cửa; sợi ấy là 芯 (Tâm), nghĩa là bấc đèn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đám cỏ (艸) khô bện lại, luồn qua lỗ đồng,"
+      },
+      {
+        "ref": "part2",
+        "text": "ngâm dầu, lửa bén, tim (心) đèn đỏ rực,"
+      },
+      {
+        "ref": "result",
+        "text": "soi tỏ mặt bà đang khâu áo bên khung cửa;"
+      },
+      {
+        "ref": "result",
+        "text": "sợi ấy là 芯 (Tâm), nghĩa là bấc đèn."
+      }
+    ]
+  },
   "花": {
     "parts": [
       "艸",
@@ -19060,6 +19185,31 @@
       {
         "ref": "result",
         "text": "nở ra những bông hoa; chữ 花 (Hoa) nghĩa là bông hoa."
+      }
+    ]
+  },
+  "芳": {
+    "parts": [
+      "艸",
+      "方"
+    ],
+    "story": "Vườn nhà trồng một luống cỏ (艸) lạ, hoa nở về phía (方) gió, cánh nhỏ li ti, sáng ra cả sân thơm ngát, ong bay rối rít; hương ấy là 芳 (Phương), nghĩa là thơm ngát.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Vườn nhà trồng một luống cỏ (艸) lạ,"
+      },
+      {
+        "ref": "part2",
+        "text": "hoa nở về phía (方) gió, cánh nhỏ li ti,"
+      },
+      {
+        "ref": "result",
+        "text": "sáng ra cả sân thơm ngát, ong bay rối rít;"
+      },
+      {
+        "ref": "result",
+        "text": "hương ấy là 芳 (Phương), nghĩa là thơm ngát."
       }
     ]
   },
@@ -19110,6 +19260,31 @@
       {
         "ref": "result",
         "text": "mầm non ấy là 芽 (Nha), tức mầm, chồi."
+      }
+    ]
+  },
+  "苗": {
+    "parts": [
+      "艸",
+      "田"
+    ],
+    "story": "Mưa xuân thấm, cỏ (艸) non phủ kín bờ, dưới ruộng (田) nước lấp lánh, mạ nhú xanh, bà con cúi lưng cấy từng khóm một; những cây ấy là 苗 (Miêu), nghĩa là lúa non, mầm, mầm mống.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mưa xuân thấm, cỏ (艸) non phủ kín bờ,"
+      },
+      {
+        "ref": "part2",
+        "text": "dưới ruộng (田) nước lấp lánh, mạ nhú xanh,"
+      },
+      {
+        "ref": "result",
+        "text": "bà con cúi lưng cấy từng khóm một;"
+      },
+      {
+        "ref": "result",
+        "text": "những cây ấy là 苗 (Miêu), nghĩa là lúa non, mầm, mầm mống."
       }
     ]
   },
@@ -19280,6 +19455,31 @@
       }
     ]
   },
+  "華": {
+    "parts": [
+      "艸",
+      "丨"
+    ],
+    "story": "Giữa cỏ (艸) ven hồ, cành hoa vươn cao, nét xổ (丨) dựng thẳng như sống lưng, cánh hoa ướt đẫm sương mai, đẹp đến mức ai qua cũng dừng ngắm; vẻ ấy là 華 (Hoa), nghĩa là đẹp, cũng chỉ quầng trăng, quầng mặt trời, người Trung Quốc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Giữa cỏ (艸) ven hồ, cành hoa vươn cao,"
+      },
+      {
+        "ref": "part2",
+        "text": "nét xổ (丨) dựng thẳng như sống lưng,"
+      },
+      {
+        "ref": "result",
+        "text": "cánh hoa ướt đẫm sương mai, đẹp đến mức ai qua cũng dừng ngắm;"
+      },
+      {
+        "ref": "result",
+        "text": "vẻ ấy là 華 (Hoa), nghĩa là đẹp, cũng chỉ quầng trăng, quầng mặt trời, người Trung Quốc."
+      }
+    ]
+  },
   "著": {
     "parts": [
       "艸",
@@ -19327,6 +19527,106 @@
       {
         "ref": "result",
         "text": "đó là cây thuốc chữa bệnh, chữ 薬 (Dược)."
+      }
+    ]
+  },
+  "虎": {
+    "parts": [
+      "虚",
+      "八"
+    ],
+    "story": "Khoảng trống (虚) giữa rừng, chỉ đất ẩm, tám (八) dấu chân lớn in sâu trên nền cỏ, bỗng một tiếng gầm làm rung lá, con hổ vằn bước ra, mắt sáng quắc; nó là 虎 (Hổ), nghĩa là con hổ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Khoảng trống (虚) giữa rừng, chỉ đất ẩm,"
+      },
+      {
+        "ref": "part2",
+        "text": "tám (八) dấu chân lớn in sâu trên nền cỏ,"
+      },
+      {
+        "ref": "result",
+        "text": "bỗng một tiếng gầm làm rung lá, con hổ vằn bước ra, mắt sáng quắc;"
+      },
+      {
+        "ref": "result",
+        "text": "nó là 虎 (Hổ), nghĩa là con hổ."
+      }
+    ]
+  },
+  "虹": {
+    "parts": [
+      "虫",
+      "工"
+    ],
+    "story": "Mưa vừa tạnh, lũ sâu bọ (虫) bò lên lá khoai, trên trời như có người thợ (工) bắc cây cầu, cầu bảy sắc cong vòng, bắc từ bờ này sang bờ kia; cầu ấy là 虹 (Hồng), nghĩa là cầu vồng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mưa vừa tạnh, lũ sâu bọ (虫) bò lên lá khoai,"
+      },
+      {
+        "ref": "part2",
+        "text": "trên trời như có người thợ (工) bắc cây cầu,"
+      },
+      {
+        "ref": "result",
+        "text": "cầu bảy sắc cong vòng, bắc từ bờ này sang bờ kia;"
+      },
+      {
+        "ref": "result",
+        "text": "cầu ấy là 虹 (Hồng), nghĩa là cầu vồng."
+      }
+    ]
+  },
+  "蚊": {
+    "parts": [
+      "虫",
+      "文"
+    ],
+    "story": "Đêm hè, lũ sâu bọ (虫) bay vo ve bên đèn, một con đậu lên trang văn (文) đang viết dở, rồi chích vào cổ tay, để lại nốt đỏ ngứa; con ấy là 蚊 (Văn), nghĩa là con muỗi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đêm hè, lũ sâu bọ (虫) bay vo ve bên đèn,"
+      },
+      {
+        "ref": "part2",
+        "text": "một con đậu lên trang văn (文) đang viết dở,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi chích vào cổ tay, để lại nốt đỏ ngứa;"
+      },
+      {
+        "ref": "result",
+        "text": "con ấy là 蚊 (Văn), nghĩa là con muỗi."
+      }
+    ]
+  },
+  "融": {
+    "parts": [
+      "鬲",
+      "虫"
+    ],
+    "story": "Cái đỉnh (鬲) đồng nấu nước dùng trên bếp, ai đó thả nhầm một con sâu (虫) vào nồi, nước sôi, nó mềm ra và tan biến, chẳng còn dấu vết; chữ 融 (Dung) nghĩa là tan ra, hoà tan, lưu thông.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cái đỉnh (鬲) đồng nấu nước dùng trên bếp,"
+      },
+      {
+        "ref": "part2",
+        "text": "ai đó thả nhầm một con sâu (虫) vào nồi,"
+      },
+      {
+        "ref": "result",
+        "text": "nước sôi, nó mềm ra và tan biến, chẳng còn dấu vết;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 融 (Dung) nghĩa là tan ra, hoà tan, lưu thông."
       }
     ]
   },
@@ -19402,6 +19702,81 @@
       {
         "ref": "result",
         "text": "việc canh gác ấy là 衛 (Vệ), nghĩa là bảo vệ, phòng giữ."
+      }
+    ]
+  },
+  "衡": {
+    "parts": [
+      "行",
+      "魚"
+    ],
+    "story": "Trên dãy (行) bàn gỗ ở chợ cá buổi sớm, người bán móc con cá (魚) lên cân, quả cân lắc lư một lát rồi đứng yên ngang tầm mắt; dụng cụ ấy là 衡 (Hành), nghĩa là cái cân, cân đồ vật.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trên dãy (行) bàn gỗ ở chợ cá buổi sớm,"
+      },
+      {
+        "ref": "part2",
+        "text": "người bán móc con cá (魚) lên cân,"
+      },
+      {
+        "ref": "result",
+        "text": "quả cân lắc lư một lát rồi đứng yên ngang tầm mắt;"
+      },
+      {
+        "ref": "result",
+        "text": "dụng cụ ấy là 衡 (Hành), nghĩa là cái cân, cân đồ vật."
+      }
+    ]
+  },
+  "衰": {
+    "parts": [
+      "衣",
+      "口"
+    ],
+    "story": "Chiếc áo (衣) cũ treo lâu ngày trước hiên, người đàn bà đứng nơi cửa, miệng (口) gọi con, tiếng yếu dần, sức cũng mòn theo năm tháng; cảnh ấy là 衰 (Suy), nghĩa là giảm bớt, suy vong, cũng là áo tang.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chiếc áo (衣) cũ treo lâu ngày trước hiên,"
+      },
+      {
+        "ref": "part2",
+        "text": "người đàn bà đứng nơi cửa, miệng (口) gọi con,"
+      },
+      {
+        "ref": "result",
+        "text": "tiếng yếu dần, sức cũng mòn theo năm tháng;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy là 衰 (Suy), nghĩa là giảm bớt, suy vong, cũng là áo tang."
+      }
+    ]
+  },
+  "衷": {
+    "parts": [
+      "衣",
+      "中"
+    ],
+    "story": "Bộ áo (衣) lót may kín, đường chỉ chạy đúng giữa (中) tấm lưng, không lệch một phân, mặc vào thấy êm, đứng soi gương cũng ngay ngắn; nết ấy là 衷 (Trung), nghĩa là vừa phải, tốt lành, ngay thẳng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bộ áo (衣) lót may kín, đường chỉ chạy"
+      },
+      {
+        "ref": "part2",
+        "text": "đúng giữa (中) tấm lưng, không lệch một phân,"
+      },
+      {
+        "ref": "result",
+        "text": "mặc vào thấy êm, đứng soi gương cũng ngay ngắn;"
+      },
+      {
+        "ref": "result",
+        "text": "nết ấy là 衷 (Trung), nghĩa là vừa phải, tốt lành, ngay thẳng."
       }
     ]
   },
@@ -19502,6 +19877,31 @@
       {
         "ref": "result",
         "text": "phía ấy là ở trong, cũng là lần lót áo, chữ 裏 (Lí)."
+      }
+    ]
+  },
+  "裕": {
+    "parts": [
+      "衣",
+      "谷"
+    ],
+    "story": "Trong rương, áo (衣) xếp chồng cao tới nóc, vải vóc và chăn màn chất đầy trong hang (谷), cả nhà chẳng phải lo gì những ngày mưa dài; nhà ấy là 裕 (Dụ), nghĩa là nhiều đồ đạc, giàu có, cũng là thong thả.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trong rương, áo (衣) xếp chồng cao tới nóc,"
+      },
+      {
+        "ref": "part2",
+        "text": "vải vóc và chăn màn chất đầy trong hang (谷),"
+      },
+      {
+        "ref": "result",
+        "text": "cả nhà chẳng phải lo gì những ngày mưa dài;"
+      },
+      {
+        "ref": "result",
+        "text": "nhà ấy là 裕 (Dụ), nghĩa là nhiều đồ đạc, giàu có, cũng là thong thả."
       }
     ]
   },
