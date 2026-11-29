@@ -771,6 +771,56 @@
       }
     ]
   },
+  "伸": {
+    "parts": [
+      "人",
+      "由"
+    ],
+    "story": "Người (人) thợ ngồi lâu, lưng mỏi, do (由) vậy anh đứng dậy duỗi tay, vai mở ra, từng đốt xương kêu răng rắc; động tác ấy là 伸 (Thân), cũng là bày tỏ, kể rõ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) thợ ngồi lâu, lưng mỏi,"
+      },
+      {
+        "ref": "part2",
+        "text": "do (由) vậy anh đứng dậy duỗi tay,"
+      },
+      {
+        "ref": "result",
+        "text": "vai mở ra, từng đốt xương kêu răng rắc;"
+      },
+      {
+        "ref": "result",
+        "text": "động tác ấy là 伸 (Thân), cũng là bày tỏ, kể rõ."
+      }
+    ]
+  },
+  "伺": {
+    "parts": [
+      "人",
+      "号"
+    ],
+    "story": "Người (人) đứng nép bên cột điện, mắt dõi tấm biển hiệu (号) bên kia đường, ai bước ra cũng bị anh ghi vào sổ, chờ đúng lúc; việc ấy là 伺 (Tý), nghĩa là chờ đợi, dò xét.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) đứng nép bên cột điện,"
+      },
+      {
+        "ref": "part2",
+        "text": "mắt dõi tấm biển hiệu (号) bên kia đường,"
+      },
+      {
+        "ref": "result",
+        "text": "ai bước ra cũng bị anh ghi vào sổ, chờ đúng lúc;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là 伺 (Tý), nghĩa là chờ đợi, dò xét."
+      }
+    ]
+  },
   "似": {
     "parts": [
       "人",
@@ -1260,6 +1310,31 @@
       }
     ]
   },
+  "傾": {
+    "parts": [
+      "人",
+      "頃"
+    ],
+    "story": "Người (人) gánh nước leo lên dốc, mảnh đất (頃) hẹp, chỉ nửa bước chân, thùng nước nghiêng đi, vai anh dốc hết sức giữ; thế đứng ấy là 傾 (Khuynh), nghĩa là nghiêng, đè úp.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) gánh nước leo lên dốc,"
+      },
+      {
+        "ref": "part2",
+        "text": "mảnh đất (頃) hẹp, chỉ nửa bước chân,"
+      },
+      {
+        "ref": "result",
+        "text": "thùng nước nghiêng đi, vai anh dốc hết sức giữ;"
+      },
+      {
+        "ref": "result",
+        "text": "thế đứng ấy là 傾 (Khuynh), nghĩa là nghiêng, đè úp."
+      }
+    ]
+  },
   "像": {
     "parts": [
       "人",
@@ -1658,6 +1733,31 @@
       {
         "ref": "result",
         "text": "chữ 冷 (Lãnh) nghĩa là lạnh lẽo, lặng lẽ."
+      }
+    ]
+  },
+  "凍": {
+    "parts": [
+      "木",
+      "日"
+    ],
+    "story": "Gốc cây (木) ven đường phủ một lớp trắng, mặt trời (日) mùa đông lên muộn, yếu ớt, vũng nước đọng cứng lại, long lanh như thủy tinh; cảnh ấy là đóng băng, chữ 凍 (Đống), cũng là nước đá.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Gốc cây (木) ven đường phủ một lớp trắng,"
+      },
+      {
+        "ref": "part2",
+        "text": "mặt trời (日) mùa đông lên muộn, yếu ớt,"
+      },
+      {
+        "ref": "result",
+        "text": "vũng nước đọng cứng lại, long lanh như thủy tinh;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy là đóng băng, chữ 凍 (Đống), cũng là nước đá."
       }
     ]
   },
@@ -2895,6 +2995,31 @@
       {
         "ref": "result",
         "text": "chữ 否 (Phủ) nghĩa là không, cũng là khổ cực."
+      }
+    ]
+  },
+  "含": {
+    "parts": [
+      "人",
+      "号"
+    ],
+    "story": "Người (人) mẹ bế đứa nhỏ, nó gào (号) vì đói, nước mắt xuống cằm, mẹ dỗ, nó nuốt nước mắt, miệng vẫn chứa vị mặn; cái cằm ấy là 含 (Hàm), cũng là nuốt, chứa đựng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) mẹ bế đứa nhỏ,"
+      },
+      {
+        "ref": "part2",
+        "text": "nó gào (号) vì đói, nước mắt xuống cằm,"
+      },
+      {
+        "ref": "result",
+        "text": "mẹ dỗ, nó nuốt nước mắt, miệng vẫn chứa vị mặn;"
+      },
+      {
+        "ref": "result",
+        "text": "cái cằm ấy là 含 (Hàm), cũng là nuốt, chứa đựng."
       }
     ]
   },
@@ -9628,6 +9753,31 @@
       }
     ]
   },
+  "砂": {
+    "parts": [
+      "石",
+      "少"
+    ],
+    "story": "Hòn đá (石) bị búa đập vụn, chỉ còn ít ỏi (少) hạt sỏi nhỏ, gió cuốn tung lên thành bãi cát ven sông; những hạt đá vụn ấy là 砂 (Sa), cũng gọi là cát, sạn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Hòn đá (石) bị búa đập vụn,"
+      },
+      {
+        "ref": "part2",
+        "text": "chỉ còn ít ỏi (少) hạt sỏi nhỏ,"
+      },
+      {
+        "ref": "result",
+        "text": "gió cuốn tung lên thành bãi cát ven sông;"
+      },
+      {
+        "ref": "result",
+        "text": "những hạt đá vụn ấy là 砂 (Sa), cũng gọi là cát, sạn."
+      }
+    ]
+  },
   "研": {
     "parts": [
       "石",
@@ -10325,6 +10475,31 @@
       }
     ]
   },
+  "簡": {
+    "parts": [
+      "竹",
+      "間"
+    ],
+    "story": "Thẻ tre (竹) buộc thành từng tập, người viết để trống một khoảng (間), chỉ ghi vài chữ cần thiết, lược bớt cho gọn; tập thẻ ấy là 簡 (Giản), nghĩa là đơn giản hoá, cũng là thẻ tre để viết.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thẻ tre (竹) buộc thành từng tập,"
+      },
+      {
+        "ref": "part2",
+        "text": "người viết để trống một khoảng (間),"
+      },
+      {
+        "ref": "result",
+        "text": "chỉ ghi vài chữ cần thiết, lược bớt cho gọn;"
+      },
+      {
+        "ref": "result",
+        "text": "tập thẻ ấy là 簡 (Giản), nghĩa là đơn giản hoá, cũng là thẻ tre để viết."
+      }
+    ]
+  },
   "粉": {
     "parts": [
       "米",
@@ -10422,6 +10597,31 @@
       {
         "ref": "result",
         "text": "màu ấy là màu hồng, màu đỏ, chữ 紅 (Hồng)."
+      }
+    ]
+  },
+  "純": {
+    "parts": [
+      "糸",
+      "屯"
+    ],
+    "story": "Sợi tơ (糸) trắng được chải thật kỹ, qua bao gian nan (屯) người thợ mới se xong, tơ không lẫn một sợi màu, mềm và óng; tấm lụa ấy thuần tuý, chữ 純 (Thuần), không có loại khác.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sợi tơ (糸) trắng được chải thật kỹ,"
+      },
+      {
+        "ref": "part2",
+        "text": "qua bao gian nan (屯) người thợ mới se xong,"
+      },
+      {
+        "ref": "result",
+        "text": "tơ không lẫn một sợi màu, mềm và óng;"
+      },
+      {
+        "ref": "result",
+        "text": "tấm lụa ấy thuần tuý, chữ 純 (Thuần), không có loại khác."
       }
     ]
   },
@@ -10693,6 +10893,31 @@
       {
         "ref": "result",
         "text": "chữ 置 (Trí) nghĩa là đặt, để, bày."
+      }
+    ]
+  },
+  "署": {
+    "parts": [
+      "网",
+      "暑"
+    ],
+    "story": "Cái lưới (网) giăng che nắng trên hiên, nắng gắt (暑), người ngồi trong ký giấy, rồi nhận chức tạm vài tháng, bàn giấy kê sát cửa; nơi ấy là 署 (Thự), chỗ làm việc, cũng là ký tên.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cái lưới (网) giăng che nắng trên hiên,"
+      },
+      {
+        "ref": "part2",
+        "text": "nắng gắt (暑), người ngồi trong ký giấy,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi nhận chức tạm vài tháng, bàn giấy kê sát cửa;"
+      },
+      {
+        "ref": "result",
+        "text": "nơi ấy là 署 (Thự), chỗ làm việc, cũng là ký tên."
       }
     ]
   },
@@ -11088,6 +11313,31 @@
       }
     ]
   },
+  "臓": {
+    "parts": [
+      "肉",
+      "蔵"
+    ],
+    "story": "Miếng thịt (肉) mổ ra còn nóng, bên trong chứa (蔵) từng khối đỏ sẫm, tim, gan, phổi xếp gọn trong lồng ngực; những khối ấy là nội tạng, chữ 臓 (Tạng).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Miếng thịt (肉) mổ ra còn nóng,"
+      },
+      {
+        "ref": "part2",
+        "text": "bên trong chứa (蔵) từng khối đỏ sẫm,"
+      },
+      {
+        "ref": "result",
+        "text": "tim, gan, phổi xếp gọn trong lồng ngực;"
+      },
+      {
+        "ref": "result",
+        "text": "những khối ấy là nội tạng, chữ 臓 (Tạng)."
+      }
+    ]
+  },
   "舞": {
     "parts": [
       "丈",
@@ -11347,6 +11597,31 @@
       }
     ]
   },
+  "著": {
+    "parts": [
+      "艸",
+      "暑"
+    ],
+    "story": "Đám cỏ (艸) mọc kín bờ ao, dưới nắng hè (暑) ông đồ ngồi chép sách, mực khô từng trang, tên ông nổi danh khắp vùng; việc biên soạn ấy là 著 (Trứ), cũng nói sự rõ rệt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đám cỏ (艸) mọc kín bờ ao,"
+      },
+      {
+        "ref": "part2",
+        "text": "dưới nắng hè (暑) ông đồ ngồi chép sách,"
+      },
+      {
+        "ref": "result",
+        "text": "mực khô từng trang, tên ông nổi danh khắp vùng;"
+      },
+      {
+        "ref": "result",
+        "text": "việc biên soạn ấy là 著 (Trứ), cũng nói sự rõ rệt."
+      }
+    ]
+  },
   "薬": {
     "parts": [
       "艸",
@@ -11422,6 +11697,31 @@
       }
     ]
   },
+  "装": {
+    "parts": [
+      "壮",
+      "衣"
+    ],
+    "story": "Chàng trai mạnh mẽ (壮) bước ra, khoác lên mình bộ áo (衣) mới may, cổ áo thẳng, ống tay phẳng, soi gương thấy khác hẳn; bộ đồ ấy là trang phục, chữ 装 (Trang), cũng là hoá trang.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chàng trai mạnh mẽ (壮) bước ra,"
+      },
+      {
+        "ref": "part2",
+        "text": "khoác lên mình bộ áo (衣) mới may,"
+      },
+      {
+        "ref": "result",
+        "text": "cổ áo thẳng, ống tay phẳng, soi gương thấy khác hẳn;"
+      },
+      {
+        "ref": "result",
+        "text": "bộ đồ ấy là trang phục, chữ 装 (Trang), cũng là hoá trang."
+      }
+    ]
+  },
   "裏": {
     "parts": [
       "衣",
@@ -11444,6 +11744,31 @@
       {
         "ref": "result",
         "text": "phía ấy là ở trong, cũng là lần lót áo, chữ 裏 (Lí)."
+      }
+    ]
+  },
+  "補": {
+    "parts": [
+      "衣",
+      "甫"
+    ],
+    "story": "Cái áo (衣) rách vai, gió lùa vào, ông Phủ (甫) cầm kim, tự nhận việc vá, miếng vải mới chắp lên, đường chỉ kín mít; việc thêm vào ấy là 補 (Bổ), cũng là vá, bổ thuốc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cái áo (衣) rách vai, gió lùa vào,"
+      },
+      {
+        "ref": "part2",
+        "text": "ông Phủ (甫) cầm kim, tự nhận việc vá,"
+      },
+      {
+        "ref": "result",
+        "text": "miếng vải mới chắp lên, đường chỉ kín mít;"
+      },
+      {
+        "ref": "result",
+        "text": "việc thêm vào ấy là 補 (Bổ), cũng là vá, bổ thuốc."
       }
     ]
   },
@@ -11710,6 +12035,31 @@
       }
     ]
   },
+  "詞": {
+    "parts": [
+      "言",
+      "号"
+    ],
+    "story": "Lời nói (言) của người hát ru, mang hiệu (号) riêng, ngân theo nhịp phách, từng câu chữ mềm như lụa, khách ngồi nghe quên về; bài ấy là 詞 (Từ), một lời văn, một từ khúc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lời nói (言) của người hát ru,"
+      },
+      {
+        "ref": "part2",
+        "text": "mang hiệu (号) riêng, ngân theo nhịp phách,"
+      },
+      {
+        "ref": "result",
+        "text": "từng câu chữ mềm như lụa, khách ngồi nghe quên về;"
+      },
+      {
+        "ref": "result",
+        "text": "bài ấy là 詞 (Từ), một lời văn, một từ khúc."
+      }
+    ]
+  },
   "試": {
     "parts": [
       "言",
@@ -11874,6 +12224,31 @@
       {
         "ref": "result",
         "text": "bàn bạc như vậy, chữ 論 (Luận) nghĩa là bàn bạc."
+      }
+    ]
+  },
+  "諸": {
+    "parts": [
+      "言",
+      "暑"
+    ],
+    "story": "Lời (言) ông đồ đọc giữa trưa, nắng (暑) đổ xuống sân đất nứt, hai tiếng chi và ư đọc liền thành một, không rời; người sau ghi chữ 諸 (Chư), gọi đó là hợp thanh.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lời (言) ông đồ đọc giữa trưa,"
+      },
+      {
+        "ref": "part2",
+        "text": "nắng (暑) đổ xuống sân đất nứt,"
+      },
+      {
+        "ref": "result",
+        "text": "hai tiếng chi và ư đọc liền thành một, không rời;"
+      },
+      {
+        "ref": "result",
+        "text": "người sau ghi chữ 諸 (Chư), gọi đó là hợp thanh."
       }
     ]
   },
@@ -13756,6 +14131,31 @@
       {
         "ref": "result",
         "text": "chữ 順 (Thuận) nghĩa là suôn sẻ, thuận theo, xuôi."
+      }
+    ]
+  },
+  "預": {
+    "parts": [
+      "了",
+      "頁"
+    ],
+    "story": "Mọi việc đã xong (了) từ đêm trước, tờ giấy (頁) ghi sẵn giờ họp để trên bàn, anh đến sớm, ngồi đúng chỗ, không phải hỏi ai; việc làm trước ấy là 預 (Dự), cũng là tham gia.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mọi việc đã xong (了) từ đêm trước,"
+      },
+      {
+        "ref": "part2",
+        "text": "tờ giấy (頁) ghi sẵn giờ họp để trên bàn,"
+      },
+      {
+        "ref": "result",
+        "text": "anh đến sớm, ngồi đúng chỗ, không phải hỏi ai;"
+      },
+      {
+        "ref": "result",
+        "text": "việc làm trước ấy là 預 (Dự), cũng là tham gia."
       }
     ]
   },
