@@ -392,6 +392,27 @@
       }
     ]
   },
+  "借": {
+    "parts": [
+      "人",
+      "昔"
+    ],
+    "story": "Người (人) hàng xóm cũ, từ ngày xưa (昔) vẫn hay sang mượn cái cày, hẹn mai trả lại; chữ 借 (Tá) nghĩa là vay mượn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) hàng xóm cũ,"
+      },
+      {
+        "ref": "part2",
+        "text": "từ ngày xưa (昔) vẫn hay sang mượn cái cày,"
+      },
+      {
+        "ref": "result",
+        "text": "hẹn mai trả lại; chữ 借 (Tá) nghĩa là vay mượn."
+      }
+    ]
+  },
   "元": {
     "parts": [
       "二",
@@ -748,6 +769,27 @@
       }
     ]
   },
+  "可": {
+    "parts": [
+      "丁",
+      "口"
+    ],
+    "story": "Cậu con trai (丁) mới tập nói, mở miệng (口) lí nhí được một tiếng, mẹ vẫn hiểu ngay; chữ 可 (Khả) nghĩa là có thể.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cậu con trai (丁) mới tập nói,"
+      },
+      {
+        "ref": "part2",
+        "text": "mở miệng (口) lí nhí được một tiếng,"
+      },
+      {
+        "ref": "result",
+        "text": "mẹ vẫn hiểu ngay; chữ 可 (Khả) nghĩa là có thể."
+      }
+    ]
+  },
   "台": {
     "parts": [
       "厶",
@@ -963,6 +1005,27 @@
       {
         "ref": "result",
         "text": "được chia phần đất ấy; chữ 地 (Địa) nghĩa là đất, cũng là địa vị."
+      }
+    ]
+  },
+  "堂": {
+    "parts": [
+      "尚",
+      "土"
+    ],
+    "story": "Gian nhà vẫn còn (尚) nguyên vẹn trên nền đất (土) đầm thật chắc, qua bao mùa mưa; chữ 堂 (Đường) nghĩa là nhà chính, gian nhà giữa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Gian nhà vẫn còn (尚) nguyên vẹn"
+      },
+      {
+        "ref": "part2",
+        "text": "trên nền đất (土) đầm thật chắc,"
+      },
+      {
+        "ref": "result",
+        "text": "qua bao mùa mưa; chữ 堂 (Đường) nghĩa là nhà chính, gian nhà giữa."
       }
     ]
   },
@@ -1649,6 +1712,27 @@
       }
     ]
   },
+  "映": {
+    "parts": [
+      "日",
+      "大"
+    ],
+    "story": "Mặt trời (日) chiếu vào vũng nước rộng lớn (大) giữa sân, cả bầu trời in bóng xuống, sáng lấp lánh; chữ 映 (Ánh) nghĩa là ánh sáng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mặt trời (日) chiếu vào vũng nước"
+      },
+      {
+        "ref": "part2",
+        "text": "rộng lớn (大) giữa sân,"
+      },
+      {
+        "ref": "result",
+        "text": "cả bầu trời in bóng xuống, sáng lấp lánh; chữ 映 (Ánh) nghĩa là ánh sáng."
+      }
+    ]
+  },
   "昼": {
     "parts": [
       "尺",
@@ -2002,6 +2086,27 @@
       {
         "ref": "result",
         "text": "người ta gọi nó và mọi thứ quanh mình là vật, chữ 物 (Vật) nghĩa là con vật, đồ vật."
+      }
+    ]
+  },
+  "特": {
+    "parts": [
+      "牛",
+      "寺"
+    ],
+    "story": "Con trâu (牛) đực sừng cong, đứng mãi trước cổng chùa (寺) làng, da bóng, cả làng chỉ có một con như thế; chữ 特 (Đặc) nghĩa là trâu đực, cũng là riêng biệt, đặc biệt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con trâu (牛) đực sừng cong,"
+      },
+      {
+        "ref": "part2",
+        "text": "đứng mãi trước cổng chùa (寺) làng,"
+      },
+      {
+        "ref": "result",
+        "text": "da bóng, cả làng chỉ có một con như thế; chữ 特 (Đặc) nghĩa là trâu đực, cũng là riêng biệt, đặc biệt."
       }
     ]
   },
@@ -2549,6 +2654,27 @@
       }
     ]
   },
+  "英": {
+    "parts": [
+      "艸",
+      "大"
+    ],
+    "story": "Đám cỏ (艸) mọc um tùm bỗng nở một bông hoa to (大) nhất vườn, ai đi qua cũng khen người trồng tài giỏi; chữ 英 (Anh) nghĩa là hoa, người tài giỏi, cũng là nước Anh.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đám cỏ (艸) mọc um tùm"
+      },
+      {
+        "ref": "part2",
+        "text": "bỗng nở một bông hoa to (大) nhất vườn,"
+      },
+      {
+        "ref": "result",
+        "text": "ai đi qua cũng khen người trồng tài giỏi; chữ 英 (Anh) nghĩa là hoa, người tài giỏi, cũng là nước Anh."
+      }
+    ]
+  },
   "茶": {
     "parts": [
       "艸",
@@ -2599,6 +2725,27 @@
       }
     ]
   },
+  "試": {
+    "parts": [
+      "言",
+      "式"
+    ],
+    "story": "Thầy đọc lời nói (言) rõ ràng, theo đúng phép tắc (式) đã định, rồi phát giấy cho học trò làm thử một bài; chữ 試 (Thí) nghĩa là thử, thử nghiệm, cũng là thi tài.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thầy đọc lời nói (言) rõ ràng,"
+      },
+      {
+        "ref": "part2",
+        "text": "theo đúng phép tắc (式) đã định,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi phát giấy cho học trò làm thử một bài; chữ 試 (Thí) nghĩa là thử, thử nghiệm, cũng là thi tài."
+      }
+    ]
+  },
   "話": {
     "parts": [
       "言",
@@ -2642,6 +2789,27 @@
       {
         "ref": "result",
         "text": "chữ 買 (Mãi) nghĩa là mua, sắm, tậu."
+      }
+    ]
+  },
+  "貸": {
+    "parts": [
+      "代",
+      "貝"
+    ],
+    "story": "Người đại diện (代) của hợp tác xã mang tiền (貝) đến từng nhà, ai thiếu thì cho vay, ai trả thì nhận lại; chữ 貸 (Thải) nghĩa là vay mượn, cho vay.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người đại diện (代) của hợp tác xã"
+      },
+      {
+        "ref": "part2",
+        "text": "mang tiền (貝) đến từng nhà,"
+      },
+      {
+        "ref": "result",
+        "text": "ai thiếu thì cho vay, ai trả thì nhận lại; chữ 貸 (Thải) nghĩa là vay mượn, cho vay."
       }
     ]
   },
@@ -2720,6 +2888,27 @@
       }
     ]
   },
+  "転": {
+    "parts": [
+      "車",
+      "云"
+    ],
+    "story": "Chiếc xe (車) chạy miết trên đường, bụi cuốn lên như mây (云) trôi, đến ngã ba thì quay đầu, chở hàng sang chợ khác; chữ 転 (Chuyển) nghĩa là quay vòng, chuyển, đổi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chiếc xe (車) chạy miết trên đường,"
+      },
+      {
+        "ref": "part2",
+        "text": "bụi cuốn lên như mây (云) trôi,"
+      },
+      {
+        "ref": "result",
+        "text": "đến ngã ba thì quay đầu, chở hàng sang chợ khác; chữ 転 (Chuyển) nghĩa là quay vòng, chuyển, đổi."
+      }
+    ]
+  },
   "近": {
     "parts": [
       "斤",
@@ -2762,6 +2951,27 @@
       }
     ]
   },
+  "運": {
+    "parts": [
+      "軍",
+      "辵"
+    ],
+    "story": "Đoàn quân (軍) bước đều qua đèo, những bước chân (辵) in dấu trên đá, hôm ấy trời trong gió mát, đường về gặp toàn chuyện lành; chữ 運 (Vận) nghĩa là vận may, cũng là sự chuyên chở.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đoàn quân (軍) bước đều qua đèo,"
+      },
+      {
+        "ref": "part2",
+        "text": "những bước chân (辵) in dấu trên đá,"
+      },
+      {
+        "ref": "result",
+        "text": "hôm ấy trời trong gió mát, đường về gặp toàn chuyện lành; chữ 運 (Vận) nghĩa là vận may, cũng là sự chuyên chở."
+      }
+    ]
+  },
   "道": {
     "parts": [
       "首",
@@ -2780,6 +2990,31 @@
       {
         "ref": "result",
         "text": "đi mãi giữa ruộng thành con đường; chữ 道 (Đạo) nghĩa là đường, tia, đạo, nói."
+      }
+    ]
+  },
+  "重": {
+    "parts": [
+      "千",
+      "里"
+    ],
+    "story": "Một nghìn (千) bước chân trên đèo, qua từng làng xóm (里) ven sông, gánh hàng trên vai càng đi càng nặng, nhưng ai cũng coi trọng chuyến đi ấy; chữ 重 (Trọng) nghĩa là nặng, lặp lại, coi trọng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một nghìn (千) bước chân trên đèo,"
+      },
+      {
+        "ref": "part2",
+        "text": "qua từng làng xóm (里) ven sông,"
+      },
+      {
+        "ref": "result",
+        "text": "gánh hàng trên vai càng đi càng nặng,"
+      },
+      {
+        "ref": "result",
+        "text": "nhưng ai cũng coi trọng chuyến đi ấy; chữ 重 (Trọng) nghĩa là nặng, lặp lại, coi trọng."
       }
     ]
   },
@@ -2826,6 +3061,27 @@
       {
         "ref": "result",
         "text": "thứ ấy là bạc, chữ 銀 (Ngân) nghĩa là bạc, kim loại Ag."
+      }
+    ]
+  },
+  "開": {
+    "parts": [
+      "門",
+      "平"
+    ],
+    "story": "Cánh cửa (門) gỗ kéo sang hai bên, cho mặt sân bằng phẳng (平) hiện ra, gió lùa vào mát rượi; chữ 開 (Khai) nghĩa là mở ra, cũng là nở hoa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cánh cửa (門) gỗ kéo sang hai bên,"
+      },
+      {
+        "ref": "part2",
+        "text": "cho mặt sân bằng phẳng (平) hiện ra,"
+      },
+      {
+        "ref": "result",
+        "text": "gió lùa vào mát rượi; chữ 開 (Khai) nghĩa là mở ra, cũng là nở hoa."
       }
     ]
   },
@@ -2900,6 +3156,48 @@
       }
     ]
   },
+  "題": {
+    "parts": [
+      "是",
+      "頁"
+    ],
+    "story": "Đúng (是) là tờ giấy trang (頁) đầu tiên, thầy viết đề bài lên đó rồi treo trước lớp, học trò nhìn thấy như in trên trán; chữ 題 (Đề) nghĩa là trán, cũng là đề bài, tiêu đề.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đúng (是) là tờ giấy"
+      },
+      {
+        "ref": "part2",
+        "text": "trang (頁) đầu tiên, thầy viết đề bài lên đó"
+      },
+      {
+        "ref": "result",
+        "text": "rồi treo trước lớp, học trò nhìn thấy như in trên trán; chữ 題 (Đề) nghĩa là trán, cũng là đề bài, tiêu đề."
+      }
+    ]
+  },
+  "飯": {
+    "parts": [
+      "食",
+      "反"
+    ],
+    "story": "Nồi đồ ăn (食) vừa bắc xuống, mẹ bới đầy bát rồi đặt ngược (反) cái nắp, cả nhà quây vào ăn cơm; chữ 飯 (Phạn) nghĩa là cơm, cũng là ăn cơm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nồi đồ ăn (食) vừa bắc xuống,"
+      },
+      {
+        "ref": "part2",
+        "text": "mẹ bới đầy bát rồi đặt ngược (反) cái nắp,"
+      },
+      {
+        "ref": "result",
+        "text": "cả nhà quây vào ăn cơm; chữ 飯 (Phạn) nghĩa là cơm, cũng là ăn cơm."
+      }
+    ]
+  },
   "飲": {
     "parts": [
       "食",
@@ -2922,6 +3220,48 @@
       {
         "ref": "result",
         "text": "chữ 飲 (Ẩm) nghĩa là uống, là nước uống, thuốc nước."
+      }
+    ]
+  },
+  "館": {
+    "parts": [
+      "食",
+      "官"
+    ],
+    "story": "Bát cơm (食) nóng dọn ra, người đi đường ghé chỗ quan (官) trông coi, ăn xong có giường nghỉ qua đêm rồi đi tiếp; chữ 館 (Quán) nghĩa là nhà, nơi ở, quán trọ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bát cơm (食) nóng dọn ra,"
+      },
+      {
+        "ref": "part2",
+        "text": "người đi đường ghé chỗ quan (官) trông coi,"
+      },
+      {
+        "ref": "result",
+        "text": "ăn xong có giường nghỉ qua đêm rồi đi tiếp; chữ 館 (Quán) nghĩa là nhà, nơi ở, quán trọ."
+      }
+    ]
+  },
+  "駅": {
+    "parts": [
+      "馬",
+      "尺"
+    ],
+    "story": "Con ngựa (馬) đứng đợi bên cột cao đúng một thước (尺) ở đầu làng, trên yên buộc túi thư, hễ có lệnh là phóng đi; chữ 駅 (Dịch) nghĩa là ngựa trạm đưa thư, cũng là việc quân đội.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con ngựa (馬) đứng đợi bên cột"
+      },
+      {
+        "ref": "part2",
+        "text": "cao đúng một thước (尺) ở đầu làng,"
+      },
+      {
+        "ref": "result",
+        "text": "trên yên buộc túi thư, hễ có lệnh là phóng đi; chữ 駅 (Dịch) nghĩa là ngựa trạm đưa thư, cũng là việc quân đội."
       }
     ]
   },
