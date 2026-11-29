@@ -36,3 +36,4 @@
 2026-11-29  public/js/app.js  view 1→3: mở bằng menu/nút (không tự mở khi click chữ), × để đóng, click chữ khi đang mở thì view follow theo, lưu tripleOpen vào ui_setting và khôi phục khi khởi động
 2026-11-29  public/js/triple.js  thêm follow() cho dock, open() bám chữ trung tâm, ẩn khối truyện khi chữ không tách được
 2026-11-29  readme.md  cập nhật mô tả view docked + lưu trạng thái
+2026-11-29  public/style.css  khi mở view 1→3: rail rộng bằng popup gốc 820px (detail vẫn 300px), bỏ style thu gọn thẻ công thức/graph để giữ nguyên kích thước gốc
