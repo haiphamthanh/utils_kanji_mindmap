@@ -21795,6 +21795,56 @@
       }
     ]
   },
+  "租": {
+    "parts": [
+      "禾",
+      "且"
+    ],
+    "story": "Ruộng lúa (禾) chín vàng dưới nắng, chủ ruộng cứ (且) đứng đầu bờ đếm từng bó. Ai gặt mướn cũng phải để lại một phần lúa làm tô thuế, còn ai muốn cày thì trả tiền thuê ruộng; chữ 租 (Tô) nghĩa là tô thuế, cho thuê.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ruộng lúa (禾) chín vàng dưới nắng,"
+      },
+      {
+        "ref": "part2",
+        "text": "chủ ruộng cứ (且) đứng đầu bờ đếm từng bó."
+      },
+      {
+        "ref": "result",
+        "text": "Ai gặt mướn cũng phải để lại một phần lúa làm tô thuế, còn ai muốn cày thì trả tiền thuê ruộng;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 租 (Tô) nghĩa là tô thuế, cho thuê."
+      }
+    ]
+  },
+  "秩": {
+    "parts": [
+      "秀",
+      "夫"
+    ],
+    "story": "Tay chữ nở hoa (秀) của anh thợ viết thuê, người chồng (夫) nhờ xếp kho giấy cũ. Anh xếp từng tờ theo số, tờ nào lệch là lôi ra, cả kho thẳng hàng ngay ngắn; chữ 秩 (Trật) nghĩa là thứ tự, cũng là một trật, tức mười năm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tay chữ nở hoa (秀) của anh thợ viết thuê,"
+      },
+      {
+        "ref": "part2",
+        "text": "người chồng (夫) nhờ xếp kho giấy cũ."
+      },
+      {
+        "ref": "result",
+        "text": "Anh xếp từng tờ theo số, tờ nào lệch là lôi ra, cả kho thẳng hàng ngay ngắn;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 秩 (Trật) nghĩa là thứ tự, cũng là một trật, tức mười năm."
+      }
+    ]
+  },
   "称": {
     "parts": [
       "秀",
@@ -21895,6 +21945,31 @@
       }
     ]
   },
+  "稼": {
+    "parts": [
+      "禾",
+      "家"
+    ],
+    "story": "Mùa mưa, khóm lúa (禾) non chờ nước, cả nhà (家) kéo nhau ra đồng từ sớm. Lưng cúi gần sát mặt nước, ai cũng ướt vai, tới chiều cả cánh đồng đã xanh; việc ấy là 稼 (Giá), nghĩa là cấy lúa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mùa mưa, khóm lúa (禾) non chờ nước,"
+      },
+      {
+        "ref": "part2",
+        "text": "cả nhà (家) kéo nhau ra đồng từ sớm."
+      },
+      {
+        "ref": "result",
+        "text": "Lưng cúi gần sát mặt nước, ai cũng ướt vai, tới chiều cả cánh đồng đã xanh;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là 稼 (Giá), nghĩa là cấy lúa."
+      }
+    ]
+  },
   "稿": {
     "parts": [
       "禾",
@@ -21917,6 +21992,31 @@
       {
         "ref": "result",
         "text": "tờ giấy nháp ấy là 稿 (Cảo), nghĩa là bản thảo, bản nháp, cũng là rơm rạ."
+      }
+    ]
+  },
+  "穂": {
+    "parts": [
+      "禾",
+      "恵"
+    ],
+    "story": "Ruộng lúa (禾) năm ấy trổ đòng thật nhanh, như được ơn huệ (恵) của trời ban xuống. Bông nào cũng trĩu hạt, rủ xuống như tàn đuốc cháy dở, gió thổi là sóng vàng chạy khắp đồng; bông ấy là 穂 (Tuệ), nghĩa là bông lúa, bông hoa, cũng là tàn đuốc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ruộng lúa (禾) năm ấy trổ đòng thật nhanh,"
+      },
+      {
+        "ref": "part2",
+        "text": "như được ơn huệ (恵) của trời ban xuống."
+      },
+      {
+        "ref": "result",
+        "text": "Bông nào cũng trĩu hạt, rủ xuống như tàn đuốc cháy dở, gió thổi là sóng vàng chạy khắp đồng;"
+      },
+      {
+        "ref": "result",
+        "text": "bông ấy là 穂 (Tuệ), nghĩa là bông lúa, bông hoa, cũng là tàn đuốc."
       }
     ]
   },
@@ -22312,6 +22412,31 @@
       }
     ]
   },
+  "箸": {
+    "parts": [
+      "竹",
+      "暑"
+    ],
+    "story": "Đôi đũa vót từ cây trúc (竹) trong vườn, bày ra mâm cơm trưa hè (暑) nóng bức. Tay cầm thấy nhẹ, gắp miếng rau muống mà không trượt, cả nhà ăn một loáng; vật ấy là 箸 (Trứ), nghĩa là cái đũa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đôi đũa vót từ cây trúc (竹) trong vườn,"
+      },
+      {
+        "ref": "part2",
+        "text": "bày ra mâm cơm trưa hè (暑) nóng bức."
+      },
+      {
+        "ref": "result",
+        "text": "Tay cầm thấy nhẹ, gắp miếng rau muống mà không trượt, cả nhà ăn một loáng;"
+      },
+      {
+        "ref": "result",
+        "text": "vật ấy là 箸 (Trứ), nghĩa là cái đũa."
+      }
+    ]
+  },
   "節": {
     "parts": [
       "竹",
@@ -22459,6 +22584,56 @@
       {
         "ref": "result",
         "text": "một hạt thóc, hạt gạo như thế, chữ 粒 (Lạp)."
+      }
+    ]
+  },
+  "粗": {
+    "parts": [
+      "米",
+      "且"
+    ],
+    "story": "Cối xay gạo (米) quay vội giữa buổi chợ, bà cứ (且) để nguyên cám, không sàng lại. Hạt gạo to, ráp tay, nấu lên cơm khô và sạn, ăn chẳng mềm như gạo trắng; loại gạo ấy là 粗 (Thô), nghĩa là to, thô, sơ sài.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cối xay gạo (米) quay vội giữa buổi chợ,"
+      },
+      {
+        "ref": "part2",
+        "text": "bà cứ (且) để nguyên cám, không sàng lại."
+      },
+      {
+        "ref": "result",
+        "text": "Hạt gạo to, ráp tay, nấu lên cơm khô và sạn, ăn chẳng mềm như gạo trắng;"
+      },
+      {
+        "ref": "result",
+        "text": "loại gạo ấy là 粗 (Thô), nghĩa là to, thô, sơ sài."
+      }
+    ]
+  },
+  "粘": {
+    "parts": [
+      "米",
+      "占"
+    ],
+    "story": "Gạo (米) nếp ngâm qua đêm rồi đồ chín, thầy xem điềm (占) bảo hôm nay nấu thật dẻo. Hạt nếp dính chặt vào nhau, gỡ đôi đũa ra là cả nắm kéo theo, tay dính nhớp; chữ 粘 (Niêm) nghĩa là chất dính, cũng là dán vào.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Gạo (米) nếp ngâm qua đêm rồi đồ chín,"
+      },
+      {
+        "ref": "part2",
+        "text": "thầy xem điềm (占) bảo hôm nay nấu thật dẻo."
+      },
+      {
+        "ref": "result",
+        "text": "Hạt nếp dính chặt vào nhau, gỡ đôi đũa ra là cả nắm kéo theo, tay dính nhớp;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 粘 (Niêm) nghĩa là chất dính, cũng là dán vào."
       }
     ]
   },
@@ -22758,6 +22933,31 @@
       }
     ]
   },
+  "紛": {
+    "parts": [
+      "糸",
+      "分"
+    ],
+    "story": "Cuộn tơ (糸) trong rổ bị ai đó kéo ra, rồi chia (分) thành mấy chục sợi mảnh. Chỉ mắc vào cúc áo, quấn vào chân ghế, càng gỡ càng thành một mớ bòng bong; mớ ấy là 紛 (Phân), nghĩa là rối rắm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cuộn tơ (糸) trong rổ bị ai đó kéo ra,"
+      },
+      {
+        "ref": "part2",
+        "text": "rồi chia (分) thành mấy chục sợi mảnh."
+      },
+      {
+        "ref": "result",
+        "text": "Chỉ mắc vào cúc áo, quấn vào chân ghế, càng gỡ càng thành một mớ bòng bong;"
+      },
+      {
+        "ref": "result",
+        "text": "mớ ấy là 紛 (Phân), nghĩa là rối rắm."
+      }
+    ]
+  },
   "紡": {
     "parts": [
       "糸",
@@ -22833,6 +23033,31 @@
       }
     ]
   },
+  "紳": {
+    "parts": [
+      "糸",
+      "由"
+    ],
+    "story": "Dải áo bằng sợi tơ (糸) mềm mại, do (由) bà nội tự tay thêu từng mũi. Bà luồn dải qua eo, thắt một nút gọn sau lưng, tà áo bay theo bước chân ra chợ; dải ấy là 紳 (Thân), nghĩa là cái đai áo, dải áo.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dải áo bằng sợi tơ (糸) mềm mại,"
+      },
+      {
+        "ref": "part2",
+        "text": "do (由) bà nội tự tay thêu từng mũi."
+      },
+      {
+        "ref": "result",
+        "text": "Bà luồn dải qua eo, thắt một nút gọn sau lưng, tà áo bay theo bước chân ra chợ;"
+      },
+      {
+        "ref": "result",
+        "text": "dải ấy là 紳 (Thân), nghĩa là cái đai áo, dải áo."
+      }
+    ]
+  },
   "紹": {
     "parts": [
       "糸",
@@ -22905,6 +23130,31 @@
       {
         "ref": "result",
         "text": "chữ 組 (Tổ) nghĩa là dây tơ mỏng và to bản, cũng là liên lạc."
+      }
+    ]
+  },
+  "絞": {
+    "parts": [
+      "糸",
+      "交"
+    ],
+    "story": "Một sợi tơ (糸) mảnh vắt trên bàn, được giao (交) cho người thợ se thừng. Hai đầu dây mắc vào cọc, anh vặn xoắn thật chặt, sợi thừng săn lại, căng như dây đàn; chữ 絞 (Giảo) nghĩa là vặn, xoắn, cũng là treo cổ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một sợi tơ (糸) mảnh vắt trên bàn,"
+      },
+      {
+        "ref": "part2",
+        "text": "được giao (交) cho người thợ se thừng."
+      },
+      {
+        "ref": "result",
+        "text": "Hai đầu dây mắc vào cọc, anh vặn xoắn thật chặt, sợi thừng săn lại, căng như dây đàn;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 絞 (Giảo) nghĩa là vặn, xoắn, cũng là treo cổ."
       }
     ]
   },
@@ -23058,6 +23308,56 @@
       }
     ]
   },
+  "綱": {
+    "parts": [
+      "糸",
+      "岡"
+    ],
+    "story": "Sợi thừng (糸) to bằng cổ tay, căng vắt ngang sườn núi (岡) đá lở. Người ta buộc thùng gỗ vào rồi kéo, hàng nặng mấy trăm cân vẫn lên tới đỉnh; sợi ấy là 綱 (Cương), nghĩa là dây cáp.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sợi thừng (糸) to bằng cổ tay,"
+      },
+      {
+        "ref": "part2",
+        "text": "căng vắt ngang sườn núi (岡) đá lở."
+      },
+      {
+        "ref": "result",
+        "text": "Người ta buộc thùng gỗ vào rồi kéo, hàng nặng mấy trăm cân vẫn lên tới đỉnh;"
+      },
+      {
+        "ref": "result",
+        "text": "sợi ấy là 綱 (Cương), nghĩa là dây cáp."
+      }
+    ]
+  },
+  "綻": {
+    "parts": [
+      "糸",
+      "定"
+    ],
+    "story": "Đường chỉ (糸) nơi vai áo bung ra, mẹ định (定) ngồi lại bên đèn khâu vá. Mũi kim lên xuống đều tăm tắp, sợi chỉ bám chặt vào vải, đường khâu liền lại như mới; đường ấy là 綻 (Trán), nghĩa là đường khâu áo.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đường chỉ (糸) nơi vai áo bung ra,"
+      },
+      {
+        "ref": "part2",
+        "text": "mẹ định (定) ngồi lại bên đèn khâu vá."
+      },
+      {
+        "ref": "result",
+        "text": "Mũi kim lên xuống đều tăm tắp, sợi chỉ bám chặt vào vải, đường khâu liền lại như mới;"
+      },
+      {
+        "ref": "result",
+        "text": "đường ấy là 綻 (Trán), nghĩa là đường khâu áo."
+      }
+    ]
+  },
   "緒": {
     "parts": [
       "糸",
@@ -23108,6 +23408,31 @@
       }
     ]
   },
+  "締": {
+    "parts": [
+      "糸",
+      "帝"
+    ],
+    "story": "Ở bến, thừng (糸) quấn quanh cột, vua (帝) truyền lệnh ràng chặt bao muối. Dây thắt ba vòng, kéo căng, đầu thừng buộc chết vào cọc, hàng không xê một phân; việc ấy là 締 (Đế), nghĩa là ràng buộc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ở bến, thừng (糸) quấn quanh cột,"
+      },
+      {
+        "ref": "part2",
+        "text": "vua (帝) truyền lệnh ràng chặt bao muối."
+      },
+      {
+        "ref": "result",
+        "text": "Dây thắt ba vòng, kéo căng, đầu thừng buộc chết vào cọc, hàng không xê một phân;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là 締 (Đế), nghĩa là ràng buộc."
+      }
+    ]
+  },
   "緯": {
     "parts": [
       "糸",
@@ -23155,6 +23480,31 @@
       {
         "ref": "result",
         "text": "tấm ấy là lụa trắng, chữ 練 (Luyện), còn nghĩa khác là rèn luyện."
+      }
+    ]
+  },
+  "緻": {
+    "parts": [
+      "糸",
+      "致"
+    ],
+    "story": "Người thợ chải từng sợi tơ (糸) cho thẳng, rồi tỉ mỉ (致) se lại, giấu mối nối. Anh ngồi cả buổi, soi từng chỗ, suy cho đến cùng cái lỗi nhỏ nhất, đường chỉ mới mượt; đường chỉ ấy là 緻 (Trí), nghĩa là suy cho đến cùng, đem lại, đưa đến, cũng là tỉ mỉ, kỹ, kín.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người thợ chải từng sợi tơ (糸) cho thẳng,"
+      },
+      {
+        "ref": "part2",
+        "text": "rồi tỉ mỉ (致) se lại, giấu mối nối."
+      },
+      {
+        "ref": "result",
+        "text": "Anh ngồi cả buổi, soi từng chỗ, suy cho đến cùng cái lỗi nhỏ nhất, đường chỉ mới mượt;"
+      },
+      {
+        "ref": "result",
+        "text": "đường chỉ ấy là 緻 (Trí), nghĩa là suy cho đến cùng, đem lại, đưa đến, cũng là tỉ mỉ, kỹ, kín."
       }
     ]
   },
@@ -23230,6 +23580,31 @@
       {
         "ref": "result",
         "text": "công việc ấy là đánh sợi, chữ 績 (Tích), cũng là tích luỹ."
+      }
+    ]
+  },
+  "繕": {
+    "parts": [
+      "糸",
+      "善"
+    ],
+    "story": "Chiếc áo cũ rách vai, chỉ (糸) bung cả mảng, người thợ khéo (善) nhất phố nhận sửa. Anh lật mặt trong, vá từng mũi kín đáo, hôm sau trả lại chiếc áo lành lặn như chưa hề rách; việc ấy là 繕 (Thiện), nghĩa là sửa chữa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chiếc áo cũ rách vai, chỉ (糸) bung cả mảng,"
+      },
+      {
+        "ref": "part2",
+        "text": "người thợ khéo (善) nhất phố nhận sửa."
+      },
+      {
+        "ref": "result",
+        "text": "Anh lật mặt trong, vá từng mũi kín đáo, hôm sau trả lại chiếc áo lành lặn như chưa hề rách;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là 繕 (Thiện), nghĩa là sửa chữa."
       }
     ]
   },
@@ -23330,6 +23705,31 @@
       {
         "ref": "result",
         "text": "chữ 罵 (Mạ) nghĩa là mắng mỏ, chửi bới."
+      }
+    ]
+  },
+  "罷": {
+    "parts": [
+      "网",
+      "匕"
+    ],
+    "story": "Tấm lưới (网) phơi trên giàn đã khô, bà cắm cái muôi (匕) vào thùng cháo. Chợ tan, hàng dọn, tiếng rao thưa dần, bà buộc lưới lại rồi đi về, hôm nay nghỉ bán; cảnh ấy là 罷 (Bãi), nghĩa là ngừng, thôi, nghỉ, cũng là bãi, bỏ, xong.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm lưới (网) phơi trên giàn đã khô,"
+      },
+      {
+        "ref": "part2",
+        "text": "bà cắm cái muôi (匕) vào thùng cháo."
+      },
+      {
+        "ref": "result",
+        "text": "Chợ tan, hàng dọn, tiếng rao thưa dần, bà buộc lưới lại rồi đi về, hôm nay nghỉ bán;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy là 罷 (Bãi), nghĩa là ngừng, thôi, nghỉ, cũng là bãi, bỏ, xong."
       }
     ]
   },
