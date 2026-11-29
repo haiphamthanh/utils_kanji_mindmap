@@ -6200,6 +6200,31 @@
       }
     ]
   },
+  "従": {
+    "parts": [
+      "彳",
+      "疋"
+    ],
+    "story": "Bước chân trái (彳) bước ra trước, bàn chân (疋) phải bước ngay sau, hai chân nối nhau không rời, đi đâu cũng bám theo; dáng ấy là 従 (Tòng), nghĩa là đi theo.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bước chân trái (彳) bước ra trước,"
+      },
+      {
+        "ref": "part2",
+        "text": "bàn chân (疋) phải bước ngay sau,"
+      },
+      {
+        "ref": "result",
+        "text": "hai chân nối nhau không rời, đi đâu cũng bám theo;"
+      },
+      {
+        "ref": "result",
+        "text": "dáng ấy là 従 (Tòng), nghĩa là đi theo."
+      }
+    ]
+  },
   "御": {
     "parts": [
       "彳",
@@ -6884,6 +6909,31 @@
       }
     ]
   },
+  "批": {
+    "parts": [
+      "手",
+      "比"
+    ],
+    "story": "Bàn tay (手) lật từng trang giấy, so sánh (比) giá cả từng món hàng, chỗ đông khách thì bán sỉ, chỗ sai thì ghi lời phê; việc ấy là 批 (Phê), tức bán buôn, bán sỉ, cũng là phê bình.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bàn tay (手) lật từng trang giấy,"
+      },
+      {
+        "ref": "part2",
+        "text": "so sánh (比) giá cả từng món hàng,"
+      },
+      {
+        "ref": "result",
+        "text": "chỗ đông khách thì bán sỉ, chỗ sai thì ghi lời phê;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là 批 (Phê), tức bán buôn, bán sỉ, cũng là phê bình."
+      }
+    ]
+  },
   "承": {
     "parts": [
       "打",
@@ -7252,6 +7302,31 @@
       {
         "ref": "result",
         "text": "chữ 接 (Tiếp) nghĩa là tiếp tục, nối tiếp, tiếp theo."
+      }
+    ]
+  },
+  "推": {
+    "parts": [
+      "手",
+      "隹"
+    ],
+    "story": "Bàn tay (手) chạm vào cánh cửa, đàn chim đuôi ngắn (隹) đậu trên nóc, một cú đẩy mạnh, cửa bật ra, chim vụt bay; động tác ấy là 推 (Thôi), nghĩa là đẩy, cũng là chọn lọc, tìm tòi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bàn tay (手) chạm vào cánh cửa,"
+      },
+      {
+        "ref": "part2",
+        "text": "đàn chim đuôi ngắn (隹) đậu trên nóc,"
+      },
+      {
+        "ref": "result",
+        "text": "một cú đẩy mạnh, cửa bật ra, chim vụt bay;"
+      },
+      {
+        "ref": "result",
+        "text": "động tác ấy là 推 (Thôi), nghĩa là đẩy, cũng là chọn lọc, tìm tòi."
       }
     ]
   },
@@ -8107,6 +8182,31 @@
       }
     ]
   },
+  "朗": {
+    "parts": [
+      "艮",
+      "肉"
+    ],
+    "story": "Quẻ Cấn (艮) tượng ngọn núi, miếng thịt (肉) treo trên giàn bếp, nắng mai rọi vào, lớp mỡ ánh lên, cả gian nhà bừng sáng; cảnh ấy là 朗 (Lãng), nghĩa là sáng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Quẻ Cấn (艮) tượng ngọn núi,"
+      },
+      {
+        "ref": "part2",
+        "text": "miếng thịt (肉) treo trên giàn bếp,"
+      },
+      {
+        "ref": "result",
+        "text": "nắng mai rọi vào, lớp mỡ ánh lên, cả gian nhà bừng sáng;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy là 朗 (Lãng), nghĩa là sáng."
+      }
+    ]
+  },
   "期": {
     "parts": [
       "其",
@@ -8749,6 +8849,31 @@
       }
     ]
   },
+  "模": {
+    "parts": [
+      "木",
+      "暮"
+    ],
+    "story": "Khúc gỗ (木) được đẽo thành khuôn, lúc chiều tối (暮) người thợ soi đèn, đổ khuôn ra từng chiếc bánh giống hệt nhau, đem làm mẫu; khuôn ấy là 模 (Mô), tức cái khuôn gỗ, cũng là mô phỏng, gương mẫu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Khúc gỗ (木) được đẽo thành khuôn,"
+      },
+      {
+        "ref": "part2",
+        "text": "lúc chiều tối (暮) người thợ soi đèn,"
+      },
+      {
+        "ref": "result",
+        "text": "đổ khuôn ra từng chiếc bánh giống hệt nhau, đem làm mẫu;"
+      },
+      {
+        "ref": "result",
+        "text": "khuôn ấy là 模 (Mô), tức cái khuôn gỗ, cũng là mô phỏng, gương mẫu."
+      }
+    ]
+  },
   "権": {
     "parts": [
       "木",
@@ -8788,6 +8913,31 @@
       {
         "ref": "result",
         "text": "nằm ngang thành cầu tạm cho cả xóm đi lại; chữ 横 (Hoành) nghĩa là ngang."
+      }
+    ]
+  },
+  "樹": {
+    "parts": [
+      "木",
+      "寸"
+    ],
+    "story": "Thân gỗ (木) già vươn cao, một tấc (寸) đất quanh gốc được vun kỹ, rễ ăn sâu, tán xoè rộng che mát cả sân; cây ấy là 樹 (Thụ), tức cái cây.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thân gỗ (木) già vươn cao,"
+      },
+      {
+        "ref": "part2",
+        "text": "một tấc (寸) đất quanh gốc được vun kỹ,"
+      },
+      {
+        "ref": "result",
+        "text": "rễ ăn sâu, tán xoè rộng che mát cả sân;"
+      },
+      {
+        "ref": "result",
+        "text": "cây ấy là 樹 (Thụ), tức cái cây."
       }
     ]
   },
@@ -9275,6 +9425,31 @@
       }
     ]
   },
+  "沿": {
+    "parts": [
+      "水",
+      "兄"
+    ],
+    "story": "Dòng nước (水) chảy uốn theo bờ, anh trai (兄) chống thuyền đi trước, con thuyền men theo mép sông, qua từng khúc quanh; việc đi men ấy là 沿 (Duyên), tức ven, mép, noi theo.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dòng nước (水) chảy uốn theo bờ,"
+      },
+      {
+        "ref": "part2",
+        "text": "anh trai (兄) chống thuyền đi trước,"
+      },
+      {
+        "ref": "result",
+        "text": "con thuyền men theo mép sông, qua từng khúc quanh;"
+      },
+      {
+        "ref": "result",
+        "text": "việc đi men ấy là 沿 (Duyên), tức ven, mép, noi theo."
+      }
+    ]
+  },
   "況": {
     "parts": [
       "水",
@@ -9560,6 +9735,31 @@
       {
         "ref": "result",
         "text": "cả người bừng tỉnh mà cử động được; chữ 活 (Hoạt) nghĩa là hoạt động."
+      }
+    ]
+  },
+  "派": {
+    "parts": [
+      "水",
+      "作"
+    ],
+    "story": "Dòng nước (水) từ đỉnh núi đổ xuống, bàn tay người làm (作) đào thêm mương, nước tách ra nhiều nhánh, chảy về từng cánh đồng; nhánh ấy là 派 (Phái), tức dòng nước, cũng là phái, phe, ngành.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dòng nước (水) từ đỉnh núi đổ xuống,"
+      },
+      {
+        "ref": "part2",
+        "text": "bàn tay người làm (作) đào thêm mương,"
+      },
+      {
+        "ref": "result",
+        "text": "nước tách ra nhiều nhánh, chảy về từng cánh đồng;"
+      },
+      {
+        "ref": "result",
+        "text": "nhánh ấy là 派 (Phái), tức dòng nước, cũng là phái, phe, ngành."
       }
     ]
   },
@@ -10401,6 +10601,31 @@
       }
     ]
   },
+  "班": {
+    "parts": [
+      "玉",
+      "刀"
+    ],
+    "story": "Viên ngọc (玉) đặt trên bàn gỗ, con dao (刀) cắt đôi tờ giấy, cô giáo chia lớp thành từng tốp, mỗi tốp một ca học; tốp ấy là 班 (Ban), tức lớp học, ca làm việc, ban nhạc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Viên ngọc (玉) đặt trên bàn gỗ,"
+      },
+      {
+        "ref": "part2",
+        "text": "con dao (刀) cắt đôi tờ giấy,"
+      },
+      {
+        "ref": "result",
+        "text": "cô giáo chia lớp thành từng tốp, mỗi tốp một ca học;"
+      },
+      {
+        "ref": "result",
+        "text": "tốp ấy là 班 (Ban), tức lớp học, ca làm việc, ban nhạc."
+      }
+    ]
+  },
   "現": {
     "parts": [
       "玉",
@@ -10748,6 +10973,31 @@
       }
     ]
   },
+  "異": {
+    "parts": [
+      "田",
+      "八"
+    ],
+    "story": "Thửa ruộng (田) chia làm hai nửa, tám (八) luống rau mọc so le, bên cạnh, thửa khác thẳng hàng, màu đất cũng khác; nét riêng ấy là 異 (Dị), nghĩa là khác nhau.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thửa ruộng (田) chia làm hai nửa,"
+      },
+      {
+        "ref": "part2",
+        "text": "tám (八) luống rau mọc so le,"
+      },
+      {
+        "ref": "result",
+        "text": "bên cạnh, thửa khác thẳng hàng, màu đất cũng khác;"
+      },
+      {
+        "ref": "result",
+        "text": "nét riêng ấy là 異 (Dị), nghĩa là khác nhau."
+      }
+    ]
+  },
   "疲": {
     "parts": [
       "疒",
@@ -10894,6 +11144,31 @@
       }
     ]
   },
+  "皇": {
+    "parts": [
+      "白",
+      "玉"
+    ],
+    "story": "Tấm lụa trắng (白) trải trên ngai, viên ngọc (玉) nạm ở mũ miện, người ngồi trên cao, quần thần cúi đầu, cả sân im phăng phắc; bậc ấy là 皇 (Hoàng), tức ông vua, cũng chỉ sự to lớn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm lụa trắng (白) trải trên ngai,"
+      },
+      {
+        "ref": "part2",
+        "text": "viên ngọc (玉) nạm ở mũ miện,"
+      },
+      {
+        "ref": "result",
+        "text": "người ngồi trên cao, quần thần cúi đầu, cả sân im phăng phắc;"
+      },
+      {
+        "ref": "result",
+        "text": "bậc ấy là 皇 (Hoàng), tức ông vua, cũng chỉ sự to lớn."
+      }
+    ]
+  },
   "益": {
     "parts": [
       "八",
@@ -11012,6 +11287,31 @@
       {
         "ref": "result",
         "text": "việc ấy là coi xét, tiết kiệm, chữ 省 (Tỉnh)."
+      }
+    ]
+  },
+  "看": {
+    "parts": [
+      "手",
+      "目"
+    ],
+    "story": "Bàn tay (手) giơ lên che nắng, đôi mắt (目) nheo lại nhìn xa, người lính đứng trên đồi quan sát từng toán giặc, đọc cả dấu chân; động tác ấy là 看 (Khán), nghĩa là xem, nhìn, đọc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bàn tay (手) giơ lên che nắng,"
+      },
+      {
+        "ref": "part2",
+        "text": "đôi mắt (目) nheo lại nhìn xa,"
+      },
+      {
+        "ref": "result",
+        "text": "người lính đứng trên đồi quan sát từng toán giặc, đọc cả dấu chân;"
+      },
+      {
+        "ref": "result",
+        "text": "động tác ấy là 看 (Khán), nghĩa là xem, nhìn, đọc."
       }
     ]
   },
@@ -12083,6 +12383,31 @@
       }
     ]
   },
+  "系": {
+    "parts": [
+      "丿",
+      "糸"
+    ],
+    "story": "Nét phảy (丿) kéo một đường chéo, sợi tơ (糸) vắt qua rồi xoắn lại, hai đầu buộc chặt vào cọc, thành một bó chắc nịch; thao tác buộc, bó, nối ấy gọi là 系 (Hệ).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nét phảy (丿) kéo một đường chéo,"
+      },
+      {
+        "ref": "part2",
+        "text": "sợi tơ (糸) vắt qua rồi xoắn lại,"
+      },
+      {
+        "ref": "result",
+        "text": "hai đầu buộc chặt vào cọc, thành một bó chắc nịch;"
+      },
+      {
+        "ref": "result",
+        "text": "thao tác buộc, bó, nối ấy gọi là 系 (Hệ)."
+      }
+    ]
+  },
   "紀": {
     "parts": [
       "糸",
@@ -12326,6 +12651,31 @@
       {
         "ref": "result",
         "text": "chữ 絶 (Tuyệt) nghĩa là cắt đứt, chấm dứt, tuyệt diệt."
+      }
+    ]
+  },
+  "絹": {
+    "parts": [
+      "糸",
+      "嘲"
+    ],
+    "story": "Sợi tơ (糸) óng ánh dưới nắng, tiếng cười nhạo (嘲) vọng từ ngoài sân, cô thợ vẫn ngồi dệt, từng tấm mềm mại rơi xuống khung; tấm vải ấy là 絹 (Quyên), tức vải lụa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sợi tơ (糸) óng ánh dưới nắng,"
+      },
+      {
+        "ref": "part2",
+        "text": "tiếng cười nhạo (嘲) vọng từ ngoài sân,"
+      },
+      {
+        "ref": "result",
+        "text": "cô thợ vẫn ngồi dệt, từng tấm mềm mại rơi xuống khung;"
+      },
+      {
+        "ref": "result",
+        "text": "tấm vải ấy là 絹 (Quyên), tức vải lụa."
       }
     ]
   },
@@ -12672,6 +13022,31 @@
       {
         "ref": "result",
         "text": "việc ấy là cày ruộng, chữ 耕 (Canh)."
+      }
+    ]
+  },
+  "聖": {
+    "parts": [
+      "耳",
+      "呈"
+    ],
+    "story": "Đôi tai (耳) lắng nghe tiếng chuông, bàn tay dâng (呈) lễ vật lên bàn thờ, khói hương quyện lên, cả đền im như đợi lời phán; đấng được thờ ấy là 聖 (Thánh), tức thần thánh.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đôi tai (耳) lắng nghe tiếng chuông,"
+      },
+      {
+        "ref": "part2",
+        "text": "bàn tay dâng (呈) lễ vật lên bàn thờ,"
+      },
+      {
+        "ref": "result",
+        "text": "khói hương quyện lên, cả đền im như đợi lời phán;"
+      },
+      {
+        "ref": "result",
+        "text": "đấng được thờ ấy là 聖 (Thánh), tức thần thánh."
       }
     ]
   },
@@ -13452,6 +13827,31 @@
       {
         "ref": "result",
         "text": "đó là cây thuốc chữa bệnh, chữ 薬 (Dược)."
+      }
+    ]
+  },
+  "衆": {
+    "parts": [
+      "血",
+      "人"
+    ],
+    "story": "Giọt máu (血) thấm trên lá cờ, người (人) đứng kín cả bến sông, ai cũng cầm đuốc, tiếng hô vang dậy một vùng; đám ấy là 衆 (Chúng), nghĩa là nhiều, đông.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Giọt máu (血) thấm trên lá cờ,"
+      },
+      {
+        "ref": "part2",
+        "text": "người (人) đứng kín cả bến sông,"
+      },
+      {
+        "ref": "result",
+        "text": "ai cũng cầm đuốc, tiếng hô vang dậy một vùng;"
+      },
+      {
+        "ref": "result",
+        "text": "đám ấy là 衆 (Chúng), nghĩa là nhiều, đông."
       }
     ]
   },
