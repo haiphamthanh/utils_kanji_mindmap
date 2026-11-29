@@ -5780,6 +5780,56 @@
       }
     ]
   },
+  "契": {
+    "parts": [
+      "刀",
+      "大"
+    ],
+    "story": "Hai bên không tin nhau, lấy con dao (刀) khắc nét thật to (大) lên thẻ tre, ghi rõ số gạo, ngày giao, ai cầm thẻ cũng yên lòng; tấm thẻ ấy là 契 (Khế), tức văn tự để làm tin, hợp đồng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Hai bên không tin nhau, lấy con dao (刀)"
+      },
+      {
+        "ref": "part2",
+        "text": "khắc nét thật to (大) lên thẻ tre,"
+      },
+      {
+        "ref": "result",
+        "text": "ghi rõ số gạo, ngày giao, ai cầm thẻ cũng yên lòng;"
+      },
+      {
+        "ref": "result",
+        "text": "tấm thẻ ấy là 契 (Khế), tức văn tự để làm tin, hợp đồng."
+      }
+    ]
+  },
+  "奴": {
+    "parts": [
+      "女",
+      "友"
+    ],
+    "story": "Cô gái (女) nghèo bị bán vào nhà quan, quét sân mỗi ngày, chẳng có bạn (友) nào, ăn cơm thừa, ngủ dưới bếp, ai sai gì cũng phải làm; thân phận ấy là 奴 (Nô), tức đày tớ, đứa ở.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cô gái (女) nghèo bị bán vào nhà quan,"
+      },
+      {
+        "ref": "part2",
+        "text": "quét sân mỗi ngày, chẳng có bạn (友) nào,"
+      },
+      {
+        "ref": "result",
+        "text": "ăn cơm thừa, ngủ dưới bếp, ai sai gì cũng phải làm;"
+      },
+      {
+        "ref": "result",
+        "text": "thân phận ấy là 奴 (Nô), tức đày tớ, đứa ở."
+      }
+    ]
+  },
   "好": {
     "parts": [
       "女",
@@ -5802,6 +5852,131 @@
       {
         "ref": "result",
         "text": "chữ 好 (Hảo) nghĩa là tốt, hay, đẹp, cũng là ham thích."
+      }
+    ]
+  },
+  "如": {
+    "parts": [
+      "女",
+      "口"
+    ],
+    "story": "Cô gái (女) nhỏ đứng trước gương tập nói, miệng (口) mấp máy theo lời bà, nghe sao nói lại y hệt, giọng giống đến lạ; sự giống nhau ấy là 如 (Như), nghĩa là bằng, giống, như.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cô gái (女) nhỏ đứng trước gương tập nói,"
+      },
+      {
+        "ref": "part2",
+        "text": "miệng (口) mấp máy theo lời bà,"
+      },
+      {
+        "ref": "result",
+        "text": "nghe sao nói lại y hệt, giọng giống đến lạ;"
+      },
+      {
+        "ref": "result",
+        "text": "sự giống nhau ấy là 如 (Như), nghĩa là bằng, giống, như."
+      }
+    ]
+  },
+  "妃": {
+    "parts": [
+      "女",
+      "己"
+    ],
+    "story": "Người con gái (女) được rước vào cung, chỉ giữ riêng (己) một chỗ bên cạnh vua, mỗi lần vua ra ngự, nàng bước sóng đôi, áo thêu phượng; chức ấy là 妃 (Phi), tức vợ vua, cũng là sánh đôi cùng nhau.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người con gái (女) được rước vào cung,"
+      },
+      {
+        "ref": "part2",
+        "text": "chỉ giữ riêng (己) một chỗ bên cạnh vua,"
+      },
+      {
+        "ref": "result",
+        "text": "mỗi lần vua ra ngự, nàng bước sóng đôi, áo thêu phượng;"
+      },
+      {
+        "ref": "result",
+        "text": "chức ấy là 妃 (Phi), tức vợ vua, cũng là sánh đôi cùng nhau."
+      }
+    ]
+  },
+  "妥": {
+    "parts": [
+      "爪",
+      "女"
+    ],
+    "story": "Con mèo rừng đưa móng (爪) ra thật khẽ, cô gái (女) đặt tay lên, vuốt dọc lưng nó, nó nằm im, mắt khép, cả hai đều thấy dễ chịu; thế là mọi việc 妥 (Thoả), nghĩa là thoả đáng, ổn, yên.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con mèo rừng đưa móng (爪) ra thật khẽ,"
+      },
+      {
+        "ref": "part2",
+        "text": "cô gái (女) đặt tay lên, vuốt dọc lưng nó,"
+      },
+      {
+        "ref": "result",
+        "text": "nó nằm im, mắt khép, cả hai đều thấy dễ chịu;"
+      },
+      {
+        "ref": "result",
+        "text": "thế là mọi việc 妥 (Thoả), nghĩa là thoả đáng, ổn, yên."
+      }
+    ]
+  },
+  "妨": {
+    "parts": [
+      "女",
+      "方"
+    ],
+    "story": "Cô gái (女) đứng chắn ngay giữa lối đi, khoanh tay ngang, chặn cả bốn phía (方) lại, người gánh nước phải quay về, công việc đình trệ cả buổi; việc cản ấy là 妨 (Phương), nghĩa là hại, trở ngại, ngăn trở.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cô gái (女) đứng chắn ngay giữa lối đi,"
+      },
+      {
+        "ref": "part2",
+        "text": "khoanh tay ngang, chặn cả bốn phía (方) lại,"
+      },
+      {
+        "ref": "result",
+        "text": "người gánh nước phải quay về, công việc đình trệ cả buổi;"
+      },
+      {
+        "ref": "result",
+        "text": "việc cản ấy là 妨 (Phương), nghĩa là hại, trở ngại, ngăn trở."
+      }
+    ]
+  },
+  "妬": {
+    "parts": [
+      "女",
+      "石"
+    ],
+    "story": "Cô gái (女) đứng sau rào, nhìn sang nhà bên, nắm chặt hòn đá (石) trong tay đến bật máu, thấy người ta may áo mới, lòng nóng ran, chẳng nói được câu nào; mối ấy là 妬 (Đố), nghĩa là ghét, ghen tỵ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cô gái (女) đứng sau rào, nhìn sang nhà bên,"
+      },
+      {
+        "ref": "part2",
+        "text": "nắm chặt hòn đá (石) trong tay đến bật máu,"
+      },
+      {
+        "ref": "result",
+        "text": "thấy người ta may áo mới, lòng nóng ran, chẳng nói được câu nào;"
+      },
+      {
+        "ref": "result",
+        "text": "mối ấy là 妬 (Đố), nghĩa là ghét, ghen tỵ."
       }
     ]
   },
@@ -5939,6 +6114,31 @@
       }
     ]
   },
+  "姫": {
+    "parts": [
+      "女",
+      "臣"
+    ],
+    "story": "Người đàn bà (女) áo gấm bước qua cửa son, đám bề tôi (臣) cúi rạp, đồng thanh gọi, nàng khẽ gật đầu, tay cầm quạt ngọc, cả sân im phăng phắc; tiếng gọi ấy là 姫 (Cơ), để gọi đàn bà quý phái.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người đàn bà (女) áo gấm bước qua cửa son,"
+      },
+      {
+        "ref": "part2",
+        "text": "đám bề tôi (臣) cúi rạp, đồng thanh gọi,"
+      },
+      {
+        "ref": "result",
+        "text": "nàng khẽ gật đầu, tay cầm quạt ngọc, cả sân im phăng phắc;"
+      },
+      {
+        "ref": "result",
+        "text": "tiếng gọi ấy là 姫 (Cơ), để gọi đàn bà quý phái."
+      }
+    ]
+  },
   "娘": {
     "parts": [
       "女",
@@ -5961,6 +6161,56 @@
       {
         "ref": "result",
         "text": "chữ 娘 (Nương) nghĩa là cô, chị, cũng là mẹ."
+      }
+    ]
+  },
+  "娠": {
+    "parts": [
+      "女",
+      "辰"
+    ],
+    "story": "Người đàn bà (女) ôm bụng, bước chậm hẳn lại, đêm tháng Thìn (辰) trở lạnh, chồng đắp chăn, bà mụ bảo đứa nhỏ đã thành hình, phải kiêng việc nặng; tình trạng ấy là 娠 (Thần), tức đàn bà có chửa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người đàn bà (女) ôm bụng, bước chậm hẳn lại,"
+      },
+      {
+        "ref": "part2",
+        "text": "đêm tháng Thìn (辰) trở lạnh, chồng đắp chăn,"
+      },
+      {
+        "ref": "result",
+        "text": "bà mụ bảo đứa nhỏ đã thành hình, phải kiêng việc nặng;"
+      },
+      {
+        "ref": "result",
+        "text": "tình trạng ấy là 娠 (Thần), tức đàn bà có chửa."
+      }
+    ]
+  },
+  "孔": {
+    "parts": [
+      "子",
+      "乙"
+    ],
+    "story": "Đứa trẻ (子) chui xuống gầm bàn, sờ vách, ngón tay lọt qua một lỗ nhỏ như nét ất (乙), ánh sáng lọt vào, bụi bay lơ lửng trong khe; khe ấy là 孔 (Khổng), tức cái lỗ, hang nhỏ, cũng là thông suốt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đứa trẻ (子) chui xuống gầm bàn, sờ vách,"
+      },
+      {
+        "ref": "part2",
+        "text": "ngón tay lọt qua một lỗ nhỏ như nét ất (乙),"
+      },
+      {
+        "ref": "result",
+        "text": "ánh sáng lọt vào, bụi bay lơ lửng trong khe;"
+      },
+      {
+        "ref": "result",
+        "text": "khe ấy là 孔 (Khổng), tức cái lỗ, hang nhỏ, cũng là thông suốt."
       }
     ]
   },
@@ -6053,6 +6303,31 @@
       {
         "ref": "result",
         "text": "chữ 季 (Quý) nghĩa là mùa, tháng cuối một quý."
+      }
+    ]
+  },
+  "孤": {
+    "parts": [
+      "子",
+      "瓜"
+    ],
+    "story": "Đứa bé (子) ngồi một mình bên luống dưa, quả dưa (瓜) chín rụng, chẳng ai nhặt về, chiều xuống, nó vẫn ngồi đó, gọi mẹ mà không ai đáp; cảnh ấy là 孤 (Cô), nghĩa là cô đơn, lẻ loi, mồ côi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đứa bé (子) ngồi một mình bên luống dưa,"
+      },
+      {
+        "ref": "part2",
+        "text": "quả dưa (瓜) chín rụng, chẳng ai nhặt về,"
+      },
+      {
+        "ref": "result",
+        "text": "chiều xuống, nó vẫn ngồi đó, gọi mẹ mà không ai đáp;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy là 孤 (Cô), nghĩa là cô đơn, lẻ loi, mồ côi."
       }
     ]
   },
@@ -6315,6 +6590,31 @@
       }
     ]
   },
+  "宰": {
+    "parts": [
+      "宀",
+      "辛"
+    ],
+    "story": "Dưới mái nhà (宀) rộng, cả làng quỳ chờ, người nếm vị cay (辛) bước ra, cầm thẻ tre, ông chia phần ruộng, định ngày cày cấy cho từng nhà; ông ấy là 宰 (Tể), tức chúa tể, người đứng đầu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dưới mái nhà (宀) rộng, cả làng quỳ chờ,"
+      },
+      {
+        "ref": "part2",
+        "text": "người nếm vị cay (辛) bước ra, cầm thẻ tre,"
+      },
+      {
+        "ref": "result",
+        "text": "ông chia phần ruộng, định ngày cày cấy cho từng nhà;"
+      },
+      {
+        "ref": "result",
+        "text": "ông ấy là 宰 (Tể), tức chúa tể, người đứng đầu."
+      }
+    ]
+  },
   "害": {
     "parts": [
       "宀",
@@ -6337,6 +6637,31 @@
       {
         "ref": "result",
         "text": "chữ 害 (Hại) nghĩa là hãm hại, có hại."
+      }
+    ]
+  },
+  "宴": {
+    "parts": [
+      "安",
+      "日"
+    ],
+    "story": "Căn nhà yên ắng (安) bỗng rộn tiếng cười, mặt trời (日) vừa lặn, đèn lồng thắp khắp sân, mâm cỗ bày dài, rượu rót tràn, khách nâng chén mừng; bữa ấy là 宴 (Yến), tức yến tiệc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Căn nhà yên ắng (安) bỗng rộn tiếng cười,"
+      },
+      {
+        "ref": "part2",
+        "text": "mặt trời (日) vừa lặn, đèn lồng thắp khắp sân,"
+      },
+      {
+        "ref": "result",
+        "text": "mâm cỗ bày dài, rượu rót tràn, khách nâng chén mừng;"
+      },
+      {
+        "ref": "result",
+        "text": "bữa ấy là 宴 (Yến), tức yến tiệc."
       }
     ]
   },
@@ -6683,6 +7008,81 @@
       {
         "ref": "result",
         "text": "chỗ ấy là xương cùng sau đít, chữ 尻 (Khào)."
+      }
+    ]
+  },
+  "尼": {
+    "parts": [
+      "尸",
+      "匕"
+    ],
+    "story": "Xác người (尸) nằm đó, người đàn bà cúi lạy, rồi cầm thìa (匕) gỗ, cạo tóc, vào chùa ở, ngày ngày nấu cháo, tụng kinh, chẳng còn ai gọi tên cũ; người ấy là 尼 (Ni), tức nữ sư.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Xác người (尸) nằm đó, người đàn bà cúi lạy,"
+      },
+      {
+        "ref": "part2",
+        "text": "rồi cầm thìa (匕) gỗ, cạo tóc, vào chùa ở,"
+      },
+      {
+        "ref": "result",
+        "text": "ngày ngày nấu cháo, tụng kinh, chẳng còn ai gọi tên cũ;"
+      },
+      {
+        "ref": "result",
+        "text": "người ấy là 尼 (Ni), tức nữ sư."
+      }
+    ]
+  },
+  "尾": {
+    "parts": [
+      "尸",
+      "毛"
+    ],
+    "story": "Con chó nằm dài như khúc gỗ (尸) bên hiên, chùm lông (毛) trên đuôi nó vẫy nhè nhẹ, nó đứng dậy, đi theo chủ ra tận cổng rồi mới quay vào; phần ấy là 尾 (Vĩ), tức cái đuôi, cũng là theo sau.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con chó nằm dài như khúc gỗ (尸) bên hiên,"
+      },
+      {
+        "ref": "part2",
+        "text": "chùm lông (毛) trên đuôi nó vẫy nhè nhẹ,"
+      },
+      {
+        "ref": "result",
+        "text": "nó đứng dậy, đi theo chủ ra tận cổng rồi mới quay vào;"
+      },
+      {
+        "ref": "result",
+        "text": "phần ấy là 尾 (Vĩ), tức cái đuôi, cũng là theo sau."
+      }
+    ]
+  },
+  "尿": {
+    "parts": [
+      "尸",
+      "水"
+    ],
+    "story": "Đêm lạnh, đứa bé nằm co như khúc gỗ (尸), nước (水) thấm ướt chiếu, mẹ phải dậy thay, nó ngủ lại ngon lành, mẹ thì thức đến sáng; thứ nước ấy là 尿 (Niệu), tức nước giải, nước đái.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đêm lạnh, đứa bé nằm co như khúc gỗ (尸),"
+      },
+      {
+        "ref": "part2",
+        "text": "nước (水) thấm ướt chiếu, mẹ phải dậy thay,"
+      },
+      {
+        "ref": "result",
+        "text": "nó ngủ lại ngon lành, mẹ thì thức đến sáng;"
+      },
+      {
+        "ref": "result",
+        "text": "thứ nước ấy là 尿 (Niệu), tức nước giải, nước đái."
       }
     ]
   },
