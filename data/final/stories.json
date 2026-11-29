@@ -16591,6 +16591,31 @@
       }
     ]
   },
+  "称": {
+    "parts": [
+      "秀",
+      "小"
+    ],
+    "story": "Cây 秀 (Tú) trước sân vừa nở hoa trắng, đứa trẻ 小 (Tiểu) nhỏ xíu đứng ngắm mãi, cả xóm chỉ tay, gọi nó là cô bé giỏi nhất làng; cách gọi ấy là 称 (Xưng), nghĩa là gọi bằng, gọi là, xưng là.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cây 秀 (Tú) trước sân vừa nở hoa trắng,"
+      },
+      {
+        "ref": "part2",
+        "text": "đứa trẻ 小 (Tiểu) nhỏ xíu đứng ngắm mãi,"
+      },
+      {
+        "ref": "result",
+        "text": "cả xóm chỉ tay, gọi nó là cô bé giỏi nhất làng;"
+      },
+      {
+        "ref": "result",
+        "text": "cách gọi ấy là 称 (Xưng), nghĩa là gọi bằng, gọi là, xưng là."
+      }
+    ]
+  },
   "移": {
     "parts": [
       "禾",
@@ -16638,6 +16663,56 @@
       {
         "ref": "result",
         "text": "mỗi đoạn đường dài ngắn khác nhau nên phải đo, lường cho đúng, chữ 程 (Trình) nghĩa là đoạn đường, cũng là đo, lường."
+      }
+    ]
+  },
+  "稚": {
+    "parts": [
+      "禾",
+      "隹"
+    ],
+    "story": "Ruộng 禾 (Hoà) gieo mạ non xanh mướt, một con 隹 (Chuy) đuôi ngắn sà xuống mổ. Bà lấy sào đuổi, nó vụt bay, còn lại mấy nhánh mạ vừa nhú; mạ ấy là 稚 (Trĩ), nghĩa là lúa non, cũng nói về trẻ con.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ruộng 禾 (Hoà) gieo mạ non xanh mướt,"
+      },
+      {
+        "ref": "part2",
+        "text": "một con 隹 (Chuy) đuôi ngắn sà xuống mổ."
+      },
+      {
+        "ref": "result",
+        "text": "Bà lấy sào đuổi, nó vụt bay, còn lại mấy nhánh mạ vừa nhú;"
+      },
+      {
+        "ref": "result",
+        "text": "mạ ấy là 稚 (Trĩ), nghĩa là lúa non, cũng nói về trẻ con."
+      }
+    ]
+  },
+  "稿": {
+    "parts": [
+      "禾",
+      "高"
+    ],
+    "story": "Ngoài sân, rơm 禾 (Hoà) chất thành đống, cao (高) ngang mái, ông đồ ngồi viết. Nét chữ run run, ông gạch xóa rồi chép lại, tờ giấy vẫn chưa vừa ý; tờ giấy nháp ấy là 稿 (Cảo), nghĩa là bản thảo, bản nháp, cũng là rơm rạ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ngoài sân, rơm 禾 (Hoà) chất thành đống,"
+      },
+      {
+        "ref": "part2",
+        "text": "cao (高) ngang mái, ông đồ ngồi viết."
+      },
+      {
+        "ref": "result",
+        "text": "Nét chữ run run, ông gạch xóa rồi chép lại, tờ giấy vẫn chưa vừa ý;"
+      },
+      {
+        "ref": "result",
+        "text": "tờ giấy nháp ấy là 稿 (Cảo), nghĩa là bản thảo, bản nháp, cũng là rơm rạ."
       }
     ]
   },
@@ -16730,6 +16805,31 @@
       {
         "ref": "result",
         "text": "chữ 突 (Đột) nghĩa là phá tung, đột ngột bỗng nhiên, cũng chỉ ống khói."
+      }
+    ]
+  },
+  "窒": {
+    "parts": [
+      "穴",
+      "至"
+    ],
+    "story": "Cửa 穴 (Huyệt) vào hang bị đất lở lấp kín, nước lũ vẫn 至 (Chí) tới, dâng ngập lối ra. Người trong hang thở không nổi, đập tay vào vách đá tìm khe hở; cảnh ấy là 窒 (Trất), nghĩa là tắc nghẽn, trở ngại.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cửa 穴 (Huyệt) vào hang bị đất lở lấp kín,"
+      },
+      {
+        "ref": "part2",
+        "text": "nước lũ vẫn 至 (Chí) tới, dâng ngập lối ra."
+      },
+      {
+        "ref": "result",
+        "text": "Người trong hang thở không nổi, đập tay vào vách đá tìm khe hở;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy là 窒 (Trất), nghĩa là tắc nghẽn, trở ngại."
       }
     ]
   },
@@ -16933,6 +17033,31 @@
       }
     ]
   },
+  "箋": {
+    "parts": [
+      "竹",
+      "戈"
+    ],
+    "story": "Thanh 竹 (Trúc) vót mỏng thành từng thẻ, cây 戈 (Qua) dựng bên vách, ông đồ chú giải. Mỗi dòng chữ đều có lời dẫn, ghi chú tỉ mỉ bên lề; tập thẻ ấy là 箋 (Tiên), nghĩa là sách có chỉ dẫn, kiến giải tỉ mỉ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thanh 竹 (Trúc) vót mỏng thành từng thẻ,"
+      },
+      {
+        "ref": "part2",
+        "text": "cây 戈 (Qua) dựng bên vách, ông đồ chú giải."
+      },
+      {
+        "ref": "result",
+        "text": "Mỗi dòng chữ đều có lời dẫn, ghi chú tỉ mỉ bên lề;"
+      },
+      {
+        "ref": "result",
+        "text": "tập thẻ ấy là 箋 (Tiên), nghĩa là sách có chỉ dẫn, kiến giải tỉ mỉ."
+      }
+    ]
+  },
   "管": {
     "parts": [
       "竹",
@@ -16983,6 +17108,31 @@
       }
     ]
   },
+  "篤": {
+    "parts": [
+      "竹",
+      "馬"
+    ],
+    "story": "Cây roi 竹 (Trúc) vút lên giữa trưa, con 馬 (Mã) gồng mình kéo xe lên dốc. Mồ hôi ướt lưng áo, cả người lẫn vật dồn hết sức, không dám nghỉ; tấm lòng ấy là 篤 (Đốc), nghĩa là dốc sức, dốc lòng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cây roi 竹 (Trúc) vút lên giữa trưa,"
+      },
+      {
+        "ref": "part2",
+        "text": "con 馬 (Mã) gồng mình kéo xe lên dốc."
+      },
+      {
+        "ref": "result",
+        "text": "Mồ hôi ướt lưng áo, cả người lẫn vật dồn hết sức, không dám nghỉ;"
+      },
+      {
+        "ref": "result",
+        "text": "tấm lòng ấy là 篤 (Đốc), nghĩa là dốc sức, dốc lòng."
+      }
+    ]
+  },
   "簡": {
     "parts": [
       "竹",
@@ -17005,6 +17155,31 @@
       {
         "ref": "result",
         "text": "tập thẻ ấy là 簡 (Giản), nghĩa là đơn giản hoá, cũng là thẻ tre để viết."
+      }
+    ]
+  },
+  "籠": {
+    "parts": [
+      "竹",
+      "龍"
+    ],
+    "story": "Nan 竹 (Trúc) đan khéo thành chiếc lồng, con 龍 (Long) vàng vẽ trên nắp, uốn lượn. Chim sẻ nhốt bên trong hót mãi, còn mấy lồng nhỏ lồng vào nhau; chiếc ấy là 籠 (Lung), nghĩa là cái lồng, cũng là lồng nhau.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nan 竹 (Trúc) đan khéo thành chiếc lồng,"
+      },
+      {
+        "ref": "part2",
+        "text": "con 龍 (Long) vàng vẽ trên nắp, uốn lượn."
+      },
+      {
+        "ref": "result",
+        "text": "Chim sẻ nhốt bên trong hót mãi, còn mấy lồng nhỏ lồng vào nhau;"
+      },
+      {
+        "ref": "result",
+        "text": "chiếc ấy là 籠 (Lung), nghĩa là cái lồng, cũng là lồng nhau."
       }
     ]
   },
@@ -17058,6 +17233,31 @@
       }
     ]
   },
+  "粛": {
+    "parts": [
+      "聿",
+      "米"
+    ],
+    "story": "Thầy gỡ cây 聿 (Duật) bút xuống, bát 米 (Mễ) gạo trắng đặt ngay giữa bàn. Học trò ngồi thẳng lưng, im phăng phắc, không ai dám ho; không khí ấy là 粛 (Túc), nghĩa là nghiêm túc, chỉnh tề, yên lặng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thầy gỡ cây 聿 (Duật) bút xuống,"
+      },
+      {
+        "ref": "part2",
+        "text": "bát 米 (Mễ) gạo trắng đặt ngay giữa bàn."
+      },
+      {
+        "ref": "result",
+        "text": "Học trò ngồi thẳng lưng, im phăng phắc, không ai dám ho;"
+      },
+      {
+        "ref": "result",
+        "text": "không khí ấy là 粛 (Túc), nghĩa là nghiêm túc, chỉnh tề, yên lặng."
+      }
+    ]
+  },
   "精": {
     "parts": [
       "米",
@@ -17105,6 +17305,31 @@
       {
         "ref": "result",
         "text": "thao tác buộc, bó, nối ấy gọi là 系 (Hệ)."
+      }
+    ]
+  },
+  "糾": {
+    "parts": [
+      "糸",
+      "丨"
+    ],
+    "story": "Sợi 糸 (Mịch) tơ rối tung trong rổ, bà kéo thẳng nét 丨 (Cổn) rồi chập làm ba. Xong xuôi, bà cuộn tròn, thu gọn lại thành một con cúi chắc nịch; động tác ấy là 糾 (Củ), nghĩa là dây chập ba lần, thu lại, gộp lại.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sợi 糸 (Mịch) tơ rối tung trong rổ,"
+      },
+      {
+        "ref": "part2",
+        "text": "bà kéo thẳng nét 丨 (Cổn) rồi chập làm ba."
+      },
+      {
+        "ref": "result",
+        "text": "Xong xuôi, bà cuộn tròn, thu gọn lại thành một con cúi chắc nịch;"
+      },
+      {
+        "ref": "result",
+        "text": "động tác ấy là 糾 (Củ), nghĩa là dây chập ba lần, thu lại, gộp lại."
       }
     ]
   },
@@ -17158,6 +17383,31 @@
       }
     ]
   },
+  "紋": {
+    "parts": [
+      "糸",
+      "文"
+    ],
+    "story": "Tấm 糸 (Mịch) lụa căng trên khung thêu, nét 文 (Văn) chạy dọc tấm lụa. Thêu xong, sờ tay thấy gợn, trông như vằn vện, như nếp nhăn trên trán mẹ; những đường ấy là 紋 (Văn), nghĩa là đường, vết, vằn, cũng là nếp nhăn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm 糸 (Mịch) lụa căng trên khung thêu,"
+      },
+      {
+        "ref": "part2",
+        "text": "nét 文 (Văn) chạy dọc tấm lụa."
+      },
+      {
+        "ref": "result",
+        "text": "Thêu xong, sờ tay thấy gợn, trông như vằn vện, như nếp nhăn trên trán mẹ;"
+      },
+      {
+        "ref": "result",
+        "text": "những đường ấy là 紋 (Văn), nghĩa là đường, vết, vằn, cũng là nếp nhăn."
+      }
+    ]
+  },
   "純": {
     "parts": [
       "糸",
@@ -17201,6 +17451,56 @@
       {
         "ref": "result",
         "text": "phơi khô thành tờ để viết; chữ 紙 (Chỉ) nghĩa là giấy viết."
+      }
+    ]
+  },
+  "紡": {
+    "parts": [
+      "糸",
+      "方"
+    ],
+    "story": "Bàn 糸 (Mịch) tơ đặt cạnh guồng quay, tay kéo về một 方 (Phương) phía, sợi căng dần. Guồng quay đều, tơ xoắn lại, quấn thành từng con sợi mảnh và dai; việc ấy là 紡 (Phưởng), nghĩa là xe thành sợi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bàn 糸 (Mịch) tơ đặt cạnh guồng quay,"
+      },
+      {
+        "ref": "part2",
+        "text": "tay kéo về một 方 (Phương) phía, sợi căng dần."
+      },
+      {
+        "ref": "result",
+        "text": "Guồng quay đều, tơ xoắn lại, quấn thành từng con sợi mảnh và dai;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là 紡 (Phưởng), nghĩa là xe thành sợi."
+      }
+    ]
+  },
+  "累": {
+    "parts": [
+      "田",
+      "糸"
+    ],
+    "story": "Ngoài 田 (Điền) ruộng, lúa gặt đầy xe, dây 糸 (Mịch) to buộc chặt, nối liền từng bó. Hết mùa này sang mùa khác, lúa chất đầy kho, chồng lên mãi; cảnh ấy là 累 (Luy), nghĩa là xâu liền, chồng chất, tích luỹ, cũng là liên luỵ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ngoài 田 (Điền) ruộng, lúa gặt đầy xe,"
+      },
+      {
+        "ref": "part2",
+        "text": "dây 糸 (Mịch) to buộc chặt, nối liền từng bó."
+      },
+      {
+        "ref": "result",
+        "text": "Hết mùa này sang mùa khác, lúa chất đầy kho, chồng lên mãi;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy là 累 (Luy), nghĩa là xâu liền, chồng chất, tích luỹ, cũng là liên luỵ."
       }
     ]
   },
@@ -17251,6 +17551,31 @@
       {
         "ref": "result",
         "text": "việc nối mãi như thế là 紹 (Thiệu), nghĩa là tiếp nối."
+      }
+    ]
+  },
+  "紺": {
+    "parts": [
+      "糸",
+      "甘"
+    ],
+    "story": "Vạt 糸 (Mịch) vải nhúng vào chảo chàm, ngậm kẹo 甘 (Cam) ngọt, anh cam chịu mùi nồng. Vải vớt lên, xanh biếc như mặt hồ lúc chiều, ai nhìn cũng mê; màu ấy là 紺 (Cám), nghĩa là xanh biếc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Vạt 糸 (Mịch) vải nhúng vào chảo chàm,"
+      },
+      {
+        "ref": "part2",
+        "text": "ngậm kẹo 甘 (Cam) ngọt, anh cam chịu mùi nồng."
+      },
+      {
+        "ref": "result",
+        "text": "Vải vớt lên, xanh biếc như mặt hồ lúc chiều, ai nhìn cũng mê;"
+      },
+      {
+        "ref": "result",
+        "text": "màu ấy là 紺 (Cám), nghĩa là xanh biếc."
       }
     ]
   },
@@ -17379,6 +17704,56 @@
       }
     ]
   },
+  "継": {
+    "parts": [
+      "糸",
+      "米"
+    ],
+    "story": "Sợi 糸 (Mịch) chỉ đứt ngang, mẹ nối lại, rồi đong 米 (Mễ) gạo vào nồi, nấu bữa tối. Đời này sang đời khác, con cái lần lượt tiếp việc mẹ làm; việc nối lại ấy là 継 (Kế), nghĩa là tiếp theo, nối tiếp.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sợi 糸 (Mịch) chỉ đứt ngang, mẹ nối lại,"
+      },
+      {
+        "ref": "part2",
+        "text": "rồi đong 米 (Mễ) gạo vào nồi, nấu bữa tối."
+      },
+      {
+        "ref": "result",
+        "text": "Đời này sang đời khác, con cái lần lượt tiếp việc mẹ làm;"
+      },
+      {
+        "ref": "result",
+        "text": "việc nối lại ấy là 継 (Kế), nghĩa là tiếp theo, nối tiếp."
+      }
+    ]
+  },
+  "維": {
+    "parts": [
+      "糸",
+      "隹"
+    ],
+    "story": "Một sợi 糸 (Mịch) tơ se nhỏ, buộc vào chân, con 隹 (Chuy) đuôi ngắn đậu trên cọc. Mỗi sáng người giữ vườn siết lại một nút, chẳng để nó sổng mất; sự nối buộc, gìn giữ ấy là 維 (Duy), nghĩa là nối liền, gìn giữ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một sợi 糸 (Mịch) tơ se nhỏ, buộc vào chân,"
+      },
+      {
+        "ref": "part2",
+        "text": "con 隹 (Chuy) đuôi ngắn đậu trên cọc."
+      },
+      {
+        "ref": "result",
+        "text": "Mỗi sáng người giữ vườn siết lại một nút, chẳng để nó sổng mất;"
+      },
+      {
+        "ref": "result",
+        "text": "sự nối buộc, gìn giữ ấy là 維 (Duy), nghĩa là nối liền, gìn giữ."
+      }
+    ]
+  },
   "緒": {
     "parts": [
       "糸",
@@ -17426,6 +17801,31 @@
       {
         "ref": "result",
         "text": "chữ 線 (Tuyến) nghĩa là đường, tia."
+      }
+    ]
+  },
+  "緯": {
+    "parts": [
+      "糸",
+      "韋"
+    ],
+    "story": "Khung dệt căng sợi 糸 (Mịch) tơ dọc, miếng 韋 (Vi) da thuộc cắt thành dây ngang. Con thoi đưa qua đưa lại, sợi ngang đan vào sợi dọc thành tấm vải; sợi ngang ấy là 緯 (Vĩ), cũng là vĩ tuyến trên quả địa cầu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Khung dệt căng sợi 糸 (Mịch) tơ dọc,"
+      },
+      {
+        "ref": "part2",
+        "text": "miếng 韋 (Vi) da thuộc cắt thành dây ngang."
+      },
+      {
+        "ref": "result",
+        "text": "Con thoi đưa qua đưa lại, sợi ngang đan vào sợi dọc thành tấm vải;"
+      },
+      {
+        "ref": "result",
+        "text": "sợi ngang ấy là 緯 (Vĩ), cũng là vĩ tuyến trên quả địa cầu."
       }
     ]
   },
