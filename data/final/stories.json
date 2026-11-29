@@ -822,6 +822,31 @@
       }
     ]
   },
+  "依": {
+    "parts": [
+      "人",
+      "衣"
+    ],
+    "story": "Đêm đông, người (人) lữ khách nép bên hiên, chiếc áo (衣) mỏng quấn chặt, tựa vào cột đá; cứ thế mà ngủ, chẳng ai đuổi; chữ 依 (Y) nghĩa là dựa vào, nương vào, cũng là giống như.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đêm đông, người (人) lữ khách nép bên hiên,"
+      },
+      {
+        "ref": "part2",
+        "text": "chiếc áo (衣) mỏng quấn chặt, tựa vào cột đá;"
+      },
+      {
+        "ref": "result",
+        "text": "cứ thế mà ngủ, chẳng ai đuổi;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 依 (Y) nghĩa là dựa vào, nương vào, cũng là giống như."
+      }
+    ]
+  },
   "係": {
     "parts": [
       "人",
@@ -1779,6 +1804,31 @@
       }
     ]
   },
+  "募": {
+    "parts": [
+      "暮",
+      "力"
+    ],
+    "story": "Chiều tối (暮) buông xuống chợ làng, ông chủ quán dồn hết sức lực (力) hô to; ai nhận việc thì bước vào, đó là tuyển mộ, chữ 募 (Mộ).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chiều tối (暮) buông xuống chợ làng,"
+      },
+      {
+        "ref": "part2",
+        "text": "ông chủ quán dồn hết sức lực (力) hô to;"
+      },
+      {
+        "ref": "result",
+        "text": "ai nhận việc thì bước vào,"
+      },
+      {
+        "ref": "result",
+        "text": "đó là tuyển mộ, chữ 募 (Mộ)."
+      }
+    ]
+  },
   "包": {
     "parts": [
       "勹",
@@ -1822,6 +1872,31 @@
       {
         "ref": "result",
         "text": "đường tan dần, nước dùng đổi màu; chữ 化 (Hoá) nghĩa là biến hoá, biến đổi."
+      }
+    ]
+  },
+  "匹": {
+    "parts": [
+      "匸",
+      "儿"
+    ],
+    "story": "Người mẹ lấy tấm vải lớn che đậy (匸) cho đứa trẻ (儿) ngủ, một tấm mà kín cả nôi; tấm vải ấy đếm bằng chữ 匹 (Thất), cũng có nghĩa là đơn lẻ, một mình.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người mẹ lấy tấm vải lớn che đậy (匸)"
+      },
+      {
+        "ref": "part2",
+        "text": "cho đứa trẻ (儿) ngủ, một tấm mà kín cả nôi;"
+      },
+      {
+        "ref": "result",
+        "text": "tấm vải ấy đếm bằng chữ 匹 (Thất),"
+      },
+      {
+        "ref": "result",
+        "text": "cũng có nghĩa là đơn lẻ, một mình."
       }
     ]
   },
@@ -1939,6 +2014,31 @@
       {
         "ref": "result",
         "text": "nhờ vậy mà việc xong, chữ 協 (Hiệp) nghĩa là hoà hợp, giúp đỡ."
+      }
+    ]
+  },
+  "占": {
+    "parts": [
+      "卜",
+      "口"
+    ],
+    "story": "Ông thầy bói (卜) ngồi trước sân đình, mở miệng (口) phán rằng năm nay được mùa, ai cũng tin, việc xem điềm ấy gọi là chữ 占 (Chiêm); về sau nó còn nghĩa là chiếm đoạt của người khác.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ông thầy bói (卜) ngồi trước sân đình,"
+      },
+      {
+        "ref": "part2",
+        "text": "mở miệng (口) phán rằng năm nay được mùa,"
+      },
+      {
+        "ref": "result",
+        "text": "ai cũng tin, việc xem điềm ấy gọi là chữ 占 (Chiêm);"
+      },
+      {
+        "ref": "result",
+        "text": "về sau nó còn nghĩa là chiếm đoạt của người khác."
       }
     ]
   },
@@ -2094,6 +2194,56 @@
       {
         "ref": "result",
         "text": "từ đời nào, càng kể càng thấy cũ; chữ 古 (Cổ) nghĩa là cũ, xưa."
+      }
+    ]
+  },
+  "叫": {
+    "parts": [
+      "口",
+      "丨"
+    ],
+    "story": "Đứa bé đứng ở đầu ngõ, há miệng (口) gọi mẹ, tiếng vang dọc nét (丨) thẳng bên hè; nó kêu mãi, chữ 叫 (Khiếu) nghĩa là kêu, gọi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đứa bé đứng ở đầu ngõ, há miệng (口)"
+      },
+      {
+        "ref": "part2",
+        "text": "gọi mẹ, tiếng vang dọc nét (丨) thẳng bên hè;"
+      },
+      {
+        "ref": "result",
+        "text": "nó kêu mãi,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 叫 (Khiếu) nghĩa là kêu, gọi."
+      }
+    ]
+  },
+  "召": {
+    "parts": [
+      "刀",
+      "口"
+    ],
+    "story": "Trong bếp, anh đầu bếp gõ dao (刀) lên thớt, rồi mở miệng (口) gọi cả nhà xuống ăn cơm; tiếng gọi ấy là chữ 召 (Triệu), nghĩa là kêu gọi, mời đến.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trong bếp, anh đầu bếp gõ dao (刀) lên thớt,"
+      },
+      {
+        "ref": "part2",
+        "text": "rồi mở miệng (口) gọi cả nhà xuống ăn cơm;"
+      },
+      {
+        "ref": "result",
+        "text": "tiếng gọi ấy là chữ 召 (Triệu),"
+      },
+      {
+        "ref": "result",
+        "text": "nghĩa là kêu gọi, mời đến."
       }
     ]
   },
@@ -2775,6 +2925,56 @@
       }
     ]
   },
+  "坊": {
+    "parts": [
+      "土",
+      "方"
+    ],
+    "story": "Cả xóm gánh đất (土) đắp con đê cao, mặt đê vuông vức (方) chắn ngang dòng nước; mấy chục nhà góp công rồi họp thành một phường hội; chữ 坊 (Phường) nghĩa là phường hội, cũng là cái đê ngăn nước.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cả xóm gánh đất (土) đắp con đê cao,"
+      },
+      {
+        "ref": "part2",
+        "text": "mặt đê vuông vức (方) chắn ngang dòng nước;"
+      },
+      {
+        "ref": "result",
+        "text": "mấy chục nhà góp công rồi họp thành một phường hội;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 坊 (Phường) nghĩa là phường hội, cũng là cái đê ngăn nước."
+      }
+    ]
+  },
+  "埋": {
+    "parts": [
+      "土",
+      "里"
+    ],
+    "story": "Người ta đào hố đất (土) thật sâu, cuối làng (里), đặt chiếc hũ xuống, lấp kín; không để ai thấy, việc chôn ấy là chữ 埋 (Mai), nghĩa là chôn, vùi, che lấp.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người ta đào hố đất (土) thật sâu,"
+      },
+      {
+        "ref": "part2",
+        "text": "cuối làng (里), đặt chiếc hũ xuống, lấp kín;"
+      },
+      {
+        "ref": "result",
+        "text": "không để ai thấy, việc chôn ấy là chữ 埋 (Mai),"
+      },
+      {
+        "ref": "result",
+        "text": "nghĩa là chôn, vùi, che lấp."
+      }
+    ]
+  },
   "堂": {
     "parts": [
       "尚",
@@ -3111,6 +3311,31 @@
       {
         "ref": "result",
         "text": "cất tiếng hát câu đầu tiên; chữ 始 (Thuỷ) nghĩa là bắt đầu, mới, trước."
+      }
+    ]
+  },
+  "姓": {
+    "parts": [
+      "女",
+      "生"
+    ],
+    "story": "Người con gái (女) về nhà chồng, sinh (生) đứa con đầu lòng, họ nội ngồi lại; họ bàn nhau đặt tên, tên họ ấy ghi bằng chữ 姓 (Tính), nghĩa là họ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người con gái (女) về nhà chồng,"
+      },
+      {
+        "ref": "part2",
+        "text": "sinh (生) đứa con đầu lòng, họ nội ngồi lại;"
+      },
+      {
+        "ref": "result",
+        "text": "họ bàn nhau đặt tên,"
+      },
+      {
+        "ref": "result",
+        "text": "tên họ ấy ghi bằng chữ 姓 (Tính), nghĩa là họ."
       }
     ]
   },
@@ -3903,6 +4128,31 @@
       }
     ]
   },
+  "幅": {
+    "parts": [
+      "吊",
+      "畏"
+    ],
+    "story": "Đám tang, họ treo (吊) vải trắng lên mái; ai đi qua cũng sợ sệt (畏) cúi đầu; tấm vải ấy đo theo khổ rộng, chữ 幅 (Phúc) nghĩa là khổ rộng của vải, cũng là bức, tấm để đếm vải.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đám tang, họ treo (吊) vải trắng lên mái;"
+      },
+      {
+        "ref": "part2",
+        "text": "ai đi qua cũng sợ sệt (畏) cúi đầu;"
+      },
+      {
+        "ref": "result",
+        "text": "tấm vải ấy đo theo khổ rộng,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 幅 (Phúc) nghĩa là khổ rộng của vải, cũng là bức, tấm để đếm vải."
+      }
+    ]
+  },
   "年": {
     "parts": [
       "丿",
@@ -3992,6 +4242,31 @@
       {
         "ref": "result",
         "text": "cả khoảng sân hóa rộng lớn; chữ 広 (Quảng) nghĩa là rộng lớn."
+      }
+    ]
+  },
+  "床": {
+    "parts": [
+      "广",
+      "木"
+    ],
+    "story": "Dưới mái nhà (广) tranh, anh thợ mộc bào tấm gỗ (木) thật phẳng, đóng bốn chân; rồi trải chiếu lên, đó là cái giường, chữ 床 (Sàng) nghĩa là cái giường.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dưới mái nhà (广) tranh, anh thợ mộc"
+      },
+      {
+        "ref": "part2",
+        "text": "bào tấm gỗ (木) thật phẳng, đóng bốn chân;"
+      },
+      {
+        "ref": "result",
+        "text": "rồi trải chiếu lên, đó là cái giường,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 床 (Sàng) nghĩa là cái giường."
       }
     ]
   },
@@ -5193,6 +5468,31 @@
       }
     ]
   },
+  "斬": {
+    "parts": [
+      "車",
+      "斤"
+    ],
+    "story": "Chiếc xe (車) chở củi kẹt giữa đường, tiều phu vung rìu (斤) chặt đứt cành ngang; nhát chém dứt khoát, chữ 斬 (Trảm) nghĩa là chém, chặt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chiếc xe (車) chở củi kẹt giữa đường,"
+      },
+      {
+        "ref": "part2",
+        "text": "tiều phu vung rìu (斤) chặt đứt cành ngang;"
+      },
+      {
+        "ref": "result",
+        "text": "nhát chém dứt khoát,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 斬 (Trảm) nghĩa là chém, chặt."
+      }
+    ]
+  },
   "断": {
     "parts": [
       "米",
@@ -5682,6 +5982,31 @@
       }
     ]
   },
+  "替": {
+    "parts": [
+      "夫",
+      "曰"
+    ],
+    "story": "Người chồng (夫) ốm, nằm trong buồng nói vọng ra (曰) rằng hôm nay để vợ đi cày; thế là vợ khoác áo ra đồng làm thay, chữ 替 (Thế) nghĩa là thay thế.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người chồng (夫) ốm, nằm trong buồng"
+      },
+      {
+        "ref": "part2",
+        "text": "nói vọng ra (曰) rằng hôm nay để vợ đi cày;"
+      },
+      {
+        "ref": "result",
+        "text": "thế là vợ khoác áo ra đồng làm thay,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 替 (Thế) nghĩa là thay thế."
+      }
+    ]
+  },
   "最": {
     "parts": [
       "曰",
@@ -5900,6 +6225,31 @@
       {
         "ref": "result",
         "text": "chữ 果 (Quả) nghĩa là quả, trái, cũng là kết quả."
+      }
+    ]
+  },
+  "柔": {
+    "parts": [
+      "矛",
+      "木"
+    ],
+    "story": "Ngọn xà mâu (矛) cắm bên vệ cỏ, cạnh cây (木), gió lay nghiêng rồi bật lại; cành chẳng gãy, nhìn thế mà hiểu sự mềm dẻo, chữ 柔 (Nhu) nghĩa là mềm dẻo.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ngọn xà mâu (矛) cắm bên vệ cỏ,"
+      },
+      {
+        "ref": "part2",
+        "text": "cạnh cây (木), gió lay nghiêng rồi bật lại;"
+      },
+      {
+        "ref": "result",
+        "text": "cành chẳng gãy, nhìn thế mà hiểu sự mềm dẻo,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 柔 (Nhu) nghĩa là mềm dẻo."
       }
     ]
   },
@@ -6272,6 +6622,56 @@
       {
         "ref": "result",
         "text": "chữ 求 (Cầu) nghĩa là cầu xin."
+      }
+    ]
+  },
+  "汗": {
+    "parts": [
+      "水",
+      "平"
+    ],
+    "story": "Nước (水) rịn ra trên trán người nông dân, thửa ruộng bằng phẳng (平) dưới nắng trưa; từng giọt chảy dọc sống lưng, ấy là mồ hôi, chữ 汗 (Hãn) nghĩa là mồ hôi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nước (水) rịn ra trên trán người nông dân,"
+      },
+      {
+        "ref": "part2",
+        "text": "thửa ruộng bằng phẳng (平) dưới nắng trưa;"
+      },
+      {
+        "ref": "result",
+        "text": "từng giọt chảy dọc sống lưng, ấy là mồ hôi,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 汗 (Hãn) nghĩa là mồ hôi."
+      }
+    ]
+  },
+  "汚": {
+    "parts": [
+      "水",
+      "二"
+    ],
+    "story": "Chậu nước (水) rửa rau quên đổ, để qua hai (二) ngày, mặt nước nổi váng; váng bám vào thành chậu, nhìn là biết bẩn thỉu, chữ 汚 (Ô) nghĩa là bẩn thỉu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chậu nước (水) rửa rau quên đổ,"
+      },
+      {
+        "ref": "part2",
+        "text": "để qua hai (二) ngày, mặt nước nổi váng;"
+      },
+      {
+        "ref": "result",
+        "text": "váng bám vào thành chậu, nhìn là biết bẩn thỉu,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 汚 (Ô) nghĩa là bẩn thỉu."
       }
     ]
   },
