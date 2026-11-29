@@ -8896,6 +8896,31 @@
       }
     ]
   },
+  "恭": {
+    "parts": [
+      "八",
+      "心"
+    ],
+    "story": "Tám (八) người con đứng trước sân, lòng (心) hướng về bàn thờ ông, cúi đầu thật sâu, không ai dám nói to; thái độ ấy là 恭 (Cung), nghĩa là kính cẩn, cung kính.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tám (八) người con đứng trước sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "lòng (心) hướng về bàn thờ ông,"
+      },
+      {
+        "ref": "result",
+        "text": "cúi đầu thật sâu, không ai dám nói to;"
+      },
+      {
+        "ref": "result",
+        "text": "thái độ ấy là 恭 (Cung), nghĩa là kính cẩn, cung kính."
+      }
+    ]
+  },
   "息": {
     "parts": [
       "自",
@@ -8988,6 +9013,31 @@
       }
     ]
   },
+  "惰": {
+    "parts": [
+      "情",
+      "左"
+    ],
+    "story": "Cậu học trò ôm mớ tình cảm (情) riêng, ngồi lệch sang bên trái (左) lớp học, thầy giảng tới đâu quên tới đó, hỏi gì cũng ấp úng; thành ra 惰 (Noạ), nghĩa là ngây ngô, dốt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cậu học trò ôm mớ tình cảm (情) riêng,"
+      },
+      {
+        "ref": "part2",
+        "text": "ngồi lệch sang bên trái (左) lớp học,"
+      },
+      {
+        "ref": "result",
+        "text": "thầy giảng tới đâu quên tới đó, hỏi gì cũng ấp úng;"
+      },
+      {
+        "ref": "result",
+        "text": "thành ra 惰 (Noạ), nghĩa là ngây ngô, dốt."
+      }
+    ]
+  },
   "想": {
     "parts": [
       "相",
@@ -9034,6 +9084,56 @@
       }
     ]
   },
+  "慈": {
+    "parts": [
+      "芯",
+      "玄"
+    ],
+    "story": "Bà cụ ngồi bên ngọn đèn, bấc (芯) cháy dở, sợi khói đen (玄) vương lên mái tranh, bà vẫn vá áo cho đứa cháu, tay run run; tấm lòng ấy là 慈 (Từ), nghĩa là hiền, thiện, nhân từ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bà cụ ngồi bên ngọn đèn, bấc (芯) cháy dở,"
+      },
+      {
+        "ref": "part2",
+        "text": "sợi khói đen (玄) vương lên mái tranh,"
+      },
+      {
+        "ref": "result",
+        "text": "bà vẫn vá áo cho đứa cháu, tay run run;"
+      },
+      {
+        "ref": "result",
+        "text": "tấm lòng ấy là 慈 (Từ), nghĩa là hiền, thiện, nhân từ."
+      }
+    ]
+  },
+  "慕": {
+    "parts": [
+      "暮",
+      "心"
+    ],
+    "story": "Chiều tối (暮) buông xuống bến sông, chàng trai vẫn đứng, lòng (心) dõi thuyền xa, tay nắm chặt mảnh khăn cũ, mắt nhìn mãi chân trời; nỗi nhớ ấy là 慕 (Mộ), nghĩa là yêu mến.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chiều tối (暮) buông xuống bến sông,"
+      },
+      {
+        "ref": "part2",
+        "text": "chàng trai vẫn đứng, lòng (心) dõi thuyền xa,"
+      },
+      {
+        "ref": "result",
+        "text": "tay nắm chặt mảnh khăn cũ, mắt nhìn mãi chân trời;"
+      },
+      {
+        "ref": "result",
+        "text": "nỗi nhớ ấy là 慕 (Mộ), nghĩa là yêu mến."
+      }
+    ]
+  },
   "慣": {
     "parts": [
       "心",
@@ -9056,6 +9156,31 @@
       {
         "ref": "result",
         "text": "chữ 慣 (Quán) nghĩa là quen, nuông chiều."
+      }
+    ]
+  },
+  "慶": {
+    "parts": [
+      "応",
+      "麦"
+    ],
+    "story": "Mùa gặt, ai cũng ưng (応) lòng, nhìn ruộng lúa tẻ (麦) vàng óng cả sườn đồi, làng mổ lợn, thổi cơm, trẻ con rước đèn khắp xóm; ngày ấy là 慶 (Khánh), nghĩa là mừng, chúc mừng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mùa gặt, ai cũng ưng (応) lòng,"
+      },
+      {
+        "ref": "part2",
+        "text": "nhìn ruộng lúa tẻ (麦) vàng óng cả sườn đồi,"
+      },
+      {
+        "ref": "result",
+        "text": "làng mổ lợn, thổi cơm, trẻ con rước đèn khắp xóm;"
+      },
+      {
+        "ref": "result",
+        "text": "ngày ấy là 慶 (Khánh), nghĩa là mừng, chúc mừng."
       }
     ]
   },
@@ -9084,6 +9209,31 @@
       }
     ]
   },
+  "懇": {
+    "parts": [
+      "豸",
+      "恨"
+    ],
+    "story": "Cậu bé ôm con dê thần (豸) bằng đất nặn, quỳ lạy trước cửa quan, không chút hận (恨), nước mắt chảy xuống gạch, xin tha cho cha về nhà; lời van ấy là 懇 (Khẩn), nghĩa là thành khẩn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cậu bé ôm con dê thần (豸) bằng đất nặn,"
+      },
+      {
+        "ref": "part2",
+        "text": "quỳ lạy trước cửa quan, không chút hận (恨),"
+      },
+      {
+        "ref": "result",
+        "text": "nước mắt chảy xuống gạch, xin tha cho cha về nhà;"
+      },
+      {
+        "ref": "result",
+        "text": "lời van ấy là 懇 (Khẩn), nghĩa là thành khẩn."
+      }
+    ]
+  },
   "成": {
     "parts": [
       "勹",
@@ -9106,6 +9256,31 @@
       {
         "ref": "result",
         "text": "chữ 成 (Thành) nghĩa là làm xong, hoàn thành."
+      }
+    ]
+  },
+  "戒": {
+    "parts": [
+      "戈",
+      "廾"
+    ],
+    "story": "Lính canh vác cái mác (戈) đứng trước cổng, hai tay chắp (廾), chặn người lạ vào làng, ai mang rượu tới đều bị mời quay về; lời dặn ấy là 戒 (Giới), nghĩa là phòng, tránh, cấm đoán, cũng là điều răn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lính canh vác cái mác (戈) đứng trước cổng,"
+      },
+      {
+        "ref": "part2",
+        "text": "hai tay chắp (廾), chặn người lạ vào làng,"
+      },
+      {
+        "ref": "result",
+        "text": "ai mang rượu tới đều bị mời quay về;"
+      },
+      {
+        "ref": "result",
+        "text": "lời dặn ấy là 戒 (Giới), nghĩa là phòng, tránh, cấm đoán, cũng là điều răn."
       }
     ]
   },
@@ -9134,6 +9309,31 @@
       }
     ]
   },
+  "房": {
+    "parts": [
+      "戶",
+      "方"
+    ],
+    "story": "Bước qua khung cửa (戶) gỗ ngoài hiên, rẽ sang phía (方) tay phải là một gian nhỏ, kê vừa cái chõng, cửa sổ nhìn ra vườn; gian ấy là 房 (Phòng), tức căn phòng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bước qua khung cửa (戶) gỗ ngoài hiên,"
+      },
+      {
+        "ref": "part2",
+        "text": "rẽ sang phía (方) tay phải là một gian nhỏ,"
+      },
+      {
+        "ref": "result",
+        "text": "kê vừa cái chõng, cửa sổ nhìn ra vườn;"
+      },
+      {
+        "ref": "result",
+        "text": "gian ấy là 房 (Phòng), tức căn phòng."
+      }
+    ]
+  },
   "所": {
     "parts": [
       "戶",
@@ -9156,6 +9356,56 @@
       {
         "ref": "result",
         "text": "cũng chỉ viện, sở, đồn."
+      }
+    ]
+  },
+  "扇": {
+    "parts": [
+      "戶",
+      "羽"
+    ],
+    "story": "Cánh cửa (戶) gỗ mở ra, gió lùa vào nhà, lông chim (羽) buộc lại thành tấm quạt, phất nhẹ một cái là mát cả gian nhà; vật ấy là 扇 (Phiến), nghĩa là cái quạt, cũng là cánh cửa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cánh cửa (戶) gỗ mở ra, gió lùa vào nhà,"
+      },
+      {
+        "ref": "part2",
+        "text": "lông chim (羽) buộc lại thành tấm quạt,"
+      },
+      {
+        "ref": "result",
+        "text": "phất nhẹ một cái là mát cả gian nhà;"
+      },
+      {
+        "ref": "result",
+        "text": "vật ấy là 扇 (Phiến), nghĩa là cái quạt, cũng là cánh cửa."
+      }
+    ]
+  },
+  "扉": {
+    "parts": [
+      "戶",
+      "非"
+    ],
+    "story": "Đứng trước cánh cửa (戶), ông lão lắc đầu: không phải (非) cửa nào cũng mở cho khách, then gài hai lớp, đứng im suốt đêm mưa; cánh ấy là 扉 (Phi), tức cánh cửa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đứng trước cánh cửa (戶), ông lão lắc đầu:"
+      },
+      {
+        "ref": "part2",
+        "text": "không phải (非) cửa nào cũng mở cho khách,"
+      },
+      {
+        "ref": "result",
+        "text": "then gài hai lớp, đứng im suốt đêm mưa;"
+      },
+      {
+        "ref": "result",
+        "text": "cánh ấy là 扉 (Phi), tức cánh cửa."
       }
     ]
   },
@@ -9206,6 +9456,31 @@
       {
         "ref": "result",
         "text": "chữ 払 (Phất) nghĩa là phất, phẩy quét, cũng là ngang trái."
+      }
+    ]
+  },
+  "扶": {
+    "parts": [
+      "手",
+      "大"
+    ],
+    "story": "Bà cụ trượt chân, bàn tay (手) chìa ra nhanh, bàn tay to (大) đỡ lấy, nâng bà đứng dậy, anh thanh niên dắt bà qua con đường đông xe; việc ấy là 扶 (Phù), nghĩa là nâng đỡ, giúp đỡ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bà cụ trượt chân, bàn tay (手) chìa ra nhanh,"
+      },
+      {
+        "ref": "part2",
+        "text": "bàn tay to (大) đỡ lấy, nâng bà đứng dậy,"
+      },
+      {
+        "ref": "result",
+        "text": "anh thanh niên dắt bà qua con đường đông xe;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là 扶 (Phù), nghĩa là nâng đỡ, giúp đỡ."
       }
     ]
   },
@@ -9284,6 +9559,56 @@
       }
     ]
   },
+  "把": {
+    "parts": [
+      "手",
+      "己"
+    ],
+    "story": "Người lính gác nắm cán giáo trong tay (手), mắt chỉ nhìn về phía riêng (己) được giao, đêm mưa vẫn đứng, không rời nửa bước; động tác ấy là 把 (Bả), nghĩa là cầm, nắm, giữ, canh giữ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người lính gác nắm cán giáo trong tay (手),"
+      },
+      {
+        "ref": "part2",
+        "text": "mắt chỉ nhìn về phía riêng (己) được giao,"
+      },
+      {
+        "ref": "result",
+        "text": "đêm mưa vẫn đứng, không rời nửa bước;"
+      },
+      {
+        "ref": "result",
+        "text": "động tác ấy là 把 (Bả), nghĩa là cầm, nắm, giữ, canh giữ."
+      }
+    ]
+  },
+  "抑": {
+    "parts": [
+      "手",
+      "卩"
+    ],
+    "story": "Bàn tay (手) ấn xuống nắp hũ sành, nét bộ tiết (卩) cong như đầu gối quỳ đè, hũ cải nén chặt, để ba tháng mới chua đều; động tác ấy là 抑 (Ức), nghĩa là đè, nén.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bàn tay (手) ấn xuống nắp hũ sành,"
+      },
+      {
+        "ref": "part2",
+        "text": "nét bộ tiết (卩) cong như đầu gối quỳ đè,"
+      },
+      {
+        "ref": "result",
+        "text": "hũ cải nén chặt, để ba tháng mới chua đều;"
+      },
+      {
+        "ref": "result",
+        "text": "động tác ấy là 抑 (Ức), nghĩa là đè, nén."
+      }
+    ]
+  },
   "投": {
     "parts": [
       "手",
@@ -9359,6 +9684,31 @@
       }
     ]
   },
+  "披": {
+    "parts": [
+      "手",
+      "皮"
+    ],
+    "story": "Sáng sương, người mẹ đưa tay (手) đẩy cổng, khoác tấm áo da (皮) lên vai con rồi ra đồng, mẹ vạch vạt cỏ ướt, mở lối nhỏ ra cánh đồng; động tác ấy là 披 (Phi), nghĩa là khoác áo, rẽ ra, mở ra.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sáng sương, người mẹ đưa tay (手) đẩy cổng,"
+      },
+      {
+        "ref": "part2",
+        "text": "khoác tấm áo da (皮) lên vai con rồi ra đồng,"
+      },
+      {
+        "ref": "result",
+        "text": "mẹ vạch vạt cỏ ướt, mở lối nhỏ ra cánh đồng;"
+      },
+      {
+        "ref": "result",
+        "text": "động tác ấy là 披 (Phi), nghĩa là khoác áo, rẽ ra, mở ra."
+      }
+    ]
+  },
   "抱": {
     "parts": [
       "手",
@@ -9381,6 +9731,31 @@
       {
         "ref": "result",
         "text": "chữ 抱 (Bão) nghĩa là ôm ấp, bế, cũng là ấp ủ, vừa khít."
+      }
+    ]
+  },
+  "抹": {
+    "parts": [
+      "手",
+      "木"
+    ],
+    "story": "Thợ mộc lấy tay (手) trát lớp keo lên thanh gỗ (木) mới bào, xoa đều cho phẳng, rồi lấy giẻ lau sạch, đặt vào góc xưởng; động tác ấy là 抹 (Mạt), nghĩa là bôi, xoa, trát.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thợ mộc lấy tay (手) trát lớp keo lên"
+      },
+      {
+        "ref": "part2",
+        "text": "thanh gỗ (木) mới bào, xoa đều cho phẳng,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi lấy giẻ lau sạch, đặt vào góc xưởng;"
+      },
+      {
+        "ref": "result",
+        "text": "động tác ấy là 抹 (Mạt), nghĩa là bôi, xoa, trát."
       }
     ]
   },
@@ -9431,6 +9806,31 @@
       {
         "ref": "result",
         "text": "việc ấy là khiêng, mang, vác, chữ 担 (Đam), cũng chỉ đồ để mang vác."
+      }
+    ]
+  },
+  "拉": {
+    "parts": [
+      "手",
+      "立"
+    ],
+    "story": "Hai tay (手) bám chặt sợi dây thừng, đứa bé đứng thẳng (立) giữa sân, chụm chân, cả bọn kéo mạnh về sau, nó ngã nhào xuống cỏ; động tác ấy là 拉 (Lạp), nghĩa là kéo, lôi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Hai tay (手) bám chặt sợi dây thừng,"
+      },
+      {
+        "ref": "part2",
+        "text": "đứa bé đứng thẳng (立) giữa sân, chụm chân,"
+      },
+      {
+        "ref": "result",
+        "text": "cả bọn kéo mạnh về sau, nó ngã nhào xuống cỏ;"
+      },
+      {
+        "ref": "result",
+        "text": "động tác ấy là 拉 (Lạp), nghĩa là kéo, lôi."
       }
     ]
   },
