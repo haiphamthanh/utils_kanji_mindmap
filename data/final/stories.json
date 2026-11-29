@@ -10725,6 +10725,31 @@
       }
     ]
   },
+  "忍": {
+    "parts": [
+      "刃",
+      "心"
+    ],
+    "story": "Mũi nhọn (刃) của lưỡi dao kề sát cổ, quả tim (心) đập thình thịch trong ngực, anh vẫn đứng yên, nuốt cơn giận vào bụng, chịu đựng cho tới khi đối thủ hạ dao; chữ 忍 (Nhẫn) nghĩa là chịu đựng, nhẫn nhịn, cũng là nỡ, đành.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mũi nhọn (刃) của lưỡi dao kề sát cổ,"
+      },
+      {
+        "ref": "part2",
+        "text": "quả tim (心) đập thình thịch trong ngực,"
+      },
+      {
+        "ref": "result",
+        "text": "anh vẫn đứng yên, nuốt cơn giận vào bụng, chịu đựng cho tới khi đối thủ hạ dao;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 忍 (Nhẫn) nghĩa là chịu đựng, nhẫn nhịn, cũng là nỡ, đành."
+      }
+    ]
+  },
   "志": {
     "parts": [
       "土",
@@ -10971,6 +10996,31 @@
       }
     ]
   },
+  "怠": {
+    "parts": [
+      "台",
+      "心"
+    ],
+    "story": "Trên cái bàn (台) gỗ, sách mở sẵn từ sáng, mà lòng (心) chỉ muốn cuộn chăn ngủ tiếp, bát cơm nguội, việc nhà chất đống, cậu vẫn nằm im nhìn trần; chữ 怠 (Đãi) nghĩa là lười biếng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trên cái bàn (台) gỗ, sách mở sẵn từ sáng,"
+      },
+      {
+        "ref": "part2",
+        "text": "mà lòng (心) chỉ muốn cuộn chăn ngủ tiếp,"
+      },
+      {
+        "ref": "result",
+        "text": "bát cơm nguội, việc nhà chất đống, cậu vẫn nằm im nhìn trần;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 怠 (Đãi) nghĩa là lười biếng."
+      }
+    ]
+  },
   "性": {
     "parts": [
       "心",
@@ -11043,6 +11093,31 @@
       {
         "ref": "result",
         "text": "cũng là tiếc nuối, chữ 恋 (Luyến)."
+      }
+    ]
+  },
+  "恣": {
+    "parts": [
+      "次",
+      "心"
+    ],
+    "story": "Hết lần (次) này tới lần khác, cậu đòi mua xe, lòng (心) thích gì là làm ngay, chẳng hỏi ai, tiền hết thì vay, nợ chồng lên nợ, cả xóm lắc đầu; chữ 恣 (Tứ) nghĩa là phóng túng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Hết lần (次) này tới lần khác, cậu đòi mua xe,"
+      },
+      {
+        "ref": "part2",
+        "text": "lòng (心) thích gì là làm ngay, chẳng hỏi ai,"
+      },
+      {
+        "ref": "result",
+        "text": "tiền hết thì vay, nợ chồng lên nợ, cả xóm lắc đầu;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 恣 (Tứ) nghĩa là phóng túng."
       }
     ]
   },
@@ -11167,6 +11242,56 @@
       }
     ]
   },
+  "悔": {
+    "parts": [
+      "心",
+      "毎"
+    ],
+    "story": "Lòng (心) như bị bóp lại khi nhớ về, mỗi (毎) đêm nằm xuống là lời nói lỡ hiện ra, giá như hôm ấy giữ mồm, đừng buông câu ấy, cô đã không khóc; chữ 悔 (Hối) nghĩa là hối hận, nuối tiếc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lòng (心) như bị bóp lại khi nhớ về,"
+      },
+      {
+        "ref": "part2",
+        "text": "mỗi (毎) đêm nằm xuống là lời nói lỡ hiện ra,"
+      },
+      {
+        "ref": "result",
+        "text": "giá như hôm ấy giữ mồm, đừng buông câu ấy, cô đã không khóc;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 悔 (Hối) nghĩa là hối hận, nuối tiếc."
+      }
+    ]
+  },
+  "悠": {
+    "parts": [
+      "攸",
+      "心"
+    ],
+    "story": "Một thoáng (攸) gió lướt qua khung cửa, lòng (心) đã bay tới chân trời nào rất xa, tách trà trên tay nguội từ lúc nào, mắt vẫn nhìn về phía núi; chữ 悠 (Du) nghĩa là xa vời.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một thoáng (攸) gió lướt qua khung cửa,"
+      },
+      {
+        "ref": "part2",
+        "text": "lòng (心) đã bay tới chân trời nào rất xa,"
+      },
+      {
+        "ref": "result",
+        "text": "tách trà trên tay nguội từ lúc nào, mắt vẫn nhìn về phía núi;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 悠 (Du) nghĩa là xa vời."
+      }
+    ]
+  },
   "悪": {
     "parts": [
       "亜",
@@ -11238,6 +11363,81 @@
       }
     ]
   },
+  "惜": {
+    "parts": [
+      "心",
+      "昔"
+    ],
+    "story": "Lòng (心) se lại khi mở tập ảnh cũ, ngày xưa (昔) ùa về với áo trắng sân trường, cô bạn cũ giờ đã đi xa, chỉ còn tấm hình phai màu; chữ 惜 (Tích) nghĩa là tiếc nuối.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lòng (心) se lại khi mở tập ảnh cũ,"
+      },
+      {
+        "ref": "part2",
+        "text": "ngày xưa (昔) ùa về với áo trắng sân trường,"
+      },
+      {
+        "ref": "result",
+        "text": "cô bạn cũ giờ đã đi xa, chỉ còn tấm hình phai màu;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 惜 (Tích) nghĩa là tiếc nuối."
+      }
+    ]
+  },
+  "惧": {
+    "parts": [
+      "心",
+      "具"
+    ],
+    "story": "Lòng (心) thắt lại nghe tiếng động sau nhà, đống đồ dùng (具) trong kho đổ loảng xoảng, anh co người trong chăn, không dám thở mạnh, sợ có kẻ lạ đang lần mò; chữ 惧 (Cụ) nghĩa là sợ hãi, cũng là kính cẩn, khép nép.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lòng (心) thắt lại nghe tiếng động sau nhà,"
+      },
+      {
+        "ref": "part2",
+        "text": "đống đồ dùng (具) trong kho đổ loảng xoảng,"
+      },
+      {
+        "ref": "result",
+        "text": "anh co người trong chăn, không dám thở mạnh, sợ có kẻ lạ đang lần mò;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 惧 (Cụ) nghĩa là sợ hãi, cũng là kính cẩn, khép nép."
+      }
+    ]
+  },
+  "惨": {
+    "parts": [
+      "心",
+      "参"
+    ],
+    "story": "Lòng (心) quặn lại khi nhìn căn nhà cháy rụi, ba (参) người trong nhà đứng lặng giữa tro, mẹ ôm chặt đứa nhỏ, không ai nói được câu nào, cảnh ấy chẳng ai kìm được nước mắt; chữ 惨 (Thảm) nghĩa là bi thảm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lòng (心) quặn lại khi nhìn căn nhà cháy rụi,"
+      },
+      {
+        "ref": "part2",
+        "text": "ba (参) người trong nhà đứng lặng giữa tro,"
+      },
+      {
+        "ref": "result",
+        "text": "mẹ ôm chặt đứa nhỏ, không ai nói được câu nào, cảnh ấy chẳng ai kìm được nước mắt;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 惨 (Thảm) nghĩa là bi thảm."
+      }
+    ]
+  },
   "惰": {
     "parts": [
       "情",
@@ -11285,6 +11485,31 @@
       {
         "ref": "result",
         "text": "nhớ và nghĩ tới như thế, chữ 想 (Tưởng) nghĩa là nhớ, nghĩ tới."
+      }
+    ]
+  },
+  "愁": {
+    "parts": [
+      "秋",
+      "心"
+    ],
+    "story": "Mùa thu (秋) lá vàng rơi kín lối đi, lòng (心) buồn man mác như có sương đọng, người ngồi bên hiên nhìn mưa, chén rượu nhạt mà chẳng muốn nâng; chữ 愁 (Sầu) nghĩa là buồn bã.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mùa thu (秋) lá vàng rơi kín lối đi,"
+      },
+      {
+        "ref": "part2",
+        "text": "lòng (心) buồn man mác như có sương đọng,"
+      },
+      {
+        "ref": "result",
+        "text": "người ngồi bên hiên nhìn mưa, chén rượu nhạt mà chẳng muốn nâng;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 愁 (Sầu) nghĩa là buồn bã."
       }
     ]
   },
@@ -11359,6 +11584,31 @@
       }
     ]
   },
+  "慌": {
+    "parts": [
+      "心",
+      "荒"
+    ],
+    "story": "Lòng (心) hoảng lên vì trời sập tối quá nhanh, đường về nhà hoang (荒) không một bóng người, cô chạy vội, dép quên mang, miệng gọi mãi tên mẹ; chữ 慌 (Hoảng) nghĩa là vội vã, vội vàng, cũng là hoảng sợ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lòng (心) hoảng lên vì trời sập tối quá nhanh,"
+      },
+      {
+        "ref": "part2",
+        "text": "đường về nhà hoang (荒) không một bóng người,"
+      },
+      {
+        "ref": "result",
+        "text": "cô chạy vội, dép quên mang, miệng gọi mãi tên mẹ;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 慌 (Hoảng) nghĩa là vội vã, vội vàng, cũng là hoảng sợ."
+      }
+    ]
+  },
   "慕": {
     "parts": [
       "暮",
@@ -11406,6 +11656,81 @@
       {
         "ref": "result",
         "text": "chữ 慣 (Quán) nghĩa là quen, nuông chiều."
+      }
+    ]
+  },
+  "慨": {
+    "parts": [
+      "心",
+      "既"
+    ],
+    "story": "Lòng (心) sôi lên thấy kẻ mạnh đánh người yếu, đã (既) thế lại còn đứng cười, chẳng ai can, anh đập bàn đứng dậy, nói một tràng cho tới khi gã cúi đầu; chữ 慨 (Khái) nghĩa là tức giận, căm phẫn, cũng là than thở, hào hiệp.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lòng (心) sôi lên thấy kẻ mạnh đánh người yếu,"
+      },
+      {
+        "ref": "part2",
+        "text": "đã (既) thế lại còn đứng cười, chẳng ai can,"
+      },
+      {
+        "ref": "result",
+        "text": "anh đập bàn đứng dậy, nói một tràng cho tới khi gã cúi đầu;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 慨 (Khái) nghĩa là tức giận, căm phẫn, cũng là than thở, hào hiệp."
+      }
+    ]
+  },
+  "慮": {
+    "parts": [
+      "虚",
+      "思"
+    ],
+    "story": "Căn nhà trống (虚) chỉ còn tiếng đồng hồ, nghĩ (思) mãi chuyện ngày mai mà chẳng ra đâu, càng nghĩ càng thấy lo, đêm dài như kéo không hết; chữ 慮 (Lự) nghĩa là lo âu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Căn nhà trống (虚) chỉ còn tiếng đồng hồ,"
+      },
+      {
+        "ref": "part2",
+        "text": "nghĩ (思) mãi chuyện ngày mai mà chẳng ra đâu,"
+      },
+      {
+        "ref": "result",
+        "text": "càng nghĩ càng thấy lo, đêm dài như kéo không hết;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 慮 (Lự) nghĩa là lo âu."
+      }
+    ]
+  },
+  "慰": {
+    "parts": [
+      "尉",
+      "心"
+    ],
+    "story": "Cấp uý (尉) ngồi xuống cạnh người lính mới, vỗ vai, rót trà, lòng (心) người trẻ dịu dần, ngoài kia mưa vẫn rơi, nhưng câu chuyện cũ làm căn phòng ấm lại; chữ 慰 (Uý) nghĩa là an ủi, yên lòng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cấp uý (尉) ngồi xuống cạnh người lính mới,"
+      },
+      {
+        "ref": "part2",
+        "text": "vỗ vai, rót trà, lòng (心) người trẻ dịu dần,"
+      },
+      {
+        "ref": "result",
+        "text": "ngoài kia mưa vẫn rơi, nhưng câu chuyện cũ làm căn phòng ấm lại;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 慰 (Uý) nghĩa là an ủi, yên lòng."
       }
     ]
   },
@@ -11459,6 +11784,56 @@
       }
     ]
   },
+  "憧": {
+    "parts": [
+      "心",
+      "童"
+    ],
+    "story": "Lòng (心) phân vân mãi trước cổng trường, đứa trẻ (童) ôm cặp, bước lên rồi lại rụt về, sân trường đông, tiếng trống vang, nó vẫn đứng nép bên cột; chữ 憧 (Sung) nghĩa là phân vân.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lòng (心) phân vân mãi trước cổng trường,"
+      },
+      {
+        "ref": "part2",
+        "text": "đứa trẻ (童) ôm cặp, bước lên rồi lại rụt về,"
+      },
+      {
+        "ref": "result",
+        "text": "sân trường đông, tiếng trống vang, nó vẫn đứng nép bên cột;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 憧 (Sung) nghĩa là phân vân."
+      }
+    ]
+  },
+  "憶": {
+    "parts": [
+      "心",
+      "音"
+    ],
+    "story": "Lòng (心) chùng xuống nghe ai gọi ngoài ngõ, âm (音) ấy giống hệt giọng mẹ ngày còn sống, anh chạy ra, chỉ thấy gió lay cây bàng, nước mắt ứa ra; chữ 憶 (Ức) nghĩa là nhớ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lòng (心) chùng xuống nghe ai gọi ngoài ngõ,"
+      },
+      {
+        "ref": "part2",
+        "text": "âm (音) ấy giống hệt giọng mẹ ngày còn sống,"
+      },
+      {
+        "ref": "result",
+        "text": "anh chạy ra, chỉ thấy gió lay cây bàng, nước mắt ứa ra;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 憶 (Ức) nghĩa là nhớ."
+      }
+    ]
+  },
   "懇": {
     "parts": [
       "豸",
@@ -11481,6 +11856,31 @@
       {
         "ref": "result",
         "text": "lời van ấy là 懇 (Khẩn), nghĩa là thành khẩn."
+      }
+    ]
+  },
+  "懲": {
+    "parts": [
+      "徴",
+      "心"
+    ],
+    "story": "Quan cho trưng (徴) kẻ trộm tới sân đình, đánh ba roi giữa làng, lòng (心) ai cũng run, từ đó chẳng ai dám lấy trộm lúa, tiếng răn ấy nhớ mãi; chữ 懲 (Trừng) nghĩa là trừng trị, răn đe.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Quan cho trưng (徴) kẻ trộm tới sân đình,"
+      },
+      {
+        "ref": "part2",
+        "text": "đánh ba roi giữa làng, lòng (心) ai cũng run,"
+      },
+      {
+        "ref": "result",
+        "text": "từ đó chẳng ai dám lấy trộm lúa, tiếng răn ấy nhớ mãi;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 懲 (Trừng) nghĩa là trừng trị, răn đe."
       }
     ]
   },
