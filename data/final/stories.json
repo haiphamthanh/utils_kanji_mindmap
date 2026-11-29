@@ -7207,6 +7207,31 @@
       }
     ]
   },
+  "屯": {
+    "parts": [
+      "丿",
+      "屮"
+    ],
+    "story": "Nét phảy (丿) hạ xuống như nhát cuốc, mầm cỏ (屮) đội đất đá cứng nhô lên, mỗi ngày một chật vật, rễ chưa kịp bám đã bị bật gốc; cảnh ấy là 屯 (Truân), nghĩa là khó khăn, gian nan, truân chuyên.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nét phảy (丿) hạ xuống như nhát cuốc,"
+      },
+      {
+        "ref": "part2",
+        "text": "mầm cỏ (屮) đội đất đá cứng nhô lên,"
+      },
+      {
+        "ref": "result",
+        "text": "mỗi ngày một chật vật, rễ chưa kịp bám đã bị bật gốc;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy là 屯 (Truân), nghĩa là khó khăn, gian nan, truân chuyên."
+      }
+    ]
+  },
   "岐": {
     "parts": [
       "山",
@@ -7332,6 +7357,56 @@
       }
     ]
   },
+  "崩": {
+    "parts": [
+      "山",
+      "月"
+    ],
+    "story": "Sườn núi (山) đá tai mèo dựng đứng, đêm rằm, trăng (月) vừa lên đã khuất sau mây, một tiếng nổ dưới chân, cả vách đá đổ ầm xuống thung lũng; chữ 崩 (Băng) nghĩa là núi lở, đổ, vỡ, gãy.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sườn núi (山) đá tai mèo dựng đứng,"
+      },
+      {
+        "ref": "part2",
+        "text": "đêm rằm, trăng (月) vừa lên đã khuất sau mây,"
+      },
+      {
+        "ref": "result",
+        "text": "một tiếng nổ dưới chân, cả vách đá đổ ầm xuống thung lũng;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 崩 (Băng) nghĩa là núi lở, đổ, vỡ, gãy."
+      }
+    ]
+  },
+  "嵐": {
+    "parts": [
+      "山",
+      "風"
+    ],
+    "story": "Sáng sớm, núi (山) còn ngậm sương, một luồng gió (風) thốc qua eo đá, cuốn theo hơi ẩm trắng đục bốc lên tận mây; thứ khí ấy là 嵐 (Lam), nghĩa là khí núi bốc lên.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sáng sớm, núi (山) còn ngậm sương,"
+      },
+      {
+        "ref": "part2",
+        "text": "một luồng gió (風) thốc qua eo đá,"
+      },
+      {
+        "ref": "result",
+        "text": "cuốn theo hơi ẩm trắng đục bốc lên tận mây;"
+      },
+      {
+        "ref": "result",
+        "text": "thứ khí ấy là 嵐 (Lam), nghĩa là khí núi bốc lên."
+      }
+    ]
+  },
   "州": {
     "parts": [
       "丶",
@@ -7354,6 +7429,56 @@
       {
         "ref": "result",
         "text": "mỗi vùng ấy là một châu, chữ 州 (Châu)."
+      }
+    ]
+  },
+  "巡": {
+    "parts": [
+      "巛",
+      "辵"
+    ],
+    "story": "Dòng nước (巛) uốn một vòng quanh chân núi, dấu chân (辵) in dọc bờ đê từ sáng đến chiều, người lính đi hết bờ này sang bờ kia, mắt không rời mặt đê; việc ấy là 巡 (Tuần), nghĩa là đi lại xem xét, đi hết một vòng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dòng nước (巛) uốn một vòng quanh chân núi,"
+      },
+      {
+        "ref": "part2",
+        "text": "dấu chân (辵) in dọc bờ đê từ sáng đến chiều,"
+      },
+      {
+        "ref": "result",
+        "text": "người lính đi hết bờ này sang bờ kia, mắt không rời mặt đê;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là 巡 (Tuần), nghĩa là đi lại xem xét, đi hết một vòng."
+      }
+    ]
+  },
+  "巧": {
+    "parts": [
+      "工",
+      "丂"
+    ],
+    "story": "Người thợ (工) ngồi bên phiến đá, nét cong (丂) của mũi đục lướt mềm như vẽ, mảnh gỗ ráp thành cánh cửa khít đến mức không lọt gió; tay nghề ấy là 巧 (Xảo), nghĩa là khéo léo.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người thợ (工) ngồi bên phiến đá,"
+      },
+      {
+        "ref": "part2",
+        "text": "nét cong (丂) của mũi đục lướt mềm như vẽ,"
+      },
+      {
+        "ref": "result",
+        "text": "mảnh gỗ ráp thành cánh cửa khít đến mức không lọt gió;"
+      },
+      {
+        "ref": "result",
+        "text": "tay nghề ấy là 巧 (Xảo), nghĩa là khéo léo."
       }
     ]
   },
@@ -7400,6 +7525,56 @@
       {
         "ref": "result",
         "text": "chữ 希 (Hi) nghĩa là ít, cũng là mong muốn."
+      }
+    ]
+  },
+  "帝": {
+    "parts": [
+      "市",
+      "冖"
+    ],
+    "story": "Chợ (市) họp giữa kinh thành, kiệu vừa dừng, tấm khăn (冖) vàng trùm kín đầu người, dân chúng hai bên đường quỳ rạp, không ai dám ngẩng lên; người ấy là 帝 (Đế), nghĩa là vua.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chợ (市) họp giữa kinh thành, kiệu vừa dừng,"
+      },
+      {
+        "ref": "part2",
+        "text": "tấm khăn (冖) vàng trùm kín đầu người,"
+      },
+      {
+        "ref": "result",
+        "text": "dân chúng hai bên đường quỳ rạp, không ai dám ngẩng lên;"
+      },
+      {
+        "ref": "result",
+        "text": "người ấy là 帝 (Đế), nghĩa là vua."
+      }
+    ]
+  },
+  "帥": {
+    "parts": [
+      "丿",
+      "巾"
+    ],
+    "story": "Nét phảy (丿) của lá cờ vung lên giữa gió, tấm khăn (巾) đỏ buộc quanh đầu viên tướng, cả nghìn người theo hiệu lệnh ấy mà tiến, không ai lùi; chữ 帥 (Suất) nghĩa là tướng cầm đầu, thống suất, cũng là làm gương.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nét phảy (丿) của lá cờ vung lên giữa gió,"
+      },
+      {
+        "ref": "part2",
+        "text": "tấm khăn (巾) đỏ buộc quanh đầu viên tướng,"
+      },
+      {
+        "ref": "result",
+        "text": "cả nghìn người theo hiệu lệnh ấy mà tiến, không ai lùi;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 帥 (Suất) nghĩa là tướng cầm đầu, thống suất, cũng là làm gương."
       }
     ]
   },
@@ -7596,6 +7771,31 @@
       {
         "ref": "result",
         "text": "đứa bé nhỏ tuổi ấy, chữ 幼 (Ấu)."
+      }
+    ]
+  },
+  "幽": {
+    "parts": [
+      "山",
+      "幺"
+    ],
+    "story": "Sau núi (山), lối mòn nhỏ xíu men vào hõm đá, nhỏ bé (幺) đến mức hai người đi sát nhau, càng vào sâu càng tối, tiếng suối vọng lên từ vực thẳm; chỗ ấy là 幽 (U), nghĩa là ẩn núp, sâu xa tối tăm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sau núi (山), lối mòn nhỏ xíu men vào hõm đá,"
+      },
+      {
+        "ref": "part2",
+        "text": "nhỏ bé (幺) đến mức hai người đi sát nhau,"
+      },
+      {
+        "ref": "result",
+        "text": "càng vào sâu càng tối, tiếng suối vọng lên từ vực thẳm;"
+      },
+      {
+        "ref": "result",
+        "text": "chỗ ấy là 幽 (U), nghĩa là ẩn núp, sâu xa tối tăm."
       }
     ]
   },
@@ -7837,6 +8037,31 @@
       }
     ]
   },
+  "弄": {
+    "parts": [
+      "玉",
+      "廾"
+    ],
+    "story": "Đứa trẻ nâng viên ngọc (玉) lên ngang mắt, hai bàn tay chắp lại (廾) giữ cho khỏi rơi, nó xoay qua xoay lại, ngắm từng vệt sáng rồi cười khúc khích; động tác ấy là 弄 (Lộng), nghĩa là mân mê ngắm nghía, cũng là đùa dỡn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đứa trẻ nâng viên ngọc (玉) lên ngang mắt,"
+      },
+      {
+        "ref": "part2",
+        "text": "hai bàn tay chắp lại (廾) giữ cho khỏi rơi,"
+      },
+      {
+        "ref": "result",
+        "text": "nó xoay qua xoay lại, ngắm từng vệt sáng rồi cười khúc khích;"
+      },
+      {
+        "ref": "result",
+        "text": "động tác ấy là 弄 (Lộng), nghĩa là mân mê ngắm nghía, cũng là đùa dỡn."
+      }
+    ]
+  },
   "式": {
     "parts": [
       "弋",
@@ -7862,6 +8087,31 @@
       }
     ]
   },
+  "弔": {
+    "parts": [
+      "弓",
+      "丨"
+    ],
+    "story": "Cây cung (弓) treo ngược trên vách gỗ, nét xổ (丨) thẳng đứng đánh dấu nhà có tang, khách lặng lẽ bước vào, thắp nén hương rồi cúi đầu thật lâu; việc ấy là 弔 (Điếu), nghĩa là viếng người chết, cũng là treo ngược.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cây cung (弓) treo ngược trên vách gỗ,"
+      },
+      {
+        "ref": "part2",
+        "text": "nét xổ (丨) thẳng đứng đánh dấu nhà có tang,"
+      },
+      {
+        "ref": "result",
+        "text": "khách lặng lẽ bước vào, thắp nén hương rồi cúi đầu thật lâu;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là 弔 (Điếu), nghĩa là viếng người chết, cũng là treo ngược."
+      }
+    ]
+  },
   "引": {
     "parts": [
       "弓",
@@ -7880,6 +8130,81 @@
       {
         "ref": "result",
         "text": "người thợ săn dắt con theo sau; chữ 引 (Dẫn) nghĩa là dương cung, dẫn dắt."
+      }
+    ]
+  },
+  "弥": {
+    "parts": [
+      "弓",
+      "少"
+    ],
+    "story": "Nước lũ dâng, cung (弓) trên rường cũng ướt, chỉ còn ít ỏi (少) vài bó lúa trong bếp, vậy mà nước đã tràn khắp sân, ngập tới bậc thềm; cảnh ấy là 弥 (Di), nghĩa là nước đầy, khắp, tràn đầy.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nước lũ dâng, cung (弓) trên rường cũng ướt,"
+      },
+      {
+        "ref": "part2",
+        "text": "chỉ còn ít ỏi (少) vài bó lúa trong bếp,"
+      },
+      {
+        "ref": "result",
+        "text": "vậy mà nước đã tràn khắp sân, ngập tới bậc thềm;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy là 弥 (Di), nghĩa là nước đầy, khắp, tràn đầy."
+      }
+    ]
+  },
+  "弦": {
+    "parts": [
+      "弓",
+      "玄"
+    ],
+    "story": "Dây cung (弓) se bằng gân, căng ngang cần đàn, một sợi chỉ màu đen (玄) buộc ở hai đầu, ngón tay bật lên, tiếng trong veo bay khắp gian nhà; sợi dây ấy là 弦 (Huyền), nghĩa là dây đàn, dây cung, cũng chỉ trăng non.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dây cung (弓) se bằng gân, căng ngang cần đàn,"
+      },
+      {
+        "ref": "part2",
+        "text": "một sợi chỉ màu đen (玄) buộc ở hai đầu,"
+      },
+      {
+        "ref": "result",
+        "text": "ngón tay bật lên, tiếng trong veo bay khắp gian nhà;"
+      },
+      {
+        "ref": "result",
+        "text": "sợi dây ấy là 弦 (Huyền), nghĩa là dây đàn, dây cung, cũng chỉ trăng non."
+      }
+    ]
+  },
+  "弧": {
+    "parts": [
+      "弓",
+      "瓜"
+    ],
+    "story": "Lão thợ mộc uốn cung (弓) từ một cành gỗ, cong như quả dưa (瓜) treo trên giàn, ông giương thử, mũi tên cắm phập vào gốc chuối; chiếc cung gỗ ấy là 弧 (Hồ), nghĩa là cái cung gỗ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lão thợ mộc uốn cung (弓) từ một cành gỗ,"
+      },
+      {
+        "ref": "part2",
+        "text": "cong như quả dưa (瓜) treo trên giàn,"
+      },
+      {
+        "ref": "result",
+        "text": "ông giương thử, mũi tên cắm phập vào gốc chuối;"
+      },
+      {
+        "ref": "result",
+        "text": "chiếc cung gỗ ấy là 弧 (Hồ), nghĩa là cái cung gỗ."
       }
     ]
   },
@@ -8200,6 +8525,31 @@
       }
     ]
   },
+  "忌": {
+    "parts": [
+      "己",
+      "心"
+    ],
+    "story": "Cô dâu mới chỉ lo cho riêng mình (己), thấy em chồng được khen, lòng (心) nặng trĩu, cô ngồi im cả buổi, mặt lạnh như không nghe thấy gì; tính ấy là 忌 (Kị), nghĩa là ghét.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cô dâu mới chỉ lo cho riêng mình (己),"
+      },
+      {
+        "ref": "part2",
+        "text": "thấy em chồng được khen, lòng (心) nặng trĩu,"
+      },
+      {
+        "ref": "result",
+        "text": "cô ngồi im cả buổi, mặt lạnh như không nghe thấy gì;"
+      },
+      {
+        "ref": "result",
+        "text": "tính ấy là 忌 (Kị), nghĩa là ghét."
+      }
+    ]
+  },
   "志": {
     "parts": [
       "土",
@@ -8446,6 +8796,31 @@
       }
     ]
   },
+  "怪": {
+    "parts": [
+      "志",
+      "友"
+    ],
+    "story": "Hai người cùng chí hướng (志) thức trắng đêm, người bạn (友) ngồi đối diện nghe tiếng lạ, đèn dầu tắt phụt, một bóng đen hiện trên vách rồi biến mất; chuyện ấy là 怪 (Quái), nghĩa là kỳ lạ, cũng chỉ yêu quái.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Hai người cùng chí hướng (志) thức trắng đêm,"
+      },
+      {
+        "ref": "part2",
+        "text": "người bạn (友) ngồi đối diện nghe tiếng lạ,"
+      },
+      {
+        "ref": "result",
+        "text": "đèn dầu tắt phụt, một bóng đen hiện trên vách rồi biến mất;"
+      },
+      {
+        "ref": "result",
+        "text": "chuyện ấy là 怪 (Quái), nghĩa là kỳ lạ, cũng chỉ yêu quái."
+      }
+    ]
+  },
   "恋": {
     "parts": [
       "亦",
@@ -8493,6 +8868,31 @@
       {
         "ref": "result",
         "text": "chữ 恥 (Sỉ) nghĩa là xấu hổ, thẹn."
+      }
+    ]
+  },
+  "恨": {
+    "parts": [
+      "心",
+      "艮"
+    ],
+    "story": "Đêm mưa, trong lòng (心) nhớ lại chuyện cũ, quẻ Cấn (艮) năm xưa báo có kẻ phản mình, nắm tay siết chặt, ruột gan nóng ran mỗi lần nhớ lại; cảm giác ấy là 恨 (Hận), nghĩa là giận, ghét.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đêm mưa, trong lòng (心) nhớ lại chuyện cũ,"
+      },
+      {
+        "ref": "part2",
+        "text": "quẻ Cấn (艮) năm xưa báo có kẻ phản mình,"
+      },
+      {
+        "ref": "result",
+        "text": "nắm tay siết chặt, ruột gan nóng ran mỗi lần nhớ lại;"
+      },
+      {
+        "ref": "result",
+        "text": "cảm giác ấy là 恨 (Hận), nghĩa là giận, ghét."
       }
     ]
   },
