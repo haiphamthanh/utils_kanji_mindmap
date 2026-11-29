@@ -17579,6 +17579,31 @@
       }
     ]
   },
+  "罵": {
+    "parts": [
+      "网",
+      "馬"
+    ],
+    "story": "Sáng sớm, tấm lưới (网) chụp lên cổ con ngựa, con ngựa (馬) giật mình húc đổ sạp hàng, chủ quán nắm dây, quát ầm lên giữa chợ; chữ 罵 (Mạ) nghĩa là mắng mỏ, chửi bới.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sáng sớm, tấm lưới (网) chụp lên cổ con ngựa,"
+      },
+      {
+        "ref": "part2",
+        "text": "con ngựa (馬) giật mình húc đổ sạp hàng,"
+      },
+      {
+        "ref": "result",
+        "text": "chủ quán nắm dây, quát ầm lên giữa chợ;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 罵 (Mạ) nghĩa là mắng mỏ, chửi bới."
+      }
+    ]
+  },
   "美": {
     "parts": [
       "羊",
@@ -17597,6 +17622,56 @@
       {
         "ref": "result",
         "text": "đứng giữa đồng cỏ xanh trông thật cân đối; chữ 美 (Mĩ) nghĩa là đẹp, cũng là nước Mỹ, châu Mỹ."
+      }
+    ]
+  },
+  "羞": {
+    "parts": [
+      "羊",
+      "丈"
+    ],
+    "story": "Con dê (羊) non bị dắt ra giữa sân, người ta lấy cây trượng (丈) đo lên lưng nó, nó rụt cổ, tai cụp xuống, chẳng dám ngẩng lên; chữ 羞 (Tu) nghĩa là xấu hổ, nhút nhát, cũng là đồ ăn ngon.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con dê (羊) non bị dắt ra giữa sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "người ta lấy cây trượng (丈) đo lên lưng nó,"
+      },
+      {
+        "ref": "result",
+        "text": "nó rụt cổ, tai cụp xuống, chẳng dám ngẩng lên;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 羞 (Tu) nghĩa là xấu hổ, nhút nhát, cũng là đồ ăn ngon."
+      }
+    ]
+  },
+  "羨": {
+    "parts": [
+      "洋",
+      "欠"
+    ],
+    "story": "Đứng trước biển (洋) cá tôm đầy ắp, túi áo lại thiếu (欠) tiền, bụng thì đói, mắt cứ dán vào mâm, nước miếng ứa ra; lòng ấy là 羨 (Tiện), nghĩa là ham muốn, thích.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đứng trước biển (洋) cá tôm đầy ắp,"
+      },
+      {
+        "ref": "part2",
+        "text": "túi áo lại thiếu (欠) tiền, bụng thì đói,"
+      },
+      {
+        "ref": "result",
+        "text": "mắt cứ dán vào mâm, nước miếng ứa ra;"
+      },
+      {
+        "ref": "result",
+        "text": "lòng ấy là 羨 (Tiện), nghĩa là ham muốn, thích."
       }
     ]
   },
@@ -17700,6 +17775,31 @@
       }
     ]
   },
+  "耐": {
+    "parts": [
+      "而",
+      "寸"
+    ],
+    "story": "Ông lão ngồi im, chòm lông má (而) bạc phơ, chỉ còn cách một tấc (寸) là tới đích, ông vẫn cắn răng, không nhúc nhích, mắt nhìn thẳng; chữ 耐 (Nại) nghĩa là chịu đựng, nhịn, cũng là ria mép.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ông lão ngồi im, chòm lông má (而) bạc phơ,"
+      },
+      {
+        "ref": "part2",
+        "text": "chỉ còn cách một tấc (寸) là tới đích,"
+      },
+      {
+        "ref": "result",
+        "text": "ông vẫn cắn răng, không nhúc nhích, mắt nhìn thẳng;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 耐 (Nại) nghĩa là chịu đựng, nhịn, cũng là ria mép."
+      }
+    ]
+  },
   "耕": {
     "parts": [
       "耒",
@@ -17722,6 +17822,31 @@
       {
         "ref": "result",
         "text": "việc ấy là cày ruộng, chữ 耕 (Canh)."
+      }
+    ]
+  },
+  "耗": {
+    "parts": [
+      "耒",
+      "毛"
+    ],
+    "story": "Lưỡi cày (耒) cắm sâu xuống đất khô, sợi lông (毛) trên vai trâu rụng dần, sức trâu hao đi, thửa ruộng cũng cạn màu; chữ 耗 (Háo) nghĩa là hao, sút, giảm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lưỡi cày (耒) cắm sâu xuống đất khô,"
+      },
+      {
+        "ref": "part2",
+        "text": "sợi lông (毛) trên vai trâu rụng dần,"
+      },
+      {
+        "ref": "result",
+        "text": "sức trâu hao đi, thửa ruộng cũng cạn màu;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 耗 (Háo) nghĩa là hao, sút, giảm."
       }
     ]
   },
@@ -17796,6 +17921,131 @@
       }
     ]
   },
+  "肖": {
+    "parts": [
+      "小",
+      "肉"
+    ],
+    "story": "Chỉ một mẩu nhỏ (小) còn sót lại trên mâm, miếng thịt (肉) khô quắt, teo dần mỗi ngày, cuối cùng chẳng còn gì, cả nhà ly tán; chữ 肖 (Tiếu) nghĩa là suy vong, mất, thất tán.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chỉ một mẩu nhỏ (小) còn sót lại trên mâm,"
+      },
+      {
+        "ref": "part2",
+        "text": "miếng thịt (肉) khô quắt, teo dần mỗi ngày,"
+      },
+      {
+        "ref": "result",
+        "text": "cuối cùng chẳng còn gì, cả nhà ly tán;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 肖 (Tiếu) nghĩa là suy vong, mất, thất tán."
+      }
+    ]
+  },
+  "肘": {
+    "parts": [
+      "肉",
+      "寸"
+    ],
+    "story": "Gập cánh tay, chỗ thịt (肉) gồ lên một khúc, bà thầy thuốc đo đúng một tấc (寸) từ cổ tay, đầu xương nhô ra, gõ vào nghe đanh; khúc ấy là 肘 (Trửu), nghĩa là khuỷu tay.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Gập cánh tay, chỗ thịt (肉) gồ lên một khúc,"
+      },
+      {
+        "ref": "part2",
+        "text": "bà thầy thuốc đo đúng một tấc (寸) từ cổ tay,"
+      },
+      {
+        "ref": "result",
+        "text": "đầu xương nhô ra, gõ vào nghe đanh;"
+      },
+      {
+        "ref": "result",
+        "text": "khúc ấy là 肘 (Trửu), nghĩa là khuỷu tay."
+      }
+    ]
+  },
+  "肝": {
+    "parts": [
+      "肉",
+      "平"
+    ],
+    "story": "Trong mâm, miếng thịt (肉) màu nâu đỏ, mặt cắt phẳng (平) lì, bóng như sáp, nằm gọn trong buồng bụng, nặng trịch; khối ấy là 肝 (Can), nghĩa là lá gan, buồng gan.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trong mâm, miếng thịt (肉) màu nâu đỏ,"
+      },
+      {
+        "ref": "part2",
+        "text": "mặt cắt phẳng (平) lì, bóng như sáp,"
+      },
+      {
+        "ref": "result",
+        "text": "nằm gọn trong buồng bụng, nặng trịch;"
+      },
+      {
+        "ref": "result",
+        "text": "khối ấy là 肝 (Can), nghĩa là lá gan, buồng gan."
+      }
+    ]
+  },
+  "股": {
+    "parts": [
+      "肉",
+      "殳"
+    ],
+    "story": "Đường thịt (肉) trên đùi căng ra, một nhát binh khí (殳) vạch xuống, hằn thành một nét dọc, máu rịn ra, chạy tới đầu gối; chữ 股 (Cổ) nghĩa là nét dọc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đường thịt (肉) trên đùi căng ra,"
+      },
+      {
+        "ref": "part2",
+        "text": "một nhát binh khí (殳) vạch xuống,"
+      },
+      {
+        "ref": "result",
+        "text": "hằn thành một nét dọc, máu rịn ra, chạy tới đầu gối;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 股 (Cổ) nghĩa là nét dọc."
+      }
+    ]
+  },
+  "肢": {
+    "parts": [
+      "肉",
+      "支"
+    ],
+    "story": "Từng bó thịt (肉) gắn vào xương một khúc, như được chi cấp (支) cho mỗi nơi một phần, hai tay, hai chân, khúc nào cũng cử động được; chữ 肢 (Chi) nghĩa là chân tay.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Từng bó thịt (肉) gắn vào xương một khúc,"
+      },
+      {
+        "ref": "part2",
+        "text": "như được chi cấp (支) cho mỗi nơi một phần,"
+      },
+      {
+        "ref": "result",
+        "text": "hai tay, hai chân, khúc nào cũng cử động được;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 肢 (Chi) nghĩa là chân tay."
+      }
+    ]
+  },
   "肥": {
     "parts": [
       "肉",
@@ -17843,6 +18093,31 @@
       {
         "ref": "result",
         "text": "chỗ ấy là cái vai, chữ 肩 (Kiên), cũng nói gánh vác."
+      }
+    ]
+  },
+  "肪": {
+    "parts": [
+      "肉",
+      "方"
+    ],
+    "story": "Miếng thịt (肉) ba chỉ treo trên móc, lớp mỡ vàng cắt thành từng ô vuông (方), xếp gọn một phía, nhìn như tấm bánh; lớp ấy là 肪 (Phương), nghĩa là mỡ lá.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Miếng thịt (肉) ba chỉ treo trên móc,"
+      },
+      {
+        "ref": "part2",
+        "text": "lớp mỡ vàng cắt thành từng ô vuông (方),"
+      },
+      {
+        "ref": "result",
+        "text": "xếp gọn một phía, nhìn như tấm bánh;"
+      },
+      {
+        "ref": "result",
+        "text": "lớp ấy là 肪 (Phương), nghĩa là mỡ lá."
       }
     ]
   },
@@ -17971,6 +18246,31 @@
       }
     ]
   },
+  "脅": {
+    "parts": [
+      "力",
+      "肉"
+    ],
+    "story": "Một bàn tay dồn hết sức lực (力), ấn vào mạn sườn, chỗ thịt (肉) mềm, đau điếng, người kia phải cúi xuống van xin; chữ 脅 (Hiếp) nghĩa là sườn, hai bên ngực, cũng là bức hiếp.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một bàn tay dồn hết sức lực (力),"
+      },
+      {
+        "ref": "part2",
+        "text": "ấn vào mạn sườn, chỗ thịt (肉) mềm,"
+      },
+      {
+        "ref": "result",
+        "text": "đau điếng, người kia phải cúi xuống van xin;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 脅 (Hiếp) nghĩa là sườn, hai bên ngực, cũng là bức hiếp."
+      }
+    ]
+  },
   "脇": {
     "parts": [
       "肉",
@@ -18018,6 +18318,31 @@
       {
         "ref": "result",
         "text": "sợi ấy là 脈 (Mạch), tức mạch máu, thớ gân."
+      }
+    ]
+  },
+  "脊": {
+    "parts": [
+      "仁",
+      "肉"
+    ],
+    "story": "Mẹ cõng con, lòng thương (仁) trĩu xuống, bó thịt (肉) dọc lưng căng ra theo từng bước, những đốt xương nổi lên như răng lược; dãy ấy là 脊 (Tích), nghĩa là xương sống, cũng là cao và bằng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mẹ cõng con, lòng thương (仁) trĩu xuống,"
+      },
+      {
+        "ref": "part2",
+        "text": "bó thịt (肉) dọc lưng căng ra theo từng bước,"
+      },
+      {
+        "ref": "result",
+        "text": "những đốt xương nổi lên như răng lược;"
+      },
+      {
+        "ref": "result",
+        "text": "dãy ấy là 脊 (Tích), nghĩa là xương sống, cũng là cao và bằng."
       }
     ]
   },
@@ -18121,6 +18446,31 @@
       }
     ]
   },
+  "膜": {
+    "parts": [
+      "肉",
+      "暮"
+    ],
+    "story": "Đĩa thịt (肉) bày trên bàn thờ từ trưa, đến buổi chiều tối (暮), mặt ngoài khô lại, phủ một lớp mỏng dai, bóng dưới ngọn đèn; lớp ấy là 膜 (Mô), nghĩa là màng da, cũng là cúng bái.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đĩa thịt (肉) bày trên bàn thờ từ trưa,"
+      },
+      {
+        "ref": "part2",
+        "text": "đến buổi chiều tối (暮), mặt ngoài khô lại,"
+      },
+      {
+        "ref": "result",
+        "text": "phủ một lớp mỏng dai, bóng dưới ngọn đèn;"
+      },
+      {
+        "ref": "result",
+        "text": "lớp ấy là 膜 (Mô), nghĩa là màng da, cũng là cúng bái."
+      }
+    ]
+  },
   "膝": {
     "parts": [
       "肉",
@@ -18146,6 +18496,31 @@
       }
     ]
   },
+  "膨": {
+    "parts": [
+      "肉",
+      "彡"
+    ],
+    "story": "Miếng thịt (肉) bỏ quên ngoài chợ, nắng lên, lông dài (彡) mọc tua tủa, miếng thịt căng phồng, trương ra như quả bóng; chữ 膨 (Bành) trong bành hanh 膨脝, chỉ cái trương to, nở ra.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Miếng thịt (肉) bỏ quên ngoài chợ,"
+      },
+      {
+        "ref": "part2",
+        "text": "nắng lên, lông dài (彡) mọc tua tủa,"
+      },
+      {
+        "ref": "result",
+        "text": "miếng thịt căng phồng, trương ra như quả bóng;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 膨 (Bành) trong bành hanh 膨脝, chỉ cái trương to, nở ra."
+      }
+    ]
+  },
   "臓": {
     "parts": [
       "肉",
@@ -18168,6 +18543,31 @@
       {
         "ref": "result",
         "text": "những khối ấy là nội tạng, chữ 臓 (Tạng)."
+      }
+    ]
+  },
+  "臭": {
+    "parts": [
+      "自",
+      "大"
+    ],
+    "story": "Chú chó cúi xuống, tự mình (自) đánh hơi, cái mũi to (大) phập phồng, dí sát đất, mùi hôi thối, khai nồng xộc lên tận óc; chữ 臭 (Xú) nghĩa là mùi, hôi thối, khai, khét, cũng là tiếng xấu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chú chó cúi xuống, tự mình (自) đánh hơi,"
+      },
+      {
+        "ref": "part2",
+        "text": "cái mũi to (大) phập phồng, dí sát đất,"
+      },
+      {
+        "ref": "result",
+        "text": "mùi hôi thối, khai nồng xộc lên tận óc;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 臭 (Xú) nghĩa là mùi, hôi thối, khai, khét, cũng là tiếng xấu."
       }
     ]
   },
