@@ -14597,6 +14597,31 @@
       }
     ]
   },
+  "璧": {
+    "parts": [
+      "辛",
+      "玉"
+    ],
+    "story": "Bàn tay tê cay (辛) vì đá sắc cứa, người thợ vẫn mài viên ngọc (玉) suốt đêm, vỏ đá bong dần, hiện ra khối xanh trong, óng như nước hồ; viên ấy là 璧 (Bích), nghĩa là ngọc bích.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bàn tay tê cay (辛) vì đá sắc cứa,"
+      },
+      {
+        "ref": "part2",
+        "text": "người thợ vẫn mài viên ngọc (玉) suốt đêm,"
+      },
+      {
+        "ref": "result",
+        "text": "vỏ đá bong dần, hiện ra khối xanh trong, óng như nước hồ;"
+      },
+      {
+        "ref": "result",
+        "text": "viên ấy là 璧 (Bích), nghĩa là ngọc bích."
+      }
+    ]
+  },
   "瓶": {
     "parts": [
       "平",
@@ -14640,6 +14665,31 @@
       {
         "ref": "result",
         "text": "như sợi chỉ nối đất với trời, mọi việc đều có nguồn; chữ 由 (Do) nghĩa là do, bởi vì."
+      }
+    ]
+  },
+  "甲": {
+    "parts": [
+      "日",
+      "丨"
+    ],
+    "story": "Dưới nắng (日) đầu làng, con cua bò ngang, nét xổ (丨) thẳng đứng như sống lưng nó, lớp vỏ ngoài rắn chắc, người xưa bắt chước mà làm áo giáp ra trận; 甲 (Giáp) chính là vỏ cứng của con vật, tấm áo giáp ra trận, và ngôi đầu hàng Can.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dưới nắng (日) đầu làng, con cua bò ngang,"
+      },
+      {
+        "ref": "part2",
+        "text": "nét xổ (丨) thẳng đứng như sống lưng nó,"
+      },
+      {
+        "ref": "result",
+        "text": "lớp vỏ ngoài rắn chắc, người xưa bắt chước mà làm áo giáp ra trận;"
+      },
+      {
+        "ref": "result",
+        "text": "甲 (Giáp) chính là vỏ cứng của con vật, tấm áo giáp ra trận, và ngôi đầu hàng Can."
       }
     ]
   },
@@ -14749,6 +14799,31 @@
       {
         "ref": "result",
         "text": "hai bên không lấn qua vạch; chữ 界 (Giới) nghĩa là ranh giới, giới hạn."
+      }
+    ]
+  },
+  "畏": {
+    "parts": [
+      "田",
+      "一"
+    ],
+    "story": "Giữa ruộng (田) lúa chín, đứa trẻ đứng im, chỉ một (一) mình giữa đồng vắng, tiếng sấm xa rền, nó run, co rúm, chẳng dám bước; tâm trạng ấy là 畏 (Uý), nghĩa là sợ sệt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Giữa ruộng (田) lúa chín, đứa trẻ đứng im,"
+      },
+      {
+        "ref": "part2",
+        "text": "chỉ một (一) mình giữa đồng vắng,"
+      },
+      {
+        "ref": "result",
+        "text": "tiếng sấm xa rền, nó run, co rúm, chẳng dám bước;"
+      },
+      {
+        "ref": "result",
+        "text": "tâm trạng ấy là 畏 (Uý), nghĩa là sợ sệt."
       }
     ]
   },
@@ -14898,6 +14973,31 @@
       }
     ]
   },
+  "疫": {
+    "parts": [
+      "疒",
+      "殳"
+    ],
+    "story": "Người bệnh nằm dưới bộ nạch (疒), binh khí (殳) của giặc mang theo mầm bệnh, cả xóm lây sốt, cổng làng đóng kín, ai cũng sợ; nạn ấy gọi là 疫 (Dịch): bệnh ôn dịch, thứ bệnh lây được từ người sang người.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người bệnh nằm dưới bộ nạch (疒),"
+      },
+      {
+        "ref": "part2",
+        "text": "binh khí (殳) của giặc mang theo mầm bệnh,"
+      },
+      {
+        "ref": "result",
+        "text": "cả xóm lây sốt, cổng làng đóng kín, ai cũng sợ;"
+      },
+      {
+        "ref": "result",
+        "text": "nạn ấy gọi là 疫 (Dịch): bệnh ôn dịch, thứ bệnh lây được từ người sang người."
+      }
+    ]
+  },
   "疲": {
     "parts": [
       "疒",
@@ -14923,6 +15023,81 @@
       }
     ]
   },
+  "疾": {
+    "parts": [
+      "疒",
+      "矢"
+    ],
+    "story": "Bộ nạch (疒) như người ốm nằm nghiêng, mũi tên (矢) bắn vút qua, cắm phập vào cột, cơn đau ập tới nhanh như tên bay, không kịp trở tay; thứ ấy là 疾 (Tật), nghĩa là bệnh tật.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bộ nạch (疒) như người ốm nằm nghiêng,"
+      },
+      {
+        "ref": "part2",
+        "text": "mũi tên (矢) bắn vút qua, cắm phập vào cột,"
+      },
+      {
+        "ref": "result",
+        "text": "cơn đau ập tới nhanh như tên bay, không kịp trở tay;"
+      },
+      {
+        "ref": "result",
+        "text": "thứ ấy là 疾 (Tật), nghĩa là bệnh tật."
+      }
+    ]
+  },
+  "痕": {
+    "parts": [
+      "疒",
+      "艮"
+    ],
+    "story": "Vết thương nằm dưới bộ nạch (疒), thầy bói gieo quẻ Cấn (艮) xem ngày lành, nước mắt hoen trên má, để lại dấu sẫm trên da; dấu ấy là 痕 (Ngân), nghĩa là vết sẹo, dấu vết, cũng là hoen ra vì nước mắt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Vết thương nằm dưới bộ nạch (疒),"
+      },
+      {
+        "ref": "part2",
+        "text": "thầy bói gieo quẻ Cấn (艮) xem ngày lành,"
+      },
+      {
+        "ref": "result",
+        "text": "nước mắt hoen trên má, để lại dấu sẫm trên da;"
+      },
+      {
+        "ref": "result",
+        "text": "dấu ấy là 痕 (Ngân), nghĩa là vết sẹo, dấu vết, cũng là hoen ra vì nước mắt."
+      }
+    ]
+  },
+  "痘": {
+    "parts": [
+      "疒",
+      "豆"
+    ],
+    "story": "Cậu bé nằm co dưới bộ nạch (疒), bên cạnh là rổ đậu (豆) mẹ để lại, mấy hôm sau, khắp mặt nổi nốt đỏ rồi thành mụn nước; bệnh ấy là 痘 (Đậu), nghĩa là bệnh đậu mùa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cậu bé nằm co dưới bộ nạch (疒),"
+      },
+      {
+        "ref": "part2",
+        "text": "bên cạnh là rổ đậu (豆) mẹ để lại,"
+      },
+      {
+        "ref": "result",
+        "text": "mấy hôm sau, khắp mặt nổi nốt đỏ rồi thành mụn nước;"
+      },
+      {
+        "ref": "result",
+        "text": "bệnh ấy là 痘 (Đậu), nghĩa là bệnh đậu mùa."
+      }
+    ]
+  },
   "痛": {
     "parts": [
       "疒",
@@ -14945,6 +15120,31 @@
       {
         "ref": "result",
         "text": "chữ 痛 (Thống) nghĩa là đau đớn, quá mức."
+      }
+    ]
+  },
+  "癖": {
+    "parts": [
+      "疒",
+      "辛"
+    ],
+    "story": "Người đàn bà nằm dưới bộ nạch (疒), nuốt mãi vị cay (辛) đắng nghẹn ở cổ, lâu ngày trong bụng thành hòn cứng, sờ vào thấy rắn; chứng ấy là 癖 (Phích), nghĩa là bệnh hòn tích trong bụng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người đàn bà nằm dưới bộ nạch (疒),"
+      },
+      {
+        "ref": "part2",
+        "text": "nuốt mãi vị cay (辛) đắng nghẹn ở cổ,"
+      },
+      {
+        "ref": "result",
+        "text": "lâu ngày trong bụng thành hòn cứng, sờ vào thấy rắn;"
+      },
+      {
+        "ref": "result",
+        "text": "chứng ấy là 癖 (Phích), nghĩa là bệnh hòn tích trong bụng."
       }
     ]
   },
@@ -15119,6 +15319,31 @@
       }
     ]
   },
+  "監": {
+    "parts": [
+      "臣",
+      "皿"
+    ],
+    "story": "Viên quan bề tôi (臣) quỳ trước cửa, bưng mâm (皿) cơm đặt xuống đất, ông ta bị lột mũ, dẫn vào phòng đá, then cửa đóng sập; chữ 監 (Giam) nghĩa là giam cầm, nhà tù, cũng là xem, coi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Viên quan bề tôi (臣) quỳ trước cửa,"
+      },
+      {
+        "ref": "part2",
+        "text": "bưng mâm (皿) cơm đặt xuống đất,"
+      },
+      {
+        "ref": "result",
+        "text": "ông ta bị lột mũ, dẫn vào phòng đá, then cửa đóng sập;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 監 (Giam) nghĩa là giam cầm, nhà tù, cũng là xem, coi."
+      }
+    ]
+  },
   "直": {
     "parts": [
       "十",
@@ -15165,6 +15390,31 @@
       }
     ]
   },
+  "盾": {
+    "parts": [
+      "厂",
+      "直"
+    ],
+    "story": "Dưới sườn núi (厂) có cái xưởng rèn, tấm gỗ thẳng (直) được bào nhẵn, thợ đóng thành tấm chắn che thân, đứng sau mà chống đỡ; tấm ấy là 盾 (Thuẫn), nghĩa là cái khiên, cái mộc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dưới sườn núi (厂) có cái xưởng rèn,"
+      },
+      {
+        "ref": "part2",
+        "text": "tấm gỗ thẳng (直) được bào nhẵn,"
+      },
+      {
+        "ref": "result",
+        "text": "thợ đóng thành tấm chắn che thân, đứng sau mà chống đỡ;"
+      },
+      {
+        "ref": "result",
+        "text": "tấm ấy là 盾 (Thuẫn), nghĩa là cái khiên, cái mộc."
+      }
+    ]
+  },
   "省": {
     "parts": [
       "小",
@@ -15187,6 +15437,31 @@
       {
         "ref": "result",
         "text": "việc ấy là coi xét, tiết kiệm, chữ 省 (Tỉnh)."
+      }
+    ]
+  },
+  "眉": {
+    "parts": [
+      "丿",
+      "目"
+    ],
+    "story": "Nét phảy (丿) cong cong vẽ trên giấy, đặt ngay trên con mắt (目) đang mở, thành hàng lông mảnh, ai nhíu lại là biết đang bực; nét ấy ghép lại thành 眉 (Mi), tức hàng lông mày trên mắt người.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nét phảy (丿) cong cong vẽ trên giấy,"
+      },
+      {
+        "ref": "part2",
+        "text": "đặt ngay trên con mắt (目) đang mở,"
+      },
+      {
+        "ref": "result",
+        "text": "thành hàng lông mảnh, ai nhíu lại là biết đang bực;"
+      },
+      {
+        "ref": "result",
+        "text": "nét ấy ghép lại thành 眉 (Mi), tức hàng lông mày trên mắt người."
       }
     ]
   },
@@ -15333,6 +15608,56 @@
       {
         "ref": "result",
         "text": "chữ 着 (Trứ) nghĩa là mặc áo, cũng dùng cho việc biên soạn sách và một nước cờ."
+      }
+    ]
+  },
+  "睦": {
+    "parts": [
+      "具",
+      "土"
+    ],
+    "story": "Đồ dùng (具) xếp gọn trong sân, nền đất (土) được đắp phẳng, hai nhà chung tay dựng lại vách, tối đến còn sang uống trà; lối xóm cứ thế mà 睦 (Mục) với nhau: hoà kính, tin, thân.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đồ dùng (具) xếp gọn trong sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "nền đất (土) được đắp phẳng,"
+      },
+      {
+        "ref": "result",
+        "text": "hai nhà chung tay dựng lại vách, tối đến còn sang uống trà;"
+      },
+      {
+        "ref": "result",
+        "text": "lối xóm cứ thế mà 睦 (Mục) với nhau: hoà kính, tin, thân."
+      }
+    ]
+  },
+  "瞭": {
+    "parts": [
+      "県",
+      "映"
+    ],
+    "story": "Từ huyện (県) trở về, ông mang theo tờ giấy, ánh sáng (映) hắt qua cửa sổ, ông soi lên đọc một mạch, gật đầu, gấp lại, việc đã xong; chữ 瞭 (Liệu) nghĩa là xong, hết, đã rồi, cũng là mắt sáng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Từ huyện (県) trở về, ông mang theo tờ giấy,"
+      },
+      {
+        "ref": "part2",
+        "text": "ánh sáng (映) hắt qua cửa sổ,"
+      },
+      {
+        "ref": "result",
+        "text": "ông soi lên đọc một mạch, gật đầu, gấp lại, việc đã xong;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 瞭 (Liệu) nghĩa là xong, hết, đã rồi, cũng là mắt sáng."
       }
     ]
   },
@@ -15549,6 +15874,31 @@
       }
     ]
   },
+  "祉": {
+    "parts": [
+      "示",
+      "止"
+    ],
+    "story": "Trước bàn thờ, ông khấn thần đất (示), rồi dừng (止) chân, đứng lặng hồi lâu, khói hương quấn lên, cả nhà thấy lòng nhẹ đi; ông bảo đó là 祉 (Chỉ): phúc, cái may cả đời người cầu mong.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trước bàn thờ, ông khấn thần đất (示),"
+      },
+      {
+        "ref": "part2",
+        "text": "rồi dừng (止) chân, đứng lặng hồi lâu,"
+      },
+      {
+        "ref": "result",
+        "text": "khói hương quấn lên, cả nhà thấy lòng nhẹ đi;"
+      },
+      {
+        "ref": "result",
+        "text": "ông bảo đó là 祉 (Chỉ): phúc, cái may cả đời người cầu mong."
+      }
+    ]
+  },
   "祖": {
     "parts": [
       "祭",
@@ -15624,6 +15974,31 @@
       }
     ]
   },
+  "祥": {
+    "parts": [
+      "示",
+      "羊"
+    ],
+    "story": "Ông thầy cúng dâng lễ lên thần đất (示), con dê (羊) trắng buộc bên cột, khói hương tỏa, chim én bay ngang, ai cũng bảo năm nay lành; điềm ấy là 祥 (Tường), nghĩa là điềm lành, điềm xấu tốt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ông thầy cúng dâng lễ lên thần đất (示),"
+      },
+      {
+        "ref": "part2",
+        "text": "con dê (羊) trắng buộc bên cột,"
+      },
+      {
+        "ref": "result",
+        "text": "khói hương tỏa, chim én bay ngang, ai cũng bảo năm nay lành;"
+      },
+      {
+        "ref": "result",
+        "text": "điềm ấy là 祥 (Tường), nghĩa là điềm lành, điềm xấu tốt."
+      }
+    ]
+  },
   "票": {
     "parts": [
       "襾",
@@ -15696,6 +16071,31 @@
       {
         "ref": "result",
         "text": "ai trái lời đều bị làng cấm đoán, chữ 禁 (Cấm), cũng là kiêng kị."
+      }
+    ]
+  },
+  "秀": {
+    "parts": [
+      "禾",
+      "丿"
+    ],
+    "story": "Ruộng lúa (禾) còn ngậm sương, một nét phảy (丿) vươn lên như bông lúa trổ, đồng xanh bỗng nở trắng, người làng khen giống tốt, cô gái ấy học hành cũng giỏi; cả cái nở hoa lẫn cái giỏi giang đều gọi là 秀 (Tú), nghĩa là ra hoa, đẹp đẽ, xuất sắc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ruộng lúa (禾) còn ngậm sương,"
+      },
+      {
+        "ref": "part2",
+        "text": "một nét phảy (丿) vươn lên như bông lúa trổ,"
+      },
+      {
+        "ref": "result",
+        "text": "đồng xanh bỗng nở trắng, người làng khen giống tốt, cô gái ấy học hành cũng giỏi;"
+      },
+      {
+        "ref": "result",
+        "text": "cả cái nở hoa lẫn cái giỏi giang đều gọi là 秀 (Tú), nghĩa là ra hoa, đẹp đẽ, xuất sắc."
       }
     ]
   },
