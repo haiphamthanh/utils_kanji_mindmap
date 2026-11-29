@@ -166,6 +166,31 @@
       }
     ]
   },
+  "乗": {
+    "parts": [
+      "千",
+      "木"
+    ],
+    "story": "Nghìn (千) cây gỗ chất đầy trên xe, người đánh xe cưỡi lên thùng gỗ (木), mở sổ ghi số chuyến rồi tính nhân lên; chữ 乗 (Thừa) nghĩa là cỗ xe, sách ghi chép, cưỡi, nhân.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nghìn (千) cây gỗ chất đầy trên xe,"
+      },
+      {
+        "ref": "part2",
+        "text": "người đánh xe cưỡi lên thùng gỗ (木),"
+      },
+      {
+        "ref": "result",
+        "text": "mở sổ ghi số chuyến rồi tính nhân lên;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 乗 (Thừa) nghĩa là cỗ xe, sách ghi chép, cưỡi, nhân."
+      }
+    ]
+  },
   "九": {
     "parts": [
       "丿",
@@ -305,6 +330,31 @@
       {
         "ref": "result",
         "text": "đèn sách bao năm, đỗ rồi ra làm quan; chữ 仕 (Sĩ) nghĩa là học trò, quan."
+      }
+    ]
+  },
+  "他": {
+    "parts": [
+      "人",
+      "乙"
+    ],
+    "story": "Một người (人) đứng riêng bên cột đình, áo thêu chữ Ất (乙) đỏ chói, chẳng ai quen mặt, khác hẳn đám đông; chữ 他 (Tha) nghĩa là nó, cũng là khác.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một người (人) đứng riêng bên cột đình,"
+      },
+      {
+        "ref": "part2",
+        "text": "áo thêu chữ Ất (乙) đỏ chói,"
+      },
+      {
+        "ref": "result",
+        "text": "chẳng ai quen mặt, khác hẳn đám đông;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 他 (Tha) nghĩa là nó, cũng là khác."
       }
     ]
   },
@@ -622,6 +672,31 @@
       }
     ]
   },
+  "係": {
+    "parts": [
+      "人",
+      "系"
+    ],
+    "story": "Người (人) thợ ngồi bên đống tre, bó (系) từng thanh lại, tay buộc chặt, xoắn dây nối liền hai đầu, đưa lên giàn; chữ 係 (Hệ) nghĩa là buộc, bó, nối.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) thợ ngồi bên đống tre,"
+      },
+      {
+        "ref": "part2",
+        "text": "bó (系) từng thanh lại, tay buộc chặt,"
+      },
+      {
+        "ref": "result",
+        "text": "xoắn dây nối liền hai đầu, đưa lên giàn;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 係 (Hệ) nghĩa là buộc, bó, nối."
+      }
+    ]
+  },
   "信": {
     "parts": [
       "人",
@@ -778,6 +853,31 @@
       {
         "ref": "result",
         "text": "xếp thành hàng; người sai bảo ấy là anh trai, chữ 兄 (Huynh) nghĩa là anh trai."
+      }
+    ]
+  },
+  "光": {
+    "parts": [
+      "小",
+      "並"
+    ],
+    "story": "Ngọn đèn nhỏ (小) đặt trên bàn, mấy chiếc đứng bằng nhau (並) thành một hàng, thắp lên, cả gian nhà bỗng sáng rực; chữ 光 (Quang) nghĩa là sáng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ngọn đèn nhỏ (小) đặt trên bàn,"
+      },
+      {
+        "ref": "part2",
+        "text": "mấy chiếc đứng bằng nhau (並) thành một hàng,"
+      },
+      {
+        "ref": "result",
+        "text": "thắp lên, cả gian nhà bỗng sáng rực;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 光 (Quang) nghĩa là sáng."
       }
     ]
   },
@@ -1155,6 +1255,31 @@
       {
         "ref": "result",
         "text": "hai người bạn liền chạy tới đỡ cùng; chữ 加 (Gia) nghĩa là thêm vào, tăng thêm."
+      }
+    ]
+  },
+  "助": {
+    "parts": [
+      "且",
+      "力"
+    ],
+    "story": "Người hàng xóm cứ (且) đứng chờ sẵn, dồn hết sức lực (力) đẩy xe gạo lên dốc, giúp bà cụ qua khỏi quãng đường trơn; chữ 助 (Trợ) nghĩa là trợ giúp.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người hàng xóm cứ (且) đứng chờ sẵn,"
+      },
+      {
+        "ref": "part2",
+        "text": "dồn hết sức lực (力) đẩy xe gạo lên dốc,"
+      },
+      {
+        "ref": "result",
+        "text": "giúp bà cụ qua khỏi quãng đường trơn;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 助 (Trợ) nghĩa là trợ giúp."
       }
     ]
   },
@@ -2783,6 +2908,31 @@
       }
     ]
   },
+  "形": {
+    "parts": [
+      "平",
+      "彡"
+    ],
+    "story": "Tờ giấy bằng (平) phẳng đặt trên bàn, hoạ sĩ phết mấy nét lông dài (彡), một dáng người nghiêng đầu hiện lên rõ rệt; chữ 形 (Hình) nghĩa là dáng vẻ, hình dáng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tờ giấy bằng (平) phẳng đặt trên bàn,"
+      },
+      {
+        "ref": "part2",
+        "text": "hoạ sĩ phết mấy nét lông dài (彡),"
+      },
+      {
+        "ref": "result",
+        "text": "một dáng người nghiêng đầu hiện lên rõ rệt;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 形 (Hình) nghĩa là dáng vẻ, hình dáng."
+      }
+    ]
+  },
   "役": {
     "parts": [
       "彳",
@@ -3640,6 +3790,31 @@
       }
     ]
   },
+  "晴": {
+    "parts": [
+      "日",
+      "月"
+    ],
+    "story": "Mặt trời (日) vừa ló khỏi rặng tre, mặt trăng (月) còn mờ phía chân núi, mây tan dần, sân nhà khô ráo, nắng lên; chữ 晴 (Tình) nghĩa là tạnh, trời không mưa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mặt trời (日) vừa ló khỏi rặng tre,"
+      },
+      {
+        "ref": "part2",
+        "text": "mặt trăng (月) còn mờ phía chân núi,"
+      },
+      {
+        "ref": "result",
+        "text": "mây tan dần, sân nhà khô ráo, nắng lên;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 晴 (Tình) nghĩa là tạnh, trời không mưa."
+      }
+    ]
+  },
   "暗": {
     "parts": [
       "日",
@@ -4277,6 +4452,31 @@
       {
         "ref": "result",
         "text": "dòng sông ấy mang tên Hán, chữ 漢 (Hán) chỉ đời nhà Hán, sông Hán, sông Ngân Hà và người Trung Quốc nói chung."
+      }
+    ]
+  },
+  "点": {
+    "parts": [
+      "占",
+      "火"
+    ],
+    "story": "Thầy bói ngồi xem điềm (占) bên bếp, ngọn lửa (火) bùng lên, khói tạt vào mặt, ông chấm một điểm (点) mực lên tờ giấy ghi giờ tốt; chữ 点 (Điểm) nghĩa là điểm, chấm, nốt, giờ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thầy bói ngồi xem điềm (占) bên bếp,"
+      },
+      {
+        "ref": "part2",
+        "text": "ngọn lửa (火) bùng lên, khói tạt vào mặt,"
+      },
+      {
+        "ref": "result",
+        "text": "ông chấm một điểm (点) mực lên tờ giấy ghi giờ tốt;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 点 (Điểm) nghĩa là điểm, chấm, nốt, giờ."
       }
     ]
   },
@@ -5079,6 +5279,31 @@
       }
     ]
   },
+  "突": {
+    "parts": [
+      "穴",
+      "大"
+    ],
+    "story": "Cái hố (穴) sâu bỗng mở toang, đất đá phình to (大) rồi phá tung mặt đường, một luồng khói đen phụt lên, xộc qua mái bếp; chữ 突 (Đột) nghĩa là phá tung, đột ngột bỗng nhiên, cũng chỉ ống khói.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cái hố (穴) sâu bỗng mở toang,"
+      },
+      {
+        "ref": "part2",
+        "text": "đất đá phình to (大) rồi phá tung mặt đường,"
+      },
+      {
+        "ref": "result",
+        "text": "một luồng khói đen phụt lên, xộc qua mái bếp;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 突 (Đột) nghĩa là phá tung, đột ngột bỗng nhiên, cũng chỉ ống khói."
+      }
+    ]
+  },
   "答": {
     "parts": [
       "竹",
@@ -5118,6 +5343,31 @@
       {
         "ref": "result",
         "text": "phơi khô thành tờ để viết; chữ 紙 (Chỉ) nghĩa là giấy viết."
+      }
+    ]
+  },
+  "組": {
+    "parts": [
+      "糸",
+      "且"
+    ],
+    "story": "Cuộn tơ (糸) mảnh đặt cạnh cuộn dây to, người thợ cứ (且) se lại từng sợi, buộc hai đầu cho liền, thành một sợi dài; chữ 組 (Tổ) nghĩa là dây tơ mỏng và to bản, cũng là liên lạc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cuộn tơ (糸) mảnh đặt cạnh cuộn dây to,"
+      },
+      {
+        "ref": "part2",
+        "text": "người thợ cứ (且) se lại từng sợi,"
+      },
+      {
+        "ref": "result",
+        "text": "buộc hai đầu cho liền, thành một sợi dài;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 組 (Tổ) nghĩa là dây tơ mỏng và to bản, cũng là liên lạc."
       }
     ]
   },
@@ -5338,6 +5588,31 @@
       }
     ]
   },
+  "舞": {
+    "parts": [
+      "丈",
+      "舛"
+    ],
+    "story": "Ông dượng (丈) cao hơn mười thước, bước ngang trái (舛), chân nọ đá chân kia, vấp sợi dây phơi, ông xoay tròn giữa sân đình; chữ 舞 (Vũ) nghĩa là múa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ông dượng (丈) cao hơn mười thước,"
+      },
+      {
+        "ref": "part2",
+        "text": "bước ngang trái (舛), chân nọ đá chân kia,"
+      },
+      {
+        "ref": "result",
+        "text": "vấp sợi dây phơi, ông xoay tròn giữa sân đình;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 舞 (Vũ) nghĩa là múa."
+      }
+    ]
+  },
   "船": {
     "parts": [
       "舟",
@@ -5444,6 +5719,31 @@
       {
         "ref": "result",
         "text": "chữ 茶 (Trà) nghĩa là chè."
+      }
+    ]
+  },
+  "草": {
+    "parts": [
+      "艸",
+      "早"
+    ],
+    "story": "Mấy nhánh cỏ (艸) non vươn khỏi mặt đất, khi buổi sáng (早) còn đọng sương, phủ xanh cả bờ rào, lấn ra lối đi; chữ 草 (Thảo) nghĩa là cỏ, thảo mộc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mấy nhánh cỏ (艸) non vươn khỏi mặt đất,"
+      },
+      {
+        "ref": "part2",
+        "text": "khi buổi sáng (早) còn đọng sương,"
+      },
+      {
+        "ref": "result",
+        "text": "phủ xanh cả bờ rào, lấn ra lối đi;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 草 (Thảo) nghĩa là cỏ, thảo mộc."
       }
     ]
   },
@@ -5649,6 +5949,31 @@
       {
         "ref": "result",
         "text": "hai người ngồi lại nói chuyện với nhau; chữ 話 (Thoại) nghĩa là nói."
+      }
+    ]
+  },
+  "誰": {
+    "parts": [
+      "言",
+      "隹"
+    ],
+    "story": "Ngoài hiên có tiếng nói (言) hỏi vọng vào, con chim đuôi ngắn (隹) đậu trên song cửa, nghiêng đầu nhìn, chẳng ai biết người ấy là ai; chữ 誰 (Thuỳ) nghĩa là ai, dùng để hỏi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ngoài hiên có tiếng nói (言) hỏi vọng vào,"
+      },
+      {
+        "ref": "part2",
+        "text": "con chim đuôi ngắn (隹) đậu trên song cửa,"
+      },
+      {
+        "ref": "result",
+        "text": "nghiêng đầu nhìn, chẳng ai biết người ấy là ai;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 誰 (Thuỳ) nghĩa là ai, dùng để hỏi."
       }
     ]
   },
@@ -5890,6 +6215,56 @@
       }
     ]
   },
+  "込": {
+    "parts": [
+      "入",
+      "辵"
+    ],
+    "story": "Cổng chợ vừa mở, người bước vào trong (入), chân theo bộ sước (辵) rảo qua bậc đá, vai chạm vai, hàng quán chen kín cả lối đi; chữ 込 (Vu) nghĩa là đi vào, chen chúc đông đúc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cổng chợ vừa mở, người bước vào trong (入),"
+      },
+      {
+        "ref": "part2",
+        "text": "chân theo bộ sước (辵) rảo qua bậc đá,"
+      },
+      {
+        "ref": "result",
+        "text": "vai chạm vai, hàng quán chen kín cả lối đi;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 込 (Vu) nghĩa là đi vào, chen chúc đông đúc."
+      }
+    ]
+  },
+  "迎": {
+    "parts": [
+      "卩",
+      "辵"
+    ],
+    "story": "Tay chống bộ Tiết (卩), đứng chờ trước cổng, khách từ xa tới, bước (辵) ra mở cổng, cúi đầu chào, rồi mời vào nhà uống nước; chữ 迎 (Nghênh) nghĩa là đón tiếp.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tay chống bộ Tiết (卩), đứng chờ trước cổng,"
+      },
+      {
+        "ref": "part2",
+        "text": "khách từ xa tới, bước (辵) ra mở cổng,"
+      },
+      {
+        "ref": "result",
+        "text": "cúi đầu chào, rồi mời vào nhà uống nước;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 迎 (Nghênh) nghĩa là đón tiếp."
+      }
+    ]
+  },
   "近": {
     "parts": [
       "斤",
@@ -6080,6 +6455,31 @@
       {
         "ref": "result",
         "text": "đi mãi giữa ruộng thành con đường; chữ 道 (Đạo) nghĩa là đường, tia, đạo, nói."
+      }
+    ]
+  },
+  "違": {
+    "parts": [
+      "韋",
+      "辵"
+    ],
+    "story": "Tấm da đã thuộc (韋) phơi bên vệ đường, đứa trẻ bước (辵) tắt ngang qua ruộng, dù biển cấm dựng ngay đó, nó vẫn làm trái lời mẹ; chữ 違 (Vi) nghĩa là không theo, làm trái, cũng là xa nhau.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm da đã thuộc (韋) phơi bên vệ đường,"
+      },
+      {
+        "ref": "part2",
+        "text": "đứa trẻ bước (辵) tắt ngang qua ruộng,"
+      },
+      {
+        "ref": "result",
+        "text": "dù biển cấm dựng ngay đó, nó vẫn làm trái lời mẹ;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 違 (Vi) nghĩa là không theo, làm trái, cũng là xa nhau."
       }
     ]
   },
