@@ -325,6 +325,56 @@
       }
     ]
   },
+  "件": {
+    "parts": [
+      "人",
+      "牛"
+    ],
+    "story": "Người (人) chăn trâu đứng ở đầu bãi, lùa con trâu (牛) về chuồng, rồi xếp đồ vào bồ, mỗi thứ một ngăn cho dễ phân biệt; chữ 件 (Kiện) nghĩa là phân biệt, cũng chỉ đồ đựng trong bồ hay sọt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) chăn trâu đứng ở đầu bãi,"
+      },
+      {
+        "ref": "part2",
+        "text": "lùa con trâu (牛) về chuồng,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi xếp đồ vào bồ, mỗi thứ một ngăn cho dễ phân biệt;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 件 (Kiện) nghĩa là phân biệt, cũng chỉ đồ đựng trong bồ hay sọt."
+      }
+    ]
+  },
+  "任": {
+    "parts": [
+      "作",
+      "士"
+    ],
+    "story": "Người thợ làm (作) xong chiếc cột gỗ, giao lại cho ông quan (士) đứng giữa sân, ông ấy nhận lấy mà gánh vác cả việc làng; chữ 任 (Nhâm) nghĩa là gánh vác, đảm nhận, chịu đựng, để mặc cho, chủ nhiệm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người thợ làm (作) xong chiếc cột gỗ,"
+      },
+      {
+        "ref": "part2",
+        "text": "giao lại cho ông quan (士) đứng giữa sân,"
+      },
+      {
+        "ref": "result",
+        "text": "ông ấy nhận lấy mà gánh vác cả việc làng;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 任 (Nhâm) nghĩa là gánh vác, đảm nhận, chịu đựng, để mặc cho, chủ nhiệm."
+      }
+    ]
+  },
   "休": {
     "parts": [
       "人",
@@ -452,6 +502,27 @@
       {
         "ref": "result",
         "text": "chữ 何 (Hà) nghĩa là nào, dùng để hỏi."
+      }
+    ]
+  },
+  "余": {
+    "parts": [
+      "人",
+      "小"
+    ],
+    "story": "Đếm hết lượt, người (人) thấy còn dư, một nắm thóc nhỏ (小) vương ở góc sân; chữ 余 (Dư) nghĩa là thừa, thừa ra, cũng là nhàn rỗi, số lẻ ra.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đếm hết lượt, người (人) thấy còn dư,"
+      },
+      {
+        "ref": "part2",
+        "text": "một nắm thóc nhỏ (小) vương ở góc sân;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 余 (Dư) nghĩa là thừa, thừa ra, cũng là nhàn rỗi, số lẻ ra."
       }
     ]
   },
@@ -1256,6 +1327,27 @@
       }
     ]
   },
+  "告": {
+    "parts": [
+      "牛",
+      "口"
+    ],
+    "story": "Con trâu (牛) sổng chuồng lúc trời chưa sáng, người chăn mở miệng (口) gọi khắp xóm, để báo cho mọi người biết mà tìm giúp; chữ 告 (Cáo) nghĩa là bảo cho biết, báo cáo.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con trâu (牛) sổng chuồng lúc trời chưa sáng,"
+      },
+      {
+        "ref": "part2",
+        "text": "người chăn mở miệng (口) gọi khắp xóm,"
+      },
+      {
+        "ref": "result",
+        "text": "để báo cho mọi người biết mà tìm giúp; chữ 告 (Cáo) nghĩa là bảo cho biết, báo cáo."
+      }
+    ]
+  },
   "味": {
     "parts": [
       "口",
@@ -1407,6 +1499,31 @@
       }
     ]
   },
+  "因": {
+    "parts": [
+      "囗",
+      "大"
+    ],
+    "story": "Bức rào (囗) vây quanh khoảnh sân gạch, cái cây lớn (大) mọc ngay giữa, rễ nó làm nứt cả nền đá; tìm ra gốc ấy là biết nguyên nhân, chữ 因 (Nhân) nghĩa là nguyên nhân, nhân tiện, tuỳ theo, phép toán nhân.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bức rào (囗) vây quanh khoảnh sân gạch,"
+      },
+      {
+        "ref": "part2",
+        "text": "cái cây lớn (大) mọc ngay giữa,"
+      },
+      {
+        "ref": "result",
+        "text": "rễ nó làm nứt cả nền đá; tìm ra gốc ấy là biết nguyên nhân,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 因 (Nhân) nghĩa là nguyên nhân, nhân tiện, tuỳ theo, phép toán nhân."
+      }
+    ]
+  },
   "図": {
     "parts": [
       "囗",
@@ -1446,6 +1563,27 @@
       {
         "ref": "result",
         "text": "cả vùng đất ấy là một nước; chữ 国 (Quốc) nghĩa là đất nước, quốc gia."
+      }
+    ]
+  },
+  "在": {
+    "parts": [
+      "人",
+      "土"
+    ],
+    "story": "Giữa vườn, người (人) đặt bàn chân trần, lên nền đất (土) ẩm của nhà mình, rồi nói rằng tôi ở đây; chữ 在 (Tại) nghĩa là ở, tại.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Giữa vườn, người (人) đặt bàn chân trần,"
+      },
+      {
+        "ref": "part2",
+        "text": "lên nền đất (土) ẩm của nhà mình,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi nói rằng tôi ở đây; chữ 在 (Tại) nghĩa là ở, tại."
       }
     ]
   },
@@ -1618,6 +1756,27 @@
       {
         "ref": "result",
         "text": "dáng nhỏ nhắn ấy là em gái; chữ 妹 (Muội) nghĩa là em gái."
+      }
+    ]
+  },
+  "妻": {
+    "parts": [
+      "彐",
+      "女"
+    ],
+    "story": "Chiếc trâm làm bằng đầu con nhím (彐), cài lên tóc người đàn bà (女) đã có chồng, cả xóm gọi đó là vợ cả; chữ 妻 (Thê) nghĩa là vợ cả.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chiếc trâm làm bằng đầu con nhím (彐),"
+      },
+      {
+        "ref": "part2",
+        "text": "cài lên tóc người đàn bà (女) đã có chồng,"
+      },
+      {
+        "ref": "result",
+        "text": "cả xóm gọi đó là vợ cả; chữ 妻 (Thê) nghĩa là vợ cả."
       }
     ]
   },
@@ -1818,6 +1977,31 @@
       }
     ]
   },
+  "容": {
+    "parts": [
+      "宀",
+      "谷"
+    ],
+    "story": "Mái nhà (宀) lợp trùm lên miệng hang, hang núi (谷) sâu hoắm chứa đủ nồi niêu, cái dáng ấy in ra hình dong rõ ràng; chữ 容 (Dung) nghĩa là chứa đựng, dáng dấp, hình dong.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mái nhà (宀) lợp trùm lên miệng hang,"
+      },
+      {
+        "ref": "part2",
+        "text": "hang núi (谷) sâu hoắm chứa đủ nồi niêu,"
+      },
+      {
+        "ref": "result",
+        "text": "cái dáng ấy in ra hình dong rõ ràng;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 容 (Dung) nghĩa là chứa đựng, dáng dấp, hình dong."
+      }
+    ]
+  },
   "対": {
     "parts": [
       "文",
@@ -1928,6 +2112,31 @@
       {
         "ref": "result",
         "text": "người bán hàng ngồi giữa chợ gọi mời khách khắp thị xã; chữ 市 (Thị) nghĩa là cái chợ, thị xã."
+      }
+    ]
+  },
+  "師": {
+    "parts": [
+      "希",
+      "丨"
+    ],
+    "story": "Ít (希) ai dám đứng trước bảng, chỉ ông thầy cầm nét sổ (丨) thẳng tắp, học trò kéo tới đông nghịt cả sân; chữ 師 (Sư) nghĩa là nhiều, đông đúc, cũng là thầy giáo, sư sãi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ít (希) ai dám đứng trước bảng,"
+      },
+      {
+        "ref": "part2",
+        "text": "chỉ ông thầy cầm nét sổ (丨) thẳng tắp,"
+      },
+      {
+        "ref": "result",
+        "text": "học trò kéo tới đông nghịt cả sân;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 師 (Sư) nghĩa là nhiều, đông đúc, cũng là thầy giáo, sư sãi."
       }
     ]
   },
@@ -2174,6 +2383,31 @@
       }
     ]
   },
+  "性": {
+    "parts": [
+      "心",
+      "生"
+    ],
+    "story": "Tấm lòng (心) của đứa trẻ mới sinh, theo năm tháng lớn lên (生) mà thành nết, người làng bảo đó là tính tình; chữ 性 (Tính) nghĩa là tính tình, tính cách, tính chất, giới tính, mạng sống.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm lòng (心) của đứa trẻ mới sinh,"
+      },
+      {
+        "ref": "part2",
+        "text": "theo năm tháng lớn lên (生) mà thành nết,"
+      },
+      {
+        "ref": "result",
+        "text": "người làng bảo đó là tính tình;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 性 (Tính) nghĩa là tính tình, tính cách, tính chất, giới tính, mạng sống."
+      }
+    ]
+  },
   "息": {
     "parts": [
       "自",
@@ -2396,6 +2630,31 @@
       }
     ]
   },
+  "断": {
+    "parts": [
+      "米",
+      "斤"
+    ],
+    "story": "Bao gạo (米) đặt ngay trên thớt gỗ, người đầu bếp giơ cái rìu (斤) chặt xuống, sợi dây buộc quanh bao đứt lìa; chữ 断 (Đoạn) nghĩa là đứt, cắt đứt, cũng là phán đoán, quyết đoán.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bao gạo (米) đặt ngay trên thớt gỗ,"
+      },
+      {
+        "ref": "part2",
+        "text": "người đầu bếp giơ cái rìu (斤) chặt xuống,"
+      },
+      {
+        "ref": "result",
+        "text": "sợi dây buộc quanh bao đứt lìa;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 断 (Đoạn) nghĩa là đứt, cắt đứt, cũng là phán đoán, quyết đoán."
+      }
+    ]
+  },
   "新": {
     "parts": [
       "立",
@@ -2506,6 +2765,31 @@
       {
         "ref": "result",
         "text": "cũng là tên đời nhà Minh."
+      }
+    ]
+  },
+  "易": {
+    "parts": [
+      "日",
+      "勹"
+    ],
+    "story": "Mặt trời (日) vừa ló khỏi rặng tre, mây kéo tới bao (勹) kín cả khoảng trời, sáng tối cứ thế đổi thay mỗi ngày, chữ 易 (Dịch) nghĩa là dễ dàng, thay đổi, biến đổi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mặt trời (日) vừa ló khỏi rặng tre,"
+      },
+      {
+        "ref": "part2",
+        "text": "mây kéo tới bao (勹) kín cả khoảng trời,"
+      },
+      {
+        "ref": "result",
+        "text": "sáng tối cứ thế đổi thay mỗi ngày,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 易 (Dịch) nghĩa là dễ dàng, thay đổi, biến đổi."
       }
     ]
   },
@@ -3899,6 +4183,52 @@
       }
     ]
   },
+  "要": {
+    "parts": [
+      "襾",
+      "女"
+    ],
+    "story": "Tấm vải che (襾) chùm lên đầu, cô gái (女) quẩy giỏ ra chợ từ sớm, mẹ dặn phải mua đủ gạo và muối, việc ấy là điều đòi hỏi, chữ 要 (Yếu) nghĩa là đòi hỏi, quan trọng, nhất định phải.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm vải che (襾) chùm lên đầu,"
+      },
+      {
+        "ref": "part2",
+        "text": "cô gái (女) quẩy giỏ ra chợ từ sớm,"
+      },
+      {
+        "ref": "result",
+        "text": "mẹ dặn phải mua đủ gạo và muối, việc ấy là điều đòi hỏi,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 要 (Yếu) nghĩa là đòi hỏi, quan trọng, nhất định phải."
+      }
+    ]
+  },
+  "観": {
+    "parts": [
+      "隹",
+      "見"
+    ],
+    "story": "Con chim đuôi ngắn (隹) đậu trên cành tre, đứa bé đứng im thấy (見) từng nhịp vỗ cánh, nó chăm chú xem cho rõ; chữ 観 (Quan) nghĩa là xem, quan sát.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con chim đuôi ngắn (隹) đậu trên cành tre,"
+      },
+      {
+        "ref": "part2",
+        "text": "đứa bé đứng im thấy (見) từng nhịp vỗ cánh,"
+      },
+      {
+        "ref": "result",
+        "text": "nó chăm chú xem cho rõ; chữ 観 (Quan) nghĩa là xem, quan sát."
+      }
+    ]
+  },
   "計": {
     "parts": [
       "言",
@@ -4150,6 +4480,31 @@
       }
     ]
   },
+  "辞": {
+    "parts": [
+      "舌",
+      "辛"
+    ],
+    "story": "Cái lưỡi (舌) nếm đủ mặn ngọt, nuốt cả vị cay (辛) đến nhọc nhằn, lời nói đắng ấy được chép lại thành văn; chữ 辞 (Từ) nghĩa là nói ra thành văn, cũng là từ biệt, từ chối.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cái lưỡi (舌) nếm đủ mặn ngọt,"
+      },
+      {
+        "ref": "part2",
+        "text": "nuốt cả vị cay (辛) đến nhọc nhằn,"
+      },
+      {
+        "ref": "result",
+        "text": "lời nói đắng ấy được chép lại thành văn;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 辞 (Từ) nghĩa là nói ra thành văn, cũng là từ biệt, từ chối."
+      }
+    ]
+  },
   "近": {
     "parts": [
       "斤",
@@ -4210,6 +4565,27 @@
       {
         "ref": "result",
         "text": "cuối cùng chui tọt sang bên kia núi; chữ 通 (Thông) nghĩa là xuyên qua."
+      }
+    ]
+  },
+  "連": {
+    "parts": [
+      "車",
+      "辵"
+    ],
+    "story": "Đoàn xe (車) nối đuôi nhau ra khỏi làng, bánh lăn theo bước chân (辵) trên đường đất, không còn khe hở nào; chữ 連 (Liên) nghĩa là liền nối.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đoàn xe (車) nối đuôi nhau ra khỏi làng,"
+      },
+      {
+        "ref": "part2",
+        "text": "bánh lăn theo bước chân (辵) trên đường đất,"
+      },
+      {
+        "ref": "result",
+        "text": "không còn khe hở nào; chữ 連 (Liên) nghĩa là liền nối."
       }
     ]
   },
