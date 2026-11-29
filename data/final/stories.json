@@ -9834,6 +9834,81 @@
       }
     ]
   },
+  "拍": {
+    "parts": [
+      "手",
+      "白"
+    ],
+    "story": "Giữa trưa, bàn tay (手) vỗ lên lưng cậu bé, chiếc áo trắng (白) in hằn dấu tay, tiếng đập giòn tan khắp sân chùa; chữ 拍 (Phách) nghĩa là vỗ, đập, cũng là tát, vả.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Giữa trưa, bàn tay (手) vỗ lên lưng cậu bé,"
+      },
+      {
+        "ref": "part2",
+        "text": "chiếc áo trắng (白) in hằn dấu tay,"
+      },
+      {
+        "ref": "result",
+        "text": "tiếng đập giòn tan khắp sân chùa;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 拍 (Phách) nghĩa là vỗ, đập, cũng là tát, vả."
+      }
+    ]
+  },
+  "拐": {
+    "parts": [
+      "手",
+      "召"
+    ],
+    "story": "Kẻ lạ mặt đưa tay (手) ra vẫy, miệng kêu gọi (召) đứa trẻ lại gần, rồi dắt nó đi về phía con hẻm tối; kẻ ấy là 拐 (Quải), nghĩa là kẻ dụ dỗ, cũng chỉ cái gậy.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Kẻ lạ mặt đưa tay (手) ra vẫy,"
+      },
+      {
+        "ref": "part2",
+        "text": "miệng kêu gọi (召) đứa trẻ lại gần,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi dắt nó đi về phía con hẻm tối;"
+      },
+      {
+        "ref": "result",
+        "text": "kẻ ấy là 拐 (Quải), nghĩa là kẻ dụ dỗ, cũng chỉ cái gậy."
+      }
+    ]
+  },
+  "拓": {
+    "parts": [
+      "手",
+      "石"
+    ],
+    "story": "Người đàn ông cúi xuống, hai tay (手) nâng tảng đá (石) nặng đặt lên bàn, rồi bày chén đĩa ra trước mặt khách; chữ 拓 (Thác) nghĩa là nâng, nhấc, bày ra, cũng chỉ cái khay bưng đồ và trách nhiệm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người đàn ông cúi xuống, hai tay (手) nâng"
+      },
+      {
+        "ref": "part2",
+        "text": "tảng đá (石) nặng đặt lên bàn,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi bày chén đĩa ra trước mặt khách;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 拓 (Thác) nghĩa là nâng, nhấc, bày ra, cũng chỉ cái khay bưng đồ và trách nhiệm."
+      }
+    ]
+  },
   "招": {
     "parts": [
       "手",
@@ -9856,6 +9931,56 @@
       {
         "ref": "result",
         "text": "chữ 招 (Chiêu) nghĩa là mời, vẫy tay gọi."
+      }
+    ]
+  },
+  "括": {
+    "parts": [
+      "手",
+      "舌"
+    ],
+    "story": "Ngoài đồng, người nông dân một tay (手) gom cả bó lúa, cái lưỡi (舌) liếm mép vì nắng, rồi anh buộc chặt lại, bó gọn mang về; chữ 括 (Quát) nghĩa là bao quát, cũng là buộc lại, bó lại.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ngoài đồng, người nông dân một tay (手)"
+      },
+      {
+        "ref": "part2",
+        "text": "gom cả bó lúa, cái lưỡi (舌) liếm mép vì nắng,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi anh buộc chặt lại, bó gọn mang về;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 括 (Quát) nghĩa là bao quát, cũng là buộc lại, bó lại."
+      }
+    ]
+  },
+  "拳": {
+    "parts": [
+      "仁",
+      "手"
+    ],
+    "story": "Võ sư dạy học trò: lòng thương người (仁) phải nằm trong bàn tay (手) đang nắm chặt, năm ngón cuộn vào nhau thành một quả đấm; chữ 拳 (Quyền) nghĩa là nắm tay, quả đấm, cũng chỉ quyền thuật.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Võ sư dạy học trò: lòng thương người (仁)"
+      },
+      {
+        "ref": "part2",
+        "text": "phải nằm trong bàn tay (手) đang nắm chặt,"
+      },
+      {
+        "ref": "result",
+        "text": "năm ngón cuộn vào nhau thành một quả đấm;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 拳 (Quyền) nghĩa là nắm tay, quả đấm, cũng chỉ quyền thuật."
       }
     ]
   },
@@ -9930,6 +10055,81 @@
       }
     ]
   },
+  "挨": {
+    "parts": [
+      "払",
+      "矢"
+    ],
+    "story": "Trong kho, chổi phất (払) dựng sát vách, bó tên (矢) kề ngay bên, mũi nhọn chạm cán, hai thứ dính lấy nhau, không rời ra được; chữ 挨 (Ai) nghĩa là sát, liền, kề, cũng là chạm vào, lần lượt, bị, chịu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trong kho, chổi phất (払) dựng sát vách,"
+      },
+      {
+        "ref": "part2",
+        "text": "bó tên (矢) kề ngay bên, mũi nhọn chạm cán,"
+      },
+      {
+        "ref": "result",
+        "text": "hai thứ dính lấy nhau, không rời ra được;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 挨 (Ai) nghĩa là sát, liền, kề, cũng là chạm vào, lần lượt, bị, chịu."
+      }
+    ]
+  },
+  "振": {
+    "parts": [
+      "手",
+      "辰"
+    ],
+    "story": "Người đánh trống đưa tay (手) lên cao, đúng giờ Thìn (辰) giáng xuống mặt trống, cả sân đình rung lên, ngực ai cũng ùng ục; chữ 振 (Chấn) nghĩa là rung động.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người đánh trống đưa tay (手) lên cao,"
+      },
+      {
+        "ref": "part2",
+        "text": "đúng giờ Thìn (辰) giáng xuống mặt trống,"
+      },
+      {
+        "ref": "result",
+        "text": "cả sân đình rung lên, ngực ai cũng ùng ục;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 振 (Chấn) nghĩa là rung động."
+      }
+    ]
+  },
+  "捉": {
+    "parts": [
+      "手",
+      "足"
+    ],
+    "story": "Kẻ trộm vừa lao qua cổng, một bàn tay (手) chụp lấy cổ áo, đôi chân (足) khựng lại, hắn đứng yên, không bước nổi bước nào; chữ 捉 (Tróc) nghĩa là bắt giữ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Kẻ trộm vừa lao qua cổng, một bàn tay (手)"
+      },
+      {
+        "ref": "part2",
+        "text": "chụp lấy cổ áo, đôi chân (足) khựng lại,"
+      },
+      {
+        "ref": "result",
+        "text": "hắn đứng yên, không bước nổi bước nào;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 捉 (Tróc) nghĩa là bắt giữ."
+      }
+    ]
+  },
   "捕": {
     "parts": [
       "手",
@@ -9952,6 +10152,31 @@
       {
         "ref": "result",
         "text": "chữ 捕 (Bộ) nghĩa là bắt."
+      }
+    ]
+  },
+  "排": {
+    "parts": [
+      "手",
+      "非"
+    ],
+    "story": "Trước cổng chợ, mấy bà hàng cá đưa tay (手) xô chen, ai không phải (非) khách quen thì bị đẩy ra tận cuối hàng; chữ 排 (Bài) nghĩa là xếp hàng, xô đẩy, cũng là tháo ra và bè, thuyền bè.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trước cổng chợ, mấy bà hàng cá đưa tay (手)"
+      },
+      {
+        "ref": "part2",
+        "text": "xô chen, ai không phải (非) khách quen"
+      },
+      {
+        "ref": "result",
+        "text": "thì bị đẩy ra tận cuối hàng;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 排 (Bài) nghĩa là xếp hàng, xô đẩy, cũng là tháo ra và bè, thuyền bè."
       }
     ]
   },
@@ -10055,6 +10280,81 @@
       }
     ]
   },
+  "携": {
+    "parts": [
+      "推",
+      "乃"
+    ],
+    "story": "Người mẹ một tay xách túi, một tay đẩy (推) chiếc xe nôi, bèn (乃) dắt con qua đường, hai việc cùng lúc, tay nào cũng phải chắc; chữ 携 (Huề) nghĩa là xách, dắt, cũng là chống.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người mẹ một tay xách túi, một tay đẩy (推)"
+      },
+      {
+        "ref": "part2",
+        "text": "chiếc xe nôi, bèn (乃) dắt con qua đường,"
+      },
+      {
+        "ref": "result",
+        "text": "hai việc cùng lúc, tay nào cũng phải chắc;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 携 (Huề) nghĩa là xách, dắt, cũng là chống."
+      }
+    ]
+  },
+  "摩": {
+    "parts": [
+      "麻",
+      "手"
+    ],
+    "story": "Bà cụ ngồi bên đống cây gai (麻) phơi khô, hai bàn tay (手) xoa xát từng sợi vỏ, cho tới khi sợi mềm ra và bong khỏi thân; chữ 摩 (Ma) nghĩa là xoa, xát.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bà cụ ngồi bên đống cây gai (麻) phơi khô,"
+      },
+      {
+        "ref": "part2",
+        "text": "hai bàn tay (手) xoa xát từng sợi vỏ,"
+      },
+      {
+        "ref": "result",
+        "text": "cho tới khi sợi mềm ra và bong khỏi thân;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 摩 (Ma) nghĩa là xoa, xát."
+      }
+    ]
+  },
+  "撃": {
+    "parts": [
+      "車",
+      "投"
+    ],
+    "story": "Chiếc xe (車) chở đá lao xuống dốc, bánh húc vào cột, đá bị ném (投) văng ra, đập mạnh xuống nền đường, bụi mù mịt; chữ 撃 (Kích) nghĩa là đánh mạnh, gõ mạnh.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chiếc xe (車) chở đá lao xuống dốc,"
+      },
+      {
+        "ref": "part2",
+        "text": "bánh húc vào cột, đá bị ném (投) văng ra,"
+      },
+      {
+        "ref": "result",
+        "text": "đập mạnh xuống nền đường, bụi mù mịt;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 撃 (Kích) nghĩa là đánh mạnh, gõ mạnh."
+      }
+    ]
+  },
   "改": {
     "parts": [
       "己",
@@ -10077,6 +10377,31 @@
       {
         "ref": "result",
         "text": "chữ 改 (Cải) nghĩa là sửa đổi, thay đổi."
+      }
+    ]
+  },
+  "攻": {
+    "parts": [
+      "工",
+      "攴"
+    ],
+    "story": "Người thợ (工) rèn xong thanh gươm, cầm cán roi (攴) gõ thử lên lưỡi thép, rồi xông ra cổng thành, đánh thẳng vào đội hình địch; chữ 攻 (Công) nghĩa là đánh, tấn công.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người thợ (工) rèn xong thanh gươm,"
+      },
+      {
+        "ref": "part2",
+        "text": "cầm cán roi (攴) gõ thử lên lưỡi thép,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi xông ra cổng thành, đánh thẳng vào đội hình địch;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 攻 (Công) nghĩa là đánh, tấn công."
       }
     ]
   },
@@ -10172,6 +10497,31 @@
       }
     ]
   },
+  "敢": {
+    "parts": [
+      "耳",
+      "攴"
+    ],
+    "story": "Đứa bé bịt tai (耳) lại, đứng im, cây roi (攴) giáng khẽ xuống lưng, mà nó không khóc, mắt vẫn nhìn thẳng cha; đứa trẻ ấy thật 敢 (Cảm), nghĩa là gan dạ, dám, bạo dạn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đứa bé bịt tai (耳) lại, đứng im,"
+      },
+      {
+        "ref": "part2",
+        "text": "cây roi (攴) giáng khẽ xuống lưng,"
+      },
+      {
+        "ref": "result",
+        "text": "mà nó không khóc, mắt vẫn nhìn thẳng cha;"
+      },
+      {
+        "ref": "result",
+        "text": "đứa trẻ ấy thật 敢 (Cảm), nghĩa là gan dạ, dám, bạo dạn."
+      }
+    ]
+  },
   "散": {
     "parts": [
       "月",
@@ -10194,6 +10544,56 @@
       {
         "ref": "result",
         "text": "chữ 散 (Tán) nghĩa là tan nhỏ ra."
+      }
+    ]
+  },
+  "斉": {
+    "parts": [
+      "文",
+      "二"
+    ],
+    "story": "Thầy đồ xếp chồng sách văn (文) lên bàn, lấy thước kẻ cho hai (二) mép giấy thẳng hàng, hai bên cao bằng nhau, không so le một chút; chữ 斉 (Tề) nghĩa là đều, không so le, cũng chỉ nước Tề, đất Tề.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thầy đồ xếp chồng sách văn (文) lên bàn,"
+      },
+      {
+        "ref": "part2",
+        "text": "lấy thước kẻ cho hai (二) mép giấy thẳng hàng,"
+      },
+      {
+        "ref": "result",
+        "text": "hai bên cao bằng nhau, không so le một chút;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 斉 (Tề) nghĩa là đều, không so le, cũng chỉ nước Tề, đất Tề."
+      }
+    ]
+  },
+  "斎": {
+    "parts": [
+      "齊",
+      "示"
+    ],
+    "story": "Mâm cỗ bày đều (齊) từng chén một, chủ lễ cúi đầu trước bàn thờ thần đất (示), rồi cả tháng chỉ ăn rau cỏ, không đụng thịt; nếp ấy là 斎 (Trai), nghĩa là ăn chay, cũng chỉ nhà học.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mâm cỗ bày đều (齊) từng chén một,"
+      },
+      {
+        "ref": "part2",
+        "text": "chủ lễ cúi đầu trước bàn thờ thần đất (示),"
+      },
+      {
+        "ref": "result",
+        "text": "rồi cả tháng chỉ ăn rau cỏ, không đụng thịt;"
+      },
+      {
+        "ref": "result",
+        "text": "nếp ấy là 斎 (Trai), nghĩa là ăn chay, cũng chỉ nhà học."
       }
     ]
   },
