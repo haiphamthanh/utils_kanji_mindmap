@@ -7814,6 +7814,56 @@
       }
     ]
   },
+  "嫉": {
+    "parts": [
+      "女",
+      "疾"
+    ],
+    "story": "Người đàn bà (女) đứng trước cửa nhà, một cơn bệnh tật (疾) âm ỉ trong lòng. Hàng xóm may áo mới, bà nhìn mà ruột gan se lại, càng nhìn càng nóng mặt. Mối dằn vặt ấy là 嫉 (Tật), nghĩa là ghen ghét, đố kỵ, căm ghét.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người đàn bà (女) đứng trước cửa nhà,"
+      },
+      {
+        "ref": "part2",
+        "text": "một cơn bệnh tật (疾) âm ỉ trong lòng."
+      },
+      {
+        "ref": "result",
+        "text": "Hàng xóm may áo mới, bà nhìn mà ruột gan se lại, càng nhìn càng nóng mặt."
+      },
+      {
+        "ref": "result",
+        "text": "Mối dằn vặt ấy là 嫉 (Tật), nghĩa là ghen ghét, đố kỵ, căm ghét."
+      }
+    ]
+  },
+  "嫌": {
+    "parts": [
+      "女",
+      "兼"
+    ],
+    "story": "Một bà nọ (女) nhận gánh thêm việc, gánh gấp đôi (兼) mà chẳng kêu ca. Chồng thấy vậy sinh lòng ngờ vực, hỏi mãi không thôi. Nỗi ngờ ấy là 嫌 (Hiềm), nghĩa là sự nghi ngờ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một bà nọ (女) nhận gánh thêm việc,"
+      },
+      {
+        "ref": "part2",
+        "text": "gánh gấp đôi (兼) mà chẳng kêu ca."
+      },
+      {
+        "ref": "result",
+        "text": "Chồng thấy vậy sinh lòng ngờ vực, hỏi mãi không thôi."
+      },
+      {
+        "ref": "result",
+        "text": "Nỗi ngờ ấy là 嫌 (Hiềm), nghĩa là sự nghi ngờ."
+      }
+    ]
+  },
   "孔": {
     "parts": [
       "子",
@@ -8144,6 +8194,31 @@
       }
     ]
   },
+  "宜": {
+    "parts": [
+      "宀",
+      "且"
+    ],
+    "story": "Mái nhà (宀) trùm cả sân trong lẫn ngoài, vừa (且) đủ che khoảng nắng chiếu vào. Ngồi dưới hiên, mưa không tới, nắng không lọt, mọi thứ đều vừa vặn. Cách sắp đặt ấy là 宜 (Nghi), nghĩa là thích đáng, phù hợp, nên.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mái nhà (宀) trùm cả sân trong lẫn ngoài,"
+      },
+      {
+        "ref": "part2",
+        "text": "vừa (且) đủ che khoảng nắng chiếu vào."
+      },
+      {
+        "ref": "result",
+        "text": "Ngồi dưới hiên, mưa không tới, nắng không lọt, mọi thứ đều vừa vặn."
+      },
+      {
+        "ref": "result",
+        "text": "Cách sắp đặt ấy là 宜 (Nghi), nghĩa là thích đáng, phù hợp, nên."
+      }
+    ]
+  },
   "宝": {
     "parts": [
       "宀",
@@ -8437,6 +8512,56 @@
       {
         "ref": "result",
         "text": "ông xem kỹ từng nét, chữ 察 (Sát) nghĩa là xem kỹ."
+      }
+    ]
+  },
+  "寧": {
+    "parts": [
+      "憲",
+      "丁"
+    ],
+    "story": "Ông quan trên (憲) cầm bản hiến pháp đọc, cậu con trai họ Đinh (丁) đứng bên ghi chép. Làng có luật che chở, đêm ngủ không phải đóng cửa. Cảnh ấy là 寧 (Ninh), nghĩa là an toàn, cũng là thà, nên.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ông quan trên (憲) cầm bản hiến pháp đọc,"
+      },
+      {
+        "ref": "part2",
+        "text": "cậu con trai họ Đinh (丁) đứng bên ghi chép."
+      },
+      {
+        "ref": "result",
+        "text": "Làng có luật che chở, đêm ngủ không phải đóng cửa."
+      },
+      {
+        "ref": "result",
+        "text": "Cảnh ấy là 寧 (Ninh), nghĩa là an toàn, cũng là thà, nên."
+      }
+    ]
+  },
+  "審": {
+    "parts": [
+      "宀",
+      "番"
+    ],
+    "story": "Dưới mái nhà (宀) của công đường, viên quan mở từng phiên (番) hồ sơ. Xem đi xem lại từng chữ, hỏi han từng người, không bỏ sót chi tiết nào. Việc làm ấy là 審 (Thẩm), nghĩa là tỉ mỉ, thẩm tra, xét hỏi kỹ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dưới mái nhà (宀) của công đường,"
+      },
+      {
+        "ref": "part2",
+        "text": "viên quan mở từng phiên (番) hồ sơ."
+      },
+      {
+        "ref": "result",
+        "text": "Xem đi xem lại từng chữ, hỏi han từng người, không bỏ sót chi tiết nào."
+      },
+      {
+        "ref": "result",
+        "text": "Việc làm ấy là 審 (Thẩm), nghĩa là tỉ mỉ, thẩm tra, xét hỏi kỹ."
       }
     ]
   },
@@ -8736,6 +8861,31 @@
       }
     ]
   },
+  "尽": {
+    "parts": [
+      "尺",
+      "冫"
+    ],
+    "story": "Cây thước (尺) đo tới đầu cột, người thợ đứng trong giá băng (冫) lạnh buốt. Đo mãi cho tới khi hết thước mới thôi, không còn chỗ nào để đo nữa. Trạng thái ấy là 尽 (Tẫn), nghĩa là hết, cạn, xong.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cây thước (尺) đo tới đầu cột,"
+      },
+      {
+        "ref": "part2",
+        "text": "người thợ đứng trong giá băng (冫) lạnh buốt."
+      },
+      {
+        "ref": "result",
+        "text": "Đo mãi cho tới khi hết thước mới thôi, không còn chỗ nào để đo nữa."
+      },
+      {
+        "ref": "result",
+        "text": "Trạng thái ấy là 尽 (Tẫn), nghĩa là hết, cạn, xong."
+      }
+    ]
+  },
   "尾": {
     "parts": [
       "尸",
@@ -8833,6 +8983,31 @@
       {
         "ref": "result",
         "text": "chữ 居 (Cư) nghĩa là ở, cư trú."
+      }
+    ]
+  },
+  "屈": {
+    "parts": [
+      "尸",
+      "出"
+    ],
+    "story": "Tấm vải phủ thây người (尸) cong lại, rồi được khiêng ra ngoài (出) cổng. Đám tang đi qua, ai cũng cúi gập lưng chào, tiếng khóc chạy theo rất xa. Cái gập xuống ấy là 屈 (Khuất), nghĩa là cong, khuất phục.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm vải phủ thây người (尸) cong lại,"
+      },
+      {
+        "ref": "part2",
+        "text": "rồi được khiêng ra ngoài (出) cổng."
+      },
+      {
+        "ref": "result",
+        "text": "Đám tang đi qua, ai cũng cúi gập lưng chào, tiếng khóc chạy theo rất xa."
+      },
+      {
+        "ref": "result",
+        "text": "Cái gập xuống ấy là 屈 (Khuất), nghĩa là cong, khuất phục."
       }
     ]
   },
@@ -9029,6 +9204,56 @@
       {
         "ref": "result",
         "text": "người đi rừng gọi đó là núi cao ngất, chữ 岩 (Nham)."
+      }
+    ]
+  },
+  "岬": {
+    "parts": [
+      "山",
+      "由"
+    ],
+    "story": "Dãy núi (山) chạy ra sát biển, do (由) thế đất nhô dài mà thành mũi đá. Sóng đánh vào chân đá trắng xoá, ngư dân đứng đó nhìn về phía khơi. Mũi đất ấy là 岬 (Giáp), cũng gọi là vệ núi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dãy núi (山) chạy ra sát biển,"
+      },
+      {
+        "ref": "part2",
+        "text": "do (由) thế đất nhô dài mà thành mũi đá."
+      },
+      {
+        "ref": "result",
+        "text": "Sóng đánh vào chân đá trắng xoá, ngư dân đứng đó nhìn về phía khơi."
+      },
+      {
+        "ref": "result",
+        "text": "Mũi đất ấy là 岬 (Giáp), cũng gọi là vệ núi."
+      }
+    ]
+  },
+  "岳": {
+    "parts": [
+      "丘",
+      "山"
+    ],
+    "story": "Người con rể đứng trên gò đất (丘), nhìn lên núi (山) phía nhà vợ. Anh xách giỏ trà sang thăm, đường mòn men theo bờ ruộng từ gò tới chân núi. Bên vợ như thế gọi là 岳 (Nhạc), nghĩa là thuộc về vợ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người con rể đứng trên gò đất (丘),"
+      },
+      {
+        "ref": "part2",
+        "text": "nhìn lên núi (山) phía nhà vợ."
+      },
+      {
+        "ref": "result",
+        "text": "Anh xách giỏ trà sang thăm, đường mòn men theo bờ ruộng từ gò tới chân núi."
+      },
+      {
+        "ref": "result",
+        "text": "Bên vợ như thế gọi là 岳 (Nhạc), nghĩa là thuộc về vợ."
       }
     ]
   },
@@ -9250,6 +9475,31 @@
       {
         "ref": "result",
         "text": "người bán hàng ngồi giữa chợ gọi mời khách khắp thị xã; chữ 市 (Thị) nghĩa là cái chợ, thị xã."
+      }
+    ]
+  },
+  "帆": {
+    "parts": [
+      "巾",
+      "凡"
+    ],
+    "story": "Tấm vải như chiếc khăn (巾) lớn căng lên cột, gió thường (凡) ngày nào cũng đẩy nó phồng ra. Thuyền rời bến, tấm vải no gió kéo cả con thuyền ra khơi. Tấm ấy là 帆 (Phàm), tức cánh buồm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm vải như chiếc khăn (巾) lớn căng lên cột,"
+      },
+      {
+        "ref": "part2",
+        "text": "gió thường (凡) ngày nào cũng đẩy nó phồng ra."
+      },
+      {
+        "ref": "result",
+        "text": "Thuyền rời bến, tấm vải no gió kéo cả con thuyền ra khơi."
+      },
+      {
+        "ref": "result",
+        "text": "Tấm ấy là 帆 (Phàm), tức cánh buồm."
       }
     ]
   },
@@ -9766,6 +10016,56 @@
       }
     ]
   },
+  "廃": {
+    "parts": [
+      "广",
+      "発"
+    ],
+    "story": "Mái nhà (广) rộng năm gian bị dỡ tung, người ta phát (発) hết đồ cũ ra sân: giường gãy, chum sứt, rơm mục chất đầy, không ai dùng lại nữa. Đồ ấy là 廃 (Phế), nghĩa là bỏ đi, phế thải.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mái nhà (广) rộng năm gian bị dỡ tung,"
+      },
+      {
+        "ref": "part2",
+        "text": "người ta phát (発) hết đồ cũ ra sân:"
+      },
+      {
+        "ref": "result",
+        "text": "giường gãy, chum sứt, rơm mục chất đầy, không ai dùng lại nữa."
+      },
+      {
+        "ref": "result",
+        "text": "Đồ ấy là 廃 (Phế), nghĩa là bỏ đi, phế thải."
+      }
+    ]
+  },
+  "廉": {
+    "parts": [
+      "广",
+      "兼"
+    ],
+    "story": "Dưới mái nhà (广) của huyện đường, ông quan kiêm (兼) hai chức một lúc. Chỉ nhận một phần lương, sổ sách để công khai, không lấy của dân một đồng. Nếp sống ấy là 廉 (Liêm), nghĩa là thanh liêm, cũng là góc, cạnh.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dưới mái nhà (广) của huyện đường,"
+      },
+      {
+        "ref": "part2",
+        "text": "ông quan kiêm (兼) hai chức một lúc."
+      },
+      {
+        "ref": "result",
+        "text": "Chỉ nhận một phần lương, sổ sách để công khai, không lấy của dân một đồng."
+      },
+      {
+        "ref": "result",
+        "text": "Nếp sống ấy là 廉 (Liêm), nghĩa là thanh liêm, cũng là góc, cạnh."
+      }
+    ]
+  },
   "建": {
     "parts": [
       "聿",
@@ -10083,6 +10383,31 @@
       }
     ]
   },
+  "彩": {
+    "parts": [
+      "爪",
+      "杉"
+    ],
+    "story": "Móng (爪) mèo rừng cào lên vỏ cây, cây sam (杉) rỉ nhựa trắng, nắng xuyên kẽ lá. Từng tia sáng bắn xuống, cả khu rừng bừng lên đỏ vàng xanh tím. Vẻ ấy là 彩 (Thải), nghĩa là tia sáng, rực rỡ, nhiều màu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Móng (爪) mèo rừng cào lên vỏ cây,"
+      },
+      {
+        "ref": "part2",
+        "text": "cây sam (杉) rỉ nhựa trắng, nắng xuyên kẽ lá."
+      },
+      {
+        "ref": "result",
+        "text": "Từng tia sáng bắn xuống, cả khu rừng bừng lên đỏ vàng xanh tím."
+      },
+      {
+        "ref": "result",
+        "text": "Vẻ ấy là 彩 (Thải), nghĩa là tia sáng, rực rỡ, nhiều màu."
+      }
+    ]
+  },
   "役": {
     "parts": [
       "彳",
@@ -10129,6 +10454,31 @@
       }
     ]
   },
+  "征": {
+    "parts": [
+      "彳",
+      "止"
+    ],
+    "story": "Bước chân (彳) của đoàn lính rầm rập, không ai được dừng (止) lại giữa quãng đường. Cờ bay trước mặt, họ đi xa tới biên ải để dẹp loạn. Cuộc ra đi ấy là 征 (Chinh), nghĩa là đem quân đi đánh, cũng là đi xa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bước chân (彳) của đoàn lính rầm rập,"
+      },
+      {
+        "ref": "part2",
+        "text": "không ai được dừng (止) lại giữa quãng đường."
+      },
+      {
+        "ref": "result",
+        "text": "Cờ bay trước mặt, họ đi xa tới biên ải để dẹp loạn."
+      },
+      {
+        "ref": "result",
+        "text": "Cuộc ra đi ấy là 征 (Chinh), nghĩa là đem quân đi đánh, cũng là đi xa."
+      }
+    ]
+  },
   "待": {
     "parts": [
       "彳",
@@ -10172,6 +10522,31 @@
       {
         "ref": "result",
         "text": "phép tắc ấy là luật, chữ 律 (Luật)."
+      }
+    ]
+  },
+  "徐": {
+    "parts": [
+      "彳",
+      "余"
+    ],
+    "story": "Bước chân (彳) của ông lão không vội, còn thừa (余) cả buổi chiều để thong thả đi. Ông men theo bờ ao, ngắm sen, nghe chim, mỗi bước một chậm. Dáng đi ấy là 徐 (Từ), nghĩa là từ từ, chầm chậm, đi thong thả.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bước chân (彳) của ông lão không vội,"
+      },
+      {
+        "ref": "part2",
+        "text": "còn thừa (余) cả buổi chiều để thong thả đi."
+      },
+      {
+        "ref": "result",
+        "text": "Ông men theo bờ ao, ngắm sen, nghe chim, mỗi bước một chậm."
+      },
+      {
+        "ref": "result",
+        "text": "Dáng đi ấy là 徐 (Từ), nghĩa là từ từ, chầm chậm, đi thong thả."
       }
     ]
   },
@@ -10272,6 +10647,31 @@
       {
         "ref": "result",
         "text": "chữ 復 (Phục) nghĩa là khôi phục, trở lại, làm lại."
+      }
+    ]
+  },
+  "循": {
+    "parts": [
+      "彳",
+      "盾"
+    ],
+    "story": "Bước chân (彳) người lính đi sau, tấm khiên (盾) che ngang mặt, men theo vệt cũ. Đi trước có người dẫn, đi sau giữ đúng hàng, không ai lệch bước. Nếp ấy là 循 (Tuần), nghĩa là noi theo, tuân theo.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bước chân (彳) người lính đi sau,"
+      },
+      {
+        "ref": "part2",
+        "text": "tấm khiên (盾) che ngang mặt, men theo vệt cũ."
+      },
+      {
+        "ref": "result",
+        "text": "Đi trước có người dẫn, đi sau giữ đúng hàng, không ai lệch bước."
+      },
+      {
+        "ref": "result",
+        "text": "Nếp ấy là 循 (Tuần), nghĩa là noi theo, tuân theo."
       }
     ]
   },
