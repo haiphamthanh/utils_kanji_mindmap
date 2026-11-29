@@ -818,6 +818,31 @@
       }
     ]
   },
+  "倍": {
+    "parts": [
+      "位",
+      "口"
+    ],
+    "story": "Đứng đúng vị trí (位) giữa sân chùa, cậu bé há miệng (口) hô thật to, tiếng dội vào vách đá vọng lại, nghe như gấp nhiều lần; chữ 倍 (Bội) nghĩa là gấp nhiều lần.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đứng đúng vị trí (位) giữa sân chùa,"
+      },
+      {
+        "ref": "part2",
+        "text": "cậu bé há miệng (口) hô thật to,"
+      },
+      {
+        "ref": "result",
+        "text": "tiếng dội vào vách đá vọng lại, nghe như gấp nhiều lần;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 倍 (Bội) nghĩa là gấp nhiều lần."
+      }
+    ]
+  },
   "倒": {
     "parts": [
       "人",
@@ -1597,6 +1622,31 @@
       {
         "ref": "result",
         "text": "đường tan dần, nước dùng đổi màu; chữ 化 (Hoá) nghĩa là biến hoá, biến đổi."
+      }
+    ]
+  },
+  "区": {
+    "parts": [
+      "匸",
+      "丿"
+    ],
+    "story": "Tấm bạt lớn che (匸) kín một góc sân, người ta phảy (丿) một vạch phấn làm ranh, bên trong kê bàn ghế cho cả nhóm ngồi; khoảng ấy thành một khu vực, chữ 区 (Khu).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm bạt lớn che (匸) kín một góc sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "người ta phảy (丿) một vạch phấn làm ranh,"
+      },
+      {
+        "ref": "result",
+        "text": "bên trong kê bàn ghế cho cả nhóm ngồi;"
+      },
+      {
+        "ref": "result",
+        "text": "khoảng ấy thành một khu vực, chữ 区 (Khu)."
       }
     ]
   },
@@ -2555,6 +2605,31 @@
       }
     ]
   },
+  "央": {
+    "parts": [
+      "丨",
+      "大"
+    ],
+    "story": "Giữa sân đình, người ta dựng cột thẳng (丨), cột lớn (大) vươn cao hơn mái nhà xung quanh, ai đứng đâu cũng phải ngước nhìn lên nó; cột ấy nằm ở giữa, chữ 央 (Ương).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Giữa sân đình, người ta dựng cột thẳng (丨),"
+      },
+      {
+        "ref": "part2",
+        "text": "cột lớn (大) vươn cao hơn mái nhà xung quanh,"
+      },
+      {
+        "ref": "result",
+        "text": "ai đứng đâu cũng phải ngước nhìn lên nó;"
+      },
+      {
+        "ref": "result",
+        "text": "cột ấy nằm ở giữa, chữ 央 (Ương)."
+      }
+    ]
+  },
   "失": {
     "parts": [
       "丿",
@@ -2686,6 +2761,31 @@
       {
         "ref": "result",
         "text": "cất tiếng hát câu đầu tiên; chữ 始 (Thuỷ) nghĩa là bắt đầu, mới, trước."
+      }
+    ]
+  },
+  "委": {
+    "parts": [
+      "禾",
+      "女"
+    ],
+    "story": "Đống lúa (禾) vừa gặt còn thơm, người mẹ đặt gánh lên vai cô con gái (女), rồi dặn dò, trao hết việc nhà cho con; đó là uỷ thác, chữ 委 (Uỷ).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đống lúa (禾) vừa gặt còn thơm,"
+      },
+      {
+        "ref": "part2",
+        "text": "người mẹ đặt gánh lên vai cô con gái (女),"
+      },
+      {
+        "ref": "result",
+        "text": "rồi dặn dò, trao hết việc nhà cho con;"
+      },
+      {
+        "ref": "result",
+        "text": "đó là uỷ thác, chữ 委 (Uỷ)."
       }
     ]
   },
@@ -3090,6 +3190,31 @@
       }
     ]
   },
+  "寺": {
+    "parts": [
+      "土",
+      "寸"
+    ],
+    "story": "Trên nền đất (土) nện chặt, thầy đo từng tấc (寸) đặt tượng vào giữa, mái ngói cong vút che mưa nắng; đó là ngôi chùa, chữ 寺 (Tự).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trên nền đất (土) nện chặt,"
+      },
+      {
+        "ref": "part2",
+        "text": "thầy đo từng tấc (寸) đặt tượng vào giữa,"
+      },
+      {
+        "ref": "result",
+        "text": "mái ngói cong vút che mưa nắng;"
+      },
+      {
+        "ref": "result",
+        "text": "đó là ngôi chùa, chữ 寺 (Tự)."
+      }
+    ]
+  },
   "対": {
     "parts": [
       "文",
@@ -3232,6 +3357,56 @@
       }
     ]
   },
+  "岩": {
+    "parts": [
+      "山",
+      "石"
+    ],
+    "story": "Núi (山) dựng đứng giữa rừng, mặt ngoài là một khối đá (石) xám lạnh, dưới chân có hõm sâu như cái hang; người đi rừng gọi đó là núi cao ngất, chữ 岩 (Nham).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Núi (山) dựng đứng giữa rừng,"
+      },
+      {
+        "ref": "part2",
+        "text": "mặt ngoài là một khối đá (石) xám lạnh,"
+      },
+      {
+        "ref": "result",
+        "text": "dưới chân có hõm sâu như cái hang;"
+      },
+      {
+        "ref": "result",
+        "text": "người đi rừng gọi đó là núi cao ngất, chữ 岩 (Nham)."
+      }
+    ]
+  },
+  "島": {
+    "parts": [
+      "鳥",
+      "山"
+    ],
+    "story": "Đàn chim (鳥) mỏi cánh bay về, thấy núi (山) giữa biển nên sà xuống đậu, sóng vỗ quanh chân đá suốt ngày; chỗ đất ấy thành hòn đảo, chữ 島 (Đảo).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đàn chim (鳥) mỏi cánh bay về,"
+      },
+      {
+        "ref": "part2",
+        "text": "thấy núi (山) giữa biển nên sà xuống đậu,"
+      },
+      {
+        "ref": "result",
+        "text": "sóng vỗ quanh chân đá suốt ngày;"
+      },
+      {
+        "ref": "result",
+        "text": "chỗ đất ấy thành hòn đảo, chữ 島 (Đảo)."
+      }
+    ]
+  },
   "崇": {
     "parts": [
       "山",
@@ -3254,6 +3429,31 @@
       {
         "ref": "result",
         "text": "chữ 崇 (Sùng) nghĩa là cao, tôn sùng"
+      }
+    ]
+  },
+  "州": {
+    "parts": [
+      "丶",
+      "巛"
+    ],
+    "story": "Quan lớn lấy bút chấm (丶) một dấu lên bản đồ, dòng nước (巛) chảy xiết chia cánh đồng, mỗi dải đánh dấu một vùng đất ven sông; mỗi vùng ấy là một châu, chữ 州 (Châu).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Quan lớn lấy bút chấm (丶) một dấu lên bản đồ,"
+      },
+      {
+        "ref": "part2",
+        "text": "dòng nước (巛) chảy xiết chia cánh đồng,"
+      },
+      {
+        "ref": "result",
+        "text": "mỗi dải đánh dấu một vùng đất ven sông;"
+      },
+      {
+        "ref": "result",
+        "text": "mỗi vùng ấy là một châu, chữ 州 (Châu)."
       }
     ]
   },
@@ -3416,6 +3616,31 @@
       }
     ]
   },
+  "庫": {
+    "parts": [
+      "广",
+      "車"
+    ],
+    "story": "Dưới mái nhà (广) rộng thênh thang, giá chất đầy đồ, chiếc xe (車) đẩy vào góc, người giữ kho ghi sổ từng món; nơi ấy là kho chứa, chữ 庫 (Khố).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dưới mái nhà (广) rộng thênh thang,"
+      },
+      {
+        "ref": "part2",
+        "text": "giá chất đầy đồ, chiếc xe (車) đẩy vào góc,"
+      },
+      {
+        "ref": "result",
+        "text": "người giữ kho ghi sổ từng món;"
+      },
+      {
+        "ref": "result",
+        "text": "nơi ấy là kho chứa, chữ 庫 (Khố)."
+      }
+    ]
+  },
   "建": {
     "parts": [
       "聿",
@@ -3480,6 +3705,31 @@
       {
         "ref": "result",
         "text": "người thợ săn dắt con theo sau; chữ 引 (Dẫn) nghĩa là dương cung, dẫn dắt."
+      }
+    ]
+  },
+  "弱": {
+    "parts": [
+      "弓",
+      "冫"
+    ],
+    "story": "Chiếc cung (弓) treo ngoài hiên, sương đêm đóng thành băng (冫) trên dây, hôm sau kéo thử thì dây đứt, cánh tay rã rời; thế là yếu kém, chữ 弱 (Nhược).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chiếc cung (弓) treo ngoài hiên,"
+      },
+      {
+        "ref": "part2",
+        "text": "sương đêm đóng thành băng (冫) trên dây,"
+      },
+      {
+        "ref": "result",
+        "text": "hôm sau kéo thử thì dây đứt, cánh tay rã rời;"
+      },
+      {
+        "ref": "result",
+        "text": "thế là yếu kém, chữ 弱 (Nhược)."
       }
     ]
   },
@@ -4702,6 +4952,31 @@
       }
     ]
   },
+  "星": {
+    "parts": [
+      "日",
+      "生"
+    ],
+    "story": "Mặt trời (日) vừa lặn sau núi, nền trời tối sinh (生) ra chấm sáng li ti, ông nội bảo mỗi chấm là một ngôi sao; chữ 星 (Tinh) nghĩa là ngôi sao.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mặt trời (日) vừa lặn sau núi,"
+      },
+      {
+        "ref": "part2",
+        "text": "nền trời tối sinh (生) ra chấm sáng li ti,"
+      },
+      {
+        "ref": "result",
+        "text": "ông nội bảo mỗi chấm là một ngôi sao;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 星 (Tinh) nghĩa là ngôi sao."
+      }
+    ]
+  },
   "映": {
     "parts": [
       "日",
@@ -5032,6 +5307,31 @@
       }
     ]
   },
+  "村": {
+    "parts": [
+      "木",
+      "寸"
+    ],
+    "story": "Bên gốc cây (木) già đầu làng, lấy dây đo đúng một tấc (寸) đóng cọc rào, mấy nóc nhà tranh nằm gọn trong vòng rào ấy; chỗ ấy là thôn xóm, chữ 村 (Thôn).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bên gốc cây (木) già đầu làng,"
+      },
+      {
+        "ref": "part2",
+        "text": "lấy dây đo đúng một tấc (寸) đóng cọc rào,"
+      },
+      {
+        "ref": "result",
+        "text": "mấy nóc nhà tranh nằm gọn trong vòng rào ấy;"
+      },
+      {
+        "ref": "result",
+        "text": "chỗ ấy là thôn xóm, chữ 村 (Thôn)."
+      }
+    ]
+  },
   "束": {
     "parts": [
       "木",
@@ -5146,6 +5446,31 @@
       {
         "ref": "result",
         "text": "nơi ấy là trường học; chữ 校 (Giáo) nghĩa là trường học, cũng là xét, sửa chữa."
+      }
+    ]
+  },
+  "根": {
+    "parts": [
+      "木",
+      "艮"
+    ],
+    "story": "Gốc cây (木) già bám triền đất, rễ chằng chịt như chân quả núi (艮) cắm sâu, mưa bão lay mãi cũng không bật lên; đó là rễ cây, chữ 根 (Căn).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Gốc cây (木) già bám triền đất,"
+      },
+      {
+        "ref": "part2",
+        "text": "rễ chằng chịt như chân quả núi (艮) cắm sâu,"
+      },
+      {
+        "ref": "result",
+        "text": "mưa bão lay mãi cũng không bật lên;"
+      },
+      {
+        "ref": "result",
+        "text": "đó là rễ cây, chữ 根 (Căn)."
       }
     ]
   },
@@ -5400,6 +5725,31 @@
       }
     ]
   },
+  "氷": {
+    "parts": [
+      "水",
+      "丶"
+    ],
+    "story": "Chén nước (水) để ngoài sân, đêm lạnh, một giọt (丶) rơi xuống đông cứng, sáng ra thành viên nước đá trong veo; chữ 氷 (Băng) nghĩa là nước đá, lạnh buốt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chén nước (水) để ngoài sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "đêm lạnh, một giọt (丶) rơi xuống đông cứng,"
+      },
+      {
+        "ref": "result",
+        "text": "sáng ra thành viên nước đá trong veo;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 氷 (Băng) nghĩa là nước đá, lạnh buốt."
+      }
+    ]
+  },
   "求": {
     "parts": [
       "水",
@@ -5497,6 +5847,31 @@
       {
         "ref": "result",
         "text": "chữ 法 (Pháp) nghĩa là phép tắc, khuôn phép, khuôn mẫu."
+      }
+    ]
+  },
+  "波": {
+    "parts": [
+      "水",
+      "皮"
+    ],
+    "story": "Mặt nước (水) phẳng lặng như tấm gương, một cơn gió khẽ gợn lớp da (皮) mỏng trên mặt, từng đợt nhấp nhô lan ra tận bờ; đó là sóng nhỏ, chữ 波 (Ba).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mặt nước (水) phẳng lặng như tấm gương,"
+      },
+      {
+        "ref": "part2",
+        "text": "một cơn gió khẽ gợn lớp da (皮) mỏng trên mặt,"
+      },
+      {
+        "ref": "result",
+        "text": "từng đợt nhấp nhô lan ra tận bờ;"
+      },
+      {
+        "ref": "result",
+        "text": "đó là sóng nhỏ, chữ 波 (Ba)."
       }
     ]
   },
@@ -6918,6 +7293,31 @@
       {
         "ref": "result",
         "text": "phơi khô thành tờ để viết; chữ 紙 (Chỉ) nghĩa là giấy viết."
+      }
+    ]
+  },
+  "細": {
+    "parts": [
+      "糸",
+      "田"
+    ],
+    "story": "Sợi tơ (糸) xe thật mảnh, căng ngang thửa ruộng (田) mới cày, đường cày nhỏ như nét chỉ, mịn tới mức khó thấy; chữ 細 (Tế) nghĩa là nhỏ bé, tinh xảo, mịn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sợi tơ (糸) xe thật mảnh,"
+      },
+      {
+        "ref": "part2",
+        "text": "căng ngang thửa ruộng (田) mới cày,"
+      },
+      {
+        "ref": "result",
+        "text": "đường cày nhỏ như nét chỉ, mịn tới mức khó thấy;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 細 (Tế) nghĩa là nhỏ bé, tinh xảo, mịn."
       }
     ]
   },
