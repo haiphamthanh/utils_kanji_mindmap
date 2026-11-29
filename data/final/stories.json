@@ -22296,6 +22296,31 @@
       }
     ]
   },
+  "鍛": {
+    "parts": [
+      "金",
+      "殳"
+    ],
+    "story": "Thỏi vàng (金) nung đỏ trong lò than, người thợ vung binh khí (殳) đập xuống đe, từng nhát búa dồn kim loại lại thành lưỡi dao sắc; chữ 鍛 (Đoán) nghĩa là rèn kim loại.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thỏi vàng (金) nung đỏ trong lò than,"
+      },
+      {
+        "ref": "part2",
+        "text": "người thợ vung binh khí (殳) đập xuống đe,"
+      },
+      {
+        "ref": "result",
+        "text": "từng nhát búa dồn kim loại lại thành lưỡi dao sắc;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 鍛 (Đoán) nghĩa là rèn kim loại."
+      }
+    ]
+  },
   "閉": {
     "parts": [
       "門",
@@ -22339,6 +22364,31 @@
       {
         "ref": "result",
         "text": "gió lùa vào mát rượi; chữ 開 (Khai) nghĩa là mở ra, cũng là nở hoa."
+      }
+    ]
+  },
+  "閑": {
+    "parts": [
+      "門",
+      "木"
+    ],
+    "story": "Cánh cửa (門) khép hờ buổi trưa hè, bóng cây (木) đổ tràn lên thềm đá, chú mèo duỗi chân ngủ, chẳng ai gọi tên; chữ 閑 (Nhàn) nghĩa là nhàn hạ, rảnh rỗi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cánh cửa (門) khép hờ buổi trưa hè,"
+      },
+      {
+        "ref": "part2",
+        "text": "bóng cây (木) đổ tràn lên thềm đá,"
+      },
+      {
+        "ref": "result",
+        "text": "chú mèo duỗi chân ngủ, chẳng ai gọi tên;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 閑 (Nhàn) nghĩa là nhàn hạ, rảnh rỗi."
       }
     ]
   },
@@ -22488,6 +22538,31 @@
       }
     ]
   },
+  "陣": {
+    "parts": [
+      "阜",
+      "車"
+    ],
+    "story": "Trên gò đất (阜) cao, cờ phất phần phật, đoàn xe (車) chở lương xếp thành vòng tròn, tiếng trống nổi lên, hai bên xông vào nhau; chữ 陣 (Trận) nghĩa là trận đánh, cũng là trận, cơn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trên gò đất (阜) cao, cờ phất phần phật,"
+      },
+      {
+        "ref": "part2",
+        "text": "đoàn xe (車) chở lương xếp thành vòng tròn,"
+      },
+      {
+        "ref": "result",
+        "text": "tiếng trống nổi lên, hai bên xông vào nhau;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 陣 (Trận) nghĩa là trận đánh, cũng là trận, cơn."
+      }
+    ]
+  },
   "除": {
     "parts": [
       "阜",
@@ -22513,6 +22588,31 @@
       }
     ]
   },
+  "陵": {
+    "parts": [
+      "陸",
+      "麦"
+    ],
+    "story": "Giữa đất liền (陸) nổi lên một gò đất rộng, quanh gò, dân làng cấy lúa tẻ (麦) xanh rì, trên đỉnh dựng một ngôi mộ vua, đá xanh ken kín; chữ 陵 (Lăng) nghĩa là gò, đồi, mộ của vua, cũng là bỏ nát.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Giữa đất liền (陸) nổi lên một gò đất rộng,"
+      },
+      {
+        "ref": "part2",
+        "text": "quanh gò, dân làng cấy lúa tẻ (麦) xanh rì,"
+      },
+      {
+        "ref": "result",
+        "text": "trên đỉnh dựng một ngôi mộ vua, đá xanh ken kín;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 陵 (Lăng) nghĩa là gò, đồi, mộ của vua, cũng là bỏ nát."
+      }
+    ]
+  },
   "険": {
     "parts": [
       "阜",
@@ -22535,6 +22635,31 @@
       {
         "ref": "result",
         "text": "chữ 険 (Hiểm) nghĩa là nguy hiểm."
+      }
+    ]
+  },
+  "隆": {
+    "parts": [
+      "降",
+      "生"
+    ],
+    "story": "Cơn mưa sa xuống (降) đúng mùa gieo hạt, hạt lúa nảy mầm sinh (生) ra cả đồng xanh, làng mở hội, trống chiêng rộn khắp nẻo đường; chữ 隆 (Long) nghĩa là long trọng, hưng thịnh.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cơn mưa sa xuống (降) đúng mùa gieo hạt,"
+      },
+      {
+        "ref": "part2",
+        "text": "hạt lúa nảy mầm sinh (生) ra cả đồng xanh,"
+      },
+      {
+        "ref": "result",
+        "text": "làng mở hội, trống chiêng rộn khắp nẻo đường;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 隆 (Long) nghĩa là long trọng, hưng thịnh."
       }
     ]
   },
@@ -22588,6 +22713,31 @@
       }
     ]
   },
+  "隔": {
+    "parts": [
+      "阜",
+      "鬲"
+    ],
+    "story": "Con sông lượn qua chân gò đất (阜), bên kia bờ là đất nước Cách (鬲) xa tít, hai làng nhìn thấy nhau mà chẳng ai sang được; chữ 隔 (Cách) nghĩa là ngăn ra.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con sông lượn qua chân gò đất (阜),"
+      },
+      {
+        "ref": "part2",
+        "text": "bên kia bờ là đất nước Cách (鬲) xa tít,"
+      },
+      {
+        "ref": "result",
+        "text": "hai làng nhìn thấy nhau mà chẳng ai sang được;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 隔 (Cách) nghĩa là ngăn ra."
+      }
+    ]
+  },
   "際": {
     "parts": [
       "阜",
@@ -22635,6 +22785,31 @@
       {
         "ref": "result",
         "text": "một con như thế là đơn chiếc, chữ 隻 (Chích), cũng là chiếc, cái."
+      }
+    ]
+  },
+  "雅": {
+    "parts": [
+      "牙",
+      "隹"
+    ],
+    "story": "Khúc ngà voi (牙) chạm thành hình con chim, chim đuôi ngắn (隹) đậu trên giá gỗ, khách uống trà ai cũng khen bày biện thanh nhã; chữ 雅 (Nhã) nghĩa là thanh nhã, tao nhã, cũng là thường, hay, luôn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Khúc ngà voi (牙) chạm thành hình con chim,"
+      },
+      {
+        "ref": "part2",
+        "text": "chim đuôi ngắn (隹) đậu trên giá gỗ,"
+      },
+      {
+        "ref": "result",
+        "text": "khách uống trà ai cũng khen bày biện thanh nhã;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 雅 (Nhã) nghĩa là thanh nhã, tao nhã, cũng là thường, hay, luôn."
       }
     ]
   },
@@ -22784,6 +22959,31 @@
       }
     ]
   },
+  "雷": {
+    "parts": [
+      "雨",
+      "田"
+    ],
+    "story": "Mây đen kéo về, mưa (雨) đổ xuống thửa ruộng, nước tràn qua bờ, ruộng (田) thành tấm gương, chớp lóe ngang trời rồi một tiếng nổ rung bờ tre; chữ 雷 (Lôi) nghĩa là sấm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mây đen kéo về, mưa (雨) đổ xuống thửa ruộng,"
+      },
+      {
+        "ref": "part2",
+        "text": "nước tràn qua bờ, ruộng (田) thành tấm gương,"
+      },
+      {
+        "ref": "result",
+        "text": "chớp lóe ngang trời rồi một tiếng nổ rung bờ tre;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 雷 (Lôi) nghĩa là sấm."
+      }
+    ]
+  },
   "電": {
     "parts": [
       "雨",
@@ -22809,6 +23009,31 @@
       }
     ]
   },
+  "需": {
+    "parts": [
+      "雨",
+      "而"
+    ],
+    "story": "Trời hạn mấy tháng, cả làng ngồi đợi mưa (雨), rồi (而) ai nấy bưng chậu, thùng ra sân hứng, món nào cũng là thứ cần cho mấy ngày tới; chữ 需 (Nhu) nghĩa là đợi, đồ dùng, nhu cầu, cần thiết.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trời hạn mấy tháng, cả làng ngồi đợi mưa (雨),"
+      },
+      {
+        "ref": "part2",
+        "text": "rồi (而) ai nấy bưng chậu, thùng ra sân hứng,"
+      },
+      {
+        "ref": "result",
+        "text": "món nào cũng là thứ cần cho mấy ngày tới;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 需 (Nhu) nghĩa là đợi, đồ dùng, nhu cầu, cần thiết."
+      }
+    ]
+  },
   "震": {
     "parts": [
       "雨",
@@ -22831,6 +23056,31 @@
       {
         "ref": "result",
         "text": "chữ 震 (Chấn) nghĩa là sét đánh, cũng là tên quẻ Chấn trong Kinh Dịch."
+      }
+    ]
+  },
+  "霊": {
+    "parts": [
+      "雨",
+      "一"
+    ],
+    "story": "Đêm mưa (雨) tầm tã, trước bàn thờ tối, chỉ một (一) ngọn đèn dầu leo lét cháy, khói hương quấn thành vòng rồi tan trên bát nhang; chữ 霊 (Linh) nghĩa là linh hồn, tinh thần, cũng là tinh nhanh.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đêm mưa (雨) tầm tã, trước bàn thờ tối,"
+      },
+      {
+        "ref": "part2",
+        "text": "chỉ một (一) ngọn đèn dầu leo lét cháy,"
+      },
+      {
+        "ref": "result",
+        "text": "khói hương quấn thành vòng rồi tan trên bát nhang;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 霊 (Linh) nghĩa là linh hồn, tinh thần, cũng là tinh nhanh."
       }
     ]
   },
@@ -22934,6 +23184,31 @@
       }
     ]
   },
+  "項": {
+    "parts": [
+      "工",
+      "頁"
+    ],
+    "story": "Người thợ (工) cúi xuống ghi sổ cả buổi, mỗi trang giấy (頁) một dòng, chồng lên nhau, đến tối mỏi rã cả cổ sau, phải ngửa lên cho đỡ; chữ 項 (Hạng) nghĩa là cổ sau, thứ, hạng, cũng là to, lớn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người thợ (工) cúi xuống ghi sổ cả buổi,"
+      },
+      {
+        "ref": "part2",
+        "text": "mỗi trang giấy (頁) một dòng, chồng lên nhau,"
+      },
+      {
+        "ref": "result",
+        "text": "đến tối mỏi rã cả cổ sau, phải ngửa lên cho đỡ;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 項 (Hạng) nghĩa là cổ sau, thứ, hạng, cũng là to, lớn."
+      }
+    ]
+  },
   "順": {
     "parts": [
       "巛",
@@ -22956,6 +23231,31 @@
       {
         "ref": "result",
         "text": "chữ 順 (Thuận) nghĩa là suôn sẻ, thuận theo, xuôi."
+      }
+    ]
+  },
+  "須": {
+    "parts": [
+      "彡",
+      "頁"
+    ],
+    "story": "Chòm lông dài (彡) dưới cằm ông đồ rung rung, mỗi nét bút đặt lên trang giấy (頁) trắng, việc gì cần thì làm ngay, chớ để chậm trễ; chữ 須 (Tu) nghĩa là râu cằm, đợi, nên làm, cần thiết, cũng là chậm trễ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chòm lông dài (彡) dưới cằm ông đồ rung rung,"
+      },
+      {
+        "ref": "part2",
+        "text": "mỗi nét bút đặt lên trang giấy (頁) trắng,"
+      },
+      {
+        "ref": "result",
+        "text": "việc gì cần thì làm ngay, chớ để chậm trễ;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 須 (Tu) nghĩa là râu cằm, đợi, nên làm, cần thiết, cũng là chậm trễ."
       }
     ]
   },
@@ -23076,6 +23376,56 @@
       }
     ]
   },
+  "顎": {
+    "parts": [
+      "亜",
+      "頁"
+    ],
+    "story": "Tấm bản đồ châu Á (亜) trải trên bàn, mép trang giấy (頁) cong lên vì ẩm, ông cụ chống tay lên quai hàm, nhai trầu, nhìn mãi; chữ 顎 (Ngạc) nghĩa là hàm, quai hàm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm bản đồ châu Á (亜) trải trên bàn,"
+      },
+      {
+        "ref": "part2",
+        "text": "mép trang giấy (頁) cong lên vì ẩm,"
+      },
+      {
+        "ref": "result",
+        "text": "ông cụ chống tay lên quai hàm, nhai trầu, nhìn mãi;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 顎 (Ngạc) nghĩa là hàm, quai hàm."
+      }
+    ]
+  },
+  "顕": {
+    "parts": [
+      "日",
+      "頁"
+    ],
+    "story": "Mặt trời (日) vừa lên khỏi rặng tre, chiếu thẳng vào trang giấy (頁) dán trên bảng, từng nét chữ hiện ra rõ mồn một, không còn mờ; chữ 顕 (Hiển) nghĩa là rõ rệt, vẻ vang.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mặt trời (日) vừa lên khỏi rặng tre,"
+      },
+      {
+        "ref": "part2",
+        "text": "chiếu thẳng vào trang giấy (頁) dán trên bảng,"
+      },
+      {
+        "ref": "result",
+        "text": "từng nét chữ hiện ra rõ mồn một, không còn mờ;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 顕 (Hiển) nghĩa là rõ rệt, vẻ vang."
+      }
+    ]
+  },
   "願": {
     "parts": [
       "原",
@@ -23098,6 +23448,31 @@
       {
         "ref": "result",
         "text": "chữ 願 (Nguyện) nghĩa là mong muốn."
+      }
+    ]
+  },
+  "飢": {
+    "parts": [
+      "食",
+      "几"
+    ],
+    "story": "Mâm đồ ăn (食) dọn ra chỉ có mấy củ khoai, cả nhà ngồi quanh cái ghế tựa (几) ọp ẹp, nhìn nhau, bụng sôi, chẳng ai dám gắp trước; chữ 飢 (Cơ) nghĩa là đói, cũng là mất mùa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mâm đồ ăn (食) dọn ra chỉ có mấy củ khoai,"
+      },
+      {
+        "ref": "part2",
+        "text": "cả nhà ngồi quanh cái ghế tựa (几) ọp ẹp,"
+      },
+      {
+        "ref": "result",
+        "text": "nhìn nhau, bụng sôi, chẳng ai dám gắp trước;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 飢 (Cơ) nghĩa là đói, cũng là mất mùa."
       }
     ]
   },
@@ -23144,6 +23519,31 @@
       {
         "ref": "result",
         "text": "chữ 飲 (Ẩm) nghĩa là uống, là nước uống, thuốc nước."
+      }
+    ]
+  },
+  "飾": {
+    "parts": [
+      "食",
+      "巾"
+    ],
+    "story": "Mâm đồ ăn (食) cúng vừa dọn xong, phủ tấm khăn (巾) đỏ lên, thắt thành nơ, rồi treo thêm vòng bạc, chuông nhỏ cho đẹp mắt; chữ 飾 (Sức) nghĩa là trang sức, cũng là mệnh lệnh.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mâm đồ ăn (食) cúng vừa dọn xong,"
+      },
+      {
+        "ref": "part2",
+        "text": "phủ tấm khăn (巾) đỏ lên, thắt thành nơ,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi treo thêm vòng bạc, chuông nhỏ cho đẹp mắt;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 飾 (Sức) nghĩa là trang sức, cũng là mệnh lệnh."
       }
     ]
   },
