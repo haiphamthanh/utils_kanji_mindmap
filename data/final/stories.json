@@ -1,4 +1,29 @@
 {
+  "丁": {
+    "parts": [
+      "一",
+      "予"
+    ],
+    "story": "Người mẹ chỉ một (一) chiếc đinh sắt, bảo cậu con trai cho (予) nó vào lỗ ván, búa gõ ba tiếng, đầu đinh bẹt ngang ra; người làng gọi con trai là 丁 (Đinh), đó cũng là họ Đinh.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người mẹ chỉ một (一) chiếc đinh sắt,"
+      },
+      {
+        "ref": "part2",
+        "text": "bảo cậu con trai cho (予) nó vào lỗ ván,"
+      },
+      {
+        "ref": "result",
+        "text": "búa gõ ba tiếng, đầu đinh bẹt ngang ra;"
+      },
+      {
+        "ref": "result",
+        "text": "người làng gọi con trai là 丁 (Đinh), đó cũng là họ Đinh."
+      }
+    ]
+  },
   "七": {
     "parts": [
       "一",
@@ -363,6 +388,31 @@
       {
         "ref": "result",
         "text": "chữ 互 (Hỗ) nghĩa là lẫn nhau."
+      }
+    ]
+  },
+  "井": {
+    "parts": [
+      "二",
+      "廾"
+    ],
+    "story": "Hai (二) người thợ đứng bên bờ đất, chắp tay (廾) khoan xuống đến mạch nước ngầm, rồi xây quanh miệng bốn bức đá ong; cái hố vuông ấy là 井 (Tỉnh), tức cái giếng, cũng là tên một ngôi sao.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Hai (二) người thợ đứng bên bờ đất,"
+      },
+      {
+        "ref": "part2",
+        "text": "chắp tay (廾) khoan xuống đến mạch nước ngầm,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi xây quanh miệng bốn bức đá ong;"
+      },
+      {
+        "ref": "result",
+        "text": "cái hố vuông ấy là 井 (Tỉnh), tức cái giếng, cũng là tên một ngôi sao."
       }
     ]
   },
@@ -913,6 +963,31 @@
       }
     ]
   },
+  "佐": {
+    "parts": [
+      "人",
+      "工"
+    ],
+    "story": "Người (人) thợ cả đứng lại bên bàn, thợ (工) lành nghề chỉ từng đường đục, cầm tay đứa học việc làm hộ nửa buổi; hành động ấy là 佐 (Tá), nghĩa là giúp đỡ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) thợ cả đứng lại bên bàn,"
+      },
+      {
+        "ref": "part2",
+        "text": "thợ (工) lành nghề chỉ từng đường đục,"
+      },
+      {
+        "ref": "result",
+        "text": "cầm tay đứa học việc làm hộ nửa buổi;"
+      },
+      {
+        "ref": "result",
+        "text": "hành động ấy là 佐 (Tá), nghĩa là giúp đỡ."
+      }
+    ]
+  },
   "体": {
     "parts": [
       "人",
@@ -1140,6 +1215,31 @@
       {
         "ref": "result",
         "text": "chữ 俺 (Yêm) nghĩa là ta, tôi."
+      }
+    ]
+  },
+  "倉": {
+    "parts": [
+      "人",
+      "口"
+    ],
+    "story": "Người (人) giữ kho đứng đếm từng bao, cửa (口) gỗ mở then, xe bò nối nhau vào, thóc chất cao đến tận mái tranh; căn nhà ấy là 倉 (Thương), tức kho, vựa chứa lương.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) giữ kho đứng đếm từng bao,"
+      },
+      {
+        "ref": "part2",
+        "text": "cửa (口) gỗ mở then, xe bò nối nhau vào,"
+      },
+      {
+        "ref": "result",
+        "text": "thóc chất cao đến tận mái tranh;"
+      },
+      {
+        "ref": "result",
+        "text": "căn nhà ấy là 倉 (Thương), tức kho, vựa chứa lương."
       }
     ]
   },
@@ -2112,6 +2212,31 @@
       }
     ]
   },
+  "功": {
+    "parts": [
+      "工",
+      "力"
+    ],
+    "story": "Người thợ (工) bám dây kéo tảng đá nặng, dồn hết sức lực (力) lên đỉnh đê, mồ hôi ướt lưng, xong việc ai cũng nhớ ơn; việc làm ấy là 功 (Công), tức công lao, thành tích.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người thợ (工) bám dây kéo tảng đá nặng,"
+      },
+      {
+        "ref": "part2",
+        "text": "dồn hết sức lực (力) lên đỉnh đê,"
+      },
+      {
+        "ref": "result",
+        "text": "mồ hôi ướt lưng, xong việc ai cũng nhớ ơn;"
+      },
+      {
+        "ref": "result",
+        "text": "việc làm ấy là 功 (Công), tức công lao, thành tích."
+      }
+    ]
+  },
   "加": {
     "parts": [
       "力",
@@ -2835,6 +2960,31 @@
       }
     ]
   },
+  "司": {
+    "parts": [
+      "一",
+      "口"
+    ],
+    "story": "Một (一) viên quan ngồi sau công đường, cửa (口) lớn mở rộng, người đứng chờ lệnh, tay cầm bút son xét từng đơn kiện; chỗ ấy là 司 (Ti), nghĩa là chủ trì, quản lý, cũng là quan sở.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một (一) viên quan ngồi sau công đường,"
+      },
+      {
+        "ref": "part2",
+        "text": "cửa (口) lớn mở rộng, người đứng chờ lệnh,"
+      },
+      {
+        "ref": "result",
+        "text": "tay cầm bút son xét từng đơn kiện;"
+      },
+      {
+        "ref": "result",
+        "text": "chỗ ấy là 司 (Ti), nghĩa là chủ trì, quản lý, cũng là quan sở."
+      }
+    ]
+  },
   "各": {
     "parts": [
       "麦",
@@ -3199,6 +3349,31 @@
       }
     ]
   },
+  "唱": {
+    "parts": [
+      "口",
+      "日"
+    ],
+    "story": "Cái miệng (口) mở ra giữa sân, mặt trời (日) vừa lên khỏi rặng tre, người đàn bà cất giọng gọi đò, tiếng vang qua sông; tiếng gọi ấy là 唱 (Xướng), nghĩa là kêu lên.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cái miệng (口) mở ra giữa sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "mặt trời (日) vừa lên khỏi rặng tre,"
+      },
+      {
+        "ref": "result",
+        "text": "người đàn bà cất giọng gọi đò, tiếng vang qua sông;"
+      },
+      {
+        "ref": "result",
+        "text": "tiếng gọi ấy là 唱 (Xướng), nghĩa là kêu lên."
+      }
+    ]
+  },
   "問": {
     "parts": [
       "門",
@@ -3267,6 +3442,31 @@
       {
         "ref": "result",
         "text": "động tác ấy là ăn uống, chữ 喫 (Khiết)."
+      }
+    ]
+  },
+  "器": {
+    "parts": [
+      "口",
+      "大"
+    ],
+    "story": "Bát miệng (口) rộng đặt trên bàn xoay, thân bát to (大) dần dưới tay thợ gốm, nung xong đem ra chợ, người mua đựng nước, đựng thóc; món đồ ấy là 器 (Khí), tức đồ dùng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bát miệng (口) rộng đặt trên bàn xoay,"
+      },
+      {
+        "ref": "part2",
+        "text": "thân bát to (大) dần dưới tay thợ gốm,"
+      },
+      {
+        "ref": "result",
+        "text": "nung xong đem ra chợ, người mua đựng nước, đựng thóc;"
+      },
+      {
+        "ref": "result",
+        "text": "món đồ ấy là 器 (Khí), tức đồ dùng."
       }
     ]
   },
@@ -3877,6 +4077,31 @@
       {
         "ref": "result",
         "text": "chữ 失 (Thất) nghĩa là lỡ, sai lầm, cũng là mất."
+      }
+    ]
+  },
+  "奈": {
+    "parts": [
+      "大",
+      "示"
+    ],
+    "story": "Cây đa lớn (大) mọc trước sân đình, bên bàn thờ thần đất (示) hương cháy dở, rễ buông che mát, chẳng ai trồng mà vẫn xanh; sự sẵn có ấy là 奈 (Nại), nghĩa là tự nhiên, vốn có.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cây đa lớn (大) mọc trước sân đình,"
+      },
+      {
+        "ref": "part2",
+        "text": "bên bàn thờ thần đất (示) hương cháy dở,"
+      },
+      {
+        "ref": "result",
+        "text": "rễ buông che mát, chẳng ai trồng mà vẫn xanh;"
+      },
+      {
+        "ref": "result",
+        "text": "sự sẵn có ấy là 奈 (Nại), nghĩa là tự nhiên, vốn có."
       }
     ]
   },
@@ -4807,6 +5032,31 @@
       }
     ]
   },
+  "岐": {
+    "parts": [
+      "山",
+      "支"
+    ],
+    "story": "Đường núi (山) lên lưng chừng thì tách đôi, khách qua trạm phải chi (支) một đồng nhỏ, rồi chọn nhánh trái hay nhánh về bản; chỗ rẽ đôi ấy là 岐 (Kì), tức đường rẽ, cũng đọc là kỳ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đường núi (山) lên lưng chừng thì tách đôi,"
+      },
+      {
+        "ref": "part2",
+        "text": "khách qua trạm phải chi (支) một đồng nhỏ,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi chọn nhánh trái hay nhánh về bản;"
+      },
+      {
+        "ref": "result",
+        "text": "chỗ rẽ đôi ấy là 岐 (Kì), tức đường rẽ, cũng đọc là kỳ."
+      }
+    ]
+  },
   "岡": {
     "parts": [
       "冂",
@@ -5000,6 +5250,31 @@
       {
         "ref": "result",
         "text": "chữ 師 (Sư) nghĩa là nhiều, đông đúc, cũng là thầy giáo, sư sãi."
+      }
+    ]
+  },
+  "帳": {
+    "parts": [
+      "巾",
+      "長"
+    ],
+    "story": "Tấm khăn (巾) lớn trải ra giữa hai cọc, sợi dây dài (長) buộc chặt bốn góc, thành tấm màn che cho toán lính đóng tạm bên đường; cái lều vải ấy là 帳 (Trướng), cũng nói sự căng lên, dương lên.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm khăn (巾) lớn trải ra giữa hai cọc,"
+      },
+      {
+        "ref": "part2",
+        "text": "sợi dây dài (長) buộc chặt bốn góc,"
+      },
+      {
+        "ref": "result",
+        "text": "thành tấm màn che cho toán lính đóng tạm bên đường;"
+      },
+      {
+        "ref": "result",
+        "text": "cái lều vải ấy là 帳 (Trướng), cũng nói sự căng lên, dương lên."
       }
     ]
   },
@@ -5288,6 +5563,31 @@
       {
         "ref": "result",
         "text": "nơi ấy là kho chứa, chữ 庫 (Khố)."
+      }
+    ]
+  },
+  "康": {
+    "parts": [
+      "广",
+      "隶"
+    ],
+    "story": "Dưới mái nhà rộng (广) mát rượi, ông tựa cột, phụ thuộc (隶) vào con cháu, sắc mặt hồng hào, đi lại không cần gậy; cảnh ấy là 康 (Khang), nghĩa là khoẻ mạnh.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dưới mái nhà rộng (广) mát rượi,"
+      },
+      {
+        "ref": "part2",
+        "text": "ông tựa cột, phụ thuộc (隶) vào con cháu,"
+      },
+      {
+        "ref": "result",
+        "text": "sắc mặt hồng hào, đi lại không cần gậy;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy là 康 (Khang), nghĩa là khoẻ mạnh."
       }
     ]
   },
@@ -8375,6 +8675,31 @@
       }
     ]
   },
+  "汽": {
+    "parts": [
+      "水",
+      "气"
+    ],
+    "story": "Nồi nước (水) đặt trên bếp lửa, từng luồng hơi (气) trắng phun qua vung, bám thành giọt long lanh trên tấm kính; làn hơi ấy là 汽 (Khí), tức hơi nước.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nồi nước (水) đặt trên bếp lửa,"
+      },
+      {
+        "ref": "part2",
+        "text": "từng luồng hơi (气) trắng phun qua vung,"
+      },
+      {
+        "ref": "result",
+        "text": "bám thành giọt long lanh trên tấm kính;"
+      },
+      {
+        "ref": "result",
+        "text": "làn hơi ấy là 汽 (Khí), tức hơi nước."
+      }
+    ]
+  },
   "沈": {
     "parts": [
       "水",
@@ -8597,6 +8922,31 @@
       {
         "ref": "result",
         "text": "đó là sóng nhỏ, chữ 波 (Ba)."
+      }
+    ]
+  },
+  "泣": {
+    "parts": [
+      "水",
+      "立"
+    ],
+    "story": "Nước (水) mắt chảy thành dòng trên má, cô gái đứng (立) im bên góc tường, hai vai run nhẹ, không phát ra tiếng nào; nỗi nghẹn ấy là 泣 (Khấp), tức khóc không thành tiếng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nước (水) mắt chảy thành dòng trên má,"
+      },
+      {
+        "ref": "part2",
+        "text": "cô gái đứng (立) im bên góc tường,"
+      },
+      {
+        "ref": "result",
+        "text": "hai vai run nhẹ, không phát ra tiếng nào;"
+      },
+      {
+        "ref": "result",
+        "text": "nỗi nghẹn ấy là 泣 (Khấp), tức khóc không thành tiếng."
       }
     ]
   },
@@ -9326,6 +9676,31 @@
       }
     ]
   },
+  "牧": {
+    "parts": [
+      "牛",
+      "攴"
+    ],
+    "story": "Con trâu (牛) gặm cỏ ven đồi, cậu bé cầm roi đánh khẽ (攴) vào mông, lùa cả đàn về chuồng lúc trời tối; công việc ấy là 牧 (Mục), tức chăn nuôi, người chăn gia súc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con trâu (牛) gặm cỏ ven đồi,"
+      },
+      {
+        "ref": "part2",
+        "text": "cậu bé cầm roi đánh khẽ (攴) vào mông,"
+      },
+      {
+        "ref": "result",
+        "text": "lùa cả đàn về chuồng lúc trời tối;"
+      },
+      {
+        "ref": "result",
+        "text": "công việc ấy là 牧 (Mục), tức chăn nuôi, người chăn gia súc."
+      }
+    ]
+  },
   "物": {
     "parts": [
       "牛",
@@ -9724,6 +10099,31 @@
       {
         "ref": "result",
         "text": "hai bên không lấn qua vạch; chữ 界 (Giới) nghĩa là ranh giới, giới hạn."
+      }
+    ]
+  },
+  "畑": {
+    "parts": [
+      "火",
+      "田"
+    ],
+    "story": "Người nông dân đốt lửa (火) trên thửa ruộng, ruộng (田) khô nứt nẻ, tro rắc đều xuống đất, khói bay lên thành vệt dài trên đồi; thửa đất ấy thành nương, chữ 畑 (Hatake), tức ruộng khô, cánh đồng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người nông dân đốt lửa (火) trên thửa ruộng,"
+      },
+      {
+        "ref": "part2",
+        "text": "ruộng (田) khô nứt nẻ, tro rắc đều xuống đất,"
+      },
+      {
+        "ref": "result",
+        "text": "khói bay lên thành vệt dài trên đồi;"
+      },
+      {
+        "ref": "result",
+        "text": "thửa đất ấy thành nương, chữ 畑 (Hatake), tức ruộng khô, cánh đồng."
       }
     ]
   },
