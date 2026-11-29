@@ -23733,6 +23733,31 @@
       }
     ]
   },
+  "羅": {
+    "parts": [
+      "网",
+      "維"
+    ],
+    "story": "Người thợ dệt căng tấm lưới (网) lên khung, rồi nối (維) từng sợi tơ thật chặt. Sợi nào cũng buộc vào nhau, dệt thành tấm vải mịn màng. Tấm ấy là 羅 (La), nghĩa là vải lụa, cái lưới, cũng là bày biện.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người thợ dệt căng tấm lưới (网) lên khung,"
+      },
+      {
+        "ref": "part2",
+        "text": "rồi nối (維) từng sợi tơ thật chặt."
+      },
+      {
+        "ref": "result",
+        "text": "Sợi nào cũng buộc vào nhau, dệt thành tấm vải mịn màng."
+      },
+      {
+        "ref": "result",
+        "text": "Tấm ấy là 羅 (La), nghĩa là vải lụa, cái lưới, cũng là bày biện."
+      }
+    ]
+  },
   "美": {
     "parts": [
       "羊",
@@ -23829,6 +23854,31 @@
       }
     ]
   },
+  "翁": {
+    "parts": [
+      "公",
+      "羽"
+    ],
+    "story": "Ông cụ trong làng (公) đội mũ ra đình, chùm lông chim (羽) cắm trên vành mũ rung nhẹ. Tóc bạc, lưng còng mà bước chân vẫn khoan thai. Người như thế là 翁 (Ông), nghĩa là ông cụ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ông cụ trong làng (公) đội mũ ra đình,"
+      },
+      {
+        "ref": "part2",
+        "text": "chùm lông chim (羽) cắm trên vành mũ rung nhẹ."
+      },
+      {
+        "ref": "result",
+        "text": "Tóc bạc, lưng còng mà bước chân vẫn khoan thai."
+      },
+      {
+        "ref": "result",
+        "text": "Người như thế là 翁 (Ông), nghĩa là ông cụ."
+      }
+    ]
+  },
   "翌": {
     "parts": [
       "羽",
@@ -23876,6 +23926,31 @@
       {
         "ref": "result",
         "text": "chữ 習 (Tập) nghĩa là học đi học lại, luyện tập, quen."
+      }
+    ]
+  },
+  "翻": {
+    "parts": [
+      "番",
+      "羽"
+    ],
+    "story": "Lượt (番) gió đầu tiên vừa thổi qua mái, chú chim rũ lông (羽) rồi nghiêng cánh. Nó lật người giữa không trung, trở mình rồi đáp xuống. Động tác ấy là 翻 (Phiên), nghĩa là lật lại, cũng là phiên dịch.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lượt (番) gió đầu tiên vừa thổi qua mái,"
+      },
+      {
+        "ref": "part2",
+        "text": "chú chim rũ lông (羽) rồi nghiêng cánh."
+      },
+      {
+        "ref": "result",
+        "text": "Nó lật người giữa không trung, trở mình rồi đáp xuống."
+      },
+      {
+        "ref": "result",
+        "text": "Động tác ấy là 翻 (Phiên), nghĩa là lật lại, cũng là phiên dịch."
       }
     ]
   },
@@ -24350,6 +24425,31 @@
       }
     ]
   },
+  "胆": {
+    "parts": [
+      "肉",
+      "旦"
+    ],
+    "story": "Người bán thịt (肉) mổ heo, gỡ túi mật, buổi sớm (旦) se lạnh, ông để riêng một góc. Ông bảo túi ấy đắng lắm, đừng nấu chung nồi. Túi mật ấy là 胆 (Đảm), nghĩa là quả mật.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người bán thịt (肉) mổ heo, gỡ túi mật,"
+      },
+      {
+        "ref": "part2",
+        "text": "buổi sớm (旦) se lạnh, ông để riêng một góc."
+      },
+      {
+        "ref": "result",
+        "text": "Ông bảo túi ấy đắng lắm, đừng nấu chung nồi."
+      },
+      {
+        "ref": "result",
+        "text": "Túi mật ấy là 胆 (Đảm), nghĩa là quả mật."
+      }
+    ]
+  },
   "背": {
     "parts": [
       "匕",
@@ -24372,6 +24472,81 @@
       {
         "ref": "result",
         "text": "chữ 背 (Bối) nghĩa là lưng, mặt sau, cõng, đeo."
+      }
+    ]
+  },
+  "胎": {
+    "parts": [
+      "肉",
+      "台"
+    ],
+    "story": "Người mẹ ôm bụng, khối thịt (肉) lớn dần, trên bệ đá (台) trước hiên, nắng sớm tràn qua. Đêm đến, nó đạp nhẹ một cái rồi im. Khối ấy là 胎 (Thai), nghĩa là cái thai, bào thai, cũng là có mang.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người mẹ ôm bụng, khối thịt (肉) lớn dần,"
+      },
+      {
+        "ref": "part2",
+        "text": "trên bệ đá (台) trước hiên, nắng sớm tràn qua."
+      },
+      {
+        "ref": "result",
+        "text": "Đêm đến, nó đạp nhẹ một cái rồi im."
+      },
+      {
+        "ref": "result",
+        "text": "Khối ấy là 胎 (Thai), nghĩa là cái thai, bào thai, cũng là có mang."
+      }
+    ]
+  },
+  "胞": {
+    "parts": [
+      "肉",
+      "包"
+    ],
+    "story": "Trứng nằm trong lớp thịt (肉) mỏng dưới ao, được bao (包) kín bằng một màng trong suốt. Nắng lên, bên trong hiện một chấm đen nhỏ lay động. Hạt tròn có vỏ bọc ấy là 胞 (Bào), nghĩa là bao bọc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trứng nằm trong lớp thịt (肉) mỏng dưới ao,"
+      },
+      {
+        "ref": "part2",
+        "text": "được bao (包) kín bằng một màng trong suốt."
+      },
+      {
+        "ref": "result",
+        "text": "Nắng lên, bên trong hiện một chấm đen nhỏ lay động."
+      },
+      {
+        "ref": "result",
+        "text": "Hạt tròn có vỏ bọc ấy là 胞 (Bào), nghĩa là bao bọc."
+      }
+    ]
+  },
+  "胴": {
+    "parts": [
+      "肉",
+      "同"
+    ],
+    "story": "Thân hai đô vật như khúc thịt (肉) nêm chặt; họ cùng (同) cởi trần, đứng so vai giữa sân. Da bóng mồ hôi, họ ghì lấy nhau giữa vòng người. Phần giữa cơ thể ấy là 胴 (Đỗng), nghĩa là thân người, ruột già.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thân hai đô vật như khúc thịt (肉) nêm chặt;"
+      },
+      {
+        "ref": "part2",
+        "text": "họ cùng (同) cởi trần, đứng so vai giữa sân."
+      },
+      {
+        "ref": "result",
+        "text": "Da bóng mồ hôi, họ ghì lấy nhau giữa vòng người."
+      },
+      {
+        "ref": "result",
+        "text": "Phần giữa cơ thể ấy là 胴 (Đỗng), nghĩa là thân người, ruột già."
       }
     ]
   },
@@ -24600,6 +24775,31 @@
       }
     ]
   },
+  "腺": {
+    "parts": [
+      "肉",
+      "泉"
+    ],
+    "story": "Từng thớ thịt (肉) dưới da ẩn một mạch nhỏ, nước chảy len lỏi như suối (泉) ngầm. Trưa nắng, nó rịn ra thành giọt mồ hôi trên trán. Chỗ ấy là 腺 (Tuyến), nghĩa là tuyến dịch trong cơ thể.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Từng thớ thịt (肉) dưới da ẩn một mạch nhỏ,"
+      },
+      {
+        "ref": "part2",
+        "text": "nước chảy len lỏi như suối (泉) ngầm."
+      },
+      {
+        "ref": "result",
+        "text": "Trưa nắng, nó rịn ra thành giọt mồ hôi trên trán."
+      },
+      {
+        "ref": "result",
+        "text": "Chỗ ấy là 腺 (Tuyến), nghĩa là tuyến dịch trong cơ thể."
+      }
+    ]
+  },
   "膚": {
     "parts": [
       "虚",
@@ -24697,6 +24897,56 @@
       {
         "ref": "result",
         "text": "chữ 膨 (Bành) trong bành hanh 膨脝, chỉ cái trương to, nở ra."
+      }
+    ]
+  },
+  "膳": {
+    "parts": [
+      "肉",
+      "善"
+    ],
+    "story": "Những miếng thịt (肉) kho xếp gọn trên đĩa sứ, người con dâu hiền (善) bưng mâm ra giữa nhà. Cơm nóng, canh thơm, cả nhà quây quần bên bàn thấp. Mâm cỗ ấy là 膳 (Thiện), nghĩa là cỗ ăn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Những miếng thịt (肉) kho xếp gọn trên đĩa sứ,"
+      },
+      {
+        "ref": "part2",
+        "text": "người con dâu hiền (善) bưng mâm ra giữa nhà."
+      },
+      {
+        "ref": "result",
+        "text": "Cơm nóng, canh thơm, cả nhà quây quần bên bàn thấp."
+      },
+      {
+        "ref": "result",
+        "text": "Mâm cỗ ấy là 膳 (Thiện), nghĩa là cỗ ăn."
+      }
+    ]
+  },
+  "臆": {
+    "parts": [
+      "肉",
+      "意"
+    ],
+    "story": "Nơi lồng ngực, từng thớ thịt (肉) căng lên, lòng (意) anh rối như tơ vò trước cửa nhà. Anh hít một hơi, đặt tay lên đó cho tim dịu lại. Khoảng ngực ấy là 臆 (Ức), nghĩa là ngực.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nơi lồng ngực, từng thớ thịt (肉) căng lên,"
+      },
+      {
+        "ref": "part2",
+        "text": "lòng (意) anh rối như tơ vò trước cửa nhà."
+      },
+      {
+        "ref": "result",
+        "text": "Anh hít một hơi, đặt tay lên đó cho tim dịu lại."
+      },
+      {
+        "ref": "result",
+        "text": "Khoảng ngực ấy là 臆 (Ức), nghĩa là ngực."
       }
     ]
   },
@@ -24921,6 +25171,31 @@
       }
     ]
   },
+  "艦": {
+    "parts": [
+      "舟",
+      "監"
+    ],
+    "story": "Con thuyền (舟) sắt to như tòa nhà nổi, lính đứng canh (監) kín từng góc boong. Nó rẽ sóng, lặng lẽ đi ngang eo biển trong đêm. Chiếc thuyền ấy là 艦 (Hạm), nghĩa là tàu chiến.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con thuyền (舟) sắt to như tòa nhà nổi,"
+      },
+      {
+        "ref": "part2",
+        "text": "lính đứng canh (監) kín từng góc boong."
+      },
+      {
+        "ref": "result",
+        "text": "Nó rẽ sóng, lặng lẽ đi ngang eo biển trong đêm."
+      },
+      {
+        "ref": "result",
+        "text": "Chiếc thuyền ấy là 艦 (Hạm), nghĩa là tàu chiến."
+      }
+    ]
+  },
   "芝": {
     "parts": [
       "艸",
@@ -25092,6 +25367,31 @@
       }
     ]
   },
+  "苛": {
+    "parts": [
+      "艸",
+      "哥"
+    ],
+    "story": "Bụi cỏ (艸) mọc lấn cả lối đi trước nhà, anh trai (哥) gắt lên, bắt nhổ sạch ngay trưa. Nắng gắt, em lỡ sót một nhánh liền bị mắng. Cách bắt bẻ ấy là 苛 (Hà), nghĩa là khắt khe.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bụi cỏ (艸) mọc lấn cả lối đi trước nhà,"
+      },
+      {
+        "ref": "part2",
+        "text": "anh trai (哥) gắt lên, bắt nhổ sạch ngay trưa."
+      },
+      {
+        "ref": "result",
+        "text": "Nắng gắt, em lỡ sót một nhánh liền bị mắng."
+      },
+      {
+        "ref": "result",
+        "text": "Cách bắt bẻ ấy là 苛 (Hà), nghĩa là khắt khe."
+      }
+    ]
+  },
   "若": {
     "parts": [
       "艸",
@@ -25234,6 +25534,31 @@
       }
     ]
   },
+  "荘": {
+    "parts": [
+      "艸",
+      "壮"
+    ],
+    "story": "Cỏ (艸) mọc xanh um quanh căn nhà gỗ, người đàn ông ba mươi (壮) tuổi dựng chuồng. Anh đào giếng, cày mấy mẫu ruộng, thả đàn vịt ra ao. Mảnh đất ấy là 荘 (Trang), nghĩa là trang trại, gia trang.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cỏ (艸) mọc xanh um quanh căn nhà gỗ,"
+      },
+      {
+        "ref": "part2",
+        "text": "người đàn ông ba mươi (壮) tuổi dựng chuồng."
+      },
+      {
+        "ref": "result",
+        "text": "Anh đào giếng, cày mấy mẫu ruộng, thả đàn vịt ra ao."
+      },
+      {
+        "ref": "result",
+        "text": "Mảnh đất ấy là 荘 (Trang), nghĩa là trang trại, gia trang."
+      }
+    ]
+  },
   "菓": {
     "parts": [
       "苗",
@@ -25309,6 +25634,31 @@
       }
     ]
   },
+  "萎": {
+    "parts": [
+      "艸",
+      "委"
+    ],
+    "story": "Luống rau (艸) ngoài vườn ỉu xuống vì nắng, lá rũ như đã uỷ (委) hết sức cho đất. Bà tưới nước mà chẳng cứu được, ngọn nào cũng quắt lại. Cảnh ấy là 萎 (Nuy), nghĩa là khô héo.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Luống rau (艸) ngoài vườn ỉu xuống vì nắng,"
+      },
+      {
+        "ref": "part2",
+        "text": "lá rũ như đã uỷ (委) hết sức cho đất."
+      },
+      {
+        "ref": "result",
+        "text": "Bà tưới nước mà chẳng cứu được, ngọn nào cũng quắt lại."
+      },
+      {
+        "ref": "result",
+        "text": "Cảnh ấy là 萎 (Nuy), nghĩa là khô héo."
+      }
+    ]
+  },
   "著": {
     "parts": [
       "艸",
@@ -25331,6 +25681,56 @@
       {
         "ref": "result",
         "text": "việc biên soạn ấy là 著 (Trứ), cũng nói sự rõ rệt."
+      }
+    ]
+  },
+  "蓄": {
+    "parts": [
+      "苗",
+      "玄"
+    ],
+    "story": "Mầm lúa (苗) non được cấy xuống ruộng, bùn đen (玄) phủ kín, chẳng thấy gì. Tháng này qua tháng khác, ruộng dần xanh kín. Người nông dân để dành từng bao thóc trong kho, ấy là 蓄 (Súc), nghĩa là tích, chứa, trữ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mầm lúa (苗) non được cấy xuống ruộng,"
+      },
+      {
+        "ref": "part2",
+        "text": "bùn đen (玄) phủ kín, chẳng thấy gì."
+      },
+      {
+        "ref": "result",
+        "text": "Tháng này qua tháng khác, ruộng dần xanh kín."
+      },
+      {
+        "ref": "result",
+        "text": "Người nông dân để dành từng bao thóc trong kho, ấy là 蓄 (Súc), nghĩa là tích, chứa, trữ."
+      }
+    ]
+  },
+  "薪": {
+    "parts": [
+      "艸",
+      "新"
+    ],
+    "story": "Cỏ (艸) khô và cành cây được bó lại, những thanh mới (新) chẻ vẫn còn thơm mùi gỗ. Chất đống trước bếp, mùa đông lửa cháy reo. Bó ấy là 薪 (Tân), nghĩa là củi đun, cũng là tiền lương.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cỏ (艸) khô và cành cây được bó lại,"
+      },
+      {
+        "ref": "part2",
+        "text": "những thanh mới (新) chẻ vẫn còn thơm mùi gỗ."
+      },
+      {
+        "ref": "result",
+        "text": "Chất đống trước bếp, mùa đông lửa cháy reo."
+      },
+      {
+        "ref": "result",
+        "text": "Bó ấy là 薪 (Tân), nghĩa là củi đun, cũng là tiền lương."
       }
     ]
   },
