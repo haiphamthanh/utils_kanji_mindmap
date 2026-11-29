@@ -10597,6 +10597,31 @@
       }
     ]
   },
+  "斑": {
+    "parts": [
+      "玉",
+      "文"
+    ],
+    "story": "Viên ngọc (玉) trắng vừa mài, mặt đá hiện những vệt văn (文) loang như mực pha, chủ tiệm soi lên, thấy sắc lẫn lộn từng mảng, chẳng dám bán giá cao; người ta gọi thứ ấy là 斑 (Ban), nghĩa là lốm đốm, có pha màu khác.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Viên ngọc (玉) trắng vừa mài, mặt đá hiện"
+      },
+      {
+        "ref": "part2",
+        "text": "những vệt văn (文) loang như mực pha,"
+      },
+      {
+        "ref": "result",
+        "text": "chủ tiệm soi lên, thấy sắc lẫn lộn từng mảng, chẳng dám bán giá cao;"
+      },
+      {
+        "ref": "result",
+        "text": "người ta gọi thứ ấy là 斑 (Ban), nghĩa là lốm đốm, có pha màu khác."
+      }
+    ]
+  },
   "料": {
     "parts": [
       "米",
@@ -10615,6 +10640,31 @@
       {
         "ref": "result",
         "text": "mỗi lần đong một đấu là một liều nấu; chữ 料 (Liêu) nghĩa là đo lường, cũng là vật liệu."
+      }
+    ]
+  },
+  "斥": {
+    "parts": [
+      "斤",
+      "丶"
+    ],
+    "story": "Ông chủ chợ đặt cái rìu (斤) lên bàn, chấm (丶) một nét đỏ vào tên kẻ gian, rồi xua tay, đuổi thẳng ra cổng, cấm quay lại; việc ấy là 斥 (Xích), nghĩa là bác bỏ, bài xích, ruồng đuổi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ông chủ chợ đặt cái rìu (斤) lên bàn,"
+      },
+      {
+        "ref": "part2",
+        "text": "chấm (丶) một nét đỏ vào tên kẻ gian,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi xua tay, đuổi thẳng ra cổng, cấm quay lại;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là 斥 (Xích), nghĩa là bác bỏ, bài xích, ruồng đuổi."
       }
     ]
   },
@@ -10710,6 +10760,31 @@
       }
     ]
   },
+  "旋": {
+    "parts": [
+      "方",
+      "疋"
+    ],
+    "story": "Người lữ khách rẽ về một phía (方), bàn chân (疋) bước tới ngã ba thì khựng lại, anh xoay người, quay lui theo lối cũ, bụi đường cuốn theo gót; động tác ấy là 旋 (Toàn), nghĩa là quay, xoáy, trở lại.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người lữ khách rẽ về một phía (方),"
+      },
+      {
+        "ref": "part2",
+        "text": "bàn chân (疋) bước tới ngã ba thì khựng lại,"
+      },
+      {
+        "ref": "result",
+        "text": "anh xoay người, quay lui theo lối cũ, bụi đường cuốn theo gót;"
+      },
+      {
+        "ref": "result",
+        "text": "động tác ấy là 旋 (Toàn), nghĩa là quay, xoáy, trở lại."
+      }
+    ]
+  },
   "族": {
     "parts": [
       "方",
@@ -10732,6 +10807,56 @@
       {
         "ref": "result",
         "text": "con cháu cùng dòng dõi lần theo dấu ấy tụ về, gọi là họ, là tộc (族)."
+      }
+    ]
+  },
+  "既": {
+    "parts": [
+      "艮",
+      "无"
+    ],
+    "story": "Thầy bói gieo quẻ Cấn (艮) trước sân chùa, lắc đầu bảo không có (无) cách nào đổi khác, việc đã rồi, nước hắt đi không hốt lại được; chữ 既 (Kí) nghĩa là đã, đã xong, như câu đã già lại còn ham.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thầy bói gieo quẻ Cấn (艮) trước sân chùa,"
+      },
+      {
+        "ref": "part2",
+        "text": "lắc đầu bảo không có (无) cách nào đổi khác,"
+      },
+      {
+        "ref": "result",
+        "text": "việc đã rồi, nước hắt đi không hốt lại được;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 既 (Kí) nghĩa là đã, đã xong, như câu đã già lại còn ham."
+      }
+    ]
+  },
+  "旦": {
+    "parts": [
+      "日",
+      "一"
+    ],
+    "story": "Mặt trời (日) vừa nhô lên khỏi rặng tre, một (一) vạch hồng còn nằm ngang chân trời, gà gáy, người gánh nước ra giếng, sương còn đọng trên lá; khoảnh khắc ấy là 旦 (Đán), nghĩa là buổi sớm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mặt trời (日) vừa nhô lên khỏi rặng tre,"
+      },
+      {
+        "ref": "part2",
+        "text": "một (一) vạch hồng còn nằm ngang chân trời,"
+      },
+      {
+        "ref": "result",
+        "text": "gà gáy, người gánh nước ra giếng, sương còn đọng trên lá;"
+      },
+      {
+        "ref": "result",
+        "text": "khoảnh khắc ấy là 旦 (Đán), nghĩa là buổi sớm."
       }
     ]
   },
@@ -10760,6 +10885,31 @@
       }
     ]
   },
+  "旨": {
+    "parts": [
+      "匕",
+      "日"
+    ],
+    "story": "Bà múc cháo bằng chiếc thìa (匕) gỗ, đặt cả nồi dưới nắng (日) cho nóng, nếm một muỗng, vị ngọt đậm lan tới cổ, ai cũng khen ngon; chữ 旨 (Chỉ) nghĩa là ngon, cũng là ý chỉ, lời chỉ dụ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bà múc cháo bằng chiếc thìa (匕) gỗ,"
+      },
+      {
+        "ref": "part2",
+        "text": "đặt cả nồi dưới nắng (日) cho nóng,"
+      },
+      {
+        "ref": "result",
+        "text": "nếm một muỗng, vị ngọt đậm lan tới cổ, ai cũng khen ngon;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 旨 (Chỉ) nghĩa là ngon, cũng là ý chỉ, lời chỉ dụ."
+      }
+    ]
+  },
   "早": {
     "parts": [
       "日",
@@ -10778,6 +10928,81 @@
       {
         "ref": "result",
         "text": "khi trời mới tang tảng sáng; chữ 早 (Tảo) nghĩa là buổi sáng, sớm."
+      }
+    ]
+  },
+  "旬": {
+    "parts": [
+      "勹",
+      "日"
+    ],
+    "story": "Ông lão lấy sợi mây bao (勹) quanh cột gỗ, ngày (日) thắt một nút, đủ mười thì hết vòng, rồi ông lại đếm từ đầu, mùa màng theo đó mà tính; một vòng mười ngày là 旬 (Tuần), cũng là sự lặp lại, tuần tuổi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ông lão lấy sợi mây bao (勹) quanh cột gỗ,"
+      },
+      {
+        "ref": "part2",
+        "text": "ngày (日) thắt một nút, đủ mười thì hết vòng,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi ông lại đếm từ đầu, mùa màng theo đó mà tính;"
+      },
+      {
+        "ref": "result",
+        "text": "một vòng mười ngày là 旬 (Tuần), cũng là sự lặp lại, tuần tuổi."
+      }
+    ]
+  },
+  "旺": {
+    "parts": [
+      "日",
+      "玉"
+    ],
+    "story": "Nắng (日) đầu mùa trải vàng khắp vườn, cánh hoa bung như viên ngọc (玉) lấp lánh, khách nườm nượp vào xem, tiệm bán hết sạch trong buổi sáng; cảnh ấy là 旺 (Vượng), nghĩa là thịnh vượng, cũng là nở rộ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nắng (日) đầu mùa trải vàng khắp vườn,"
+      },
+      {
+        "ref": "part2",
+        "text": "cánh hoa bung như viên ngọc (玉) lấp lánh,"
+      },
+      {
+        "ref": "result",
+        "text": "khách nườm nượp vào xem, tiệm bán hết sạch trong buổi sáng;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy là 旺 (Vượng), nghĩa là thịnh vượng, cũng là nở rộ."
+      }
+    ]
+  },
+  "昆": {
+    "parts": [
+      "日",
+      "比"
+    ],
+    "story": "Dưới nắng (日) gắt, đàn kiến bò kín mặt đất, con nọ bì (比) con kia, xếp kín cả lối đi, thằng anh chỉ tay, gọi đứa em trai ra xem cho rõ; cảnh ấy là 昆 (Côn), nghĩa là nhiều nhung nhúc, cũng là em trai.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dưới nắng (日) gắt, đàn kiến bò kín mặt đất,"
+      },
+      {
+        "ref": "part2",
+        "text": "con nọ bì (比) con kia, xếp kín cả lối đi,"
+      },
+      {
+        "ref": "result",
+        "text": "thằng anh chỉ tay, gọi đứa em trai ra xem cho rõ;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy là 昆 (Côn), nghĩa là nhiều nhung nhúc, cũng là em trai."
       }
     ]
   },
@@ -10923,6 +11148,31 @@
       }
     ]
   },
+  "昧": {
+    "parts": [
+      "日",
+      "木"
+    ],
+    "story": "Nắng (日) chiều yếu dần sau rặng tre, bóng cây (木) rậm che kín cả khoảng sân, người ngồi đối diện chỉ hiện mờ mờ, không rõ mặt; cảnh tối tăm ấy là 昧 (Muội), cũng nói về kẻ ngu dốt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nắng (日) chiều yếu dần sau rặng tre,"
+      },
+      {
+        "ref": "part2",
+        "text": "bóng cây (木) rậm che kín cả khoảng sân,"
+      },
+      {
+        "ref": "result",
+        "text": "người ngồi đối diện chỉ hiện mờ mờ, không rõ mặt;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh tối tăm ấy là 昧 (Muội), cũng nói về kẻ ngu dốt."
+      }
+    ]
+  },
   "昨": {
     "parts": [
       "日",
@@ -10945,6 +11195,31 @@
       {
         "ref": "result",
         "text": "chữ 昨 (Tạc) nghĩa là hôm qua."
+      }
+    ]
+  },
+  "是": {
+    "parts": [
+      "日",
+      "疋"
+    ],
+    "story": "Quan huyện đặt tờ khai dưới nắng (日), bắt người bị cáo bước chân (疋) lên dấu phấn, vết chân khớp từng ngón, ông gật đầu, ghi vào sổ; chữ 是 (Thị) nghĩa là đúng, là phải, cũng dùng như chữ là.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Quan huyện đặt tờ khai dưới nắng (日),"
+      },
+      {
+        "ref": "part2",
+        "text": "bắt người bị cáo bước chân (疋) lên dấu phấn,"
+      },
+      {
+        "ref": "result",
+        "text": "vết chân khớp từng ngón, ông gật đầu, ghi vào sổ;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 是 (Thị) nghĩa là đúng, là phải, cũng dùng như chữ là."
       }
     ]
   },
@@ -11090,6 +11365,31 @@
       }
     ]
   },
+  "暇": {
+    "parts": [
+      "日",
+      "友"
+    ],
+    "story": "Trưa nắng (日) chang chang, cả xóm nghỉ tay, hai người bạn (友) kéo chiếu ngồi dưới gốc đa, rót trà, nhìn mây, chẳng ai nhắc tới việc đồng áng; lúc ấy là 暇 (Hạ), nghĩa là rảnh rỗi, cũng là thôi, nghỉ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trưa nắng (日) chang chang, cả xóm nghỉ tay,"
+      },
+      {
+        "ref": "part2",
+        "text": "hai người bạn (友) kéo chiếu ngồi dưới gốc đa,"
+      },
+      {
+        "ref": "result",
+        "text": "rót trà, nhìn mây, chẳng ai nhắc tới việc đồng áng;"
+      },
+      {
+        "ref": "result",
+        "text": "lúc ấy là 暇 (Hạ), nghĩa là rảnh rỗi, cũng là thôi, nghỉ."
+      }
+    ]
+  },
   "暗": {
     "parts": [
       "日",
@@ -11232,6 +11532,31 @@
       }
     ]
   },
+  "曽": {
+    "parts": [
+      "異",
+      "日"
+    ],
+    "story": "Tấm ảnh cũ khác (異) tấm ảnh mới chụp, cùng một ngày (日) mưa ở bến xe, tấm cũ mờ, người trong ảnh từng đứng đúng chỗ ấy; chữ 曽 (Tằng) nghĩa là đã từng, trước đây.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm ảnh cũ khác (異) tấm ảnh mới chụp,"
+      },
+      {
+        "ref": "part2",
+        "text": "cùng một ngày (日) mưa ở bến xe,"
+      },
+      {
+        "ref": "result",
+        "text": "tấm cũ mờ, người trong ảnh từng đứng đúng chỗ ấy;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 曽 (Tằng) nghĩa là đã từng, trước đây."
+      }
+    ]
+  },
   "替": {
     "parts": [
       "夫",
@@ -11357,6 +11682,56 @@
       }
     ]
   },
+  "朱": {
+    "parts": [
+      "丿",
+      "木"
+    ],
+    "story": "Người thợ cầm dao, phảy (丿) một nhát lên vỏ, thân cây (木) non rỉ ra giọt nhựa sẫm, ông lấy son quệt lên vết ấy, đỏ tươi như máu; màu ấy là 朱 (Chu), nghĩa là màu đỏ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người thợ cầm dao, phảy (丿) một nhát lên vỏ,"
+      },
+      {
+        "ref": "part2",
+        "text": "thân cây (木) non rỉ ra giọt nhựa sẫm,"
+      },
+      {
+        "ref": "result",
+        "text": "ông lấy son quệt lên vết ấy, đỏ tươi như máu;"
+      },
+      {
+        "ref": "result",
+        "text": "màu ấy là 朱 (Chu), nghĩa là màu đỏ."
+      }
+    ]
+  },
+  "朴": {
+    "parts": [
+      "木",
+      "卜"
+    ],
+    "story": "Ông lang bóc vỏ cây (木), phơi trên nong, rồi gieo quẻ bói (卜) xem thuốc có lành. Quẻ tốt, ông đem sắc, mùi hăng the, đắng nhẹ; vị thuốc ấy là 朴 (Phác), cũng nói người mộc mạc, chất phác.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ông lang bóc vỏ cây (木), phơi trên nong,"
+      },
+      {
+        "ref": "part2",
+        "text": "rồi gieo quẻ bói (卜) xem thuốc có lành."
+      },
+      {
+        "ref": "result",
+        "text": "Quẻ tốt, ông đem sắc, mùi hăng the, đắng nhẹ;"
+      },
+      {
+        "ref": "result",
+        "text": "vị thuốc ấy là 朴 (Phác), cũng nói người mộc mạc, chất phác."
+      }
+    ]
+  },
   "机": {
     "parts": [
       "木",
@@ -11379,6 +11754,56 @@
       {
         "ref": "result",
         "text": "chỗ ấy là công việc, chữ 机 (Kỷ), cũng là máy móc."
+      }
+    ]
+  },
+  "朽": {
+    "parts": [
+      "木",
+      "丂"
+    ],
+    "story": "Cây (木) đổ sau trận mưa, nằm chắn lối, khúc thân cong queo như nét 丂 (Khảo), lấy tay bóp, gỗ vụn ra như bùn, mùi ẩm xộc lên; thứ gỗ ấy là 朽 (Hủ), nghĩa là gỗ mục.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cây (木) đổ sau trận mưa, nằm chắn lối,"
+      },
+      {
+        "ref": "part2",
+        "text": "khúc thân cong queo như nét 丂 (Khảo),"
+      },
+      {
+        "ref": "result",
+        "text": "lấy tay bóp, gỗ vụn ra như bùn, mùi ẩm xộc lên;"
+      },
+      {
+        "ref": "result",
+        "text": "thứ gỗ ấy là 朽 (Hủ), nghĩa là gỗ mục."
+      }
+    ]
+  },
+  "杉": {
+    "parts": [
+      "木",
+      "彡"
+    ],
+    "story": "Bên bờ suối, cây (木) cao vươn thẳng, chùm lông dài (彡) rủ xuống như râu, người đi rừng nhận ra ngay giống thông ấy; chữ 杉 (Sam) nghĩa là cây sam, một loài giống cây thông.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bên bờ suối, cây (木) cao vươn thẳng,"
+      },
+      {
+        "ref": "part2",
+        "text": "chùm lông dài (彡) rủ xuống như râu,"
+      },
+      {
+        "ref": "result",
+        "text": "người đi rừng nhận ra ngay giống thông ấy;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 杉 (Sam) nghĩa là cây sam, một loài giống cây thông."
       }
     ]
   },
@@ -11553,6 +11978,56 @@
       }
     ]
   },
+  "析": {
+    "parts": [
+      "木",
+      "斤"
+    ],
+    "story": "Khúc gỗ (木) già nằm giữa sân, người thợ vung rìu (斤) bổ dọc, lưỡi thép tách đôi thớ gỗ, từng mảnh rời ra; động tác ấy là 析 (Tích), nghĩa là gỡ, tách, tẽ, chẻ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Khúc gỗ (木) già nằm giữa sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "người thợ vung rìu (斤) bổ dọc,"
+      },
+      {
+        "ref": "result",
+        "text": "lưỡi thép tách đôi thớ gỗ, từng mảnh rời ra;"
+      },
+      {
+        "ref": "result",
+        "text": "động tác ấy là 析 (Tích), nghĩa là gỡ, tách, tẽ, chẻ."
+      }
+    ]
+  },
+  "枕": {
+    "parts": [
+      "木",
+      "㓁"
+    ],
+    "story": "Đêm hè, chiếc gối gỗ (木) kê dưới đầu, tấm lưới (㓁) mắt nhỏ phủ lên, êm như võng, nằm xuống là nghe tiếng ve ngoài hiên; vật ấy là 枕 (Chẩm), nghĩa là cái gối đầu, cũng chỉ xương trong óc cá.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đêm hè, chiếc gối gỗ (木) kê dưới đầu,"
+      },
+      {
+        "ref": "part2",
+        "text": "tấm lưới (㓁) mắt nhỏ phủ lên, êm như võng,"
+      },
+      {
+        "ref": "result",
+        "text": "nằm xuống là nghe tiếng ve ngoài hiên;"
+      },
+      {
+        "ref": "result",
+        "text": "vật ấy là 枕 (Chẩm), nghĩa là cái gối đầu, cũng chỉ xương trong óc cá."
+      }
+    ]
+  },
   "枚": {
     "parts": [
       "木",
@@ -11653,6 +12128,31 @@
       }
     ]
   },
+  "某": {
+    "parts": [
+      "甘",
+      "木"
+    ],
+    "story": "Trong vườn, trái ngọt (甘) treo đầy cành, dưới gốc cây (木) già ông lão ngồi đợi, có người hỏi tên, ông chỉ đáp cho qua, chẳng nêu rõ ai; chữ 某 (Mỗ) là tiếng đệm dùng khi xưng hô, khi không muốn gọi đích danh.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trong vườn, trái ngọt (甘) treo đầy cành,"
+      },
+      {
+        "ref": "part2",
+        "text": "dưới gốc cây (木) già ông lão ngồi đợi,"
+      },
+      {
+        "ref": "result",
+        "text": "có người hỏi tên, ông chỉ đáp cho qua, chẳng nêu rõ ai;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 某 (Mỗ) là tiếng đệm dùng khi xưng hô, khi không muốn gọi đích danh."
+      }
+    ]
+  },
   "柔": {
     "parts": [
       "矛",
@@ -11724,6 +12224,31 @@
       }
     ]
   },
+  "核": {
+    "parts": [
+      "休",
+      "亠"
+    ],
+    "story": "Buổi trưa, bác nông dân nghỉ (休) gốc đào, đầu (亠) cúi xuống bổ quả, tách lớp cùi, bên trong là một hạt cứng, nhẵn bóng; phần ấy là 核 (Hạch), nghĩa là hạt, hột, nhân.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Buổi trưa, bác nông dân nghỉ (休) gốc đào,"
+      },
+      {
+        "ref": "part2",
+        "text": "đầu (亠) cúi xuống bổ quả, tách lớp cùi,"
+      },
+      {
+        "ref": "result",
+        "text": "bên trong là một hạt cứng, nhẵn bóng;"
+      },
+      {
+        "ref": "result",
+        "text": "phần ấy là 核 (Hạch), nghĩa là hạt, hột, nhân."
+      }
+    ]
+  },
   "根": {
     "parts": [
       "木",
@@ -11771,6 +12296,56 @@
       {
         "ref": "result",
         "text": "cái khuôn ấy chính là cách thức làm đồ, chữ 格 (Cách) nghĩa là cách thức."
+      }
+    ]
+  },
+  "桁": {
+    "parts": [
+      "木",
+      "行"
+    ],
+    "story": "Trong xưởng, thanh gỗ (木) dài được bào nhẵn, thợ cả bắc ngang hai hàng (行) cột, nó gánh cả mái nhà mà không oằn xuống; thanh ấy là 桁 (Hành), nghĩa là cái dầm gỗ, cũng chỉ cái cùm to.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trong xưởng, thanh gỗ (木) dài được bào nhẵn,"
+      },
+      {
+        "ref": "part2",
+        "text": "thợ cả bắc ngang hai hàng (行) cột,"
+      },
+      {
+        "ref": "result",
+        "text": "nó gánh cả mái nhà mà không oằn xuống;"
+      },
+      {
+        "ref": "result",
+        "text": "thanh ấy là 桁 (Hành), nghĩa là cái dầm gỗ, cũng chỉ cái cùm to."
+      }
+    ]
+  },
+  "桑": {
+    "parts": [
+      "友",
+      "木"
+    ],
+    "story": "Hai người bạn (友) hẹn nhau ra bờ ruộng, ngồi dưới gốc cây (木) hái lá, lá ấy nuôi tằm, cả làng quây quần bên rổ kén trắng; cây ấy là 桑 (Tang), nghĩa là cây dâu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Hai người bạn (友) hẹn nhau ra bờ ruộng,"
+      },
+      {
+        "ref": "part2",
+        "text": "ngồi dưới gốc cây (木) hái lá,"
+      },
+      {
+        "ref": "result",
+        "text": "lá ấy nuôi tằm, cả làng quây quần bên rổ kén trắng;"
+      },
+      {
+        "ref": "result",
+        "text": "cây ấy là 桑 (Tang), nghĩa là cây dâu."
       }
     ]
   },
@@ -11849,6 +12424,31 @@
       }
     ]
   },
+  "棚": {
+    "parts": [
+      "木",
+      "月"
+    ],
+    "story": "Gầm cầu thang, tấm gỗ (木) kê thành sàn, ánh trăng (月) lọt qua khe liếp, người trong nhà chất đồ lên đó, thành một cái gác nhỏ; cái gác ấy là 棚 (Bằng), nghĩa là gác, nhà rạp, cũng là đơn vị quân gồm mười bốn lính.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Gầm cầu thang, tấm gỗ (木) kê thành sàn,"
+      },
+      {
+        "ref": "part2",
+        "text": "ánh trăng (月) lọt qua khe liếp,"
+      },
+      {
+        "ref": "result",
+        "text": "người trong nhà chất đồ lên đó, thành một cái gác nhỏ;"
+      },
+      {
+        "ref": "result",
+        "text": "cái gác ấy là 棚 (Bằng), nghĩa là gác, nhà rạp, cũng là đơn vị quân gồm mười bốn lính."
+      }
+    ]
+  },
   "植": {
     "parts": [
       "木",
@@ -11871,6 +12471,31 @@
       {
         "ref": "result",
         "text": "những sinh vật mọc từ đất ấy gọi là thực vật, chữ 植 (Thực)."
+      }
+    ]
+  },
+  "椎": {
+    "parts": [
+      "木",
+      "隹"
+    ],
+    "story": "Cây gỗ (木) già được đẽo thành chày, chim đuôi ngắn (隹) đậu trên cành nhìn xuống, tiếng chày nện xuống cối đá thình thịch khắp xóm; động tác ấy là 椎 (Chuy), nghĩa là nện, đánh.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cây gỗ (木) già được đẽo thành chày,"
+      },
+      {
+        "ref": "part2",
+        "text": "chim đuôi ngắn (隹) đậu trên cành nhìn xuống,"
+      },
+      {
+        "ref": "result",
+        "text": "tiếng chày nện xuống cối đá thình thịch khắp xóm;"
+      },
+      {
+        "ref": "result",
+        "text": "động tác ấy là 椎 (Chuy), nghĩa là nện, đánh."
       }
     ]
   },
@@ -11921,6 +12546,31 @@
       {
         "ref": "result",
         "text": "chữ 極 (Cực) nghĩa là cực, tột cùng."
+      }
+    ]
+  },
+  "楼": {
+    "parts": [
+      "妹",
+      "米"
+    ],
+    "story": "Em gái (妹) tôi đứng trên bao gạo, hạt gạo (米) trắng rơi lả tả xuống sân, nó chỉ tay lên căn nhà cao hai tầng, đòi lên đó ngắm phố; căn nhà ấy là 楼 (Lâu), nghĩa là cái lầu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Em gái (妹) tôi đứng trên bao gạo,"
+      },
+      {
+        "ref": "part2",
+        "text": "hạt gạo (米) trắng rơi lả tả xuống sân,"
+      },
+      {
+        "ref": "result",
+        "text": "nó chỉ tay lên căn nhà cao hai tầng, đòi lên đó ngắm phố;"
+      },
+      {
+        "ref": "result",
+        "text": "căn nhà ấy là 楼 (Lâu), nghĩa là cái lầu."
       }
     ]
   },
@@ -12084,6 +12734,31 @@
       {
         "ref": "result",
         "text": "mắt nhìn kho thóc nhà người, trong lòng trào lên cơn ham muốn; chữ 欲 (Dục) nghĩa là ham muốn."
+      }
+    ]
+  },
+  "歓": {
+    "parts": [
+      "隹",
+      "欠"
+    ],
+    "story": "Con chim đuôi ngắn (隹) sà xuống sân chùa, đứa bé đang ngáp (欠) bỗng bật cười, cả nhà quây lại, tiếng nói rộn lên như ngày hội; niềm ấy là 歓 (Hoan), nghĩa là vui vẻ, mừng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con chim đuôi ngắn (隹) sà xuống sân chùa,"
+      },
+      {
+        "ref": "part2",
+        "text": "đứa bé đang ngáp (欠) bỗng bật cười,"
+      },
+      {
+        "ref": "result",
+        "text": "cả nhà quây lại, tiếng nói rộn lên như ngày hội;"
+      },
+      {
+        "ref": "result",
+        "text": "niềm ấy là 歓 (Hoan), nghĩa là vui vẻ, mừng."
       }
     ]
   },
@@ -12275,6 +12950,56 @@
       }
     ]
   },
+  "氾": {
+    "parts": [
+      "水",
+      "卩"
+    ],
+    "story": "Nước (水) từ triền dốc tràn xuống, vết nứt (卩) hằn trên đê, cả khúc đổ nhào, nước phủ trắng cánh đồng, mênh mông tới chân trời; cảnh ấy là 氾 (Phiếm), nghĩa là giàn giụa, mênh mông.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nước (水) từ triền dốc tràn xuống,"
+      },
+      {
+        "ref": "part2",
+        "text": "vết nứt (卩) hằn trên đê, cả khúc đổ nhào,"
+      },
+      {
+        "ref": "result",
+        "text": "nước phủ trắng cánh đồng, mênh mông tới chân trời;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy là 氾 (Phiếm), nghĩa là giàn giụa, mênh mông."
+      }
+    ]
+  },
+  "汁": {
+    "parts": [
+      "水",
+      "十"
+    ],
+    "story": "Mẹ vắt nắm rau, nước (水) chảy thành dòng, mười (十) loại rau củ bỏ chung nồi, lửa nhỏ, hương vị quyện vào nhau, sánh lại thành thứ nước ngọt; chất lỏng ấy là 汁 (Trấp), nghĩa là nhựa, chất lỏng, cũng là hoà hợp, giúp đỡ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mẹ vắt nắm rau, nước (水) chảy thành dòng,"
+      },
+      {
+        "ref": "part2",
+        "text": "mười (十) loại rau củ bỏ chung nồi,"
+      },
+      {
+        "ref": "result",
+        "text": "lửa nhỏ, hương vị quyện vào nhau, sánh lại thành thứ nước ngọt;"
+      },
+      {
+        "ref": "result",
+        "text": "chất lỏng ấy là 汁 (Trấp), nghĩa là nhựa, chất lỏng, cũng là hoà hợp, giúp đỡ."
+      }
+    ]
+  },
   "求": {
     "parts": [
       "水",
@@ -12347,6 +13072,31 @@
       {
         "ref": "result",
         "text": "chữ 汚 (Ô) nghĩa là bẩn thỉu."
+      }
+    ]
+  },
+  "江": {
+    "parts": [
+      "水",
+      "工"
+    ],
+    "story": "Mưa lớn, nước (水) dâng cao, chảy xiết, đoàn người thợ (工) đóng cọc, đắp bờ, dòng chảy mở rộng ra, tàu thuyền qua lại tấp nập; con ấy là 江 (Giang), nghĩa là sông lớn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mưa lớn, nước (水) dâng cao, chảy xiết,"
+      },
+      {
+        "ref": "part2",
+        "text": "đoàn người thợ (工) đóng cọc, đắp bờ,"
+      },
+      {
+        "ref": "result",
+        "text": "dòng chảy mở rộng ra, tàu thuyền qua lại tấp nập;"
+      },
+      {
+        "ref": "result",
+        "text": "con ấy là 江 (Giang), nghĩa là sông lớn."
       }
     ]
   },
@@ -12447,6 +13197,31 @@
       {
         "ref": "result",
         "text": "chữ 沈 (Trầm) nghĩa là chìm, lặn, ném xuống nước."
+      }
+    ]
+  },
+  "没": {
+    "parts": [
+      "水",
+      "殳"
+    ],
+    "story": "Chiều tối, nước (水) ở bến sông trở màu chì, một cây thù (殳) rơi khỏi thuyền, chìm nghỉm, mặt trời cũng lặn dần, cả khúc sông tối lại; cảnh ấy là 没 (Một), nghĩa là chìm mất, lặn, cũng là không.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chiều tối, nước (水) ở bến sông trở màu chì,"
+      },
+      {
+        "ref": "part2",
+        "text": "một cây thù (殳) rơi khỏi thuyền, chìm nghỉm,"
+      },
+      {
+        "ref": "result",
+        "text": "mặt trời cũng lặn dần, cả khúc sông tối lại;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy là 没 (Một), nghĩa là chìm mất, lặn, cũng là không."
       }
     ]
   },
@@ -12814,6 +13589,31 @@
       {
         "ref": "result",
         "text": "cả nhà ngồi rửa rau, rửa tay cho sạch; chữ 洗 (Tẩy) nghĩa là rửa."
+      }
+    ]
+  },
+  "津": {
+    "parts": [
+      "水",
+      "聿"
+    ],
+    "story": "Sớm mai, mặt nước (水) phẳng như tấm gương, ông đồ đặt cây bút (聿) xuống, ngồi ngắm, thuyền ghé sát bờ, người xuống bến gánh nước, tiếng cười rộn; chỗ ấy là 津 (Tân), nghĩa là bờ, bến nước, cũng là gần, ven.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sớm mai, mặt nước (水) phẳng như tấm gương,"
+      },
+      {
+        "ref": "part2",
+        "text": "ông đồ đặt cây bút (聿) xuống, ngồi ngắm,"
+      },
+      {
+        "ref": "result",
+        "text": "thuyền ghé sát bờ, người xuống bến gánh nước, tiếng cười rộn;"
+      },
+      {
+        "ref": "result",
+        "text": "chỗ ấy là 津 (Tân), nghĩa là bờ, bến nước, cũng là gần, ven."
       }
     ]
   },
