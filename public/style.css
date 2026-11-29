@@ -166,6 +166,11 @@ button {
   background: var(--accent-soft);
 }
 
+.ghost-btn.active {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
 .icon-btn {
   width: 38px;
   padding: 0;
@@ -828,15 +833,39 @@ button {
 }
 
 /* ============================================================
-   Detail panel
+   Right rail: detail panel + view 1→3 (docked)
    ============================================================ */
-.detail-panel {
+.right-rail {
   position: absolute;
   top: 18px;
   right: 18px;
+  bottom: 18px;
   z-index: 50;
-  width: 300px;
-  max-height: calc(100% - 36px);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: clamp(300px, 26vw, 370px);
+  pointer-events: none;
+}
+
+.right-rail > * {
+  pointer-events: auto;
+}
+
+.right-rail.has-triple .detail-panel {
+  flex: 0 1 auto;
+  max-height: 46%;
+}
+
+/* ============================================================
+   Detail panel
+   ============================================================ */
+.detail-panel {
+  position: relative;
+  flex: 0 1 auto;
+  min-height: 0;
+  width: 100%;
+  max-height: 100%;
   overflow-y: auto;
   padding: 20px;
   background: var(--bg-elev);
@@ -1237,13 +1266,17 @@ button {
     width: 80px;
   }
 
-  .detail-panel {
+  .right-rail {
     top: auto;
     bottom: 12px;
     right: 12px;
     left: 12px;
     width: auto;
-    max-height: 46%;
+    max-height: 62%;
+  }
+
+  .right-rail.has-triple .detail-panel {
+    max-height: 40%;
   }
 
   .statusbar {
@@ -1458,17 +1491,105 @@ button {
 }
 
 /* ============================================================
-   Triple modal — Học 1 được 3
+   Triple view — Học 1 được 3 (docked dưới detail panel)
    ============================================================ */
-.triple-panel {
-  width: min(820px, 94vw);
+.triple-view {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-height: 0;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  animation: panelIn 0.25s var(--ease-out);
+}
+
+.triple-head {
+  padding: 10px 12px;
+}
+
+.triple-head h2 {
+  font-size: 14px;
+}
+
+.triple-view .modal-search {
+  margin: 0 12px 10px;
+}
+
+.triple-view .triple-sugs {
+  padding: 0 12px 8px;
 }
 
 .triple-body {
   flex: 1;
-  min-height: 260px;
+  min-height: 0;
   overflow-y: auto;
   padding: 4px 16px 16px;
+}
+
+/* Trong dock hẹp: 3 thẻ xếp hàng gọn lại, graph cuộn ngang. */
+.triple-view .triple-body {
+  padding: 4px 12px 12px;
+}
+
+.triple-view .triple-formula {
+  flex-wrap: nowrap;
+  gap: 4px;
+  align-items: stretch;
+  padding: 6px 0 10px;
+}
+
+.triple-view .t-card {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: none;
+  padding: 8px 4px 6px;
+  gap: 4px;
+}
+
+.triple-view .t-char {
+  width: 46px;
+  height: 46px;
+  border-width: 2px;
+  border-radius: 10px;
+  font-size: 24px;
+}
+
+.triple-view .t-name {
+  flex-wrap: wrap;
+  justify-content: center;
+  font-size: 10.5px;
+  gap: 3px;
+}
+
+.triple-view .t-meaning {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 9.5px;
+  line-height: 1.4;
+}
+
+.triple-view .t-learned {
+  padding: 2px 6px;
+  font-size: 9px;
+  border-width: 1px;
+}
+
+.triple-view .t-op {
+  align-self: center;
+  font-size: 14px;
+}
+
+.triple-view .t-graph {
+  overflow-x: auto;
+}
+
+.triple-view .t-graph-svg {
+  min-width: 520px;
 }
 
 .triple-formula {

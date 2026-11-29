@@ -242,6 +242,7 @@ export function createTripleTab(deps) {
   const tab = {
     open,
     openFor,
+    follow,
     close,
     isOpen,
     canAnalyze,
@@ -631,7 +632,7 @@ export function createTripleTab(deps) {
       return;
     }
 
-    // Chế độ xem: đoạn văn thu gọn/mở rộng + storyboard luôn hiển thị.
+    // Chế độ xem: đoạn văn thu gọn/mở rộng + graph liên kết luôn hiển thị.
     box.innerHTML = `
       <div class="t-story-head">
         <h3>Truyện ghi nhớ</h3>
@@ -798,9 +799,9 @@ export function createTripleTab(deps) {
       return;
     }
 
-    el.story.hidden = false;
+    el.story.hidden = !result.pair;
     renderFormula(result);
-    renderStory(result);
+    if (result.pair) renderStory(result);
     renderChips();
   }
 
@@ -967,7 +968,8 @@ export function createTripleTab(deps) {
     el.status.textContent = text;
   }
 
-  async function open() {
+  async function open(options = {}) {
+    const focus = options.focus !== false;
     if (!deps.getData()) {
       el.modal.hidden = false;
       setStatus("Dữ liệu chưa tải xong — thử lại trong giây lát.");
@@ -980,16 +982,26 @@ export function createTripleTab(deps) {
     editing = false;
     expanded = false;
 
-    if (!current) {
-      const center = deps.currentCenter();
-      if (center && (findPair(center) || stories[center])) current = center;
-      else openRandom();
-    } else {
-      current = deps.getData().kanji[current] ? current : randomChar();
-    }
+    // Mở dock thì bám theo chữ đang xem trên sơ đồ.
+    const center = deps.currentCenter();
+    current = center && deps.getData().kanji[center] ? center : randomChar();
 
     render();
-    el.search.focus();
+    if (focus) el.search.focus();
+  }
+
+  // Dock đang mở: đổi nội dung theo chữ vừa click trên sơ đồ.
+  function follow(ch) {
+    if (!isOpen() || !ch) return;
+    if (!deps.getData() || !deps.getData().kanji[ch]) return;
+    if (ch === current) return;
+    el.sugs.hidden = true;
+    setStatus("");
+    editing = false;
+    expanded = false;
+    current = ch;
+    el.search.value = "";
+    render();
   }
 
   // Mở tab cho đúng 1 chữ (dùng từ menu chuột phải).

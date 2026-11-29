@@ -4,3 +4,4 @@
 2026-11-29  done  Thay storyboard bằng graph liên kết dựng từ story: 2 node chữ phần + node chữ ghép, cạnh có nhãn nhịp truyện, mũi tên đứt nét thể hiện thứ tự kể, nhịp kết quả đặt dưới chữ ghép; render thử bằng QuickLook với dữ liệu 貼/眠 để kiểm tra bố cục.
 2026-11-29  done  Graph đa lớp tối đa 4 lớp: thêm truyện 宗/崇 (崇 = 山 + 宗, 宗 = 宀 + 示) và test layout 4 lớp với chuỗi 答 ← 竹 + 合 ← 人 + 号 ← 口 + 一; node hiển thị nghĩa, dừng tách ở lớp 4; căn giữa cây; render QuickLook kiểm tra 崇/眠/答.
 2026-11-29  done  Hàng "Các mẫu sample": tối đa 10 chip, chọn đại diện theo kiểu kết hợp (độ sâu tách + cấp 2 phần), giữ nguyên thứ tự, chỉ highlight chip đang xem, phần dư thay bằng "…".
+2026-11-29  done  Chuyển view 1→3 thành docked dưới detailPanel: không tự mở khi click chữ, mở từ menu chuột phải/nút, × để đóng, chữ click khi đang mở thì view cập nhật theo; lưu tripleOpen vào ui_setting, khôi phục khi tải lại trang.

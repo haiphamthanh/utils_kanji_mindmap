@@ -46,6 +46,7 @@ const dom = {
   themeBtn: document.getElementById("themeBtn"),
   historyBtn: document.getElementById("historyBtn"),
   detailPanel: document.getElementById("detailPanel"),
+  rightRail: document.getElementById("rightRail"),
   tooltip: document.getElementById("tooltip"),
   emptyState: document.getElementById("emptyState"),
   breadcrumb: document.getElementById("breadcrumb"),
@@ -86,6 +87,7 @@ const state = {
   hidden: new Set(),
   showAll: false,
   blockWheelZoom: false,
+  tripleOpen: false,
   pinnedId: null,
   selectedId: null,
   path: [],
@@ -127,7 +129,6 @@ const tripleTab = createTripleTab({
   currentCenter: () => state.center,
   onContextMenu: (ch, x, y) => openContextMenu(ch, x, y),
   onOpenMap: (ch) => {
-    closeTriple();
     selectKanji(ch);
   },
 });
@@ -172,6 +173,9 @@ async function init() {
   state.center = start;
   addHistory(start);
   await renderCurrent({ animate: true, fit: false, push: false });
+
+  // Khôi phục view 1→3 nếu lần trước đang mở (setting lưu server-side).
+  if (state.tripleOpen) await openTriple({ focus: false });
 
   if (Number.isFinite(ui.scale)) {
     viewport.setTransform(ui.scale, ui.tx || 0, ui.ty || 0);
@@ -583,6 +587,9 @@ function renderDetailPanel(id) {
   if (hideBtn) {
     hideBtn.addEventListener("click", () => toggleHidden(id));
   }
+
+  // View 1→3 đang mở thì luôn bám theo chữ vừa chọn.
+  if (tripleTab.isOpen()) tripleTab.follow(id);
 }
 
 // =============================================================
@@ -750,6 +757,10 @@ function applyUISettings(ui) {
     state.blockWheelZoom = ui.blockWheelZoom;
     dom.wheelToggle.checked = ui.blockWheelZoom;
   }
+
+  if (typeof ui.tripleOpen === "boolean") {
+    state.tripleOpen = ui.tripleOpen;
+  }
 }
 
 function currentUISettings() {
@@ -765,6 +776,7 @@ function currentUISettings() {
     theme: document.documentElement.dataset.theme || "dark",
     showAll: state.showAll,
     blockWheelZoom: state.blockWheelZoom,
+    tripleOpen: state.tripleOpen,
   };
 }
 
@@ -962,14 +974,11 @@ function wireToolbar() {
     if (e.target.dataset.close) closeList();
   });
 
-  dom.tripleBtn.addEventListener("click", () => {
+  dom.tripleBtn.addEventListener("click", async () => {
     if (tripleTab.isOpen()) closeTriple();
-    else tripleTab.open();
+    else await openTriple();
   });
   dom.tripleClose.addEventListener("click", closeTriple);
-  dom.tripleModal.addEventListener("click", (e) => {
-    if (e.target.dataset.close) closeTriple();
-  });
   dom.listSearch.addEventListener("input", renderList);
   dom.listFav.addEventListener("click", () => {
     state.listFavOnly = !state.listFavOnly;
@@ -1104,7 +1113,31 @@ function closeList() {
 }
 
 function closeTriple() {
-  if (tripleTab.isOpen()) tripleTab.close();
+  if (!tripleTab.isOpen()) return;
+  tripleTab.close();
+  state.tripleOpen = false;
+  syncTripleRail();
+  scheduleSaveUI();
+}
+
+async function openTriple(options = {}) {
+  await tripleTab.open(options);
+  state.tripleOpen = tripleTab.isOpen();
+  syncTripleRail();
+  scheduleSaveUI();
+}
+
+async function openTripleFor(id) {
+  await tripleTab.openFor(id);
+  state.tripleOpen = tripleTab.isOpen();
+  syncTripleRail();
+  scheduleSaveUI();
+}
+
+function syncTripleRail() {
+  const open = tripleTab.isOpen();
+  dom.rightRail.classList.toggle("has-triple", open);
+  dom.tripleBtn.classList.toggle("active", open);
 }
 
 function renderList() {
@@ -1299,7 +1332,7 @@ function openContextMenu(id, x, y) {
       label: "Phân tích — Học 1 được 3",
       hint: "A + B = C",
       disabled: !tripleTab.canAnalyze(id),
-      action: () => tripleTab.openFor(id),
+      action: () => openTripleFor(id),
     },
     { sep: true },
     {
@@ -1339,7 +1372,7 @@ function openViewContextMenu(x, y) {
     {
       label: "Phân tích chữ trung tâm",
       hint: state.center || "",
-      action: () => tripleTab.openFor(state.center),
+      action: () => openTripleFor(state.center),
     },
     { sep: true },
     { label: "Danh sách Kanji", action: openList },
@@ -1570,10 +1603,6 @@ function wireKeyboard() {
       }
       if (pad && pad.isOpen()) {
         closeHandwriting();
-        return;
-      }
-      if (!dom.tripleModal.hidden) {
-        closeTriple();
         return;
       }
       if (!dom.listModal.hidden) {
