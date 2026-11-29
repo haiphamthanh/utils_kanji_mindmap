@@ -90,3 +90,4 @@
 2026-11-29  done  Batch-086 Rad (16 truyện) validate pass + merge; tổng 1354 truyện.
 2026-11-29  done  HOÀN TẤT: 1362/1362 truyện cho toàn bộ chữ tách được 2 phần (87 batch, validator pass); readme + log cập nhật, commit chốt.
 2026-11-29  done  Dựng pipeline parts cho 638 chữ chưa phân tích (nguồn dữ liệu không tách được 2 phần); pilot 6 parts pass; giao 3 agent biên soạn đợt đầu.
+2026-11-29  done  Biên soạn parts p001-p003 (60 chữ) validate pass + merge; thêm candidates cho 33 batch; giao agent p004-p006.
