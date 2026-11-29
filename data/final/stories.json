@@ -462,6 +462,31 @@
       }
     ]
   },
+  "仁": {
+    "parts": [
+      "人",
+      "二"
+    ],
+    "story": "Người (人) nghèo nép dưới mái chùa, hai (二) bàn tay run run bưng bát cơm, người áo rách nhường phần mình cho bạn đang ốm; tấm lòng ấy là 仁 (Nhân), nghĩa là lòng thương người.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) nghèo nép dưới mái chùa,"
+      },
+      {
+        "ref": "part2",
+        "text": "hai (二) bàn tay run run bưng bát cơm,"
+      },
+      {
+        "ref": "result",
+        "text": "người áo rách nhường phần mình cho bạn đang ốm;"
+      },
+      {
+        "ref": "result",
+        "text": "tấm lòng ấy là 仁 (Nhân), nghĩa là lòng thương người."
+      }
+    ]
+  },
   "今": {
     "parts": [
       "人",
@@ -1215,6 +1240,31 @@
       {
         "ref": "result",
         "text": "bao năm không đổi, cả làng đem việc lớn giao cho; chữ 信 (Tín) nghĩa là tin tưởng, lòng tin."
+      }
+    ]
+  },
+  "俳": {
+    "parts": [
+      "人",
+      "非"
+    ],
+    "story": "Người (人) khách đứng trước hai cánh cửa, bên nào cũng không phải (非) lối mình muốn, chân nhấc lên rồi lại hạ xuống, mắt liếc qua lại; dáng điệu ấy là 俳 (Bài), nghĩa là do dự, phân vân.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) khách đứng trước hai cánh cửa,"
+      },
+      {
+        "ref": "part2",
+        "text": "bên nào cũng không phải (非) lối mình muốn,"
+      },
+      {
+        "ref": "result",
+        "text": "chân nhấc lên rồi lại hạ xuống, mắt liếc qua lại;"
+      },
+      {
+        "ref": "result",
+        "text": "dáng điệu ấy là 俳 (Bài), nghĩa là do dự, phân vân."
       }
     ]
   },
@@ -3127,6 +3177,31 @@
       }
     ]
   },
+  "后": {
+    "parts": [
+      "厂",
+      "口"
+    ],
+    "story": "Sườn núi (厂) dựng đứng sau làng, một cái miệng (口) hang nằm khuất trong vách, dân làng giấu lương thực tận phía sau, không ai thấy; chỗ khuất ấy là 后 (Hậu), nghĩa là sau, phía sau, cũng chỉ hoàng hậu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sườn núi (厂) dựng đứng sau làng,"
+      },
+      {
+        "ref": "part2",
+        "text": "một cái miệng (口) hang nằm khuất trong vách,"
+      },
+      {
+        "ref": "result",
+        "text": "dân làng giấu lương thực tận phía sau, không ai thấy;"
+      },
+      {
+        "ref": "result",
+        "text": "chỗ khuất ấy là 后 (Hậu), nghĩa là sau, phía sau, cũng chỉ hoàng hậu."
+      }
+    ]
+  },
   "向": {
     "parts": [
       "史",
@@ -3442,6 +3517,31 @@
       {
         "ref": "result",
         "text": "nhà có ai không, tôi muốn hỏi thăm; chữ 問 (Vấn) nghĩa là hỏi, tra xét, hỏi thăm."
+      }
+    ]
+  },
+  "善": {
+    "parts": [
+      "羊",
+      "口"
+    ],
+    "story": "Con dê (羊) hiền cúi xuống bãi cỏ, miệng (口) nhai chậm, không tranh cỏ với ai, ai dắt đi đâu cũng lững thững theo, mắt nhìn rất hiền; nết ấy là 善 (Thiện), nghĩa là thiện, lành, cũng chỉ người tài giỏi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con dê (羊) hiền cúi xuống bãi cỏ,"
+      },
+      {
+        "ref": "part2",
+        "text": "miệng (口) nhai chậm, không tranh cỏ với ai,"
+      },
+      {
+        "ref": "result",
+        "text": "ai dắt đi đâu cũng lững thững theo, mắt nhìn rất hiền;"
+      },
+      {
+        "ref": "result",
+        "text": "nết ấy là 善 (Thiện), nghĩa là thiện, lành, cũng chỉ người tài giỏi."
       }
     ]
   },
@@ -4406,6 +4506,31 @@
       }
     ]
   },
+  "孝": {
+    "parts": [
+      "老",
+      "子"
+    ],
+    "story": "Người già (老) lưng còng ngồi bên hiên, đứa con (子) bưng bát cháo nóng, quỳ xuống, đút từng thìa, lau miệng cho mẹ rồi mới đi làm; việc ấy là 孝 (Hiếu), tức lòng biết ơn cha mẹ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người già (老) lưng còng ngồi bên hiên,"
+      },
+      {
+        "ref": "part2",
+        "text": "đứa con (子) bưng bát cháo nóng, quỳ xuống,"
+      },
+      {
+        "ref": "result",
+        "text": "đút từng thìa, lau miệng cho mẹ rồi mới đi làm;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là 孝 (Hiếu), tức lòng biết ơn cha mẹ."
+      }
+    ]
+  },
   "季": {
     "parts": [
       "禾",
@@ -4911,6 +5036,31 @@
       }
     ]
   },
+  "射": {
+    "parts": [
+      "身",
+      "寸"
+    ],
+    "story": "Người thợ săn đứng thẳng thân (身), đo một tấc (寸) gió rồi buông dây nỏ, mũi tên lao đi, cắm giữa hồng tâm tấm bia; động tác ấy là 射 (Xạ), nghĩa là bắn tên, bắn nỏ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người thợ săn đứng thẳng thân (身),"
+      },
+      {
+        "ref": "part2",
+        "text": "đo một tấc (寸) gió rồi buông dây nỏ,"
+      },
+      {
+        "ref": "result",
+        "text": "mũi tên lao đi, cắm giữa hồng tâm tấm bia;"
+      },
+      {
+        "ref": "result",
+        "text": "động tác ấy là 射 (Xạ), nghĩa là bắn tên, bắn nỏ."
+      }
+    ]
+  },
   "尊": {
     "parts": [
       "八",
@@ -4983,6 +5133,31 @@
       {
         "ref": "result",
         "text": "chữ 少 (Thiểu) nghĩa là kém, không đủ, ít ỏi."
+      }
+    ]
+  },
+  "尺": {
+    "parts": [
+      "尸",
+      "八"
+    ],
+    "story": "Tấm ván dài như thân người nằm (尸), người thợ mộc xoè tám (八) gang tay ra đo, cắt đúng mười tấc, mép ván thẳng không lệch; cây đo ấy là 尺 (Xích), tức cái thước.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm ván dài như thân người nằm (尸),"
+      },
+      {
+        "ref": "part2",
+        "text": "người thợ mộc xoè tám (八) gang tay ra đo,"
+      },
+      {
+        "ref": "result",
+        "text": "cắt đúng mười tấc, mép ván thẳng không lệch;"
+      },
+      {
+        "ref": "result",
+        "text": "cây đo ấy là 尺 (Xích), tức cái thước."
       }
     ]
   },
@@ -5104,6 +5279,31 @@
       {
         "ref": "result",
         "text": "rồi gian nhà dựng lên che mưa nắng cho cả dòng họ; chữ 屋 (Ốc) nghĩa là nhà, mui xe."
+      }
+    ]
+  },
+  "展": {
+    "parts": [
+      "尸",
+      "廾"
+    ],
+    "story": "Tấm vải phủ hình nhân nằm (尸), hai bàn tay chắp lại (廾) kéo căng ra, trải rộng trên sàn gỗ, từng nếp gấp mở phẳng; việc ấy là 展 (Triển), nghĩa là mở ra, trải ra, cũng là triển lãm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm vải phủ hình nhân nằm (尸),"
+      },
+      {
+        "ref": "part2",
+        "text": "hai bàn tay chắp lại (廾) kéo căng ra,"
+      },
+      {
+        "ref": "result",
+        "text": "trải rộng trên sàn gỗ, từng nếp gấp mở phẳng;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là 展 (Triển), nghĩa là mở ra, trải ra, cũng là triển lãm."
       }
     ]
   },
@@ -5400,6 +5600,31 @@
       {
         "ref": "result",
         "text": "chữ 幅 (Phúc) nghĩa là khổ rộng của vải, cũng là bức, tấm để đếm vải."
+      }
+    ]
+  },
+  "幕": {
+    "parts": [
+      "暮",
+      "巾"
+    ],
+    "story": "Buổi chiều tối (暮) buông xuống rạp hát, tấm khăn (巾) lớn được kéo ngang sân khấu, che kín cả đoàn diễn đang sửa soạn phía sau; tấm ấy là 幕 (Mạc), tức cái màn che, cũng chỉ mặt trái đồng tiền.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Buổi chiều tối (暮) buông xuống rạp hát,"
+      },
+      {
+        "ref": "part2",
+        "text": "tấm khăn (巾) lớn được kéo ngang sân khấu,"
+      },
+      {
+        "ref": "result",
+        "text": "che kín cả đoàn diễn đang sửa soạn phía sau;"
+      },
+      {
+        "ref": "result",
+        "text": "tấm ấy là 幕 (Mạc), tức cái màn che, cũng chỉ mặt trái đồng tiền."
       }
     ]
   },
@@ -10101,6 +10326,31 @@
       }
     ]
   },
+  "独": {
+    "parts": [
+      "犬",
+      "虫"
+    ],
+    "story": "Con chó (犬) hoang ngồi bên gốc cây, lũ sâu bọ (虫) bò qua chân nó, nó ngồi im, chỉ có một mình giữa bãi cỏ; cảnh lẻ loi ấy là 独 (Độc), nghĩa là một mình, cũng là tên một giống vượn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con chó (犬) hoang ngồi bên gốc cây,"
+      },
+      {
+        "ref": "part2",
+        "text": "lũ sâu bọ (虫) bò qua chân nó,"
+      },
+      {
+        "ref": "result",
+        "text": "nó ngồi im, chỉ có một mình giữa bãi cỏ;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh lẻ loi ấy là 独 (Độc), nghĩa là một mình, cũng là tên một giống vượn."
+      }
+    ]
+  },
   "猫": {
     "parts": [
       "犬",
@@ -10644,6 +10894,31 @@
       }
     ]
   },
+  "益": {
+    "parts": [
+      "八",
+      "皿"
+    ],
+    "story": "Tám (八) người khách ngồi quây quần, mẹ bưng mâm (皿) cơm ra, xới thêm chén nữa, nồi cơm vơi mà bàn ăn vẫn đầy; phần thêm vào ấy là 益 (Ích), nghĩa là thêm nhiều lên, ích lợi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tám (八) người khách ngồi quây quần,"
+      },
+      {
+        "ref": "part2",
+        "text": "mẹ bưng mâm (皿) cơm ra, xới thêm chén nữa,"
+      },
+      {
+        "ref": "result",
+        "text": "nồi cơm vơi mà bàn ăn vẫn đầy;"
+      },
+      {
+        "ref": "result",
+        "text": "phần thêm vào ấy là 益 (Ích), nghĩa là thêm nhiều lên, ích lợi."
+      }
+    ]
+  },
   "盗": {
     "parts": [
       "次",
@@ -10808,6 +11083,31 @@
       {
         "ref": "result",
         "text": "dùng chữ miên (眠) để mô tả giấc ngủ dài miên man"
+      }
+    ]
+  },
+  "眼": {
+    "parts": [
+      "目",
+      "艮"
+    ],
+    "story": "Con mắt (目) trên khuôn mặt, như quẻ Cấn (艮) nằm yên trên núi, mí khép lại che quả cầu nhỏ xíu; bộ phận để nhìn ấy là 眼 (Nhãn), tức cái mắt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con mắt (目) trên khuôn mặt,"
+      },
+      {
+        "ref": "part2",
+        "text": "như quẻ Cấn (艮) nằm yên trên núi,"
+      },
+      {
+        "ref": "result",
+        "text": "mí khép lại che quả cầu nhỏ xíu;"
+      },
+      {
+        "ref": "result",
+        "text": "bộ phận để nhìn ấy là 眼 (Nhãn), tức cái mắt."
       }
     ]
   },
@@ -11783,6 +12083,31 @@
       }
     ]
   },
+  "紀": {
+    "parts": [
+      "糸",
+      "己"
+    ],
+    "story": "Cuộn tơ (糸) rối tung trong sọt, chính mình (己) kiên nhẫn gỡ từng nút, sợi chỉ dài dần, mười hai năm sau mới se xong một vòng; việc gỡ rối, giữ nếp ấy là 紀 (Kỉ), nghĩa là gỡ mối rối, kỷ cương.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cuộn tơ (糸) rối tung trong sọt,"
+      },
+      {
+        "ref": "part2",
+        "text": "chính mình (己) kiên nhẫn gỡ từng nút,"
+      },
+      {
+        "ref": "result",
+        "text": "sợi chỉ dài dần, mười hai năm sau mới se xong một vòng;"
+      },
+      {
+        "ref": "result",
+        "text": "việc gỡ rối, giữ nếp ấy là 紀 (Kỉ), nghĩa là gỡ mối rối, kỷ cương."
+      }
+    ]
+  },
   "紅": {
     "parts": [
       "糸",
@@ -12396,6 +12721,31 @@
       }
     ]
   },
+  "肥": {
+    "parts": [
+      "肉",
+      "己"
+    ],
+    "story": "Miếng thịt (肉) để lâu trong chạn, chính mình (己) ăn hết phần của người khác, mấy tháng sau bụng tròn vo, áo cũ chật đi; thân hình ấy là 肥 (Phì), nghĩa là béo.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Miếng thịt (肉) để lâu trong chạn,"
+      },
+      {
+        "ref": "part2",
+        "text": "chính mình (己) ăn hết phần của người khác,"
+      },
+      {
+        "ref": "result",
+        "text": "mấy tháng sau bụng tròn vo, áo cũ chật đi;"
+      },
+      {
+        "ref": "result",
+        "text": "thân hình ấy là 肥 (Phì), nghĩa là béo."
+      }
+    ]
+  },
   "肩": {
     "parts": [
       "戶",
@@ -12568,6 +12918,31 @@
       {
         "ref": "result",
         "text": "khoảng hai bên ngực ấy là sườn, chữ 脇 (Hiếp), còn có nghĩa bức hiếp."
+      }
+    ]
+  },
+  "脈": {
+    "parts": [
+      "肉",
+      "作"
+    ],
+    "story": "Dưới lớp thịt (肉) ở cổ tay, sợi dây máu tự làm (作) nên nhịp đập, từng đợt nối liền nhau, đập đều dưới ngón tay thầy thuốc; sợi ấy là 脈 (Mạch), tức mạch máu, thớ gân.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dưới lớp thịt (肉) ở cổ tay,"
+      },
+      {
+        "ref": "part2",
+        "text": "sợi dây máu tự làm (作) nên nhịp đập,"
+      },
+      {
+        "ref": "result",
+        "text": "từng đợt nối liền nhau, đập đều dưới ngón tay thầy thuốc;"
+      },
+      {
+        "ref": "result",
+        "text": "sợi ấy là 脈 (Mạch), tức mạch máu, thớ gân."
       }
     ]
   },
@@ -13102,6 +13477,31 @@
       {
         "ref": "result",
         "text": "chữ 術 (Thuật) nghĩa là kỹ thuật, học thuật, phương pháp."
+      }
+    ]
+  },
+  "衛": {
+    "parts": [
+      "行",
+      "韋"
+    ],
+    "story": "Người lính đi (行) vòng quanh thành, khoác tấm da thuộc (韋) dày, tay cầm giáo, đứng suốt đêm trước cổng, không ai vào được; việc canh gác ấy là 衛 (Vệ), nghĩa là bảo vệ, phòng giữ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người lính đi (行) vòng quanh thành,"
+      },
+      {
+        "ref": "part2",
+        "text": "khoác tấm da thuộc (韋) dày, tay cầm giáo,"
+      },
+      {
+        "ref": "result",
+        "text": "đứng suốt đêm trước cổng, không ai vào được;"
+      },
+      {
+        "ref": "result",
+        "text": "việc canh gác ấy là 衛 (Vệ), nghĩa là bảo vệ, phòng giữ."
       }
     ]
   },
