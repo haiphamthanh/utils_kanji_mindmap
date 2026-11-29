@@ -31888,6 +31888,31 @@
       }
     ]
   },
+  "頓": {
+    "parts": [
+      "屯",
+      "頁"
+    ],
+    "story": "Đống đất (屯) chắn ngang đường làng, tài xế mở trang giấy (頁) lệnh cấm. Anh đọc xong, tắt máy, ngồi chờ ngoài quán nước bên lề, đoàn xe nối đuôi phía sau. Cảnh tắc đường ấy là 頓 (Đốn), nghĩa là ngưng lại, dừng lại, cũng là đình đốn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đống đất (屯) chắn ngang đường làng,"
+      },
+      {
+        "ref": "part2",
+        "text": "tài xế mở trang giấy (頁) lệnh cấm."
+      },
+      {
+        "ref": "result",
+        "text": "Anh đọc xong, tắt máy, ngồi chờ ngoài quán nước bên lề, đoàn xe nối đuôi phía sau."
+      },
+      {
+        "ref": "result",
+        "text": "Cảnh tắc đường ấy là 頓 (Đốn), nghĩa là ngưng lại, dừng lại, cũng là đình đốn."
+      }
+    ]
+  },
   "領": {
     "parts": [
       "今",
@@ -32055,6 +32080,31 @@
       }
     ]
   },
+  "顧": {
+    "parts": [
+      "雇",
+      "頁"
+    ],
+    "story": "Con chim (雇) đậu trên bậu cửa sổ, nghiêng đầu nhìn trang giấy (頁) trên bàn. Người ngồi bên nghe tiếng vỗ cánh, ngoảnh lại thì chỉ còn cái bóng bay qua mái. Động tác ngoái nhìn ấy là 顧 (Cố), nghĩa là ngoảnh lại, ngoái nhìn, đoái.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con chim (雇) đậu trên bậu cửa sổ,"
+      },
+      {
+        "ref": "part2",
+        "text": "nghiêng đầu nhìn trang giấy (頁) trên bàn."
+      },
+      {
+        "ref": "result",
+        "text": "Người ngồi bên nghe tiếng vỗ cánh, ngoảnh lại thì chỉ còn cái bóng bay qua mái."
+      },
+      {
+        "ref": "result",
+        "text": "Động tác ngoái nhìn ấy là 顧 (Cố), nghĩa là ngoảnh lại, ngoái nhìn, đoái."
+      }
+    ]
+  },
   "飢": {
     "parts": [
       "食",
@@ -32151,6 +32201,31 @@
       }
     ]
   },
+  "飽": {
+    "parts": [
+      "食",
+      "包"
+    ],
+    "story": "Mâm đồ ăn (食) bày kín mặt bàn, mẹ gói (包) từng nắm xôi vào lá chuối. Cả nhà ăn hết, ai cũng dựa ghế, xoa bụng, không muốn thêm miếng nào. Trạng thái ấy là 飽 (Bão), nghĩa là no bụng, cũng là đủ, nhiều, thoả thích.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mâm đồ ăn (食) bày kín mặt bàn,"
+      },
+      {
+        "ref": "part2",
+        "text": "mẹ gói (包) từng nắm xôi vào lá chuối."
+      },
+      {
+        "ref": "result",
+        "text": "Cả nhà ăn hết, ai cũng dựa ghế, xoa bụng, không muốn thêm miếng nào."
+      },
+      {
+        "ref": "result",
+        "text": "Trạng thái ấy là 飽 (Bão), nghĩa là no bụng, cũng là đủ, nhiều, thoả thích."
+      }
+    ]
+  },
   "飾": {
     "parts": [
       "食",
@@ -32173,6 +32248,31 @@
       {
         "ref": "result",
         "text": "chữ 飾 (Sức) nghĩa là trang sức, cũng là mệnh lệnh."
+      }
+    ]
+  },
+  "餅": {
+    "parts": [
+      "食",
+      "平"
+    ],
+    "story": "Đồ ăn (食) dọn ra mâm, mẹ đổ bột xuống, cán thật phẳng (平) rồi cắt thành từng miếng. Bánh nướng trên than hồng, phồng lên, vàng đều hai mặt, thơm cả xóm. Thứ bánh ấy là 餅 (Bính), nghĩa là bánh làm bằng bột.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đồ ăn (食) dọn ra mâm, mẹ đổ bột xuống,"
+      },
+      {
+        "ref": "part2",
+        "text": "cán thật phẳng (平) rồi cắt thành từng miếng."
+      },
+      {
+        "ref": "result",
+        "text": "Bánh nướng trên than hồng, phồng lên, vàng đều hai mặt, thơm cả xóm."
+      },
+      {
+        "ref": "result",
+        "text": "Thứ bánh ấy là 餅 (Bính), nghĩa là bánh làm bằng bột."
       }
     ]
   },
@@ -32226,6 +32326,31 @@
       }
     ]
   },
+  "餓": {
+    "parts": [
+      "食",
+      "我"
+    ],
+    "story": "Đồ ăn (食) hết sạch từ trưa, tôi (我) ngồi trong lớp, bụng réo từng hồi. Tan học, tôi chạy ù ra quán, gọi liền hai suất, ăn không kịp thở. Cảm giác ấy là 餓 (Ngạ), nghĩa là đói quá.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đồ ăn (食) hết sạch từ trưa,"
+      },
+      {
+        "ref": "part2",
+        "text": "tôi (我) ngồi trong lớp, bụng réo từng hồi."
+      },
+      {
+        "ref": "result",
+        "text": "Tan học, tôi chạy ù ra quán, gọi liền hai suất, ăn không kịp thở."
+      },
+      {
+        "ref": "result",
+        "text": "Cảm giác ấy là 餓 (Ngạ), nghĩa là đói quá."
+      }
+    ]
+  },
   "館": {
     "parts": [
       "食",
@@ -32247,6 +32372,31 @@
       }
     ]
   },
+  "駄": {
+    "parts": [
+      "馬",
+      "太"
+    ],
+    "story": "Con ngựa (馬) già chất đầy bao gạo lên lưng, cái yên quá to (太), buộc dây mãi vẫn lỏng. Nó lặc lè qua chợ, hàng rơi xuống đường, người bán chỉ biết thở dài. Con ấy là 駄 (Đà), nghĩa là ngựa thồ, cũng là vô ích, kém chất lượng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con ngựa (馬) già chất đầy bao gạo lên lưng,"
+      },
+      {
+        "ref": "part2",
+        "text": "cái yên quá to (太), buộc dây mãi vẫn lỏng."
+      },
+      {
+        "ref": "result",
+        "text": "Nó lặc lè qua chợ, hàng rơi xuống đường, người bán chỉ biết thở dài."
+      },
+      {
+        "ref": "result",
+        "text": "Con ấy là 駄 (Đà), nghĩa là ngựa thồ, cũng là vô ích, kém chất lượng."
+      }
+    ]
+  },
   "駅": {
     "parts": [
       "馬",
@@ -32265,6 +32415,31 @@
       {
         "ref": "result",
         "text": "trên yên buộc túi thư, hễ có lệnh là phóng đi; chữ 駅 (Dịch) nghĩa là ngựa trạm đưa thư, cũng là việc quân đội."
+      }
+    ]
+  },
+  "駒": {
+    "parts": [
+      "馬",
+      "句"
+    ],
+    "story": "Con ngựa (馬) non đứng nép bên hàng rào, nghe câu (句) huấn luyện của người chăn. Nó chạy vòng quanh sân, chân còn vụng nhưng bước rất khoẻ, bờm tung trong gió. Chú ấy là 駒 (Câu), nghĩa là ngựa non, cũng là khoẻ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con ngựa (馬) non đứng nép bên hàng rào,"
+      },
+      {
+        "ref": "part2",
+        "text": "nghe câu (句) huấn luyện của người chăn."
+      },
+      {
+        "ref": "result",
+        "text": "Nó chạy vòng quanh sân, chân còn vụng nhưng bước rất khoẻ, bờm tung trong gió."
+      },
+      {
+        "ref": "result",
+        "text": "Chú ấy là 駒 (Câu), nghĩa là ngựa non, cũng là khoẻ."
       }
     ]
   },
@@ -32336,6 +32511,31 @@
       {
         "ref": "result",
         "text": "chữ 髪 (Phát) nghĩa là tóc, cũng là một phần nghìn của một tấc."
+      }
+    ]
+  },
+  "魂": {
+    "parts": [
+      "云",
+      "鬼"
+    ],
+    "story": "Mây (云) kéo kín đỉnh núi sau làng, đêm ấy có tiếng quỷ (鬼) gọi ngoài nghĩa địa. Bà nội thắp hương, khấn rằng người đã khuất chỉ còn phần vía bay theo gió. Phần ấy là 魂 (Hồn), nghĩa là linh hồn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mây (云) kéo kín đỉnh núi sau làng,"
+      },
+      {
+        "ref": "part2",
+        "text": "đêm ấy có tiếng quỷ (鬼) gọi ngoài nghĩa địa."
+      },
+      {
+        "ref": "result",
+        "text": "Bà nội thắp hương, khấn rằng người đã khuất chỉ còn phần vía bay theo gió."
+      },
+      {
+        "ref": "result",
+        "text": "Phần ấy là 魂 (Hồn), nghĩa là linh hồn."
       }
     ]
   },
@@ -32414,6 +32614,31 @@
       }
     ]
   },
+  "鯨": {
+    "parts": [
+      "魚",
+      "京"
+    ],
+    "story": "Ngoài khơi, đàn cá (魚) nhỏ bơi tán loạn, con vật khổng lồ từ kinh đô (京) bơi ra. Nó nổi lên giữa vùng nước xanh, phun nước cao như tháp, sóng đập vào mạn thuyền. Nó là 鯨 (Kình), nghĩa là cá kình, cá voi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ngoài khơi, đàn cá (魚) nhỏ bơi tán loạn,"
+      },
+      {
+        "ref": "part2",
+        "text": "con vật khổng lồ từ kinh đô (京) bơi ra."
+      },
+      {
+        "ref": "result",
+        "text": "Nó nổi lên giữa vùng nước xanh, phun nước cao như tháp, sóng đập vào mạn thuyền."
+      },
+      {
+        "ref": "result",
+        "text": "Nó là 鯨 (Kình), nghĩa là cá kình, cá voi."
+      }
+    ]
+  },
   "鳴": {
     "parts": [
       "口",
@@ -32432,6 +32657,31 @@
       {
         "ref": "result",
         "text": "cất tiếng hót gọi bình minh; chữ 鳴 (Minh) nghĩa là hót, gáy."
+      }
+    ]
+  },
+  "麓": {
+    "parts": [
+      "木",
+      "鹿"
+    ],
+    "story": "Rừng cây (木) phủ kín sườn đồi, con hươu (鹿) nghe ngóng rồi bước xuống. Chỗ nó dừng chân là nơi đất bằng, người đi săn cũng hay ngồi nghỉ ở đó. Vùng ấy là 麓 (Lộc), nghĩa là chân núi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Rừng cây (木) phủ kín sườn đồi,"
+      },
+      {
+        "ref": "part2",
+        "text": "con hươu (鹿) nghe ngóng rồi bước xuống."
+      },
+      {
+        "ref": "result",
+        "text": "Chỗ nó dừng chân là nơi đất bằng, người đi săn cũng hay ngồi nghỉ ở đó."
+      },
+      {
+        "ref": "result",
+        "text": "Vùng ấy là 麓 (Lộc), nghĩa là chân núi."
       }
     ]
   },
