@@ -13846,6 +13846,31 @@
       }
     ]
   },
+  "鈍": {
+    "parts": [
+      "金",
+      "屯"
+    ],
+    "story": "Thỏi kim loại (金) mua bằng tiền dành dụm, gặp năm truân chuyên (屯), lò thiếu than, lửa không đủ nóng, con dao rèn ra mài mãi vẫn cùn, chém không đứt nổi sợi dây, chữ 鈍 (Độn) nghĩa là cùn, nhụt, không sắc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thỏi kim loại (金) mua bằng tiền dành dụm,"
+      },
+      {
+        "ref": "part2",
+        "text": "gặp năm truân chuyên (屯), lò thiếu than,"
+      },
+      {
+        "ref": "result",
+        "text": "lửa không đủ nóng, con dao rèn ra mài mãi vẫn cùn,"
+      },
+      {
+        "ref": "result",
+        "text": "chém không đứt nổi sợi dây, chữ 鈍 (Độn) nghĩa là cùn, nhụt, không sắc."
+      }
+    ]
+  },
   "鉱": {
     "parts": [
       "金",
@@ -14359,6 +14384,31 @@
       }
     ]
   },
+  "零": {
+    "parts": [
+      "雨",
+      "今"
+    ],
+    "story": "Mưa (雨) thưa hạt rơi trên mái ngói, từ sáng nay (今) trời đã trở gió se lạnh, nước chỉ đủ thấm vài chiếc lá khô ngoài sân, mưa lác đác ấy là 零 (Linh), cũng nghĩa vụn vặt, lẻ, héo rụng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mưa (雨) thưa hạt rơi trên mái ngói,"
+      },
+      {
+        "ref": "part2",
+        "text": "từ sáng nay (今) trời đã trở gió se lạnh,"
+      },
+      {
+        "ref": "result",
+        "text": "nước chỉ đủ thấm vài chiếc lá khô ngoài sân,"
+      },
+      {
+        "ref": "result",
+        "text": "mưa lác đác ấy là 零 (Linh), cũng nghĩa vụn vặt, lẻ, héo rụng."
+      }
+    ]
+  },
   "電": {
     "parts": [
       "雨",
@@ -14849,6 +14899,31 @@
       {
         "ref": "result",
         "text": "khói và mồ hóng bám kín vách, lâu ngày thành màu đen; chữ 黒 (Hắc) nghĩa là đen, màu đen."
+      }
+    ]
+  },
+  "齢": {
+    "parts": [
+      "齒",
+      "今"
+    ],
+    "story": "Hàm răng (齒) của cụ đã rụng gần hết, nay (今) cụ ngồi trước gương đếm răng, mỗi chiếc còn lại là một dấu mốc năm tháng, đếm răng để biết tuổi, chữ 齢 (Linh) nghĩa là tuổi tác.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Hàm răng (齒) của cụ đã rụng gần hết,"
+      },
+      {
+        "ref": "part2",
+        "text": "nay (今) cụ ngồi trước gương đếm răng,"
+      },
+      {
+        "ref": "result",
+        "text": "mỗi chiếc còn lại là một dấu mốc năm tháng,"
+      },
+      {
+        "ref": "result",
+        "text": "đếm răng để biết tuổi, chữ 齢 (Linh) nghĩa là tuổi tác."
       }
     ]
   }
