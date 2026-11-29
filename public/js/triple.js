@@ -6,6 +6,7 @@
 // - data/final/stories.json : truyện do người dùng viết (parts tùy chọn)
 
 const MAX_SUG = 8;
+const MAX_SAMPLES = 10;
 
 // -------------------------------------------------------------
 // Graph liên kết dựng từ truyện (hàm thuần — test/render được)
@@ -709,14 +710,86 @@ export function createTripleTab(deps) {
       return;
     }
     box.hidden = false;
+
+    const samples = pickSamples(chars);
+    const more = chars.length - samples.length;
+
     box.innerHTML =
-      `<span class="t-chips-label">Đã có truyện (${chars.length}):</span>` +
-      chars
+      `<span class="t-chips-label">Các mẫu sample:</span>` +
+      samples
         .map((ch) => {
           const entry = deps.getData().kanji[ch] || { character: ch };
-          return `<button class="t-chip" data-chip="${ch}" style="--jlpt:${deps.jlptColor(entry.jlpt)}" title="${escapeHtml(entry.chosen_name || "")}">${ch}</button>`;
+          const isCurrent = ch === current;
+          return `<button class="t-chip${isCurrent ? " is-current" : ""}" data-chip="${ch}" style="--jlpt:${deps.jlptColor(entry.jlpt)}" title="${escapeHtml(entry.chosen_name || "")}">${ch}</button>`;
         })
-        .join("");
+        .join("") +
+      (more > 0
+        ? `<span class="t-chip-more" title="Còn ${more} chữ đã có truyện — tìm bằng ô search hoặc chuột phải">…</span>`
+        : "");
+  }
+
+  // Chỉ lấy tối đa 10 mẫu, mỗi "kiểu kết hợp" (độ sâu + cấp 2 phần) 1 đại diện.
+  function pickSamples(chars) {
+    const selected = [];
+    const seen = new Set();
+
+    if (current && chars.includes(current)) {
+      selected.push(current);
+      seen.add(current);
+    }
+
+    const byType = new Map();
+    for (const ch of chars) {
+      if (seen.has(ch)) continue;
+      const key = sampleTypeKey(ch);
+      if (!byType.has(key)) byType.set(key, []);
+      byType.get(key).push(ch);
+    }
+
+    // Mỗi vòng lấy 1 chữ cho mỗi kiểu, tới khi đủ 10.
+    let added = true;
+    while (added && selected.length < MAX_SAMPLES) {
+      added = false;
+      for (const list of byType.values()) {
+        if (selected.length >= MAX_SAMPLES) break;
+        while (list.length) {
+          const ch = list.shift();
+          if (seen.has(ch)) continue;
+          selected.push(ch);
+          seen.add(ch);
+          added = true;
+          break;
+        }
+      }
+    }
+
+    for (const ch of chars) {
+      if (selected.length >= MAX_SAMPLES) break;
+      if (!seen.has(ch)) {
+        selected.push(ch);
+        seen.add(ch);
+      }
+    }
+    return selected;
+  }
+
+  // Độ sâu tách thực tế (dừng ở 4 lớp) để phân loại kiểu kết hợp.
+  function decompositionDepth(ch, depth = 1, path = new Set()) {
+    if (depth >= 4 || path.has(ch)) return depth;
+    const pair = storyPartsOf(ch);
+    if (!pair) return depth;
+    const next = new Set([...path, ch]);
+    return Math.max(...pair.map((p) => decompositionDepth(p, depth + 1, next)));
+  }
+
+  function sampleTypeKey(ch) {
+    const pair = storyPartsOf(ch) || [];
+    const levelOf = (c) => deps.getData().level[c]?.level || 0;
+    const partLevels = pair
+      .map(levelOf)
+      .sort((a, b) => a - b)
+      .join("-");
+    return `${decompositionDepth(ch)}|${partLevels}`;
   }
 
   function render() {

@@ -1822,6 +1822,19 @@ button {
   transform: translateY(-1px);
 }
 
+.t-chip.is-current {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.t-chip-more {
+  align-self: center;
+  padding: 0 2px;
+  color: var(--text-muted);
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
 .triple-status {
   min-height: 18px;
   font-size: 12px;
