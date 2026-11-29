@@ -6450,6 +6450,31 @@
       }
     ]
   },
+  "坪": {
+    "parts": [
+      "土",
+      "平"
+    ],
+    "story": "Sau cơn mưa, nền đất (土) trước sân đình được san cho thật bằng (平), cả xóm phơi lúa, dựng xe, họp chợ ngay trên khoảng ấy; chữ 坪 (Bình) nghĩa là chỗ đất bằng phẳng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sau cơn mưa, nền đất (土) trước sân đình"
+      },
+      {
+        "ref": "part2",
+        "text": "được san cho thật bằng (平),"
+      },
+      {
+        "ref": "result",
+        "text": "cả xóm phơi lúa, dựng xe, họp chợ ngay trên khoảng ấy;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 坪 (Bình) nghĩa là chỗ đất bằng phẳng."
+      }
+    ]
+  },
   "垂": {
     "parts": [
       "千",
@@ -6472,6 +6497,31 @@
       {
         "ref": "result",
         "text": "chữ 垂 (Thuỳ) nghĩa là rủ xuống."
+      }
+    ]
+  },
+  "垣": {
+    "parts": [
+      "壇",
+      "二"
+    ],
+    "story": "Quanh đàn cúng tế (壇) của làng, người ta xây thêm hai (二) lớp đá ong, chỉ cao tới ngực, đủ ngăn bò lạc vào phá mâm lễ; chữ 垣 (Viên) nghĩa là tường thấp.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Quanh đàn cúng tế (壇) của làng,"
+      },
+      {
+        "ref": "part2",
+        "text": "người ta xây thêm hai (二) lớp đá ong,"
+      },
+      {
+        "ref": "result",
+        "text": "chỉ cao tới ngực, đủ ngăn bò lạc vào phá mâm lễ;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 垣 (Viên) nghĩa là tường thấp."
       }
     ]
   },
@@ -6621,6 +6671,31 @@
       }
     ]
   },
+  "堤": {
+    "parts": [
+      "土",
+      "是"
+    ],
+    "story": "Mùa nước lên, làng đắp một dải đất (土) ven sông, ấy đúng (是) là thành chắn nước, đêm đêm có người cầm đèn đi tuần, mưa to mấy cũng không dám ngủ; chữ 堤 (Đê) nghĩa là con đê ngăn nước.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mùa nước lên, làng đắp một dải đất (土)"
+      },
+      {
+        "ref": "part2",
+        "text": "ven sông, ấy đúng (是) là thành chắn nước,"
+      },
+      {
+        "ref": "result",
+        "text": "đêm đêm có người cầm đèn đi tuần, mưa to mấy cũng không dám ngủ;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 堤 (Đê) nghĩa là con đê ngăn nước."
+      }
+    ]
+  },
   "場": {
     "parts": [
       "壇",
@@ -6714,6 +6789,56 @@
       {
         "ref": "result",
         "text": "đống đất ấy là 墓 (Mộ), tức nấm mồ, ngôi mộ."
+      }
+    ]
+  },
+  "墜": {
+    "parts": [
+      "隊",
+      "土"
+    ],
+    "story": "Đoàn người xếp thành hàng như đội quân (隊) đi qua mép núi, đất (土) dưới chân sụt xuống, cả hàng người trượt dài rồi ngã nhào xuống vực; chữ 墜 (Truỵ) nghĩa là rơi, ngã xuống.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đoàn người xếp thành hàng như đội quân (隊)"
+      },
+      {
+        "ref": "part2",
+        "text": "đi qua mép núi, đất (土) dưới chân sụt xuống,"
+      },
+      {
+        "ref": "result",
+        "text": "cả hàng người trượt dài rồi ngã nhào xuống vực;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 墜 (Truỵ) nghĩa là rơi, ngã xuống."
+      }
+    ]
+  },
+  "墨": {
+    "parts": [
+      "黒",
+      "土"
+    ],
+    "story": "Thỏi mực đen (黒) làm từ bồ hóng trộn với đất (土) sét, mài trên nghiên đá, nước đặc quánh, viết một nét là thấm qua ba lớp giấy; chữ 墨 (Mặc) nghĩa là mực viết.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thỏi mực đen (黒) làm từ bồ hóng"
+      },
+      {
+        "ref": "part2",
+        "text": "trộn với đất (土) sét, mài trên nghiên đá,"
+      },
+      {
+        "ref": "result",
+        "text": "nước đặc quánh, viết một nét là thấm qua ba lớp giấy;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 墨 (Mặc) nghĩa là mực viết."
       }
     ]
   },
@@ -6930,6 +7055,31 @@
       }
     ]
   },
+  "奇": {
+    "parts": [
+      "大",
+      "哥"
+    ],
+    "story": "Cao lớn (大) nhất xóm, anh trai (哥) chia tiền lẻ cho ba đứa em, đứa nào cũng được một đồng, riêng đồng thừa chẳng biết để đâu; chữ 奇 (Kì) nghĩa là số lẻ, số dư, cũng là kỳ lạ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cao lớn (大) nhất xóm,"
+      },
+      {
+        "ref": "part2",
+        "text": "anh trai (哥) chia tiền lẻ cho ba đứa em,"
+      },
+      {
+        "ref": "result",
+        "text": "đứa nào cũng được một đồng, riêng đồng thừa chẳng biết để đâu;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 奇 (Kì) nghĩa là số lẻ, số dư, cũng là kỳ lạ."
+      }
+    ]
+  },
   "奈": {
     "parts": [
       "大",
@@ -7002,6 +7152,56 @@
       {
         "ref": "result",
         "text": "tấm thẻ ấy là 契 (Khế), tức văn tự để làm tin, hợp đồng."
+      }
+    ]
+  },
+  "奔": {
+    "parts": [
+      "大",
+      "卉"
+    ],
+    "story": "Con trâu lớn (大) xổng chuồng, giày nát đám cỏ (卉) non ngoài bãi, rồi lồng lên chạy thẳng ra đường, người làng vác gậy đuổi theo; chữ 奔 (Bôn) nghĩa là lồng lên, chạy vội, cũng là thua chạy.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con trâu lớn (大) xổng chuồng,"
+      },
+      {
+        "ref": "part2",
+        "text": "giày nát đám cỏ (卉) non ngoài bãi,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi lồng lên chạy thẳng ra đường, người làng vác gậy đuổi theo;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 奔 (Bôn) nghĩa là lồng lên, chạy vội, cũng là thua chạy."
+      }
+    ]
+  },
+  "奨": {
+    "parts": [
+      "将",
+      "大"
+    ],
+    "story": "Vị tướng (将) đứng trước doanh trại, trao phần thưởng lớn (大) cho người lính trẻ, cả đội vỗ tay, từ đó ai cũng cố gắng thêm; chữ 奨 (Tưởng) nghĩa là khuyến khích, khen thưởng, đề cao.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Vị tướng (将) đứng trước doanh trại,"
+      },
+      {
+        "ref": "part2",
+        "text": "trao phần thưởng lớn (大) cho người lính trẻ,"
+      },
+      {
+        "ref": "result",
+        "text": "cả đội vỗ tay, từ đó ai cũng cố gắng thêm;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 奨 (Tưởng) nghĩa là khuyến khích, khen thưởng, đề cao."
       }
     ]
   },
@@ -7102,6 +7302,81 @@
       {
         "ref": "result",
         "text": "chức ấy là 妃 (Phi), tức vợ vua, cũng là sánh đôi cùng nhau."
+      }
+    ]
+  },
+  "妄": {
+    "parts": [
+      "亡",
+      "女"
+    ],
+    "story": "Mất (亡) sạch tiền bạc, người đàn bà (女) vẫn ngồi mơ mua cả toà nhà, hàng xóm nghe chỉ lắc đầu vì chuyện ấy quá xa vời; chữ 妄 (Vọng) nghĩa là viển vông, ngông, sằng bậy.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mất (亡) sạch tiền bạc,"
+      },
+      {
+        "ref": "part2",
+        "text": "người đàn bà (女) vẫn ngồi mơ mua cả toà nhà,"
+      },
+      {
+        "ref": "result",
+        "text": "hàng xóm nghe chỉ lắc đầu vì chuyện ấy quá xa vời;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 妄 (Vọng) nghĩa là viển vông, ngông, sằng bậy."
+      }
+    ]
+  },
+  "妖": {
+    "parts": [
+      "女",
+      "失"
+    ],
+    "story": "Cô gái (女) đẹp tới mức người đi đường lỡ (失) cả bước chân, đứng ngẩn nhìn theo, nhưng đêm đến người ta lại đồn cô có phép lạ; chữ 妖 (Yêu) nghĩa là đẹp mĩ miều, cũng là quái lạ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cô gái (女) đẹp tới mức"
+      },
+      {
+        "ref": "part2",
+        "text": "người đi đường lỡ (失) cả bước chân,"
+      },
+      {
+        "ref": "result",
+        "text": "đứng ngẩn nhìn theo, nhưng đêm đến người ta lại đồn cô có phép lạ;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 妖 (Yêu) nghĩa là đẹp mĩ miều, cũng là quái lạ."
+      }
+    ]
+  },
+  "妙": {
+    "parts": [
+      "女",
+      "少"
+    ],
+    "story": "Người đàn bà (女) nấu nồi canh, chỉ bỏ ít (少) đường và một nhúm muối, vậy mà vị ngọt lạ, cả xóm xin công thức; chữ 妙 (Diệu) nghĩa là hay, đẹp, tuyệt, kỳ diệu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người đàn bà (女) nấu nồi canh,"
+      },
+      {
+        "ref": "part2",
+        "text": "chỉ bỏ ít (少) đường và một nhúm muối,"
+      },
+      {
+        "ref": "result",
+        "text": "vậy mà vị ngọt lạ, cả xóm xin công thức;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 妙 (Diệu) nghĩa là hay, đẹp, tuyệt, kỳ diệu."
       }
     ]
   },
@@ -7339,6 +7614,31 @@
       }
     ]
   },
+  "姻": {
+    "parts": [
+      "女",
+      "因"
+    ],
+    "story": "Trong đám cưới, cô dâu (女) bước qua cổng, mọi sự thành là do nguyên nhân (因) duyên nợ, nhà trai đốt pháo, mâm trầu têm sẵn, họ hàng ngồi kín sân; chữ 姻 (Nhân) nghĩa là nhà trai trong đám cưới, cũng là bố chồng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trong đám cưới, cô dâu (女) bước qua cổng,"
+      },
+      {
+        "ref": "part2",
+        "text": "mọi sự thành là do nguyên nhân (因) duyên nợ,"
+      },
+      {
+        "ref": "result",
+        "text": "nhà trai đốt pháo, mâm trầu têm sẵn, họ hàng ngồi kín sân;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 姻 (Nhân) nghĩa là nhà trai trong đám cưới, cũng là bố chồng."
+      }
+    ]
+  },
   "姿": {
     "parts": [
       "次",
@@ -7411,6 +7711,106 @@
       {
         "ref": "result",
         "text": "tình trạng ấy là 娠 (Thần), tức đàn bà có chửa."
+      }
+    ]
+  },
+  "娯": {
+    "parts": [
+      "女",
+      "兄"
+    ],
+    "story": "Chị em (女) quây quần bên mâm cơm chiều, anh trai (兄) kể chuyện cũ, cả nhà cười giòn; tiếng cười vang tới ngoài ngõ, quên cả mệt nhọc; chữ 娯 (Ngu) nghĩa là vui vẻ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chị em (女) quây quần bên mâm cơm chiều,"
+      },
+      {
+        "ref": "part2",
+        "text": "anh trai (兄) kể chuyện cũ, cả nhà cười giòn;"
+      },
+      {
+        "ref": "result",
+        "text": "tiếng cười vang tới ngoài ngõ, quên cả mệt nhọc;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 娯 (Ngu) nghĩa là vui vẻ."
+      }
+    ]
+  },
+  "婆": {
+    "parts": [
+      "波",
+      "女"
+    ],
+    "story": "Sóng (波) nhỏ lăn tăn ngoài khơi, bà già (女) ngồi trên ghế đá bóc vỏ đậu, miệng kể chuyện ngày xưa, mắt nhìn ra phía biển; chữ 婆 (Bà) nghĩa là bà già, cũng là mẹ chồng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sóng (波) nhỏ lăn tăn ngoài khơi,"
+      },
+      {
+        "ref": "part2",
+        "text": "bà già (女) ngồi trên ghế đá bóc vỏ đậu,"
+      },
+      {
+        "ref": "result",
+        "text": "miệng kể chuyện ngày xưa, mắt nhìn ra phía biển;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 婆 (Bà) nghĩa là bà già, cũng là mẹ chồng."
+      }
+    ]
+  },
+  "媒": {
+    "parts": [
+      "女",
+      "某"
+    ],
+    "story": "Người đàn bà (女) đi khắp xóm, gặp ai cũng gọi người ta là mỗ (某) rồi kể, nhà nào có con trai, con gái tới tuổi cũng được bà nhắc tên; chữ 媒 (Môi) nghĩa là người làm mối, môi giới.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người đàn bà (女) đi khắp xóm,"
+      },
+      {
+        "ref": "part2",
+        "text": "gặp ai cũng gọi người ta là mỗ (某) rồi kể,"
+      },
+      {
+        "ref": "result",
+        "text": "nhà nào có con trai, con gái tới tuổi cũng được bà nhắc tên;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 媒 (Môi) nghĩa là người làm mối, môi giới."
+      }
+    ]
+  },
+  "嫁": {
+    "parts": [
+      "女",
+      "家"
+    ],
+    "story": "Cô gái (女) xách túi áo rời đi, theo chồng về nhà (家) bên kia sông, mắt đỏ hoe, mẹ đứng mãi ở cổng ngõ nhìn theo; chữ 嫁 (Giá) nghĩa là lấy chồng, cũng là gieo rắc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cô gái (女) xách túi áo rời đi,"
+      },
+      {
+        "ref": "part2",
+        "text": "theo chồng về nhà (家) bên kia sông,"
+      },
+      {
+        "ref": "result",
+        "text": "mắt đỏ hoe, mẹ đứng mãi ở cổng ngõ nhìn theo;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 嫁 (Giá) nghĩa là lấy chồng, cũng là gieo rắc."
       }
     ]
   },
