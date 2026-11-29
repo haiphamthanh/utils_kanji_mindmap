@@ -1,26 +1,152 @@
 {
-  "眠": {
+  "今": {
     "parts": [
-      "目",
-      "民"
+      "人",
+      "一"
     ],
-    "story": "Người dân thì thích ngủ, mà ngủ thì phải nhắm mắt. Ngủ 1 (số 1) giấc dài cả thước (chữ xích) => dùng chữ miên (眠) để mô tả giấc ngủ dài miên man.",
+    "story": "Người (人) đứng lại đúng một (一) khoảnh khắc này, không chờ sang mai, vì đây chính là lúc đang sống; chữ 今 (Kim) nghĩa là nay, bây giờ.",
     "beats": [
       {
-        "ref": "part2",
-        "text": "Người dân thì thích ngủ"
+        "ref": "part1",
+        "text": "Người (人) đứng lại"
       },
+      {
+        "ref": "part2",
+        "text": "đúng một (一) khoảnh khắc này,"
+      },
+      {
+        "ref": "result",
+        "text": "không chờ sang mai, vì đây chính là lúc đang sống;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 今 (Kim) nghĩa là nay, bây giờ."
+      }
+    ]
+  },
+  "何": {
+    "parts": [
+      "人",
+      "哥"
+    ],
+    "story": "Lạc đường, người (人) đứng ngơ ngác quay sang hỏi anh trai (哥) đi lối nào; chữ 何 (Hà) nghĩa là nào, dùng để hỏi.",
+    "beats": [
       {
         "ref": "part1",
-        "text": "mà ngủ thì phải nhắm mắt"
+        "text": "Lạc đường, người (人) đứng ngơ ngác"
+      },
+      {
+        "ref": "part2",
+        "text": "quay sang hỏi anh trai (哥) đi lối nào;"
       },
       {
         "ref": "result",
-        "text": "Ngủ 1 (số 1) giấc dài cả thước (chữ xích)"
+        "text": "chữ 何 (Hà) nghĩa là nào, dùng để hỏi."
+      }
+    ]
+  },
+  "分": {
+    "parts": [
+      "八",
+      "刀"
+    ],
+    "story": "Tám (八) người ngồi quây quanh chiếc bánh lấy dao (刀) cắt thành từng phần đều nhau; chữ 分 (Phân) nghĩa là phân chia, cũng là thân phận, số phận của mỗi người.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tám (八) người ngồi quây quanh chiếc bánh"
+      },
+      {
+        "ref": "part2",
+        "text": "lấy dao (刀) cắt thành từng phần đều nhau;"
       },
       {
         "ref": "result",
-        "text": "dùng chữ miên (眠) để mô tả giấc ngủ dài miên man"
+        "text": "chữ 分 (Phân) nghĩa là phân chia, cũng là thân phận, số phận của mỗi người."
+      }
+    ]
+  },
+  "前": {
+    "parts": [
+      "分",
+      "月"
+    ],
+    "story": "Chia (分) đôi tờ lịch treo tường, mỗi tháng (月) một trang, trang đã qua luôn nằm phía trước mặt; chữ 前 (Tiền) nghĩa là phía trước.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chia (分) đôi tờ lịch treo tường,"
+      },
+      {
+        "ref": "part2",
+        "text": "mỗi tháng (月) một trang,"
+      },
+      {
+        "ref": "result",
+        "text": "trang đã qua luôn nằm phía trước mặt; chữ 前 (Tiền) nghĩa là phía trước."
+      }
+    ]
+  },
+  "午": {
+    "parts": [
+      "丿",
+      "平"
+    ],
+    "story": "Giữa trưa, nét phảy (丿) của bóng nắng đổ xuống bằng (平) phẳng mặt sân; chữ 午 (Ngọ) nghĩa là buổi trưa, cũng là ngôi Ngọ trong hàng Chi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Giữa trưa, nét phảy (丿) của bóng nắng"
+      },
+      {
+        "ref": "part2",
+        "text": "đổ xuống bằng (平) phẳng mặt sân;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 午 (Ngọ) nghĩa là buổi trưa, cũng là ngôi Ngọ trong hàng Chi."
+      }
+    ]
+  },
+  "国": {
+    "parts": [
+      "囗",
+      "玉"
+    ],
+    "story": "Vòng tường vây quanh (囗) giữ viên ngọc (玉) quý ở giữa, cả vùng đất ấy là một nước; chữ 国 (Quốc) nghĩa là đất nước, quốc gia.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Vòng tường vây quanh (囗)"
+      },
+      {
+        "ref": "part2",
+        "text": "giữ viên ngọc (玉) quý ở giữa,"
+      },
+      {
+        "ref": "result",
+        "text": "cả vùng đất ấy là một nước; chữ 国 (Quốc) nghĩa là đất nước, quốc gia."
+      }
+    ]
+  },
+  "外": {
+    "parts": [
+      "夕",
+      "卜"
+    ],
+    "story": "Trời sập tối (夕), thầy bói (卜) quờ tay tìm cửa, phải bước ra bên ngoài mới thấy đường; chữ 外 (Ngoại) nghĩa là bên ngoài.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trời sập tối (夕),"
+      },
+      {
+        "ref": "part2",
+        "text": "thầy bói (卜) quờ tay tìm cửa,"
+      },
+      {
+        "ref": "result",
+        "text": "phải bước ra bên ngoài mới thấy đường; chữ 外 (Ngoại) nghĩa là bên ngoài."
       }
     ]
   },
@@ -74,6 +200,178 @@
       }
     ]
   },
+  "時": {
+    "parts": [
+      "日",
+      "寺"
+    ],
+    "story": "Mặt trời (日) lặn xuống, mái chùa (寺) in bóng dài, tiếng chuông ngân báo một lúc trong ngày đã hết; chữ 時 (Thì) nghĩa là lúc, thời gian.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mặt trời (日) lặn xuống,"
+      },
+      {
+        "ref": "part2",
+        "text": "mái chùa (寺) in bóng dài,"
+      },
+      {
+        "ref": "result",
+        "text": "tiếng chuông ngân báo một lúc trong ngày đã hết; chữ 時 (Thì) nghĩa là lúc, thời gian."
+      }
+    ]
+  },
+  "書": {
+    "parts": [
+      "聿",
+      "曰"
+    ],
+    "story": "Cầm cái bút (聿) đặt lên trang giấy, viết ra lời nói rằng (曰) của mình, nhiều trang ghép lại thành quyển sách; chữ 書 (Thư) nghĩa là sách, thư tín.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cầm cái bút (聿) đặt lên trang giấy,"
+      },
+      {
+        "ref": "part2",
+        "text": "viết ra lời nói rằng (曰) của mình,"
+      },
+      {
+        "ref": "result",
+        "text": "nhiều trang ghép lại thành quyển sách; chữ 書 (Thư) nghĩa là sách, thư tín."
+      }
+    ]
+  },
+  "東": {
+    "parts": [
+      "木",
+      "日"
+    ],
+    "story": "Rặng cây (木) đứng im, khi mặt trời (日) vừa ló lên sau tán lá, hướng ấy là nơi mặt trời mọc; chữ 東 (Đông) nghĩa là phía đông, phương đông.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Rặng cây (木) đứng im,"
+      },
+      {
+        "ref": "part2",
+        "text": "khi mặt trời (日) vừa ló lên sau tán lá,"
+      },
+      {
+        "ref": "result",
+        "text": "hướng ấy là nơi mặt trời mọc; chữ 東 (Đông) nghĩa là phía đông, phương đông."
+      }
+    ]
+  },
+  "校": {
+    "parts": [
+      "木",
+      "交"
+    ],
+    "story": "Cây (木) trồng hai bên con đường giao (交) nhau ngay trước cổng, nơi ấy là trường học; chữ 校 (Giáo) nghĩa là trường học, cũng là xét, sửa chữa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cây (木) trồng hai bên con đường"
+      },
+      {
+        "ref": "part2",
+        "text": "giao (交) nhau ngay trước cổng,"
+      },
+      {
+        "ref": "result",
+        "text": "nơi ấy là trường học; chữ 校 (Giáo) nghĩa là trường học, cũng là xét, sửa chữa."
+      }
+    ]
+  },
+  "毎": {
+    "parts": [
+      "丿",
+      "母"
+    ],
+    "story": "Một nét phảy (丿) hằn trên mái tóc, của mẹ (母), sợi bạc là một đêm thức trắng; chữ 毎 (Mỗi) nghĩa là mỗi một.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một nét phảy (丿) hằn trên mái tóc,"
+      },
+      {
+        "ref": "part2",
+        "text": "của mẹ (母), sợi bạc là một đêm thức trắng;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 毎 (Mỗi) nghĩa là mỗi một."
+      }
+    ]
+  },
+  "眠": {
+    "parts": [
+      "目",
+      "民"
+    ],
+    "story": "Người dân thì thích ngủ, mà ngủ thì phải nhắm mắt. Ngủ 1 (số 1) giấc dài cả thước (chữ xích) => dùng chữ miên (眠) để mô tả giấc ngủ dài miên man.",
+    "beats": [
+      {
+        "ref": "part2",
+        "text": "Người dân thì thích ngủ"
+      },
+      {
+        "ref": "part1",
+        "text": "mà ngủ thì phải nhắm mắt"
+      },
+      {
+        "ref": "result",
+        "text": "Ngủ 1 (số 1) giấc dài cả thước (chữ xích)"
+      },
+      {
+        "ref": "result",
+        "text": "dùng chữ miên (眠) để mô tả giấc ngủ dài miên man"
+      }
+    ]
+  },
+  "聞": {
+    "parts": [
+      "門",
+      "耳"
+    ],
+    "story": "Đứng ngoài cánh cửa (門) ghé tai (耳) vào khe hở, nghe được tiếng nói chuyện trong nhà; chữ 聞 (Văn) nghĩa là nghe.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đứng ngoài cánh cửa (門)"
+      },
+      {
+        "ref": "part2",
+        "text": "ghé tai (耳) vào khe hở,"
+      },
+      {
+        "ref": "result",
+        "text": "nghe được tiếng nói chuyện trong nhà; chữ 聞 (Văn) nghĩa là nghe."
+      }
+    ]
+  },
+  "話": {
+    "parts": [
+      "言",
+      "舌"
+    ],
+    "story": "Lời nói (言) chỉ thành câu rõ khi cái lưỡi (舌) uốn theo, hai người ngồi lại nói chuyện với nhau; chữ 話 (Thoại) nghĩa là nói.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lời nói (言) chỉ thành câu rõ"
+      },
+      {
+        "ref": "part2",
+        "text": "khi cái lưỡi (舌) uốn theo,"
+      },
+      {
+        "ref": "result",
+        "text": "hai người ngồi lại nói chuyện với nhau; chữ 話 (Thoại) nghĩa là nói."
+      }
+    ]
+  },
   "貼": {
     "parts": [
       "貝",
@@ -100,6 +398,52 @@
       {
         "ref": "result",
         "text": "(dùng chữ 貼 để mô tả ý nghĩa này - đọc là Thiếp)"
+      }
+    ]
+  },
+  "間": {
+    "parts": [
+      "門",
+      "日"
+    ],
+    "story": "Khe cửa (門) hé mở, ánh mặt trời (日) lọt vào in một khoảng sáng; khoảng trống ấy là gian, chữ 間 (Gian) nghĩa là khoảng không gian, kẽ hở.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Khe cửa (門) hé mở,"
+      },
+      {
+        "ref": "part2",
+        "text": "ánh mặt trời (日) lọt vào in một khoảng sáng;"
+      },
+      {
+        "ref": "result",
+        "text": "khoảng trống ấy là gian, chữ 間 (Gian) nghĩa là khoảng không gian, kẽ hở."
+      }
+    ]
+  },
+  "電": {
+    "parts": [
+      "雨",
+      "日"
+    ],
+    "story": "Cơn mưa (雨) kéo tới che kín mặt trời (日), rồi một tia chớp xé ngang trời; dòng điện chạy theo tia chớp ấy, chữ 電 (Điện) nghĩa là điện, chớp.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cơn mưa (雨) kéo tới"
+      },
+      {
+        "ref": "part2",
+        "text": "che kín mặt trời (日),"
+      },
+      {
+        "ref": "result",
+        "text": "rồi một tia chớp xé ngang trời; dòng điện chạy theo tia chớp ấy,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 電 (Điện) nghĩa là điện, chớp."
       }
     ]
   }

@@ -49,3 +49,5 @@
 2026-11-29  scripts/merge-stories.js  gộp output hợp lệ vào stories.json (giữ chữ đã có, cập nhật manifest)
 2026-11-29  data/.gen/  tạo batch N5 (32 chữ) + N4 (112 chữ) + pilot 6 truyện mẫu đã validate
 2026-11-29  readme.md  thêm mục pipeline sinh truyện ghi nhớ
+2026-11-29  data/final/stories.json  merge batch-002 (16 truyện N5: 今分前午国外書東毎聞話間電校何時), tổng 20 truyện
+2026-11-29  data/.gen/out/batch-002.json  validate pass 16/16, đã merge

@@ -10,3 +10,4 @@
 2026-11-29  done  Sửa lỗi cắt "…" ở khối kết quả graph (眠/貼): hiển thị đủ nội dung, wrap gọn 26 ký tự, SVG tự nới chiều cao; render lại QuickLook 眠/崇/答 để kiểm tra.
 2026-11-29  done  Ghi quy ước visualize vào readme: không cắt "…", hiển thị đủ nội dung, wrap gọn và khung tự giãn — áp dụng cho các mẫu tạo sau này.
 2026-11-29  done  Dựng pipeline sinh truyện: spec + batch + validate + merge (scripts/), tạo batch N5 (32) + N4 (112), viết pilot 6 truyện chuẩn đã validate; bắt đầu giao subagent viết theo lô.
+2026-11-29  done  Batch-002 N5 (16 truyện) validate pass + merge vào stories.json; giao subagent batch-003/004 (N4).
