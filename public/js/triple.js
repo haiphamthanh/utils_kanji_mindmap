@@ -43,104 +43,194 @@ function wrapSvgLines(text, perLine, maxLines) {
   return all;
 }
 
-export function buildStoryGraphSvg({ beats, pair, composite, kanji, colorOf }) {
-  if (!pair || pair.length !== 2) return "";
-  const list = (beats || []).filter((b) => b && b.text);
-  if (!list.length) return "";
-
-  const [a, b] = pair;
+export function buildStoryGraphSvg({
+  composite,
+  kanji,
+  colorOf,
+  decompose,
+  beatsOf,
+  maxLayers = 4,
+}) {
   const info = (ch) => kanji[ch] || { character: ch };
   const color = (ch) => colorOf(info(ch).jlpt);
+  const truncate = (text, n) => {
+    const s = String(text || "");
+    return s.length > n ? `${s.slice(0, n - 1)}…` : s;
+  };
 
-  const groups = { part1: [], part2: [], result: [] };
-  for (const beat of list) {
-    const key = groups[beat.ref] ? beat.ref : "result";
-    groups[key].push(beat.text);
-  }
+  // Cây tách chữ: tối đa maxLayers lớp; quá giới hạn thì dừng và dùng
+  // chữ đó như một kanji có nghĩa (hiển thị nghĩa dưới node).
+  const root = { ch: composite, depth: 1, children: [] };
+  const grow = (node, path) => {
+    if (node.depth >= maxLayers) return;
+    const pair = decompose(node.ch);
+    if (!pair) return;
+    for (const part of pair) {
+      if (path.has(part)) continue;
+      const child = { ch: part, depth: node.depth + 1, children: [] };
+      node.children.push(child);
+      grow(child, new Set([...path, part]));
+    }
+  };
+  if (!decompose(composite)) return "";
+  grow(root, new Set([composite]));
 
-  const p1 = { x: 120, y: 86, r: 38 };
-  const p2 = { x: 120, y: 224, r: 38 };
-  const res = { x: 610, y: 155, r: 42 };
+  const rootBeats = (beatsOf(composite) || []).filter((b) => b && b.text);
+  if (!rootBeats.length) return "";
+
+  // Bố cục: lá xếp cột dọc, node cha nằm giữa các con; cột theo độ sâu.
+  let leafY = 80;
+  (function assignY(node) {
+    if (!node.children.length) {
+      node.y = leafY;
+      leafY += 100;
+      return node.y;
+    }
+    const ys = node.children.map(assignY);
+    node.y = ys.reduce((a, b) => a + b, 0) / ys.length;
+    return node.y;
+  })(root);
+
+  const depthOf = (node) =>
+    node.children.length ? 1 + Math.max(...node.children.map(depthOf)) : 1;
+  const treeDepth = depthOf(root);
+  const span = (treeDepth - 1) * 175 + 68;
+  const offsetX = Math.max(40, (760 - span) / 2);
+  const colX = (depth) => offsetX + (treeDepth - depth) * 175 + 34;
+  const radius = (node) => (node.depth === 1 ? 34 : 30);
 
   const block = (lines, x, y, fill) =>
     lines.length
-      ? `<text class="t-g-label" x="${x}" y="${y}" text-anchor="middle" font-size="11.5" fill="${fill}">${lines
+      ? `<text class="t-g-label" x="${x}" y="${y}" text-anchor="middle" font-size="10.5" fill="${fill}">${lines
           .map(
             (line, i) =>
-              `<tspan x="${x}" dy="${i === 0 ? 0 : 14}">${esc(line)}</tspan>`
+              `<tspan x="${x}" dy="${i === 0 ? 0 : 12.5}">${esc(line)}</tspan>`
           )
           .join("")}</text>`
       : "";
 
-  const edge = (from, to) => {
-    // Điểm cắt trên viền 2 hình tròn theo hướng nối.
-    const dx = to.x - from.x;
-    const dy = to.y - from.y;
-    const dist = Math.hypot(dx, dy) || 1;
-    const ux = dx / dist;
-    const uy = dy / dist;
-    return {
-      x1: from.x + ux * from.r,
-      y1: from.y + uy * from.r,
-      x2: to.x - ux * to.r,
-      y2: to.y - uy * to.r,
-    };
-  };
+  const edges = [];
+  const labels = [];
+  const labelBoxes = [];
+  const nodes = [];
 
-  const edge1 = edge(p1, res);
-  const edge2 = edge(p2, res);
+  (function draw(node) {
+    const x = colX(node.depth);
 
-  const l1 = wrapSvgLines(groups.part1.join(" "), 26, 3);
-  const l2 = wrapSvgLines(groups.part2.join(" "), 26, 3);
-  const lr = wrapSvgLines(groups.result.join(" "), 30, 4);
+    if (node.children.length) {
+      const beats = (beatsOf(node.ch) || []).filter((b) => b && b.text);
+      node.children.forEach((child, index) => {
+        const cx = colX(child.depth);
+        const dx = x - cx;
+        const dy = node.y - child.y;
+        const len = Math.hypot(dx, dy) || 1;
+        const ux = dx / len;
+        const uy = dy / len;
+        const from = {
+          x: cx + ux * radius(child),
+          y: child.y + uy * radius(child),
+        };
+        const to = {
+          x: x - ux * radius(node),
+          y: node.y - uy * radius(node),
+        };
 
-  const mid1 = { x: (edge1.x1 + edge1.x2) / 2, y: (edge1.y1 + edge1.y2) / 2 };
-  const mid2 = { x: (edge2.x1 + edge2.x2) / 2, y: (edge2.y1 + edge2.y2) / 2 };
+        edges.push(
+          `<line x1="${from.x}" y1="${from.y}" x2="${to.x}" y2="${to.y}" stroke="var(--edge-strong)" stroke-width="1.8" marker-end="url(#t-graph-arrow)"/>`
+        );
 
-  // Thứ tự kể chuyện giữa phần 1 và phần 2 (mũi tên đứt nét).
-  const i1 = list.findIndex((bt) => bt.ref === "part1");
-  const i2 = list.findIndex((bt) => bt.ref === "part2");
-  let orderArrow = "";
-  if (i1 >= 0 && i2 >= 0) {
-    const downFirst = i1 < i2;
-    const yTop = 132;
-    const yBottom = 178;
-    orderArrow = `<line x1="120" y1="${downFirst ? yTop : yBottom}" x2="120" y2="${
-      downFirst ? yBottom : yTop
-    }" stroke="var(--text-muted)" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#t-graph-arrow)"/>`;
+        const ref = index === 0 ? "part1" : "part2";
+        const texts = beats.filter((b) => b.ref === ref).map((b) => b.text);
+        if (texts.length) {
+          const lines = wrapSvgLines(texts.join(" "), 15, 3);
+          const mid = { x: (from.x + to.x) / 2, y: (from.y + to.y) / 2 };
+          const up = index === 0;
+          const y0 = up
+            ? mid.y - 22 - (lines.length - 1) * 12.5
+            : mid.y + 24;
+          labels.push(block(lines, mid.x, y0, color(child.ch)));
+          labelBoxes.push({
+            x: mid.x,
+            bottom: y0 + (lines.length - 1) * 12.5,
+            width: Math.max(...lines.map((line) => line.length)) * 5.4,
+          });
+        }
+
+        draw(child);
+      });
+    }
+
+    const entry = info(node.ch);
+    nodes.push(`
+      <g class="t-g-node" transform="translate(${x} ${node.y})">
+        <title>${esc(
+          `${node.ch} · ${entry.chosen_name || ""}${
+            entry.meanings_vi && entry.meanings_vi.length
+              ? " · " + entry.meanings_vi.join(", ")
+              : ""
+          }`
+        )}</title>
+        <circle r="${radius(node)}" fill="var(--bg-elev)" stroke="${color(
+      node.ch
+    )}" stroke-width="2.5"/>
+        <text y="-5" text-anchor="middle" dominant-baseline="central" font-size="${
+          node.depth === 1 ? 22 : 19
+        }" font-weight="600" fill="${color(node.ch)}">${esc(node.ch)}</text>
+        <text y="15" text-anchor="middle" font-size="8.5" fill="var(--text-muted)">${esc(
+          entry.chosen_name || ""
+        )}</text>
+      </g>
+      <text class="t-g-meaning" x="${x}" y="${
+      node.y + radius(node) + 14
+    }" text-anchor="middle" font-size="8.5" fill="var(--text-muted)">${esc(
+      truncate((entry.meanings_vi || [])[0] || "", 16)
+    )}</text>`);
+  })(root);
+
+  const resultLines = wrapSvgLines(
+    rootBeats
+      .filter((b) => b.ref === "result")
+      .map((b) => b.text)
+      .join(" "),
+    22,
+    3
+  );
+
+  // Kết quả đặt dưới node gốc, nhưng tránh đè lên nhãn cạnh gần cột phải.
+  const resultX = colX(1);
+  let resultY = root.y + radius(root) + 34;
+  if (resultLines.length) {
+    const resultWidth = Math.max(...resultLines.map((line) => line.length)) * 5.4;
+    for (const box of labelBoxes) {
+      const halfGap = (resultWidth + box.width) / 2;
+      if (Math.abs(box.x - resultX) < halfGap) {
+        resultY = Math.max(resultY, box.bottom + 16);
+      }
+    }
   }
+  const resultText = resultLines.length
+    ? block(resultLines, resultX, resultY, "var(--text-muted)")
+    : "";
 
-  const node = (point, ch, charSize, nameSize) => {
-    const entry = info(ch);
-    return `
-      <g class="t-g-node" transform="translate(${point.x} ${point.y})">
-        <circle r="${point.r}" fill="var(--bg-elev)" stroke="${color(ch)}" stroke-width="2.5"/>
-        <text y="-6" text-anchor="middle" dominant-baseline="central" font-size="${charSize}" font-weight="600" fill="${color(ch)}">${esc(ch)}</text>
-        <text y="16" text-anchor="middle" font-size="${nameSize}" fill="var(--text-muted)">${esc(entry.chosen_name || "")}</text>
-      </g>`;
-  };
+  const height = Math.max(
+    leafY + 10,
+    resultLines.length ? resultY + 16 : 0,
+    300
+  );
 
   return `
     <div class="t-graph">
-      <div class="t-graph-title">Liên kết từ truyện <span>cạnh nối = nhịp truyện</span></div>
-      <svg class="t-graph-svg" viewBox="0 0 760 300" role="img" aria-label="Sơ đồ liên kết dựng từ truyện">
+      <div class="t-graph-title">Liên kết từ truyện <span>cạnh nối = nhịp truyện · tối đa 4 lớp</span></div>
+      <svg class="t-graph-svg" viewBox="0 0 760 ${height}" role="img" aria-label="Sơ đồ liên kết dựng từ truyện">
         <defs>
           <marker id="t-graph-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
             <path d="M 0 0 L 10 5 L 0 10 z" fill="var(--edge-strong)"/>
           </marker>
         </defs>
-
-        <line x1="${edge1.x1}" y1="${edge1.y1}" x2="${edge1.x2}" y2="${edge1.y2}" stroke="var(--edge-strong)" stroke-width="2" marker-end="url(#t-graph-arrow)"/>
-        <line x1="${edge2.x1}" y1="${edge2.y1}" x2="${edge2.x2}" y2="${edge2.y2}" stroke="var(--edge-strong)" stroke-width="2" marker-end="url(#t-graph-arrow)"/>
-        ${orderArrow}
-
-        ${block(l1, mid1.x, mid1.y - 34, color(a))}
-        ${block(l2, mid2.x, mid2.y + 28, color(b))}
-        ${block(lr, res.x, res.y + res.r + 24, "var(--text-muted)")}
-
-        ${node(p1, a, 26, 9.5)}
-        ${node(p2, b, 26, 9.5)}
-        ${node(res, composite, 28, 10)}
+        ${edges.join("")}
+        ${labels.join("")}
+        ${nodes.join("")}
+        ${resultText}
       </svg>
     </div>`;
 }
@@ -259,41 +349,53 @@ export function createTripleTab(deps) {
   }
 
   // Kết quả phân tích đầy đủ cho 1 chữ.
-  function analyze(ch) {
-    if (!ch) return null;
-    const entry = deps.getData().kanji[ch];
-    if (!entry) return null;
-
+  function validStoryParts(ch) {
     const saved = stories && stories[ch];
-    let pair = findPair(ch);
-
-    // Truyện do người dùng viết có thể chỉ định kiểu tách riêng
-    // (ví dụ 眠 = 目 + 民) — dùng nếu cả 2 phần đều có trong dữ liệu.
     if (
       saved &&
       Array.isArray(saved.parts) &&
       saved.parts.length === 2 &&
       saved.parts.every((p) => deps.getData().kanji[p])
     ) {
-      pair = saved.parts.slice();
+      return saved.parts.slice();
     }
+    return null;
+  }
+
+  // Kiểu tách ưu tiên: parts do người dùng đặt trong truyện, sau đó thuật toán.
+  function storyPartsOf(ch) {
+    return validStoryParts(ch) || findPair(ch);
+  }
+
+  function storyBeatsOf(ch) {
+    const saved = stories && stories[ch];
+    const pair = storyPartsOf(ch);
+    if (!pair) return [];
 
     const story = saved && typeof saved.story === "string" ? saved.story : "";
-    if (!pair) return { entry, pair: null, story, beats: [] };
-
-    // Beats đã lưu; nếu chưa có thì tự tách từ đoạn văn (không bịa nội dung).
     const stored = saved && Array.isArray(saved.beats) ? saved.beats : null;
-    const beats =
-      stored && stored.length
-        ? stored
-            .filter((b) => b && typeof b.text === "string" && b.text.trim())
-            .map((b) => ({
-              ref: ["part1", "part2", "result"].includes(b.ref) ? b.ref : "result",
-              text: b.text.trim(),
-            }))
-        : autoBeats(story, pair);
+    if (stored && stored.length) {
+      return stored
+        .filter((b) => b && typeof b.text === "string" && b.text.trim())
+        .map((b) => ({
+          ref: ["part1", "part2", "result"].includes(b.ref) ? b.ref : "result",
+          text: b.text.trim(),
+        }));
+    }
+    return autoBeats(story, pair);
+  }
 
-    return { entry, pair, story, beats };
+  function analyze(ch) {
+    if (!ch) return null;
+    const entry = deps.getData().kanji[ch];
+    if (!entry) return null;
+
+    const pair = storyPartsOf(ch);
+    const saved = stories && stories[ch];
+    const story = saved && typeof saved.story === "string" ? saved.story : "";
+
+    if (!pair) return { entry, pair: null, story, beats: [] };
+    return { entry, pair, story, beats: storyBeatsOf(ch) };
   }
 
   // -------------------------------------------------------------
@@ -457,14 +559,14 @@ export function createTripleTab(deps) {
     `;
   }
 
-  // Graph liên kết dựng từ story: 2 chữ phần → chữ ghép, nhãn cạnh là các nhịp truyện.
+  // Graph liên kết dựng từ story: tối đa 4 lớp, nhãn cạnh là các nhịp truyện.
   function storyGraphHtml(result) {
     return buildStoryGraphSvg({
-      beats: result.beats || [],
-      pair: result.pair,
       composite: result.entry.character,
       kanji: deps.getData().kanji,
       colorOf: deps.jlptColor,
+      decompose: (ch) => storyPartsOf(ch),
+      beatsOf: (ch) => storyBeatsOf(ch),
     });
   }
 

@@ -24,6 +24,56 @@
       }
     ]
   },
+  "宗": {
+    "parts": [
+      "宀",
+      "示"
+    ],
+    "story": "Mái nhà (宀) có bàn thờ (示) — nơi thờ cúng tổ tiên của dòng họ, gọi là tông (宗).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mái nhà (宀)"
+      },
+      {
+        "ref": "part2",
+        "text": "có bàn thờ (示)"
+      },
+      {
+        "ref": "result",
+        "text": "nơi thờ cúng tổ tiên của dòng họ"
+      },
+      {
+        "ref": "result",
+        "text": "gọi là tông (宗) — dòng họ"
+      }
+    ]
+  },
+  "崇": {
+    "parts": [
+      "山",
+      "宗"
+    ],
+    "story": "Núi (山) chồng lên tông miếu (宗) — càng lên cao càng đáng tôn sùng; chữ 崇 (Sùng) nghĩa là cao, tôn sùng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Núi (山)"
+      },
+      {
+        "ref": "part2",
+        "text": "chồng lên tông miếu (宗)"
+      },
+      {
+        "ref": "result",
+        "text": "càng lên cao càng đáng tôn sùng"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 崇 (Sùng) nghĩa là cao, tôn sùng"
+      }
+    ]
+  },
   "貼": {
     "parts": [
       "貝",

@@ -23,3 +23,7 @@
 2026-11-29  public/js/triple.js  thay storyboard timeline bằng graph liên kết dựng từ story (SVG: 2 chữ phần → chữ ghép, nhãn cạnh = nhịp truyện, mũi tên đứt nét = thứ tự kể, nhịp kết quả dưới chữ ghép); tách buildStoryGraphSvg thành hàm thuần export để test/render
 2026-11-29  public/style.css  thay style storyboard bằng .t-graph/.t-graph-svg/.t-g-label (responsive cuộn ngang trên mobile)
 2026-11-29  readme.md  cập nhật mô tả graph liên kết
+2026-11-29  data/final/stories.json  thêm truyện 宗 (宀+示 → dòng họ) và 崇 (山+宗 → cao, tôn sùng) theo ví dụ người dùng
+2026-11-29  public/js/triple.js  graph liên kết đa lớp: cây tách chữ tối đa 4 lớp (dừng ở lớp 4, hiển thị nghĩa thay vì tách tiếp), node hiển thị tên + nghĩa, nhãn cạnh theo nhịp truyện từng node, căn giữa cây theo độ sâu, tránh block kết quả đè nhãn
+2026-11-29  public/style.css  thêm style nghĩa dưới node (.t-g-meaning)
+2026-11-29  readme.md  cập nhật quy tắc 4 lớp + nghĩa tại node dừng

@@ -1666,6 +1666,11 @@ button {
   font-weight: 500;
 }
 
+.t-graph-svg .t-g-meaning {
+  font-weight: 500;
+  opacity: 0.9;
+}
+
 @media (max-width: 640px) {
   .t-graph {
     overflow-x: auto;
