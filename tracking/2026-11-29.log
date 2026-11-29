@@ -8,3 +8,4 @@
 2026-11-29  done  Giữ chiều rộng gốc cho view 1→3: rail mở rộng 820px khi dock mở, detail panel vẫn 300px, bỏ các style thu gọn thẻ công thức và graph.
 2026-11-29  done  Thêm expand/collapse cho khối công thức A + B = C (mặc định thu gọn, hiện tóm tắt 1 hàng; đổi chữ thì tự thu gọn lại).
 2026-11-29  done  Sửa lỗi cắt "…" ở khối kết quả graph (眠/貼): hiển thị đủ nội dung, wrap gọn 26 ký tự, SVG tự nới chiều cao; render lại QuickLook 眠/崇/答 để kiểm tra.
+2026-11-29  done  Ghi quy ước visualize vào readme: không cắt "…", hiển thị đủ nội dung, wrap gọn và khung tự giãn — áp dụng cho các mẫu tạo sau này.

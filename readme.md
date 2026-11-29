@@ -32,3 +32,5 @@ idea/              # ghi chú ý tưởng
 
 - Dữ liệu runtime lấy trực tiếp từ `data/final/` (server không rebuild).
 - Ghi chú hoạt động vào `process.log` (`<yyyy-mm-dd>  <file>  <hành động>`), tiến độ theo ngày vào `tracking/<yyyy-mm-dd>.log`.
+- **Mẫu/nội dung cho visualize**: không để nội dung bị cắt bằng "…" — phải hiển thị đầy đủ, xuống dòng theo từ (khoảng 26 ký tự/dòng với khối kết quả graph), khung/SVG tự giãn theo nội dung; chỉ giới hạn khi cực dài (trên 10 dòng) để bảo vệ layout. Nhãn cạnh graph cũng ưu tiên đủ ý, hạn chế viết tắt.
+- Chữ ở lớp 4 của cây tách dừng phân rã và hiển thị như một kanji có nghĩa (tên + nghĩa), không tách tiếp.
