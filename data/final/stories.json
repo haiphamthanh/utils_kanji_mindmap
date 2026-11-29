@@ -28819,6 +28819,31 @@
       }
     ]
   },
+  "辣": {
+    "parts": [
+      "辛",
+      "味"
+    ],
+    "story": "Trái ớt 辛 (Tân) giã nhuyễn trong cối đá, múc một muỗng, vị (味) cay xộc lên mũi. Cả bàn ai cũng hít hà, uống vội ly nước đá mà đầu lưỡi vẫn rát. Món ấy là 辣 (Lạt), nghĩa là cay xé; kẻ nham hiểm, độc ác cũng gọi là 辣.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trái ớt 辛 (Tân) giã nhuyễn trong cối đá,"
+      },
+      {
+        "ref": "part2",
+        "text": "múc một muỗng, vị (味) cay xộc lên mũi."
+      },
+      {
+        "ref": "result",
+        "text": "Cả bàn ai cũng hít hà, uống vội ly nước đá mà đầu lưỡi vẫn rát."
+      },
+      {
+        "ref": "result",
+        "text": "Món ấy là 辣 (Lạt), nghĩa là cay xé; kẻ nham hiểm, độc ác cũng gọi là 辣."
+      }
+    ]
+  },
   "辱": {
     "parts": [
       "辰",
@@ -29015,6 +29040,31 @@
       }
     ]
   },
+  "迭": {
+    "parts": [
+      "追",
+      "夫"
+    ],
+    "story": "Anh đuổi theo (追) chuyến xe ca đêm vừa rời, còn người chồng (夫) ở lại nhận ca kế tiếp. Hai người thay phiên nhau trực, hết ca thì bàn giao, lần lượt ghi tên vào sổ. Cách làm ấy là 迭 (Điệt), nghĩa là thay phiên, lần lượt, cũng là xâm lấn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Anh đuổi theo (追) chuyến xe ca đêm vừa rời,"
+      },
+      {
+        "ref": "part2",
+        "text": "còn người chồng (夫) ở lại nhận ca kế tiếp."
+      },
+      {
+        "ref": "result",
+        "text": "Hai người thay phiên nhau trực, hết ca thì bàn giao, lần lượt ghi tên vào sổ."
+      },
+      {
+        "ref": "result",
+        "text": "Cách làm ấy là 迭 (Điệt), nghĩa là thay phiên, lần lượt, cũng là xâm lấn."
+      }
+    ]
+  },
   "迷": {
     "parts": [
       "米",
@@ -29203,6 +29253,31 @@
       }
     ]
   },
+  "逝": {
+    "parts": [
+      "手",
+      "近"
+    ],
+    "story": "Bàn tay (手) mẹ gầy guộc nằm trong tay con, con ngồi thật gần (近) bên giường bệnh. Ngoài cửa sổ, mùa thu trôi qua, lá rụng kín thềm, bà nhắm mắt đi không trở lại. Chữ 逝 (Thệ) nghĩa là trôi qua, đi không trở lại, cũng là chết, tạ thế.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bàn tay (手) mẹ gầy guộc nằm trong tay con,"
+      },
+      {
+        "ref": "part2",
+        "text": "con ngồi thật gần (近) bên giường bệnh."
+      },
+      {
+        "ref": "result",
+        "text": "Ngoài cửa sổ, mùa thu trôi qua, lá rụng kín thềm, bà nhắm mắt đi không trở lại."
+      },
+      {
+        "ref": "result",
+        "text": "Chữ 逝 (Thệ) nghĩa là trôi qua, đi không trở lại, cũng là chết, tạ thế."
+      }
+    ]
+  },
   "速": {
     "parts": [
       "味",
@@ -29320,6 +29395,31 @@
       }
     ]
   },
+  "逸": {
+    "parts": [
+      "免",
+      "辵"
+    ],
+    "story": "Ông từ quan, xin miễn (免) hết mọi việc làng, bộ sước (辵) chỉ bước chân thong thả. Từ đó ông chỉ trồng rau, câu cá, ngồi nghe suối chảy, không màng chuyện thị thành. Cách sống ấy là 逸 (Dật), nghĩa là ẩn dật, nhàn rỗi, buông thả, cũng là lầm lỗi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ông từ quan, xin miễn (免) hết mọi việc làng,"
+      },
+      {
+        "ref": "part2",
+        "text": "bộ sước (辵) chỉ bước chân thong thả."
+      },
+      {
+        "ref": "result",
+        "text": "Từ đó ông chỉ trồng rau, câu cá, ngồi nghe suối chảy, không màng chuyện thị thành."
+      },
+      {
+        "ref": "result",
+        "text": "Cách sống ấy là 逸 (Dật), nghĩa là ẩn dật, nhàn rỗi, buông thả, cũng là lầm lỗi."
+      }
+    ]
+  },
   "遂": {
     "parts": [
       "豕",
@@ -29409,6 +29509,31 @@
       {
         "ref": "result",
         "text": "chữ 違 (Vi) nghĩa là không theo, làm trái, cũng là xa nhau."
+      }
+    ]
+  },
+  "遮": {
+    "parts": [
+      "庶",
+      "辵"
+    ],
+    "story": "Người đứng đông (庶) như nêm trước sân đình, bộ sước (辵) chen nhau, không ai nhích nổi. Mấy cái ô giương lên che lấp cả sân khấu, người ngồi sau chỉ thấy toàn lưng áo. Cảnh ấy là 遮 (Già), nghĩa là che lấp, ngăn trở.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người đứng đông (庶) như nêm trước sân đình,"
+      },
+      {
+        "ref": "part2",
+        "text": "bộ sước (辵) chen nhau, không ai nhích nổi."
+      },
+      {
+        "ref": "result",
+        "text": "Mấy cái ô giương lên che lấp cả sân khấu, người ngồi sau chỉ thấy toàn lưng áo."
+      },
+      {
+        "ref": "result",
+        "text": "Cảnh ấy là 遮 (Già), nghĩa là che lấp, ngăn trở."
       }
     ]
   },
@@ -29562,6 +29687,31 @@
       }
     ]
   },
+  "郭": {
+    "parts": [
+      "享",
+      "邑"
+    ],
+    "story": "Dân làng dâng (享) mâm xôi, con gà ra đình, ngay trên vùng đất nhỏ (邑) ngoài cổng thành. Ruộng, ao, mấy nóc nhà nằm san sát phía ngoài bức tường đá, khói bếp chiều bay lên. Vùng ấy là 郭 (Quách), nghĩa là phía ngoài thành.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dân làng dâng (享) mâm xôi, con gà ra đình,"
+      },
+      {
+        "ref": "part2",
+        "text": "ngay trên vùng đất nhỏ (邑) ngoài cổng thành."
+      },
+      {
+        "ref": "result",
+        "text": "Ruộng, ao, mấy nóc nhà nằm san sát phía ngoài bức tường đá, khói bếp chiều bay lên."
+      },
+      {
+        "ref": "result",
+        "text": "Vùng ấy là 郭 (Quách), nghĩa là phía ngoài thành."
+      }
+    ]
+  },
   "郷": {
     "parts": [
       "彡",
@@ -29704,6 +29854,131 @@
       }
     ]
   },
+  "酪": {
+    "parts": [
+      "酉",
+      "各"
+    ],
+    "story": "Giờ Dậu (酉), bếp lửa đỏ trong chuồng bò, mỗi nhà (各) mang nồi sữa ra khuấy. Sữa bốc hơi, sánh lại thành một khối mềm, cạo ra phết lên bánh mì ăn béo ngậy. Món ấy là 酪 (Lạc), nghĩa là cô đặc sữa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Giờ Dậu (酉), bếp lửa đỏ trong chuồng bò,"
+      },
+      {
+        "ref": "part2",
+        "text": "mỗi nhà (各) mang nồi sữa ra khuấy."
+      },
+      {
+        "ref": "result",
+        "text": "Sữa bốc hơi, sánh lại thành một khối mềm, cạo ra phết lên bánh mì ăn béo ngậy."
+      },
+      {
+        "ref": "result",
+        "text": "Món ấy là 酪 (Lạc), nghĩa là cô đặc sữa."
+      }
+    ]
+  },
+  "酬": {
+    "parts": [
+      "酉",
+      "州"
+    ],
+    "story": "Ché rượu (酉) được bưng ra giữa sân, quan châu (州) nâng chén mời từng người một. Ai giúp làng mùa lũ đều được rót đầy chén, uống xong còn được gói thịt mang về. Việc mời rượu và đền đáp ấy là 酬 (Thù), nghĩa là mời rượu, đền đáp lại.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ché rượu (酉) được bưng ra giữa sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "quan châu (州) nâng chén mời từng người một."
+      },
+      {
+        "ref": "result",
+        "text": "Ai giúp làng mùa lũ đều được rót đầy chén, uống xong còn được gói thịt mang về."
+      },
+      {
+        "ref": "result",
+        "text": "Việc mời rượu và đền đáp ấy là 酬 (Thù), nghĩa là mời rượu, đền đáp lại."
+      }
+    ]
+  },
+  "酵": {
+    "parts": [
+      "酉",
+      "孝"
+    ],
+    "story": "Chum rượu (酉) ủ lâu ngày đã nổi mốc trắng, cậu con trai hiếu (孝) phụ mẹ trộn cám. Men nở ra thành từng bánh vàng, phơi khô dưới nắng, mùi men chua dịu bay khắp sân. Bánh ấy là 酵 (Diếu), nghĩa là men rượu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chum rượu (酉) ủ lâu ngày đã nổi mốc trắng,"
+      },
+      {
+        "ref": "part2",
+        "text": "cậu con trai hiếu (孝) phụ mẹ trộn cám."
+      },
+      {
+        "ref": "result",
+        "text": "Men nở ra thành từng bánh vàng, phơi khô dưới nắng, mùi men chua dịu bay khắp sân."
+      },
+      {
+        "ref": "result",
+        "text": "Bánh ấy là 酵 (Diếu), nghĩa là men rượu."
+      }
+    ]
+  },
+  "酷": {
+    "parts": [
+      "酉",
+      "告"
+    ],
+    "story": "Bình rượu (酉) nồng đặt trên bàn đá, tên lính quỳ báo (告) lại lệnh của quan. Quan nghe xong chỉ cười nhạt, phán một câu khiến cả làng run, án phạt nặng đến mức không ai dám nhắc. Sự việc ấy là 酷 (Khốc), nghĩa là tàn khốc, tàn ác, cũng là rượu nồng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bình rượu (酉) nồng đặt trên bàn đá,"
+      },
+      {
+        "ref": "part2",
+        "text": "tên lính quỳ báo (告) lại lệnh của quan."
+      },
+      {
+        "ref": "result",
+        "text": "Quan nghe xong chỉ cười nhạt, phán một câu khiến cả làng run, án phạt nặng đến mức không ai dám nhắc."
+      },
+      {
+        "ref": "result",
+        "text": "Sự việc ấy là 酷 (Khốc), nghĩa là tàn khốc, tàn ác, cũng là rượu nồng."
+      }
+    ]
+  },
+  "醒": {
+    "parts": [
+      "酉",
+      "星"
+    ],
+    "story": "Chai rượu (酉) đổ nghiêng bên chõng tre, mấy ngôi sao (星) còn sáng trên đầu. Gió lạnh thổi qua, anh choàng dậy, rửa mặt bên lu nước, đầu óc dần tỉnh lại. Trạng thái ấy là 醒 (Tỉnh), nghĩa là tỉnh lại, thức, cũng là đánh thức.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chai rượu (酉) đổ nghiêng bên chõng tre,"
+      },
+      {
+        "ref": "part2",
+        "text": "mấy ngôi sao (星) còn sáng trên đầu."
+      },
+      {
+        "ref": "result",
+        "text": "Gió lạnh thổi qua, anh choàng dậy, rửa mặt bên lu nước, đầu óc dần tỉnh lại."
+      },
+      {
+        "ref": "result",
+        "text": "Trạng thái ấy là 醒 (Tỉnh), nghĩa là tỉnh lại, thức, cũng là đánh thức."
+      }
+    ]
+  },
   "醜": {
     "parts": [
       "酉",
@@ -29751,6 +30026,31 @@
       {
         "ref": "result",
         "text": "vườn ấy là 采 (Thải), nghĩa là hái, ngắt, chọn nhặt, cũng là màu mỡ, đẹp đẽ."
+      }
+    ]
+  },
+  "釈": {
+    "parts": [
+      "釆",
+      "尺"
+    ],
+    "story": "Sư thầy phân biệt (釆) từng chữ trong kinh, lấy thước (尺) gõ nhịp, giảng cho rõ nghĩa. Ngài giảng chậm, cắt nghĩa từng câu, ai nghe xong cũng hiểu ra, lòng nhẹ như vừa cởi bỏ gánh nặng. Việc ấy là 釈 (Thích), nghĩa là giảng cho rõ, buông ra, cởi bỏ, cũng là họ Thích trong nhà Phật.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sư thầy phân biệt (釆) từng chữ trong kinh,"
+      },
+      {
+        "ref": "part2",
+        "text": "lấy thước (尺) gõ nhịp, giảng cho rõ nghĩa."
+      },
+      {
+        "ref": "result",
+        "text": "Ngài giảng chậm, cắt nghĩa từng câu, ai nghe xong cũng hiểu ra, lòng nhẹ như vừa cởi bỏ gánh nặng."
+      },
+      {
+        "ref": "result",
+        "text": "Việc ấy là 釈 (Thích), nghĩa là giảng cho rõ, buông ra, cởi bỏ, cũng là họ Thích trong nhà Phật."
       }
     ]
   },
@@ -29900,6 +30200,31 @@
       }
     ]
   },
+  "鈴": {
+    "parts": [
+      "金",
+      "今"
+    ],
+    "story": "Chuông đồng mạ một lớp vàng (金) mỏng, hôm nay (今) mới được treo lên gác chuông. Gió lùa, chuông khẽ rung, tiếng ngân dài qua mái ngói, cả làng nghe thấy. Vật ấy là 鈴 (Linh), nghĩa là cái chuông.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chuông đồng mạ một lớp vàng (金) mỏng,"
+      },
+      {
+        "ref": "part2",
+        "text": "hôm nay (今) mới được treo lên gác chuông."
+      },
+      {
+        "ref": "result",
+        "text": "Gió lùa, chuông khẽ rung, tiếng ngân dài qua mái ngói, cả làng nghe thấy."
+      },
+      {
+        "ref": "result",
+        "text": "Vật ấy là 鈴 (Linh), nghĩa là cái chuông."
+      }
+    ]
+  },
   "鉛": {
     "parts": [
       "金",
@@ -30025,6 +30350,31 @@
       }
     ]
   },
+  "銘": {
+    "parts": [
+      "金",
+      "名"
+    ],
+    "story": "Tấm biển vàng (金) đánh bóng trước giờ lễ, thợ khắc tên (名) người đã khuất lên mặt bia. Nét chữ sâu, rõ, ai đứng đọc cũng nhớ mãi công ơn ấy trong lòng. Bài ấy là 銘 (Minh), nghĩa là bài minh khắc trên bia, cũng là ghi nhớ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm biển vàng (金) đánh bóng trước giờ lễ,"
+      },
+      {
+        "ref": "part2",
+        "text": "thợ khắc tên (名) người đã khuất lên mặt bia."
+      },
+      {
+        "ref": "result",
+        "text": "Nét chữ sâu, rõ, ai đứng đọc cũng nhớ mãi công ơn ấy trong lòng."
+      },
+      {
+        "ref": "result",
+        "text": "Bài ấy là 銘 (Minh), nghĩa là bài minh khắc trên bia, cũng là ghi nhớ."
+      }
+    ]
+  },
   "鋼": {
     "parts": [
       "金",
@@ -30047,6 +30397,56 @@
       {
         "ref": "result",
         "text": "ấy là 鋼 (Cương), tức thép."
+      }
+    ]
+  },
+  "錠": {
+    "parts": [
+      "金",
+      "定"
+    ],
+    "story": "Vàng (金) nấu chảy được rót vào khuôn gang, để yên (定) một lúc cho nguội rồi mới lấy ra. Khối vàng đông lại thành thanh chữ nhật, nặng trĩu, sáng loáng dưới đèn. Thanh ấy là 錠 (Đĩnh), nghĩa là thoi vàng, thoi bạc, cũng là con thoi dệt vải.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Vàng (金) nấu chảy được rót vào khuôn gang,"
+      },
+      {
+        "ref": "part2",
+        "text": "để yên (定) một lúc cho nguội rồi mới lấy ra."
+      },
+      {
+        "ref": "result",
+        "text": "Khối vàng đông lại thành thanh chữ nhật, nặng trĩu, sáng loáng dưới đèn."
+      },
+      {
+        "ref": "result",
+        "text": "Thanh ấy là 錠 (Đĩnh), nghĩa là thoi vàng, thoi bạc, cũng là con thoi dệt vải."
+      }
+    ]
+  },
+  "錬": {
+    "parts": [
+      "金",
+      "東"
+    ],
+    "story": "Khối sắt (金) được nung đỏ trong lò than, lửa thổi từ phía đông (東) bùng lên dữ dội. Thợ rèn quai búa, đập từng nhịp, sắt mềm ra rồi đông lại thành lưỡi dao sắc. Việc ấy là 錬 (Luyện), nghĩa là luyện, đúc kim loại.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Khối sắt (金) được nung đỏ trong lò than,"
+      },
+      {
+        "ref": "part2",
+        "text": "lửa thổi từ phía đông (東) bùng lên dữ dội."
+      },
+      {
+        "ref": "result",
+        "text": "Thợ rèn quai búa, đập từng nhịp, sắt mềm ra rồi đông lại thành lưỡi dao sắc."
+      },
+      {
+        "ref": "result",
+        "text": "Việc ấy là 錬 (Luyện), nghĩa là luyện, đúc kim loại."
       }
     ]
   },
