@@ -3245,6 +3245,31 @@
       }
     ]
   },
+  "喫": {
+    "parts": [
+      "口",
+      "契"
+    ],
+    "story": "Miệng (口) há ra cắn miếng bánh, tay kia vẫn cầm tờ hợp đồng (契) vừa ký, với chủ quán, hai bên giao kèo ăn xong mới trả tiền; động tác ấy là ăn uống, chữ 喫 (Khiết).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Miệng (口) há ra cắn miếng bánh,"
+      },
+      {
+        "ref": "part2",
+        "text": "tay kia vẫn cầm tờ hợp đồng (契) vừa ký,"
+      },
+      {
+        "ref": "result",
+        "text": "với chủ quán, hai bên giao kèo ăn xong mới trả tiền;"
+      },
+      {
+        "ref": "result",
+        "text": "động tác ấy là ăn uống, chữ 喫 (Khiết)."
+      }
+    ]
+  },
   "四": {
     "parts": [
       "囗",
@@ -4536,6 +4561,56 @@
       }
     ]
   },
+  "寿": {
+    "parts": [
+      "丈",
+      "寸"
+    ],
+    "story": "Ông cụ già (丈) chống gậy đứng dậy, người nhà lấy thước đo từng tấc (寸) áo mới, may cho cụ bộ đồ thật vừa, cụ cười mãn nguyện; sống lâu, tuổi cao như thế gọi là thọ, chữ 寿 (Thọ).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ông cụ già (丈) chống gậy đứng dậy,"
+      },
+      {
+        "ref": "part2",
+        "text": "người nhà lấy thước đo từng tấc (寸) áo mới,"
+      },
+      {
+        "ref": "result",
+        "text": "may cho cụ bộ đồ thật vừa, cụ cười mãn nguyện;"
+      },
+      {
+        "ref": "result",
+        "text": "sống lâu, tuổi cao như thế gọi là thọ, chữ 寿 (Thọ)."
+      }
+    ]
+  },
+  "封": {
+    "parts": [
+      "土",
+      "寸"
+    ],
+    "story": "Nắm đất (土) sét nhào kỹ, ấn thành miếng tròn, người lính đo một tấc (寸), dán lên mép thư, đậy kín lại, không ai mở ra được; lá thư ấy đã được niêm phong, chữ 封 (Phong).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nắm đất (土) sét nhào kỹ, ấn thành miếng tròn,"
+      },
+      {
+        "ref": "part2",
+        "text": "người lính đo một tấc (寸), dán lên mép thư,"
+      },
+      {
+        "ref": "result",
+        "text": "đậy kín lại, không ai mở ra được;"
+      },
+      {
+        "ref": "result",
+        "text": "lá thư ấy đã được niêm phong, chữ 封 (Phong)."
+      }
+    ]
+  },
   "尊": {
     "parts": [
       "八",
@@ -4608,6 +4683,31 @@
       {
         "ref": "result",
         "text": "chữ 少 (Thiểu) nghĩa là kém, không đủ, ít ỏi."
+      }
+    ]
+  },
+  "尻": {
+    "parts": [
+      "尸",
+      "乙"
+    ],
+    "story": "Xác người chết (尸) nằm sấp trên chiếu, bà cụ tuổi Ất (乙) cúi xuống sờ, tay dừng ngay trên khúc xương cuối cùng; chỗ ấy là xương cùng sau đít, chữ 尻 (Khào).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Xác người chết (尸) nằm sấp trên chiếu,"
+      },
+      {
+        "ref": "part2",
+        "text": "bà cụ tuổi Ất (乙) cúi xuống sờ,"
+      },
+      {
+        "ref": "result",
+        "text": "tay dừng ngay trên khúc xương cuối cùng;"
+      },
+      {
+        "ref": "result",
+        "text": "chỗ ấy là xương cùng sau đít, chữ 尻 (Khào)."
       }
     ]
   },
@@ -4900,6 +5000,31 @@
       {
         "ref": "result",
         "text": "chữ 師 (Sư) nghĩa là nhiều, đông đúc, cũng là thầy giáo, sư sãi."
+      }
+    ]
+  },
+  "帽": {
+    "parts": [
+      "巾",
+      "冒"
+    ],
+    "story": "Tấm khăn (巾) trắng được gấp lại, cậu bé đội lên đầu rồi xông (冒) ra sân, vành khăn che kín mặt dưới nắng gắt; vật ấy che đầu như cái nón, cái mũ, chữ 帽 (Mạo).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm khăn (巾) trắng được gấp lại,"
+      },
+      {
+        "ref": "part2",
+        "text": "cậu bé đội lên đầu rồi xông (冒) ra sân,"
+      },
+      {
+        "ref": "result",
+        "text": "vành khăn che kín mặt dưới nắng gắt;"
+      },
+      {
+        "ref": "result",
+        "text": "vật ấy che đầu như cái nón, cái mũ, chữ 帽 (Mạo)."
       }
     ]
   },
@@ -5696,6 +5821,31 @@
       }
     ]
   },
+  "恋": {
+    "parts": [
+      "亦",
+      "心"
+    ],
+    "story": "Nghe tiếng ai gọi tên, cô cũng (亦) đứng lại, lòng (心) xốn xang, chân chẳng muốn bước tiếp; nỗi ấy là yêu, thương mến, cũng là tiếc nuối, chữ 恋 (Luyến).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nghe tiếng ai gọi tên, cô cũng (亦) đứng lại,"
+      },
+      {
+        "ref": "part2",
+        "text": "lòng (心) xốn xang, chân chẳng muốn bước tiếp;"
+      },
+      {
+        "ref": "result",
+        "text": "nỗi ấy là yêu, thương mến,"
+      },
+      {
+        "ref": "result",
+        "text": "cũng là tiếc nuối, chữ 恋 (Luyến)."
+      }
+    ]
+  },
   "恥": {
     "parts": [
       "耳",
@@ -5881,6 +6031,31 @@
       {
         "ref": "result",
         "text": "chữ 慣 (Quán) nghĩa là quen, nuông chiều."
+      }
+    ]
+  },
+  "憎": {
+    "parts": [
+      "思",
+      "日"
+    ],
+    "story": "Ngồi nhớ (思) lại chuyện cũ, mỗi ngày (日) một lần, càng nghĩ càng bực, người kia từng nói dối mình; lòng ấy là ghét, không thích, chữ 憎 (Tăng).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ngồi nhớ (思) lại chuyện cũ,"
+      },
+      {
+        "ref": "part2",
+        "text": "mỗi ngày (日) một lần, càng nghĩ càng bực,"
+      },
+      {
+        "ref": "result",
+        "text": "người kia từng nói dối mình;"
+      },
+      {
+        "ref": "result",
+        "text": "lòng ấy là ghét, không thích, chữ 憎 (Tăng)."
       }
     ]
   },
@@ -6731,6 +6906,31 @@
       }
     ]
   },
+  "昇": {
+    "parts": [
+      "日",
+      "升"
+    ],
+    "story": "Mặt trời (日) vừa nhô khỏi rặng tre, một làn khói cũng bay lên (升) theo, vắt mảnh ngang mái nhà rồi tan dần; cảnh ấy là bay lên, cũng là cái thưng đong gạo, chữ 昇 (Thăng).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mặt trời (日) vừa nhô khỏi rặng tre,"
+      },
+      {
+        "ref": "part2",
+        "text": "một làn khói cũng bay lên (升) theo,"
+      },
+      {
+        "ref": "result",
+        "text": "vắt mảnh ngang mái nhà rồi tan dần;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy là bay lên, cũng là cái thưng đong gạo, chữ 昇 (Thăng)."
+      }
+    ]
+  },
   "明": {
     "parts": [
       "日",
@@ -6937,6 +7137,31 @@
       {
         "ref": "result",
         "text": "lúc ấy là buổi chiều, chữ 晩 (Vãn) nghĩa là buổi chiều."
+      }
+    ]
+  },
+  "普": {
+    "parts": [
+      "八",
+      "旦"
+    ],
+    "story": "Tám (八) người gánh nước từ giếng về, trời mới tờ mờ sáng (旦), họ đổ đầy chum, cả xóm ai cũng có nước dùng; việc ấy lan khắp làng, rộng lớn, chữ 普 (Phổ).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tám (八) người gánh nước từ giếng về,"
+      },
+      {
+        "ref": "part2",
+        "text": "trời mới tờ mờ sáng (旦), họ đổ đầy chum,"
+      },
+      {
+        "ref": "result",
+        "text": "cả xóm ai cũng có nước dùng;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy lan khắp làng, rộng lớn, chữ 普 (Phổ)."
       }
     ]
   },
@@ -7475,6 +7700,31 @@
       {
         "ref": "result",
         "text": "đó là cành cây, chữ 枝 (Chi) nghĩa là cành cây."
+      }
+    ]
+  },
+  "枯": {
+    "parts": [
+      "木",
+      "古"
+    ],
+    "story": "Cây (木) cổ thụ đứng bên giếng, thân già (古) nứt nẻ, lá rụng gần hết, cành khô giòn gãy vụn dưới chân; nắng hạn làm nó héo hon, cạn nhựa, chữ 枯 (Khô).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cây (木) cổ thụ đứng bên giếng,"
+      },
+      {
+        "ref": "part2",
+        "text": "thân già (古) nứt nẻ, lá rụng gần hết,"
+      },
+      {
+        "ref": "result",
+        "text": "cành khô giòn gãy vụn dưới chân;"
+      },
+      {
+        "ref": "result",
+        "text": "nắng hạn làm nó héo hon, cạn nhựa, chữ 枯 (Khô)."
       }
     ]
   },
@@ -8225,6 +8475,31 @@
       }
     ]
   },
+  "況": {
+    "parts": [
+      "水",
+      "兄"
+    ],
+    "story": "Nước (水) lũ dâng ngập bậc thềm, anh trai (兄) còn lội ra buộc thuyền, người nhỏ như tôi thì làm sao qua được; nói vậy là huống chi, huống hồ, chữ 況 (Huống).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nước (水) lũ dâng ngập bậc thềm,"
+      },
+      {
+        "ref": "part2",
+        "text": "anh trai (兄) còn lội ra buộc thuyền,"
+      },
+      {
+        "ref": "result",
+        "text": "người nhỏ như tôi thì làm sao qua được;"
+      },
+      {
+        "ref": "result",
+        "text": "nói vậy là huống chi, huống hồ, chữ 況 (Huống)."
+      }
+    ]
+  },
   "泉": {
     "parts": [
       "白",
@@ -8322,6 +8597,31 @@
       {
         "ref": "result",
         "text": "đó là sóng nhỏ, chữ 波 (Ba)."
+      }
+    ]
+  },
+  "泥": {
+    "parts": [
+      "水",
+      "尼"
+    ],
+    "story": "Nước (水) mưa tràn xuống khoảng sân, sư cô (尼) xắn quần lội qua, bàn chân lún sâu vào bùn đất, bước mãi mới lên được, chỗ ấy là bùn, chữ 泥 (Nê).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nước (水) mưa tràn xuống khoảng sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "sư cô (尼) xắn quần lội qua,"
+      },
+      {
+        "ref": "result",
+        "text": "bàn chân lún sâu vào bùn đất,"
+      },
+      {
+        "ref": "result",
+        "text": "bước mãi mới lên được, chỗ ấy là bùn, chữ 泥 (Nê)."
       }
     ]
   },
@@ -8509,6 +8809,31 @@
       }
     ]
   },
+  "涙": {
+    "parts": [
+      "水",
+      "戻"
+    ],
+    "story": "Nước (水) từ khóe mi trào ra, cô ngoảnh mặt, nỗi ngang trái (戻) ứ nghẹn, tay quệt vội, giọt mặn tràn xuống môi; giọt ấy là nước mắt, chữ 涙 (Lệ).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nước (水) từ khóe mi trào ra,"
+      },
+      {
+        "ref": "part2",
+        "text": "cô ngoảnh mặt, nỗi ngang trái (戻) ứ nghẹn,"
+      },
+      {
+        "ref": "result",
+        "text": "tay quệt vội, giọt mặn tràn xuống môi;"
+      },
+      {
+        "ref": "result",
+        "text": "giọt ấy là nước mắt, chữ 涙 (Lệ)."
+      }
+    ]
+  },
   "液": {
     "parts": [
       "水",
@@ -8531,6 +8856,31 @@
       {
         "ref": "result",
         "text": "chất ấy là chất lỏng, chữ 液 (Dịch)."
+      }
+    ]
+  },
+  "涼": {
+    "parts": [
+      "水",
+      "京"
+    ],
+    "story": "Nước (水) sông phả hơi mát vào mặt, giữa kinh đô (京) nóng bức, người kéo ra bến, ngồi quạt nan, chân thả xuống dòng; cả buổi chiều ấy thật mát mẻ, chữ 涼 (Lương).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nước (水) sông phả hơi mát vào mặt,"
+      },
+      {
+        "ref": "part2",
+        "text": "giữa kinh đô (京) nóng bức, người kéo ra bến,"
+      },
+      {
+        "ref": "result",
+        "text": "ngồi quạt nan, chân thả xuống dòng;"
+      },
+      {
+        "ref": "result",
+        "text": "cả buổi chiều ấy thật mát mẻ, chữ 涼 (Lương)."
       }
     ]
   },
@@ -8702,6 +9052,31 @@
       {
         "ref": "result",
         "text": "chữ 湿 (Thấp) nghĩa là ẩm ướt."
+      }
+    ]
+  },
+  "溶": {
+    "parts": [
+      "水",
+      "容"
+    ],
+    "story": "Nước (水) nóng rót đầy chén, chén nhỏ chứa (容) viên đường trắng, từ từ tan ra, vị ngọt loang khắp; đường hoà tan như thế, chữ 溶 (Dong), cũng là lưu thông.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nước (水) nóng rót đầy chén,"
+      },
+      {
+        "ref": "part2",
+        "text": "chén nhỏ chứa (容) viên đường trắng,"
+      },
+      {
+        "ref": "result",
+        "text": "từ từ tan ra, vị ngọt loang khắp;"
+      },
+      {
+        "ref": "result",
+        "text": "đường hoà tan như thế, chữ 溶 (Dong), cũng là lưu thông."
       }
     ]
   },
@@ -8898,6 +9273,31 @@
       {
         "ref": "result",
         "text": "lửa cháy hết, chỉ còn tro, chẳng còn gì; chữ 無 (Vô) nghĩa là không có."
+      }
+    ]
+  },
+  "爆": {
+    "parts": [
+      "火",
+      "日"
+    ],
+    "story": "Ngọn lửa (火) liếm vào bếp củi, hơi nóng phựt ra, đỏ như mặt trời (日), nắp nồi bật tung giữa trưa, mảnh vung văng khắp sân; tiếng ấy là nổ, toé lửa, chữ 爆 (Bạo).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ngọn lửa (火) liếm vào bếp củi,"
+      },
+      {
+        "ref": "part2",
+        "text": "hơi nóng phựt ra, đỏ như mặt trời (日),"
+      },
+      {
+        "ref": "result",
+        "text": "nắp nồi bật tung giữa trưa, mảnh vung văng khắp sân;"
+      },
+      {
+        "ref": "result",
+        "text": "tiếng ấy là nổ, toé lửa, chữ 爆 (Bạo)."
       }
     ]
   },
