@@ -9422,6 +9422,35 @@
       }
     ]
   },
+  "狙": {
+    "parts": [
+      "犬",
+      "且"
+    ],
+    "story": "Con chó (犬) nằm phục bên bụi rậm, cứ (且) rình mãi không chịu đi, mắt láo liên như muốn bắt chước một con vượn; người xưa gọi con vật tinh ranh ấy là 狙 (Thư), một giống vượn rất xảo quyệt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con chó (犬) nằm phục bên bụi rậm,"
+      },
+      {
+        "ref": "part2",
+        "text": "cứ (且) rình mãi không chịu đi,"
+      },
+      {
+        "ref": "result",
+        "text": "mắt láo liên như muốn bắt chước một con vượn;"
+      },
+      {
+        "ref": "result",
+        "text": "người xưa gọi con vật tinh ranh ấy là 狙 (Thư),"
+      },
+      {
+        "ref": "result",
+        "text": "một giống vượn rất xảo quyệt."
+      }
+    ]
+  },
   "猫": {
     "parts": [
       "犬",
@@ -9540,6 +9569,31 @@
       {
         "ref": "result",
         "text": "rồi mài sửa sang lại; chữ 理 (Lí) nghĩa là đường vân, lý lẽ, sửa sang."
+      }
+    ]
+  },
+  "瓶": {
+    "parts": [
+      "平",
+      "瓦"
+    ],
+    "story": "Mặt bàn phẳng (平) phủ một lớp đất mịn, mấy viên ngói (瓦) xếp chồng làm khuôn, thợ nặn quanh thành chiếc bụng tròn, nung xong miệng nhỏ; vật vừa ra lò là 瓶 (Bình), tức cái bình, cái lọ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mặt bàn phẳng (平) phủ một lớp đất mịn,"
+      },
+      {
+        "ref": "part2",
+        "text": "mấy viên ngói (瓦) xếp chồng làm khuôn,"
+      },
+      {
+        "ref": "result",
+        "text": "thợ nặn quanh thành chiếc bụng tròn, nung xong miệng nhỏ;"
+      },
+      {
+        "ref": "result",
+        "text": "vật vừa ra lò là 瓶 (Bình), tức cái bình, cái lọ."
       }
     ]
   },
@@ -10754,6 +10808,35 @@
       }
     ]
   },
+  "符": {
+    "parts": [
+      "竹",
+      "付"
+    ],
+    "story": "Ông thầy cầm cây tre (竹) gọt thật mỏng, giao phó (付) cho học trò giữ hộ, trên thẻ khắc nét son, buộc dây đeo trước ngực; thẻ ấy là 符 (Phù), tức phù hiệu, thẻ bài, cũng là lá bùa trừ ma.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ông thầy cầm cây tre (竹) gọt thật mỏng,"
+      },
+      {
+        "ref": "part2",
+        "text": "giao phó (付) cho học trò giữ hộ,"
+      },
+      {
+        "ref": "result",
+        "text": "trên thẻ khắc nét son, buộc dây đeo trước ngực;"
+      },
+      {
+        "ref": "result",
+        "text": "thẻ ấy là 符 (Phù), tức phù hiệu, thẻ bài,"
+      },
+      {
+        "ref": "result",
+        "text": "cũng là lá bùa trừ ma."
+      }
+    ]
+  },
   "筆": {
     "parts": [
       "竹",
@@ -10801,6 +10884,31 @@
       {
         "ref": "result",
         "text": "xếp hàng chờ như vậy, chữ 等 (Đẳng) nghĩa là bằng nhau, thứ bậc, cũng là chờ đợi."
+      }
+    ]
+  },
+  "筒": {
+    "parts": [
+      "竹",
+      "同"
+    ],
+    "story": "Khúc tre (竹) già được vạt ngang, mấy người cùng (同) ngồi khoét rỗng ruột, thổi thử một hơi, tiếng vang dài trong ống trúc; vật ấy là 筒 (Đồng), tức ống tre, cũng gọi chung là ống.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Khúc tre (竹) già được vạt ngang,"
+      },
+      {
+        "ref": "part2",
+        "text": "mấy người cùng (同) ngồi khoét rỗng ruột,"
+      },
+      {
+        "ref": "result",
+        "text": "thổi thử một hơi, tiếng vang dài trong ống trúc;"
+      },
+      {
+        "ref": "result",
+        "text": "vật ấy là 筒 (Đồng), tức ống tre, cũng gọi chung là ống."
       }
     ]
   },
@@ -11071,6 +11179,31 @@
       }
     ]
   },
+  "紹": {
+    "parts": [
+      "糸",
+      "召"
+    ],
+    "story": "Sợi tơ (糸) đỏ được se thật dài, người chủ mời (召) họ hàng đến, họ nối tiếp nhau thành một chuỗi, đời này trao đời kia; việc nối mãi như thế là 紹 (Thiệu), nghĩa là tiếp nối.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sợi tơ (糸) đỏ được se thật dài,"
+      },
+      {
+        "ref": "part2",
+        "text": "người chủ mời (召) họ hàng đến,"
+      },
+      {
+        "ref": "result",
+        "text": "họ nối tiếp nhau thành một chuỗi, đời này trao đời kia;"
+      },
+      {
+        "ref": "result",
+        "text": "việc nối mãi như thế là 紹 (Thiệu), nghĩa là tiếp nối."
+      }
+    ]
+  },
   "組": {
     "parts": [
       "糸",
@@ -11093,6 +11226,31 @@
       {
         "ref": "result",
         "text": "chữ 組 (Tổ) nghĩa là dây tơ mỏng và to bản, cũng là liên lạc."
+      }
+    ]
+  },
+  "絡": {
+    "parts": [
+      "糸",
+      "各"
+    ],
+    "story": "Cuộn tơ (糸) rối tung trong sọt, mỗi (各) sợi quấn lấy nhau thành nút, gỡ mãi mới ra được một đoạn chỉ thẳng; mớ chỉ ấy là 絡 (Lạc), nghĩa là quấn quanh, ràng buộc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cuộn tơ (糸) rối tung trong sọt,"
+      },
+      {
+        "ref": "part2",
+        "text": "mỗi (各) sợi quấn lấy nhau thành nút,"
+      },
+      {
+        "ref": "result",
+        "text": "gỡ mãi mới ra được một đoạn chỉ thẳng;"
+      },
+      {
+        "ref": "result",
+        "text": "mớ chỉ ấy là 絡 (Lạc), nghĩa là quấn quanh, ràng buộc."
       }
     ]
   },
@@ -11638,6 +11796,31 @@
       }
     ]
   },
+  "脂": {
+    "parts": [
+      "肉",
+      "旨"
+    ],
+    "story": "Miếng thịt (肉) mới xẻ còn nóng, lớp mỡ trắng khiến đầu bếp khen ngon (旨), để nguội, chỗ mỡ ấy đông lại thành từng tảng; tảng mỡ đó là 脂 (Chi), tức mỡ tảng, cũng là sáp, nhựa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Miếng thịt (肉) mới xẻ còn nóng,"
+      },
+      {
+        "ref": "part2",
+        "text": "lớp mỡ trắng khiến đầu bếp khen ngon (旨),"
+      },
+      {
+        "ref": "result",
+        "text": "để nguội, chỗ mỡ ấy đông lại thành từng tảng;"
+      },
+      {
+        "ref": "result",
+        "text": "tảng mỡ đó là 脂 (Chi), tức mỡ tảng, cũng là sáp, nhựa."
+      }
+    ]
+  },
   "脇": {
     "parts": [
       "肉",
@@ -11663,6 +11846,56 @@
       }
     ]
   },
+  "腕": {
+    "parts": [
+      "肉",
+      "宀"
+    ],
+    "story": "Bắp thịt (肉) nơi cẳng tay nổi gân guốc, một khúc được che như mái nhà (宀) trùm kín, chỗ nối với bàn tay ấy cử động thật dẻo; người ta gọi khúc đó là 腕 (Oản), tức cổ tay.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bắp thịt (肉) nơi cẳng tay nổi gân guốc,"
+      },
+      {
+        "ref": "part2",
+        "text": "một khúc được che như mái nhà (宀) trùm kín,"
+      },
+      {
+        "ref": "result",
+        "text": "chỗ nối với bàn tay ấy cử động thật dẻo;"
+      },
+      {
+        "ref": "result",
+        "text": "người ta gọi khúc đó là 腕 (Oản), tức cổ tay."
+      }
+    ]
+  },
+  "腰": {
+    "parts": [
+      "肉",
+      "要"
+    ],
+    "story": "Dải thịt (肉) dày nhất trên thân người, nơi đòi hỏi (要) sức chịu đựng nhiều nhất, vì bao việc nặng đều dồn xuống chỗ ấy; khúc quan trọng đó là 腰 (Yêu), tức cái lưng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dải thịt (肉) dày nhất trên thân người,"
+      },
+      {
+        "ref": "part2",
+        "text": "nơi đòi hỏi (要) sức chịu đựng nhiều nhất,"
+      },
+      {
+        "ref": "result",
+        "text": "vì bao việc nặng đều dồn xuống chỗ ấy;"
+      },
+      {
+        "ref": "result",
+        "text": "khúc quan trọng đó là 腰 (Yêu), tức cái lưng."
+      }
+    ]
+  },
   "腹": {
     "parts": [
       "肉",
@@ -11685,6 +11918,31 @@
       {
         "ref": "result",
         "text": "chữ 腹 (Phúc) nghĩa là bụng."
+      }
+    ]
+  },
+  "膚": {
+    "parts": [
+      "虚",
+      "胃"
+    ],
+    "story": "Lớp ngoài thân mỏng manh, tựa trống rỗng (虚), ôm trọn dạ dày (胃) và ruột bên trong, sờ vào thấy ấm, chỗ nào trên người cũng có; lớp ấy là 膚 (Phu), tức da ngoài, cũng chỉ phần ở ngoài vào.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lớp ngoài thân mỏng manh, tựa trống rỗng (虚),"
+      },
+      {
+        "ref": "part2",
+        "text": "ôm trọn dạ dày (胃) và ruột bên trong,"
+      },
+      {
+        "ref": "result",
+        "text": "sờ vào thấy ấm, chỗ nào trên người cũng có;"
+      },
+      {
+        "ref": "result",
+        "text": "lớp ấy là 膚 (Phu), tức da ngoài, cũng chỉ phần ở ngoài vào."
       }
     ]
   },
@@ -11972,6 +12230,31 @@
       }
     ]
   },
+  "菓": {
+    "parts": [
+      "苗",
+      "木"
+    ],
+    "story": "Mầm (苗) non nhú lên từ hạt, lớn dần thành cây (木) cao có tán rộng, ra hoa rồi kết thành từng chùm trái chín mọng; trái trên cành ấy là 菓 (Quả), tức quả, trái.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mầm (苗) non nhú lên từ hạt,"
+      },
+      {
+        "ref": "part2",
+        "text": "lớn dần thành cây (木) cao có tán rộng,"
+      },
+      {
+        "ref": "result",
+        "text": "ra hoa rồi kết thành từng chùm trái chín mọng;"
+      },
+      {
+        "ref": "result",
+        "text": "trái trên cành ấy là 菓 (Quả), tức quả, trái."
+      }
+    ]
+  },
   "菜": {
     "parts": [
       "艸",
@@ -12069,6 +12352,31 @@
       {
         "ref": "result",
         "text": "chữ 術 (Thuật) nghĩa là kỹ thuật, học thuật, phương pháp."
+      }
+    ]
+  },
+  "袋": {
+    "parts": [
+      "代",
+      "衣"
+    ],
+    "story": "Người mẹ lấy vải thay thế (代) chiếc giỏ rách, may manh áo (衣) cũ thành miệng túi, hai đường chỉ khâu chặt, quai xách thật bền; vật đựng đồ ấy là 袋 (Đại), tức cái đẫy, túi, bao, bị.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người mẹ lấy vải thay thế (代) chiếc giỏ rách,"
+      },
+      {
+        "ref": "part2",
+        "text": "may manh áo (衣) cũ thành miệng túi,"
+      },
+      {
+        "ref": "result",
+        "text": "hai đường chỉ khâu chặt, quai xách thật bền;"
+      },
+      {
+        "ref": "result",
+        "text": "vật đựng đồ ấy là 袋 (Đại), tức cái đẫy, túi, bao, bị."
       }
     ]
   },
@@ -12798,6 +13106,31 @@
       }
     ]
   },
+  "販": {
+    "parts": [
+      "貝",
+      "反"
+    ],
+    "story": "Gã lái buôn ôm túi tiền (貝) ra chợ sớm, mua rẻ rồi bán ngược (反) lại cho người cần, chuyến nào cũng lời, hàng chất đầy xe; nghề ấy là 販 (Phiến), tức mua rẻ bán đắt, buôn bán.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Gã lái buôn ôm túi tiền (貝) ra chợ sớm,"
+      },
+      {
+        "ref": "part2",
+        "text": "mua rẻ rồi bán ngược (反) lại cho người cần,"
+      },
+      {
+        "ref": "result",
+        "text": "chuyến nào cũng lời, hàng chất đầy xe;"
+      },
+      {
+        "ref": "result",
+        "text": "nghề ấy là 販 (Phiến), tức mua rẻ bán đắt, buôn bán."
+      }
+    ]
+  },
   "買": {
     "parts": [
       "网",
@@ -13016,6 +13349,56 @@
       {
         "ref": "result",
         "text": "chữ 起 (Khởi) nghĩa là bắt đầu, đứng dậy."
+      }
+    ]
+  },
+  "超": {
+    "parts": [
+      "走",
+      "召"
+    ],
+    "story": "Vận động viên chạy (走) hết sức về đích, trọng tài gọi (召) anh quay lại, vì thành tích đã vượt quá vạch quy định; cú vượt ấy là 超 (Siêu), nghĩa là vượt mức, siêu việt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Vận động viên chạy (走) hết sức về đích,"
+      },
+      {
+        "ref": "part2",
+        "text": "trọng tài gọi (召) anh quay lại,"
+      },
+      {
+        "ref": "result",
+        "text": "vì thành tích đã vượt quá vạch quy định;"
+      },
+      {
+        "ref": "result",
+        "text": "cú vượt ấy là 超 (Siêu), nghĩa là vượt mức, siêu việt."
+      }
+    ]
+  },
+  "跡": {
+    "parts": [
+      "足",
+      "亦"
+    ],
+    "story": "Bàn chân thú (足) in lên đất bùn mềm, dấu cũ mờ dần, nhưng lại (亦) hiện vết mới, nằm ngay bên cạnh, sâu và rõ hơn; những vết còn lại ấy là 跡 (Tích), tức dấu vết, dấu tích.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bàn chân thú (足) in lên đất bùn mềm,"
+      },
+      {
+        "ref": "part2",
+        "text": "dấu cũ mờ dần, nhưng lại (亦) hiện vết mới,"
+      },
+      {
+        "ref": "result",
+        "text": "nằm ngay bên cạnh, sâu và rõ hơn;"
+      },
+      {
+        "ref": "result",
+        "text": "những vết còn lại ấy là 跡 (Tích), tức dấu vết, dấu tích."
       }
     ]
   },
@@ -13680,6 +14063,31 @@
       {
         "ref": "result",
         "text": "chữ 違 (Vi) nghĩa là không theo, làm trái, cũng là xa nhau."
+      }
+    ]
+  },
+  "郊": {
+    "parts": [
+      "交",
+      "邑"
+    ],
+    "story": "Chỗ ruộng tiếp giáp (交) với làng, vùng đất nhỏ (邑) nằm ngoài bờ tre, nhà cửa thưa dần, tiếng gà vọng qua bãi cỏ; vùng đất ngoài thành ấy là 郊 (Giao), tức ngoại thành, ngoại ô.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chỗ ruộng tiếp giáp (交) với làng,"
+      },
+      {
+        "ref": "part2",
+        "text": "vùng đất nhỏ (邑) nằm ngoài bờ tre,"
+      },
+      {
+        "ref": "result",
+        "text": "nhà cửa thưa dần, tiếng gà vọng qua bãi cỏ;"
+      },
+      {
+        "ref": "result",
+        "text": "vùng đất ngoài thành ấy là 郊 (Giao), tức ngoại thành, ngoại ô."
       }
     ]
   },
