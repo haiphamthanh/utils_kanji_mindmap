@@ -13617,6 +13617,31 @@
       }
     ]
   },
+  "洪": {
+    "parts": [
+      "水",
+      "八"
+    ],
+    "story": "Nước (水) sông dâng cuồn cuộn, tới tám (八) thước, ngập cả bờ tre, bè mảng và chuồng gà trôi theo dòng đục ngầu; trận ấy là 洪 (Hồng), nghĩa là mưa to, nước lũ, cũng nói việc lớn lao.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nước (水) sông dâng cuồn cuộn,"
+      },
+      {
+        "ref": "part2",
+        "text": "tới tám (八) thước, ngập cả bờ tre,"
+      },
+      {
+        "ref": "result",
+        "text": "bè mảng và chuồng gà trôi theo dòng đục ngầu;"
+      },
+      {
+        "ref": "result",
+        "text": "trận ấy là 洪 (Hồng), nghĩa là mưa to, nước lũ, cũng nói việc lớn lao."
+      }
+    ]
+  },
   "活": {
     "parts": [
       "水",
@@ -13660,6 +13685,31 @@
       {
         "ref": "result",
         "text": "nhánh ấy là 派 (Phái), tức dòng nước, cũng là phái, phe, ngành."
+      }
+    ]
+  },
+  "浪": {
+    "parts": [
+      "水",
+      "艮"
+    ],
+    "story": "Nước (水) ngoài khơi dựng lên từng đợt, cao như núi (艮), quẻ Cấn tượng sơn, đập vào mũi thuyền, tung bọt trắng xóa; mỗi đợt ấy là 浪 (Lãng), nghĩa là con sóng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nước (水) ngoài khơi dựng lên từng đợt,"
+      },
+      {
+        "ref": "part2",
+        "text": "cao như núi (艮), quẻ Cấn tượng sơn,"
+      },
+      {
+        "ref": "result",
+        "text": "đập vào mũi thuyền, tung bọt trắng xóa;"
+      },
+      {
+        "ref": "result",
+        "text": "mỗi đợt ấy là 浪 (Lãng), nghĩa là con sóng."
       }
     ]
   },
@@ -14005,6 +14055,56 @@
       }
     ]
   },
+  "滑": {
+    "parts": [
+      "水",
+      "骨"
+    ],
+    "story": "Cái xô nghiêng, nước (水) tràn khắp nền nhà, đứa bé ngã, đầu gối (骨) đập xuống, sàn trơn quá, nó trượt dài tới cửa rồi bật cười; tính ấy là 滑 (Hoạt), nghĩa là trơn nhẵn, cũng là lưu thông không ngừng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cái xô nghiêng, nước (水) tràn khắp nền nhà,"
+      },
+      {
+        "ref": "part2",
+        "text": "đứa bé ngã, đầu gối (骨) đập xuống,"
+      },
+      {
+        "ref": "result",
+        "text": "sàn trơn quá, nó trượt dài tới cửa rồi bật cười;"
+      },
+      {
+        "ref": "result",
+        "text": "tính ấy là 滑 (Hoạt), nghĩa là trơn nhẵn, cũng là lưu thông không ngừng."
+      }
+    ]
+  },
+  "滝": {
+    "parts": [
+      "水",
+      "龍"
+    ],
+    "story": "Dòng nước (水) từ vách đá đổ xuống, trắng xóa như con rồng (龍) đang lao mình, sương bụi nước bay mù cả góc rừng, tiếng gầm nghe tới chân núi; chỗ ấy là 滝 (Long), viết như chữ 瀧, nghĩa là thác nước.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dòng nước (水) từ vách đá đổ xuống,"
+      },
+      {
+        "ref": "part2",
+        "text": "trắng xóa như con rồng (龍) đang lao mình,"
+      },
+      {
+        "ref": "result",
+        "text": "sương bụi nước bay mù cả góc rừng, tiếng gầm nghe tới chân núi;"
+      },
+      {
+        "ref": "result",
+        "text": "chỗ ấy là 滝 (Long), viết như chữ 瀧, nghĩa là thác nước."
+      }
+    ]
+  },
   "漁": {
     "parts": [
       "水",
@@ -14027,6 +14127,81 @@
       {
         "ref": "result",
         "text": "chữ 漁 (Ngư) nghĩa là đánh cá, người đánh cá."
+      }
+    ]
+  },
+  "漆": {
+    "parts": [
+      "水",
+      "木"
+    ],
+    "story": "Bên bờ sông (水), người thợ tìm rặng cây sơn, khía vỏ, hứng nhựa cây (木) vào mo cau, quét lên cột nhà, phơi nắng, khô thành lớp đen bóng; thứ ấy là 漆 (Tất), nghĩa là quét sơn, cây sơn, cũng là màu đen.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bên bờ sông (水), người thợ tìm rặng cây sơn,"
+      },
+      {
+        "ref": "part2",
+        "text": "khía vỏ, hứng nhựa cây (木) vào mo cau,"
+      },
+      {
+        "ref": "result",
+        "text": "quét lên cột nhà, phơi nắng, khô thành lớp đen bóng;"
+      },
+      {
+        "ref": "result",
+        "text": "thứ ấy là 漆 (Tất), nghĩa là quét sơn, cây sơn, cũng là màu đen."
+      }
+    ]
+  },
+  "漏": {
+    "parts": [
+      "尿",
+      "雨"
+    ],
+    "story": "Chậu nước giải (尿) đặt cạnh vách nứt, ngoài kia mưa (雨) gõ lộp bộp mái tranh, nước rỉ qua khe, chảy ròng xuống chiếu, ướt cả chăn; cảnh ấy là 漏 (Lậu), nghĩa là rò rỉ, dột.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chậu nước giải (尿) đặt cạnh vách nứt,"
+      },
+      {
+        "ref": "part2",
+        "text": "ngoài kia mưa (雨) gõ lộp bộp mái tranh,"
+      },
+      {
+        "ref": "result",
+        "text": "nước rỉ qua khe, chảy ròng xuống chiếu, ướt cả chăn;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy là 漏 (Lậu), nghĩa là rò rỉ, dột."
+      }
+    ]
+  },
+  "漠": {
+    "parts": [
+      "水",
+      "暮"
+    ],
+    "story": "Không một giọt nước (水) trên đồi cát, chiều tối (暮) buông xuống, gió thổi mù mịt, lữ khách ngồi im, ai hỏi cũng chỉ lắc đầu, chẳng buồn đáp; vùng ấy là 漠 (Mạc), nghĩa là sa mạc, cũng nói thờ ơ, lạnh nhạt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Không một giọt nước (水) trên đồi cát,"
+      },
+      {
+        "ref": "part2",
+        "text": "chiều tối (暮) buông xuống, gió thổi mù mịt,"
+      },
+      {
+        "ref": "result",
+        "text": "lữ khách ngồi im, ai hỏi cũng chỉ lắc đầu, chẳng buồn đáp;"
+      },
+      {
+        "ref": "result",
+        "text": "vùng ấy là 漠 (Mạc), nghĩa là sa mạc, cũng nói thờ ơ, lạnh nhạt."
       }
     ]
   },
@@ -14155,6 +14330,56 @@
       }
     ]
   },
+  "炉": {
+    "parts": [
+      "火",
+      "戶"
+    ],
+    "story": "Lửa (火) đỏ rực trong góc bếp, bên khung cửa (戶) gỗ thấp, củi nổ lép bép, nồi nước sôi, hơi nóng phả ra thềm; vật ấy là 炉 (Lô), nghĩa là lò lửa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lửa (火) đỏ rực trong góc bếp,"
+      },
+      {
+        "ref": "part2",
+        "text": "bên khung cửa (戶) gỗ thấp,"
+      },
+      {
+        "ref": "result",
+        "text": "củi nổ lép bép, nồi nước sôi, hơi nóng phả ra thềm;"
+      },
+      {
+        "ref": "result",
+        "text": "vật ấy là 炉 (Lô), nghĩa là lò lửa."
+      }
+    ]
+  },
+  "炊": {
+    "parts": [
+      "火",
+      "欠"
+    ],
+    "story": "Lửa (火) bén rơm, nồi gang đặt lên bếp, nhà thiếu (欠) gạo, mẹ chạy sang hàng xóm vay, cơm sôi, hạt nở mềm, mùi thơm bay khắp ngõ; việc ấy là 炊 (Xuy), nghĩa là nấu chín.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lửa (火) bén rơm, nồi gang đặt lên bếp,"
+      },
+      {
+        "ref": "part2",
+        "text": "nhà thiếu (欠) gạo, mẹ chạy sang hàng xóm vay,"
+      },
+      {
+        "ref": "result",
+        "text": "cơm sôi, hạt nở mềm, mùi thơm bay khắp ngõ;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là 炊 (Xuy), nghĩa là nấu chín."
+      }
+    ]
+  },
   "炭": {
     "parts": [
       "山",
@@ -14226,6 +14451,56 @@
       }
     ]
   },
+  "焦": {
+    "parts": [
+      "隹",
+      "火"
+    ],
+    "story": "Con chim đuôi ngắn (隹) đậu trên miệng lò, lửa (火) bùng lên, liếm vào cánh, lông xém cong, mùi khét bay khắp bếp, nó vùng bay đi; cảnh ấy là 焦 (Tiêu), nghĩa là cháy, cũng là nỏ, giòn, bỏng rát.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con chim đuôi ngắn (隹) đậu trên miệng lò,"
+      },
+      {
+        "ref": "part2",
+        "text": "lửa (火) bùng lên, liếm vào cánh,"
+      },
+      {
+        "ref": "result",
+        "text": "lông xém cong, mùi khét bay khắp bếp, nó vùng bay đi;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy là 焦 (Tiêu), nghĩa là cháy, cũng là nỏ, giòn, bỏng rát."
+      }
+    ]
+  },
+  "煩": {
+    "parts": [
+      "火",
+      "頁"
+    ],
+    "story": "Ngọn lửa (火) đèn dầu leo lét, chồng giấy (頁) hợp đồng chất cao tới cằm, người đàn ông gãi đầu, thở dài, gạch mãi không hết dòng; nỗi ấy là 煩 (Phiền), nghĩa là buồn rầu, phiền muộn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ngọn lửa (火) đèn dầu leo lét,"
+      },
+      {
+        "ref": "part2",
+        "text": "chồng giấy (頁) hợp đồng chất cao tới cằm,"
+      },
+      {
+        "ref": "result",
+        "text": "người đàn ông gãi đầu, thở dài, gạch mãi không hết dòng;"
+      },
+      {
+        "ref": "result",
+        "text": "nỗi ấy là 煩 (Phiền), nghĩa là buồn rầu, phiền muộn."
+      }
+    ]
+  },
   "爆": {
     "parts": [
       "火",
@@ -14248,6 +14523,31 @@
       {
         "ref": "result",
         "text": "tiếng ấy là nổ, toé lửa, chữ 爆 (Bạo)."
+      }
+    ]
+  },
+  "爽": {
+    "parts": [
+      "大",
+      "爻"
+    ],
+    "story": "Người đàn ông to lớn (大) leo lên đỉnh đồi, ngồi gieo sáu hào (爻) của quẻ, gió lùa qua, mồ hôi khô, đầu óc bỗng nhẹ tênh; cảm giác ấy là 爽 (Sảng), nghĩa là sảng khoái, sáng suốt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người đàn ông to lớn (大) leo lên đỉnh đồi,"
+      },
+      {
+        "ref": "part2",
+        "text": "ngồi gieo sáu hào (爻) của quẻ,"
+      },
+      {
+        "ref": "result",
+        "text": "gió lùa qua, mồ hôi khô, đầu óc bỗng nhẹ tênh;"
+      },
+      {
+        "ref": "result",
+        "text": "cảm giác ấy là 爽 (Sảng), nghĩa là sảng khoái, sáng suốt."
       }
     ]
   },
@@ -14326,6 +14626,31 @@
       }
     ]
   },
+  "牲": {
+    "parts": [
+      "牛",
+      "生"
+    ],
+    "story": "Con trâu (牛) đứng ở góc sân đình, mới sinh (生) con nghé, bị chọn làm vật tế, người làng buộc khăn đỏ lên sừng, dắt ra trước bàn thờ; con vật ấy là 牲 (Sinh), nghĩa là súc vật dùng để cúng tế.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con trâu (牛) đứng ở góc sân đình,"
+      },
+      {
+        "ref": "part2",
+        "text": "mới sinh (生) con nghé, bị chọn làm vật tế,"
+      },
+      {
+        "ref": "result",
+        "text": "người làng buộc khăn đỏ lên sừng, dắt ra trước bàn thờ;"
+      },
+      {
+        "ref": "result",
+        "text": "con vật ấy là 牲 (Sinh), nghĩa là súc vật dùng để cúng tế."
+      }
+    ]
+  },
   "特": {
     "parts": [
       "牛",
@@ -14397,6 +14722,31 @@
       }
     ]
   },
+  "狂": {
+    "parts": [
+      "犬",
+      "玉"
+    ],
+    "story": "Con chó (犬) vàng nhảy vào sân chùa, ngậm viên ngọc (玉) rồi chạy như bay, cắn xé, sủa inh ỏi, đâm sầm vào cột, mắt đỏ ngầu; cảnh ấy là 狂 (Cuồng), nghĩa là điên cuồng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con chó (犬) vàng nhảy vào sân chùa,"
+      },
+      {
+        "ref": "part2",
+        "text": "ngậm viên ngọc (玉) rồi chạy như bay,"
+      },
+      {
+        "ref": "result",
+        "text": "cắn xé, sủa inh ỏi, đâm sầm vào cột, mắt đỏ ngầu;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy là 狂 (Cuồng), nghĩa là điên cuồng."
+      }
+    ]
+  },
   "狙": {
     "parts": [
       "犬",
@@ -14451,6 +14801,31 @@
       }
     ]
   },
+  "猟": {
+    "parts": [
+      "犬",
+      "鼠"
+    ],
+    "story": "Con chó (犬) cúi mũi, lông dựng đứng, phóng theo con chuột (鼠) đang chạy trốn, cả bầy người cầm gậy vây quanh, tiếng hò hét vang khắp ruộng; việc ấy là 猟 (Liệp), nghĩa là săn thú, bắt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con chó (犬) cúi mũi, lông dựng đứng,"
+      },
+      {
+        "ref": "part2",
+        "text": "phóng theo con chuột (鼠) đang chạy trốn,"
+      },
+      {
+        "ref": "result",
+        "text": "cả bầy người cầm gậy vây quanh, tiếng hò hét vang khắp ruộng;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là 猟 (Liệp), nghĩa là săn thú, bắt."
+      }
+    ]
+  },
   "猫": {
     "parts": [
       "犬",
@@ -14473,6 +14848,31 @@
       {
         "ref": "result",
         "text": "nó bắt chuột rất giỏi, chữ 猫 (Miêu) nghĩa là con mèo."
+      }
+    ]
+  },
+  "獄": {
+    "parts": [
+      "犬",
+      "言"
+    ],
+    "story": "Con chó (犬) dữ nằm chắn trước cổng đá, ai nói (言) một lời oan cũng bị lính lôi đi, cửa sắt đóng sầm, bóng tối phủ kín gian phòng; nơi ấy là 獄 (Ngục), nghĩa là tù ngục.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con chó (犬) dữ nằm chắn trước cổng đá,"
+      },
+      {
+        "ref": "part2",
+        "text": "ai nói (言) một lời oan cũng bị lính lôi đi,"
+      },
+      {
+        "ref": "result",
+        "text": "cửa sắt đóng sầm, bóng tối phủ kín gian phòng;"
+      },
+      {
+        "ref": "result",
+        "text": "nơi ấy là 獄 (Ngục), nghĩa là tù ngục."
       }
     ]
   },
