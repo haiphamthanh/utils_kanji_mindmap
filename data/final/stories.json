@@ -19955,6 +19955,31 @@
       }
     ]
   },
+  "襲": {
+    "parts": [
+      "龍",
+      "衣"
+    ],
+    "story": "Đêm ấy, con rồng (龍) cuộn trên mái chùa, tấm áo (衣) trắng rơi xuống phủ lên quan tài; dân làng sợ, gọi đó là áo liệm, và bảo rồng hay lẻn về đánh úp lúc nửa đêm; chữ 襲 (Tập) nghĩa là áo liệm người chết, tập kích, cũng là bắt chước.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đêm ấy, con rồng (龍) cuộn trên mái chùa,"
+      },
+      {
+        "ref": "part2",
+        "text": "tấm áo (衣) trắng rơi xuống phủ lên quan tài;"
+      },
+      {
+        "ref": "result",
+        "text": "dân làng sợ, gọi đó là áo liệm, và bảo rồng hay lẻn về đánh úp lúc nửa đêm;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 襲 (Tập) nghĩa là áo liệm người chết, tập kích, cũng là bắt chước."
+      }
+    ]
+  },
   "要": {
     "parts": [
       "襾",
@@ -20098,6 +20123,27 @@
       {
         "ref": "result",
         "text": "chữ 触 (Xúc) nghĩa là húc, đâm, chạm vào, sờ vào."
+      }
+    ]
+  },
+  "訃": {
+    "parts": [
+      "言",
+      "卜"
+    ],
+    "story": "Người đàn ông trong quán nói (言) khẽ mấy câu, rồi gieo quẻ bói (卜) chọn ngày đi đưa tang; tin ấy là 訃 (Phó), nghĩa là tin buồn, báo tin có tang.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người đàn ông trong quán nói (言) khẽ mấy câu,"
+      },
+      {
+        "ref": "part2",
+        "text": "rồi gieo quẻ bói (卜) chọn ngày đi đưa tang;"
+      },
+      {
+        "ref": "result",
+        "text": "tin ấy là 訃 (Phó), nghĩa là tin buồn, báo tin có tang."
       }
     ]
   },
@@ -20268,6 +20314,56 @@
       }
     ]
   },
+  "診": {
+    "parts": [
+      "信",
+      "彡"
+    ],
+    "story": "Người thầy thuốc giữ lòng tin (信) của bà con, nhìn chòm lông dài (彡) trên mu tay, rồi lần từng chỗ đau, hỏi han, ghi vào sổ; việc ấy là 診 (Chẩn), nghĩa là xem xét.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người thầy thuốc giữ lòng tin (信) của bà con,"
+      },
+      {
+        "ref": "part2",
+        "text": "nhìn chòm lông dài (彡) trên mu tay,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi lần từng chỗ đau, hỏi han, ghi vào sổ;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là 診 (Chẩn), nghĩa là xem xét."
+      }
+    ]
+  },
+  "詐": {
+    "parts": [
+      "言",
+      "丿"
+    ],
+    "story": "Kẻ bán thuốc giữa chợ nói (言) ngọt lịm, tay vẽ nét phảy (丿) bảo là dấu của quan, ai tin theo thì mất tiền, mất cả lòng tin; chữ 詐 (Trá) nghĩa là lừa dối, giả dối.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Kẻ bán thuốc giữa chợ nói (言) ngọt lịm,"
+      },
+      {
+        "ref": "part2",
+        "text": "tay vẽ nét phảy (丿) bảo là dấu của quan,"
+      },
+      {
+        "ref": "result",
+        "text": "ai tin theo thì mất tiền, mất cả lòng tin;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 詐 (Trá) nghĩa là lừa dối, giả dối."
+      }
+    ]
+  },
   "詞": {
     "parts": [
       "言",
@@ -20332,6 +20428,52 @@
       {
         "ref": "result",
         "text": "hai người ngồi lại nói chuyện với nhau; chữ 話 (Thoại) nghĩa là nói."
+      }
+    ]
+  },
+  "該": {
+    "parts": [
+      "信",
+      "亠"
+    ],
+    "story": "Ông chủ giữ lòng tin (信) với cả xóm, khăn trùm lên đầu (亠), ngồi đếm từng món; ông bảo 該 (Cai) là bao quát hết thảy, món nào còn thiếu thì ghi ngay vào sổ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ông chủ giữ lòng tin (信) với cả xóm,"
+      },
+      {
+        "ref": "part2",
+        "text": "khăn trùm lên đầu (亠), ngồi đếm từng món;"
+      },
+      {
+        "ref": "result",
+        "text": "ông bảo 該 (Cai) là bao quát hết thảy,"
+      },
+      {
+        "ref": "result",
+        "text": "món nào còn thiếu thì ghi ngay vào sổ."
+      }
+    ]
+  },
+  "詳": {
+    "parts": [
+      "言",
+      "羊"
+    ],
+    "story": "Ai hỏi gì bà cũng nói (言) rõ mồn một, từ chuyện con dê (羊) ăn vụng rau nhà bên; lời ấy là 詳 (Tường), nghĩa là rõ ràng, tường tận.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ai hỏi gì bà cũng nói (言) rõ mồn một,"
+      },
+      {
+        "ref": "part2",
+        "text": "từ chuyện con dê (羊) ăn vụng rau nhà bên;"
+      },
+      {
+        "ref": "result",
+        "text": "lời ấy là 詳 (Tường), nghĩa là rõ ràng, tường tận."
       }
     ]
   },
@@ -20510,6 +20652,31 @@
       }
     ]
   },
+  "豚": {
+    "parts": [
+      "肉",
+      "豕"
+    ],
+    "story": "Lợn con tranh bú, thịt (肉) sườn căng tròn, con lợn mẹ (豕) nằm phủ phục trong chuồng; con nhỏ nhất bị đẩy ra, đi lê gót chân trên nền ướt; người ta gọi nó là 豚 (Đồn), nghĩa là con lợn con.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lợn con tranh bú, thịt (肉) sườn căng tròn,"
+      },
+      {
+        "ref": "part2",
+        "text": "con lợn mẹ (豕) nằm phủ phục trong chuồng;"
+      },
+      {
+        "ref": "result",
+        "text": "con nhỏ nhất bị đẩy ra, đi lê gót chân trên nền ướt;"
+      },
+      {
+        "ref": "result",
+        "text": "người ta gọi nó là 豚 (Đồn), nghĩa là con lợn con."
+      }
+    ]
+  },
   "象": {
     "parts": [
       "勹",
@@ -20532,6 +20699,31 @@
       {
         "ref": "result",
         "text": "đó là con voi, chữ 象 (Tượng) nghĩa là hình dáng, giống như, con voi."
+      }
+    ]
+  },
+  "貞": {
+    "parts": [
+      "卜",
+      "貝"
+    ],
+    "story": "Thầy bói (卜) gieo quẻ trước cửa đền, bà mẹ đặt xâu tiền (貝) lên mâm cúng, cầu cho con gái giữ tấm lòng trong trắng, quẻ báo tốt; đức ấy là 貞 (Trinh), nghĩa là trong trắng, tiết hạnh, trung thành.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thầy bói (卜) gieo quẻ trước cửa đền,"
+      },
+      {
+        "ref": "part2",
+        "text": "bà mẹ đặt xâu tiền (貝) lên mâm cúng,"
+      },
+      {
+        "ref": "result",
+        "text": "cầu cho con gái giữ tấm lòng trong trắng, quẻ báo tốt;"
+      },
+      {
+        "ref": "result",
+        "text": "đức ấy là 貞 (Trinh), nghĩa là trong trắng, tiết hạnh, trung thành."
       }
     ]
   },
@@ -20578,6 +20770,31 @@
       {
         "ref": "result",
         "text": "chữ 財 (Tài) nghĩa là của cải."
+      }
+    ]
+  },
+  "貢": {
+    "parts": [
+      "工",
+      "貝"
+    ],
+    "story": "Người thợ (工) đục đá cả năm, cuối mùa gánh vật quý (貝) lên kinh dâng vua; lễ ấy là 貢 (Cống), nghĩa là cống nạp, tiến cử, cũng là tên một dòng sông.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người thợ (工) đục đá cả năm,"
+      },
+      {
+        "ref": "part2",
+        "text": "cuối mùa gánh vật quý (貝) lên kinh dâng vua;"
+      },
+      {
+        "ref": "result",
+        "text": "lễ ấy là 貢 (Cống), nghĩa là cống nạp, tiến cử,"
+      },
+      {
+        "ref": "result",
+        "text": "cũng là tên một dòng sông."
       }
     ]
   },
@@ -20653,6 +20870,31 @@
       {
         "ref": "result",
         "text": "nghề ấy là 販 (Phiến), tức mua rẻ bán đắt, buôn bán."
+      }
+    ]
+  },
+  "貫": {
+    "parts": [
+      "母",
+      "貝"
+    ],
+    "story": "Người mẹ (母) ngồi bên chõng, xỏ từng đồng tiền (貝) vào sợi dây, xâu thành chuỗi dài; bà bảo chữ 貫 (Quán) là xâu tiền, là xuyên qua, thông suốt, và chỉ quê quán của mình.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người mẹ (母) ngồi bên chõng, xỏ từng đồng"
+      },
+      {
+        "ref": "part2",
+        "text": "tiền (貝) vào sợi dây, xâu thành chuỗi dài;"
+      },
+      {
+        "ref": "result",
+        "text": "bà bảo chữ 貫 (Quán) là xâu tiền, là xuyên qua, thông suốt,"
+      },
+      {
+        "ref": "result",
+        "text": "và chỉ quê quán của mình."
       }
     ]
   },
@@ -20756,6 +20998,31 @@
       }
     ]
   },
+  "賄": {
+    "parts": [
+      "貝",
+      "月"
+    ],
+    "story": "Người lái buôn ôm gói của cải (貝) lẻn vào cửa sau nhà quan, đêm rằm trăng (月) lên cao; đặt gói lên bàn rồi cúi đầu, chẳng nói câu nào; món ấy gọi là 賄 (Hối), nghĩa là của cải, cũng là hối lộ, đút lót.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người lái buôn ôm gói của cải (貝) lẻn vào"
+      },
+      {
+        "ref": "part2",
+        "text": "cửa sau nhà quan, đêm rằm trăng (月) lên cao;"
+      },
+      {
+        "ref": "result",
+        "text": "đặt gói lên bàn rồi cúi đầu, chẳng nói câu nào;"
+      },
+      {
+        "ref": "result",
+        "text": "món ấy gọi là 賄 (Hối), nghĩa là của cải, cũng là hối lộ, đút lót."
+      }
+    ]
+  },
   "資": {
     "parts": [
       "次",
@@ -20831,6 +21098,31 @@
       }
     ]
   },
+  "賠": {
+    "parts": [
+      "員",
+      "立"
+    ],
+    "story": "Người làm (員) cúi đầu trước cổng nhà chủ, đứng (立) im, tay ôm con gà và xấp tiền, xin lỗi vì đã làm vỡ chum nước; chủ nhà nhận, bảo thế là 賠 (Bồi), nghĩa là đền bù, đền trả.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người làm (員) cúi đầu trước cổng nhà chủ,"
+      },
+      {
+        "ref": "part2",
+        "text": "đứng (立) im, tay ôm con gà và xấp tiền,"
+      },
+      {
+        "ref": "result",
+        "text": "xin lỗi vì đã làm vỡ chum nước;"
+      },
+      {
+        "ref": "result",
+        "text": "chủ nhà nhận, bảo thế là 賠 (Bồi), nghĩa là đền bù, đền trả."
+      }
+    ]
+  },
   "質": {
     "parts": [
       "斤",
@@ -20849,6 +21141,56 @@
       {
         "ref": "result",
         "text": "nhìn ra chất bên trong; chữ 質 (Chất) nghĩa là thể chất, tư chất, cũng là chất phác."
+      }
+    ]
+  },
+  "赦": {
+    "parts": [
+      "赤",
+      "攴"
+    ],
+    "story": "Trên bức tường đỏ (赤) của công đường, viên quan cầm roi đánh khẽ (攴) xuống bàn, rồi tuyên một câu: kẻ phạm tội được về; lệnh ấy là 赦 (Xá), nghĩa là tha tội.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trên bức tường đỏ (赤) của công đường,"
+      },
+      {
+        "ref": "part2",
+        "text": "viên quan cầm roi đánh khẽ (攴) xuống bàn,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi tuyên một câu: kẻ phạm tội được về;"
+      },
+      {
+        "ref": "result",
+        "text": "lệnh ấy là 赦 (Xá), nghĩa là tha tội."
+      }
+    ]
+  },
+  "赴": {
+    "parts": [
+      "走",
+      "卜"
+    ],
+    "story": "Trời chưa sáng, người ấy chạy (走) vội ra bến, ghé thầy bói (卜) xem giờ tốt, xuống thuyền, con thuyền rời bến, đi đến một nơi xa lạ; chuyến ấy là 赴 (Phó), nghĩa là đi đến, đến nơi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trời chưa sáng, người ấy chạy (走) vội ra bến,"
+      },
+      {
+        "ref": "part2",
+        "text": "ghé thầy bói (卜) xem giờ tốt, xuống thuyền,"
+      },
+      {
+        "ref": "result",
+        "text": "con thuyền rời bến, đi đến một nơi xa lạ;"
+      },
+      {
+        "ref": "result",
+        "text": "chuyến ấy là 赴 (Phó), nghĩa là đi đến, đến nơi."
       }
     ]
   },
@@ -20977,6 +21319,31 @@
       }
     ]
   },
+  "踏": {
+    "parts": [
+      "足",
+      "湿"
+    ],
+    "story": "Đôi chân (足) trần giẫm xuống vũng nước, nền đất ẩm ướt (湿) bắn lên ống quần, dấu giày in rõ trên bùn, ai đi qua cũng thấy; động tác ấy là 踏 (Đạp), nghĩa là đạp, dẫm lên, cũng chỉ tại chỗ, hiện trường.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đôi chân (足) trần giẫm xuống vũng nước,"
+      },
+      {
+        "ref": "part2",
+        "text": "nền đất ẩm ướt (湿) bắn lên ống quần,"
+      },
+      {
+        "ref": "result",
+        "text": "dấu giày in rõ trên bùn, ai đi qua cũng thấy;"
+      },
+      {
+        "ref": "result",
+        "text": "động tác ấy là 踏 (Đạp), nghĩa là đạp, dẫm lên, cũng chỉ tại chỗ, hiện trường."
+      }
+    ]
+  },
   "軍": {
     "parts": [
       "冖",
@@ -21070,6 +21437,31 @@
       {
         "ref": "result",
         "text": "đến ngã ba thì quay đầu, chở hàng sang chợ khác; chữ 転 (Chuyển) nghĩa là quay vòng, chuyển, đổi."
+      }
+    ]
+  },
+  "輩": {
+    "parts": [
+      "非",
+      "車"
+    ],
+    "story": "Kẻ chẳng phải (非) họ hàng cũng chen lên xe, hàng xe (車) nối đuôi, chật kín cả bến, ai cũng ngóng chuyến cuối trong làn khói bụi; cả bọn ấy là 輩 (Bối), nghĩa là lũ, bọn, cũng là hàng xe, thế hệ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Kẻ chẳng phải (非) họ hàng cũng chen lên xe,"
+      },
+      {
+        "ref": "part2",
+        "text": "hàng xe (車) nối đuôi, chật kín cả bến,"
+      },
+      {
+        "ref": "result",
+        "text": "ai cũng ngóng chuyến cuối trong làn khói bụi;"
+      },
+      {
+        "ref": "result",
+        "text": "cả bọn ấy là 輩 (Bối), nghĩa là lũ, bọn, cũng là hàng xe, thế hệ."
       }
     ]
   },
