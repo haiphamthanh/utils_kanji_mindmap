@@ -1647,6 +1647,31 @@
       }
     ]
   },
+  "保": {
+    "parts": [
+      "人",
+      "味"
+    ],
+    "story": "Người (人) đầu bếp thức trắng đêm, nêm hương vị (味) cho vừa miệng. Sáng ra, khách nếm thử, gật gù vì vị không đổi chút nào; ai hỏi bí quyết, anh chỉ cười. Chữ 保 (Bảo) nghĩa là giữ gìn, bảo đảm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) đầu bếp thức trắng đêm,"
+      },
+      {
+        "ref": "part2",
+        "text": "nêm hương vị (味) cho vừa miệng."
+      },
+      {
+        "ref": "result",
+        "text": "Sáng ra, khách nếm thử, gật gù vì vị không đổi chút nào; ai hỏi bí quyết, anh chỉ cười."
+      },
+      {
+        "ref": "result",
+        "text": "Chữ 保 (Bảo) nghĩa là giữ gìn, bảo đảm."
+      }
+    ]
+  },
   "信": {
     "parts": [
       "人",
@@ -5475,6 +5500,31 @@
       }
     ]
   },
+  "基": {
+    "parts": [
+      "其",
+      "土"
+    ],
+    "story": "Mảnh đất ấy (其) ven sông, cỏ mọc quá gối, thợ đổ đất (土) đầm thật chặt làm nền. Móng lên cao dần, gạch xếp thẳng hàng, cả xóm kéo tới xem, ai cũng khen cái nền vững. Chữ 基 (Cơ) nghĩa là nền, móng, cũng là gây dựng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mảnh đất ấy (其) ven sông, cỏ mọc quá gối,"
+      },
+      {
+        "ref": "part2",
+        "text": "thợ đổ đất (土) đầm thật chặt làm nền."
+      },
+      {
+        "ref": "result",
+        "text": "Móng lên cao dần, gạch xếp thẳng hàng, cả xóm kéo tới xem, ai cũng khen cái nền vững."
+      },
+      {
+        "ref": "result",
+        "text": "Chữ 基 (Cơ) nghĩa là nền, móng, cũng là gây dựng."
+      }
+    ]
+  },
   "堂": {
     "parts": [
       "尚",
@@ -7307,6 +7357,31 @@
       }
     ]
   },
+  "属": {
+    "parts": [
+      "尸",
+      "禹"
+    ],
+    "story": "Bên thây người chết (尸) lạnh dưới chiếu, vua Vũ (禹) chống gậy, đọc tên từng người. Ai có tên trong sổ thì bước lên, đứng liền thành một hàng dài trước sân. Chữ 属 (Chúc) nghĩa là liền, nối, cũng là loại, loài, thuộc về.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bên thây người chết (尸) lạnh dưới chiếu,"
+      },
+      {
+        "ref": "part2",
+        "text": "vua Vũ (禹) chống gậy, đọc tên từng người."
+      },
+      {
+        "ref": "result",
+        "text": "Ai có tên trong sổ thì bước lên, đứng liền thành một hàng dài trước sân."
+      },
+      {
+        "ref": "result",
+        "text": "Chữ 属 (Chúc) nghĩa là liền, nối, cũng là loại, loài, thuộc về."
+      }
+    ]
+  },
   "屯": {
     "parts": [
       "丿",
@@ -7992,6 +8067,31 @@
       {
         "ref": "result",
         "text": "chữ 床 (Sàng) nghĩa là cái giường."
+      }
+    ]
+  },
+  "序": {
+    "parts": [
+      "广",
+      "了"
+    ],
+    "story": "Dưới mái nhà rộng (广) mát rượi, thầy đồ xếp xong (了) chồng sách cũ. Sách được đánh số từng quyển, mỏng trước dày sau, không quyển nào lệch chỗ. Ông mở trang đầu viết bài tựa, bảo học trò giữ đúng thứ tự. Chữ 序 (Tự) nghĩa là thứ tự, cũng là bài tựa, bài mở đầu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dưới mái nhà rộng (广) mát rượi,"
+      },
+      {
+        "ref": "part2",
+        "text": "thầy đồ xếp xong (了) chồng sách cũ."
+      },
+      {
+        "ref": "result",
+        "text": "Sách được đánh số từng quyển, mỏng trước dày sau, không quyển nào lệch chỗ."
+      },
+      {
+        "ref": "result",
+        "text": "Ông mở trang đầu viết bài tựa, bảo học trò giữ đúng thứ tự. Chữ 序 (Tự) nghĩa là thứ tự, cũng là bài tựa, bài mở đầu."
       }
     ]
   },
@@ -9209,6 +9309,31 @@
       }
     ]
   },
+  "態": {
+    "parts": [
+      "匕",
+      "心"
+    ],
+    "story": "Cái muôi (匕) khuấy nhẹ nồi canh, lòng (心) người bán hàng cũng nao nao. Khách cau mày hay cười, bà đều nhìn ra, rồi rót thêm chút nước dùng nóng. Chữ 態 (Thái) nghĩa là vẻ, thái độ, cũng là hình dạng, trạng thái.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cái muôi (匕) khuấy nhẹ nồi canh,"
+      },
+      {
+        "ref": "part2",
+        "text": "lòng (心) người bán hàng cũng nao nao."
+      },
+      {
+        "ref": "result",
+        "text": "Khách cau mày hay cười, bà đều nhìn ra, rồi rót thêm chút nước dùng nóng."
+      },
+      {
+        "ref": "result",
+        "text": "Chữ 態 (Thái) nghĩa là vẻ, thái độ, cũng là hình dạng, trạng thái."
+      }
+    ]
+  },
   "慕": {
     "parts": [
       "暮",
@@ -10255,6 +10380,31 @@
       }
     ]
   },
+  "授": {
+    "parts": [
+      "手",
+      "受"
+    ],
+    "story": "Bàn tay (手) thầy đặt lên tay trò, trò cúi đầu nhận lấy (受) cây bút lông. Mực loang trên giấy, nét đầu run run, thầy gật đầu bảo viết lại. Cứ thế từng nét được truyền lại; chữ 授 (Thụ) nghĩa là trao cho, truyền thụ, dạy.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bàn tay (手) thầy đặt lên tay trò,"
+      },
+      {
+        "ref": "part2",
+        "text": "trò cúi đầu nhận lấy (受) cây bút lông."
+      },
+      {
+        "ref": "result",
+        "text": "Mực loang trên giấy, nét đầu run run, thầy gật đầu bảo viết lại."
+      },
+      {
+        "ref": "result",
+        "text": "Cứ thế từng nét được truyền lại; chữ 授 (Thụ) nghĩa là trao cho, truyền thụ, dạy."
+      }
+    ]
+  },
   "排": {
     "parts": [
       "手",
@@ -10352,6 +10502,31 @@
       {
         "ref": "result",
         "text": "động tác ấy là 推 (Thôi), nghĩa là đẩy, cũng là chọn lọc, tìm tòi."
+      }
+    ]
+  },
+  "提": {
+    "parts": [
+      "手",
+      "是"
+    ],
+    "story": "Một bàn tay (手) nắm lấy quai ghế, anh đứng lên, đáp: đúng (是) vậy. Anh nhấc ghế bày ra giữa sân, kể lại chuyện cũ cho cả xóm nghe. Chữ 提 (Đề) nghĩa là bày ra, kể ra, cũng là nắm lấy, mang, nhấc lên.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một bàn tay (手) nắm lấy quai ghế,"
+      },
+      {
+        "ref": "part2",
+        "text": "anh đứng lên, đáp: đúng (是) vậy."
+      },
+      {
+        "ref": "result",
+        "text": "Anh nhấc ghế bày ra giữa sân, kể lại chuyện cũ cho cả xóm nghe."
+      },
+      {
+        "ref": "result",
+        "text": "Chữ 提 (Đề) nghĩa là bày ra, kể ra, cũng là nắm lấy, mang, nhấc lên."
       }
     ]
   },
@@ -10548,6 +10723,56 @@
       {
         "ref": "result",
         "text": "chữ 政 (Chính) nghĩa là việc của nhà nước, chính trị."
+      }
+    ]
+  },
+  "故": {
+    "parts": [
+      "古",
+      "攴"
+    ],
+    "story": "Chiếc bàn gỗ cũ (古) kê ở góc nhà, ông cụ lấy que gõ nhẹ (攴) lên mặt bàn. Mỗi tiếng gõ là một chuyện xưa, ông kể mãi không hết, cháu ngồi nghe quên cả cơm. Chữ 故 (Cố) nghĩa là cũ, cũng là cho nên, lý do, cố ý, cố tình.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chiếc bàn gỗ cũ (古) kê ở góc nhà,"
+      },
+      {
+        "ref": "part2",
+        "text": "ông cụ lấy que gõ nhẹ (攴) lên mặt bàn."
+      },
+      {
+        "ref": "result",
+        "text": "Mỗi tiếng gõ là một chuyện xưa, ông kể mãi không hết, cháu ngồi nghe quên cả cơm."
+      },
+      {
+        "ref": "result",
+        "text": "Chữ 故 (Cố) nghĩa là cũ, cũng là cho nên, lý do, cố ý, cố tình."
+      }
+    ]
+  },
+  "救": {
+    "parts": [
+      "氷",
+      "攴"
+    ],
+    "story": "Mặt hồ đóng nước đá (氷) dày, người lớn lấy búa đập khẽ (攴) từng mảng. Băng nứt, một bàn tay thò lên, người ta kéo đứa bé vào bờ, môi nó tím ngắt. Chữ 救 (Cứu) nghĩa là cứu giúp.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mặt hồ đóng nước đá (氷) dày,"
+      },
+      {
+        "ref": "part2",
+        "text": "người lớn lấy búa đập khẽ (攴) từng mảng."
+      },
+      {
+        "ref": "result",
+        "text": "Băng nứt, một bàn tay thò lên, người ta kéo đứa bé vào bờ, môi nó tím ngắt."
+      },
+      {
+        "ref": "result",
+        "text": "Chữ 救 (Cứu) nghĩa là cứu giúp."
       }
     ]
   },
@@ -18275,6 +18500,31 @@
       }
     ]
   },
+  "義": {
+    "parts": [
+      "羊",
+      "我"
+    ],
+    "story": "Con dê (羊) nhà bên lạc vào sân tôi, tôi (我) buộc dây, dắt nó về tận cổng. Nhà kia cảm ơn, dúi vào tay tôi đồng tiền, tôi lắc đầu bỏ đi, áo còn ướt mưa. Việc ấy gọi là 義 (Nghĩa), tức nghĩa khí.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con dê (羊) nhà bên lạc vào sân tôi,"
+      },
+      {
+        "ref": "part2",
+        "text": "tôi (我) buộc dây, dắt nó về tận cổng."
+      },
+      {
+        "ref": "result",
+        "text": "Nhà kia cảm ơn, dúi vào tay tôi đồng tiền, tôi lắc đầu bỏ đi, áo còn ướt mưa."
+      },
+      {
+        "ref": "result",
+        "text": "Việc ấy gọi là 義 (Nghĩa), tức nghĩa khí."
+      }
+    ]
+  },
   "翌": {
     "parts": [
       "羽",
@@ -19193,6 +19443,31 @@
       {
         "ref": "result",
         "text": "làm tới nơi tới chốn như thế là 致 (Trí), nghĩa là suy cho đến cùng, đem lại, đưa đến, cũng là tỉ mỉ, kỹ càng."
+      }
+    ]
+  },
+  "舎": {
+    "parts": [
+      "仕",
+      "口"
+    ],
+    "story": "Học trò (仕) đi thi xa, vai gánh nặng, dừng trước cửa (口) quán, xin nghỉ nhờ. Bà chủ bưng ra bát canh nóng, trải chiếu bên hiên, chàng ngủ một giấc tới sáng. Chữ 舎 (Xá) nghĩa là quán trọ, nghỉ trọ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Học trò (仕) đi thi xa, vai gánh nặng,"
+      },
+      {
+        "ref": "part2",
+        "text": "dừng trước cửa (口) quán, xin nghỉ nhờ."
+      },
+      {
+        "ref": "result",
+        "text": "Bà chủ bưng ra bát canh nóng, trải chiếu bên hiên, chàng ngủ một giấc tới sáng."
+      },
+      {
+        "ref": "result",
+        "text": "Chữ 舎 (Xá) nghĩa là quán trọ, nghỉ trọ."
       }
     ]
   },
@@ -20130,6 +20405,31 @@
       }
     ]
   },
+  "製": {
+    "parts": [
+      "制",
+      "衣"
+    ],
+    "story": "Xưởng may bắt tay làm (制) từ sớm, vải trải ra, cắt theo hình cái áo (衣). Máy chạy đều, chỉ trắng men theo đường cong, chiếc áo đầu tiên được ủi phẳng, treo lên mắc. Chữ 製 (Chế) nghĩa là làm, chế tạo, cũng là chế độ, hạn chế, ngăn cấm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Xưởng may bắt tay làm (制) từ sớm,"
+      },
+      {
+        "ref": "part2",
+        "text": "vải trải ra, cắt theo hình cái áo (衣)."
+      },
+      {
+        "ref": "result",
+        "text": "Máy chạy đều, chỉ trắng men theo đường cong, chiếc áo đầu tiên được ủi phẳng, treo lên mắc."
+      },
+      {
+        "ref": "result",
+        "text": "Chữ 製 (Chế) nghĩa là làm, chế tạo, cũng là chế độ, hạn chế, ngăn cấm."
+      }
+    ]
+  },
   "複": {
     "parts": [
       "衣",
@@ -20539,6 +20839,31 @@
       }
     ]
   },
+  "証": {
+    "parts": [
+      "言",
+      "止"
+    ],
+    "story": "Lời nói (言) giữa chợ chẳng ai tin, quan bảo dừng lại (止), đưa giấy tờ ra. Tờ giấy đóng dấu đỏ đặt lên bàn, hai bên đọc xong, ai nấy cúi đầu. Chữ 証 (Chứng) nghĩa là bằng cứ, cũng là can gián.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lời nói (言) giữa chợ chẳng ai tin,"
+      },
+      {
+        "ref": "part2",
+        "text": "quan bảo dừng lại (止), đưa giấy tờ ra."
+      },
+      {
+        "ref": "result",
+        "text": "Tờ giấy đóng dấu đỏ đặt lên bàn, hai bên đọc xong, ai nấy cúi đầu."
+      },
+      {
+        "ref": "result",
+        "text": "Chữ 証 (Chứng) nghĩa là bằng cứ, cũng là can gián."
+      }
+    ]
+  },
   "詐": {
     "parts": [
       "言",
@@ -20561,6 +20886,31 @@
       {
         "ref": "result",
         "text": "chữ 詐 (Trá) nghĩa là lừa dối, giả dối."
+      }
+    ]
+  },
+  "評": {
+    "parts": [
+      "言",
+      "平"
+    ],
+    "story": "Lời nói (言) của người chấm thi phải cân, cân cho bằng (平), không thiên vị ai. Từng bài được đọc to, điểm ghi bên lề, người thua cũng gật đầu chịu. Chữ 評 (Bình) nghĩa là phê bình, bình phẩm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lời nói (言) của người chấm thi phải cân,"
+      },
+      {
+        "ref": "part2",
+        "text": "cân cho bằng (平), không thiên vị ai."
+      },
+      {
+        "ref": "result",
+        "text": "Từng bài được đọc to, điểm ghi bên lề, người thua cũng gật đầu chịu."
+      },
+      {
+        "ref": "result",
+        "text": "Chữ 評 (Bình) nghĩa là phê bình, bình phẩm."
       }
     ]
   },
@@ -20824,6 +21174,31 @@
       {
         "ref": "result",
         "text": "người sau ghi chữ 諸 (Chư), gọi đó là hợp thanh."
+      }
+    ]
+  },
+  "謝": {
+    "parts": [
+      "言",
+      "射"
+    ],
+    "story": "Lời nói (言) của chàng trai nghẹn lại, mũi tên bắn (射) đã trượt khỏi bia. Gia chủ xua tay, rót chén trà, bảo không sao; chàng lại cúi đầu lần nữa để cảm tạ. Chữ 謝 (Tạ) nghĩa là cảm ơn, xin lỗi, tạ lỗi, cũng là rụng, tàn, rã.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lời nói (言) của chàng trai nghẹn lại,"
+      },
+      {
+        "ref": "part2",
+        "text": "mũi tên bắn (射) đã trượt khỏi bia."
+      },
+      {
+        "ref": "result",
+        "text": "Gia chủ xua tay, rót chén trà, bảo không sao; chàng lại cúi đầu lần nữa để cảm tạ."
+      },
+      {
+        "ref": "result",
+        "text": "Chữ 謝 (Tạ) nghĩa là cảm ơn, xin lỗi, tạ lỗi, cũng là rụng, tàn, rã."
       }
     ]
   },
@@ -24144,6 +24519,31 @@
       {
         "ref": "result",
         "text": "chữ 飲 (Ẩm) nghĩa là uống, là nước uống, thuốc nước."
+      }
+    ]
+  },
+  "飼": {
+    "parts": [
+      "食",
+      "号"
+    ],
+    "story": "Đồ ăn (食) thừa đổ vào máng, bà gọi (号) một tiếng, đàn gà ùa về. Lúa rơi vãi đầy sân, con nào cũng cúi mổ, bà đứng đếm từng con một. Chữ 飼 (Tự) nghĩa là cho ăn, chăn nuôi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đồ ăn (食) thừa đổ vào máng,"
+      },
+      {
+        "ref": "part2",
+        "text": "bà gọi (号) một tiếng, đàn gà ùa về."
+      },
+      {
+        "ref": "result",
+        "text": "Lúa rơi vãi đầy sân, con nào cũng cúi mổ, bà đứng đếm từng con một."
+      },
+      {
+        "ref": "result",
+        "text": "Chữ 飼 (Tự) nghĩa là cho ăn, chăn nuôi."
       }
     ]
   },
