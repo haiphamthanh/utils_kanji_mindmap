@@ -139,3 +139,5 @@
 2026-11-29  data/final/parts.json  parts đã duyệt cho 60 chữ (p001-p003), chưa sinh truyện
 2026-11-29  data/final/parts.json  hoàn tất biên soạn 638/638 parts cho chữ chưa tách được (p001-p032)
 2026-11-29  data/.gen/batches/  tạo 32 batch truyện (088-119) cho 638 chữ dùng parts.json
+2026-11-29  data/final/stories.json  merge 32 batch truyện mở rộng (088-119) cho 638 chữ có parts biên soạn — hoàn tất 2000/2272 truyện
+2026-11-29  scripts/  kiểm tra tổng thể: 2000 truyện, 0 lỗi format ở dữ liệu sinh; 272 chữ thiếu đều là chữ đơn (<2 thành phần); 6 cảnh báo thuộc 4 truyện gốc giữ nguyên văn
