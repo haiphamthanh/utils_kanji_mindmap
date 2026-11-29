@@ -1146,6 +1146,31 @@
       }
     ]
   },
+  "伯": {
+    "parts": [
+      "人",
+      "白"
+    ],
+    "story": "Mái tóc người (人) đàn ông đã ngả màu, trắng (白) như vôi trên mái nhà cũ, ông là anh của bố tôi, Tết nào cả xóm cũng qua thăm; tiếng gọi ấy là 伯 (Bá), tức bác ruột, anh của bố, cũng là tước Bá.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mái tóc người (人) đàn ông đã ngả màu,"
+      },
+      {
+        "ref": "part2",
+        "text": "trắng (白) như vôi trên mái nhà cũ,"
+      },
+      {
+        "ref": "result",
+        "text": "ông là anh của bố tôi, Tết nào cả xóm cũng qua thăm;"
+      },
+      {
+        "ref": "result",
+        "text": "tiếng gọi ấy là 伯 (Bá), tức bác ruột, anh của bố, cũng là tước Bá."
+      }
+    ]
+  },
   "伸": {
     "parts": [
       "人",
@@ -1497,6 +1522,31 @@
       }
     ]
   },
+  "侯": {
+    "parts": [
+      "人",
+      "矢"
+    ],
+    "story": "Chàng trai (人) giữa sân đình giương cung, mũi tên (矢) bay trúng hồng tâm ba lần liền, vua ban chức tước, cả làng mở tiệc ăn mừng đến khuya; tước ấy là 侯 (Hầu), tức tước Hầu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chàng trai (人) giữa sân đình giương cung,"
+      },
+      {
+        "ref": "part2",
+        "text": "mũi tên (矢) bay trúng hồng tâm ba lần liền,"
+      },
+      {
+        "ref": "result",
+        "text": "vua ban chức tước, cả làng mở tiệc ăn mừng đến khuya;"
+      },
+      {
+        "ref": "result",
+        "text": "tước ấy là 侯 (Hầu), tức tước Hầu."
+      }
+    ]
+  },
   "係": {
     "parts": [
       "人",
@@ -1519,6 +1569,56 @@
       {
         "ref": "result",
         "text": "chữ 係 (Hệ) nghĩa là buộc, bó, nối."
+      }
+    ]
+  },
+  "促": {
+    "parts": [
+      "人",
+      "足"
+    ],
+    "story": "Ở bến xe, người (人) đứng ngồi không yên, bàn chân (足) nhón lên, dậm xuống liên hồi, xe chưa tới mà lòng đã nóng như lửa, ai cũng hối; dáng ấy là 促 (Xúc), nghĩa là vội vã, gấp gáp.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ở bến xe, người (人) đứng ngồi không yên,"
+      },
+      {
+        "ref": "part2",
+        "text": "bàn chân (足) nhón lên, dậm xuống liên hồi,"
+      },
+      {
+        "ref": "result",
+        "text": "xe chưa tới mà lòng đã nóng như lửa, ai cũng hối;"
+      },
+      {
+        "ref": "result",
+        "text": "dáng ấy là 促 (Xúc), nghĩa là vội vã, gấp gáp."
+      }
+    ]
+  },
+  "俗": {
+    "parts": [
+      "人",
+      "谷"
+    ],
+    "story": "Người trong làng (人) sáng nào cũng vào hang núi (谷) giã gạo, tiếng chày đều đều, đời này sang đời khác vẫn giữ đúng như thế, không ai bảo ai; nếp ấy là 俗 (Tục), tức thói quen, cũng chỉ người phàm tục.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người trong làng (人) sáng nào cũng vào"
+      },
+      {
+        "ref": "part2",
+        "text": "hang núi (谷) giã gạo, tiếng chày đều đều,"
+      },
+      {
+        "ref": "result",
+        "text": "đời này sang đời khác vẫn giữ đúng như thế, không ai bảo ai;"
+      },
+      {
+        "ref": "result",
+        "text": "nếp ấy là 俗 (Tục), tức thói quen, cũng chỉ người phàm tục."
       }
     ]
   },
@@ -1735,6 +1835,31 @@
       }
     ]
   },
+  "倹": {
+    "parts": [
+      "人",
+      "号"
+    ],
+    "story": "Bà chủ sạp (人) đứng ngắm món hàng, biển hiệu (号) ghi giá đắt quá, bà lắc đầu, rồi chỉ chọn món rẻ nhất, tiền thừa bỏ vào ống tre để dành; nếp sống ấy là 倹 (Kiệm), nghĩa là tiết kiệm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bà chủ sạp (人) đứng ngắm món hàng,"
+      },
+      {
+        "ref": "part2",
+        "text": "biển hiệu (号) ghi giá đắt quá, bà lắc đầu,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi chỉ chọn món rẻ nhất, tiền thừa bỏ vào ống tre để dành;"
+      },
+      {
+        "ref": "result",
+        "text": "nếp sống ấy là 倹 (Kiệm), nghĩa là tiết kiệm."
+      }
+    ]
+  },
   "偉": {
     "parts": [
       "人",
@@ -1785,6 +1910,56 @@
       }
     ]
   },
+  "傑": {
+    "parts": [
+      "休",
+      "舛"
+    ],
+    "story": "Người thợ dừng tay nghỉ (休) giữa buổi, chuyện ngang trái (舛), gỗ nứt, khuôn lệch, ông vẫn đẽo được chiếc bàn tròn trịa, ai nhìn cũng phục; người như thế là 傑 (Kiệt), tức giỏi giang, kẻ tuấn kiệt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người thợ dừng tay nghỉ (休) giữa buổi,"
+      },
+      {
+        "ref": "part2",
+        "text": "chuyện ngang trái (舛), gỗ nứt, khuôn lệch,"
+      },
+      {
+        "ref": "result",
+        "text": "ông vẫn đẽo được chiếc bàn tròn trịa, ai nhìn cũng phục;"
+      },
+      {
+        "ref": "result",
+        "text": "người như thế là 傑 (Kiệt), tức giỏi giang, kẻ tuấn kiệt."
+      }
+    ]
+  },
+  "催": {
+    "parts": [
+      "仙",
+      "隹"
+    ],
+    "story": "Ông tiên (仙) ngồi trên mỏm đá, cầm đồng xu, đàn chim đuôi ngắn (隹) đậu kín cành mai, ông gõ xuống đá, gọi mau lên, chim vỗ cánh bay trước; động tác ấy là 催 (Thôi), nghĩa là thúc giục, cũng là suy nghĩ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ông tiên (仙) ngồi trên mỏm đá, cầm đồng xu,"
+      },
+      {
+        "ref": "part2",
+        "text": "đàn chim đuôi ngắn (隹) đậu kín cành mai,"
+      },
+      {
+        "ref": "result",
+        "text": "ông gõ xuống đá, gọi mau lên, chim vỗ cánh bay trước;"
+      },
+      {
+        "ref": "result",
+        "text": "động tác ấy là 催 (Thôi), nghĩa là thúc giục, cũng là suy nghĩ."
+      }
+    ]
+  },
   "傾": {
     "parts": [
       "人",
@@ -1832,6 +2007,31 @@
       {
         "ref": "result",
         "text": "bức ấy là hình dáng của voi, chữ 像 (Tượng)."
+      }
+    ]
+  },
+  "僚": {
+    "parts": [
+      "余",
+      "映"
+    ],
+    "story": "Bàn làm việc còn thừa (余) một chỗ, ánh đèn (映) hắt xuống trang giấy, người đồng nghiệp kéo ghế ngồi cùng, hai người chia nhau ca trực; bạn ấy là 僚 (Liêu), tức bạn cùng làm việc, người cùng làm quan.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bàn làm việc còn thừa (余) một chỗ,"
+      },
+      {
+        "ref": "part2",
+        "text": "ánh đèn (映) hắt xuống trang giấy,"
+      },
+      {
+        "ref": "result",
+        "text": "người đồng nghiệp kéo ghế ngồi cùng, hai người chia nhau ca trực;"
+      },
+      {
+        "ref": "result",
+        "text": "bạn ấy là 僚 (Liêu), tức bạn cùng làm việc, người cùng làm quan."
       }
     ]
   },
@@ -1978,6 +2178,31 @@
       {
         "ref": "result",
         "text": "chữ 光 (Quang) nghĩa là sáng."
+      }
+    ]
+  },
+  "免": {
+    "parts": [
+      "勹",
+      "八"
+    ],
+    "story": "Cái bao (勹) vải trùm lên miệng giỏ, tám (八) quả trứng còn nguyên bên trong, sáng ra mở giỏ, không mất quả nào, khỏi phải đền tiền; chữ 免 (Miễn) nghĩa là bỏ, miễn, khỏi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cái bao (勹) vải trùm lên miệng giỏ,"
+      },
+      {
+        "ref": "part2",
+        "text": "tám (八) quả trứng còn nguyên bên trong,"
+      },
+      {
+        "ref": "result",
+        "text": "sáng ra mở giỏ, không mất quả nào, khỏi phải đền tiền;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 免 (Miễn) nghĩa là bỏ, miễn, khỏi."
       }
     ]
   },
@@ -2165,6 +2390,56 @@
       }
     ]
   },
+  "冒": {
+    "parts": [
+      "日",
+      "目"
+    ],
+    "story": "Nắng (日) trưa chói chang trên đồi, đôi mắt (目) nheo lại, lấy tay che ngang trán, người lính cắm đầu xông lên đỉnh, đạn bay ngang tai; dáng ấy là 冒 (Mạo), nghĩa là xông lên, hấp tấp, cũng là giả mạo.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nắng (日) trưa chói chang trên đồi,"
+      },
+      {
+        "ref": "part2",
+        "text": "đôi mắt (目) nheo lại, lấy tay che ngang trán,"
+      },
+      {
+        "ref": "result",
+        "text": "người lính cắm đầu xông lên đỉnh, đạn bay ngang tai;"
+      },
+      {
+        "ref": "result",
+        "text": "dáng ấy là 冒 (Mạo), nghĩa là xông lên, hấp tấp, cũng là giả mạo."
+      }
+    ]
+  },
+  "冗": {
+    "parts": [
+      "冖",
+      "几"
+    ],
+    "story": "Tấm khăn (冖) trùm lên đầu, cái ghế tựa (几) kê sát cửa, anh ta ngồi lì từ sáng tới chiều, chẳng làm được việc gì, ai nhờ cũng kêu; kẻ ấy là 冗 (Nhũng), tức vô tích sự, phiền nhiễu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm khăn (冖) trùm lên đầu,"
+      },
+      {
+        "ref": "part2",
+        "text": "cái ghế tựa (几) kê sát cửa,"
+      },
+      {
+        "ref": "result",
+        "text": "anh ta ngồi lì từ sáng tới chiều, chẳng làm được việc gì, ai nhờ cũng kêu;"
+      },
+      {
+        "ref": "result",
+        "text": "kẻ ấy là 冗 (Nhũng), tức vô tích sự, phiền nhiễu."
+      }
+    ]
+  },
   "写": {
     "parts": [
       "冖",
@@ -2211,6 +2486,31 @@
       }
     ]
   },
+  "准": {
+    "parts": [
+      "水",
+      "隹"
+    ],
+    "story": "Mặt nước (水) phẳng như tấm gương, chim đuôi ngắn (隹) đậu trên cọc, nghiêng đầu, người thợ đo mực nước rồi khắc một vạch ngang làm mốc; vạch ấy là 准 (Chuẩn), tức chuẩn mực, cũng nói theo như, cứ như.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mặt nước (水) phẳng như tấm gương,"
+      },
+      {
+        "ref": "part2",
+        "text": "chim đuôi ngắn (隹) đậu trên cọc, nghiêng đầu,"
+      },
+      {
+        "ref": "result",
+        "text": "người thợ đo mực nước rồi khắc một vạch ngang làm mốc;"
+      },
+      {
+        "ref": "result",
+        "text": "vạch ấy là 准 (Chuẩn), tức chuẩn mực, cũng nói theo như, cứ như."
+      }
+    ]
+  },
   "凍": {
     "parts": [
       "木",
@@ -2233,6 +2533,31 @@
       {
         "ref": "result",
         "text": "cảnh ấy là đóng băng, chữ 凍 (Đống), cũng là nước đá."
+      }
+    ]
+  },
+  "凡": {
+    "parts": [
+      "几",
+      "丶"
+    ],
+    "story": "Cái ghế tựa (几) kê sát bậu cửa, một nét chấm (丶) đánh dấu chỗ ngồi quen, ngày nào ông cũng ngồi đó, uống trà, ngắm phố, chẳng có gì lạ; cảnh ấy là 凡 (Phàm), nghĩa là thường, bình thường, tục.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cái ghế tựa (几) kê sát bậu cửa,"
+      },
+      {
+        "ref": "part2",
+        "text": "một nét chấm (丶) đánh dấu chỗ ngồi quen,"
+      },
+      {
+        "ref": "result",
+        "text": "ngày nào ông cũng ngồi đó, uống trà, ngắm phố, chẳng có gì lạ;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy là 凡 (Phàm), nghĩa là thường, bình thường, tục."
       }
     ]
   },
@@ -2261,6 +2586,56 @@
       }
     ]
   },
+  "凶": {
+    "parts": [
+      "丿",
+      "凵"
+    ],
+    "story": "Nét phảy (丿) vung xuống như lưỡi hái, cái miệng (凵) há to, nanh trắng nhọn hoắt, con thú lao ra khỏi bụi rậm, đàn dê chạy tán loạn; con thú ấy là 凶 (Hung), tức hung ác, dữ tợn, cũng gợi sự sợ hãi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nét phảy (丿) vung xuống như lưỡi hái,"
+      },
+      {
+        "ref": "part2",
+        "text": "cái miệng (凵) há to, nanh trắng nhọn hoắt,"
+      },
+      {
+        "ref": "result",
+        "text": "con thú lao ra khỏi bụi rậm, đàn dê chạy tán loạn;"
+      },
+      {
+        "ref": "result",
+        "text": "con thú ấy là 凶 (Hung), tức hung ác, dữ tợn, cũng gợi sự sợ hãi."
+      }
+    ]
+  },
+  "凸": {
+    "parts": [
+      "一",
+      "凵"
+    ],
+    "story": "Một (一) hòn đá nhỏ nằm giữa đường, miệng hố (凵) trũng xuống quanh nó, mưa xong, hòn đá nhô lên khỏi mặt đất, ai đi qua cũng vấp; thế ấy là 凸 (Đột), nghĩa là lồi, nhô ra, gồ lên.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một (一) hòn đá nhỏ nằm giữa đường,"
+      },
+      {
+        "ref": "part2",
+        "text": "miệng hố (凵) trũng xuống quanh nó,"
+      },
+      {
+        "ref": "result",
+        "text": "mưa xong, hòn đá nhô lên khỏi mặt đất, ai đi qua cũng vấp;"
+      },
+      {
+        "ref": "result",
+        "text": "thế ấy là 凸 (Đột), nghĩa là lồi, nhô ra, gồ lên."
+      }
+    ]
+  },
   "出": {
     "parts": [
       "山",
@@ -2283,6 +2658,31 @@
       {
         "ref": "result",
         "text": "chữ 出 (Xuất) nghĩa là ra ngoài, đi ra."
+      }
+    ]
+  },
+  "刃": {
+    "parts": [
+      "刀",
+      "丶"
+    ],
+    "story": "Con dao (刀) đặt trên thớt gỗ, nét chấm (丶) đánh dấu chỗ lưỡi sắc nhất, ông thợ rà ngón tay lên đó, thử cắt một tờ giấy mỏng; chỗ sắc ấy là 刃 (Nhận), tức mũi nhọn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con dao (刀) đặt trên thớt gỗ,"
+      },
+      {
+        "ref": "part2",
+        "text": "nét chấm (丶) đánh dấu chỗ lưỡi sắc nhất,"
+      },
+      {
+        "ref": "result",
+        "text": "ông thợ rà ngón tay lên đó, thử cắt một tờ giấy mỏng;"
+      },
+      {
+        "ref": "result",
+        "text": "chỗ sắc ấy là 刃 (Nhận), tức mũi nhọn."
       }
     ]
   },
