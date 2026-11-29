@@ -1147,6 +1147,31 @@
       }
     ]
   },
+  "価": {
+    "parts": [
+      "人",
+      "襾"
+    ],
+    "story": "Người (人) bán hàng kéo tấm bạt ra, che (襾) kín chiếc xe, chỉ để lộ món đẹp nhất, khách trả bao nhiêu cũng gật; con số ghi trên tấm giấy ấy là 価 (Giá), tức giá trị, giá cả.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) bán hàng kéo tấm bạt ra,"
+      },
+      {
+        "ref": "part2",
+        "text": "che (襾) kín chiếc xe, chỉ để lộ món đẹp nhất,"
+      },
+      {
+        "ref": "result",
+        "text": "khách trả bao nhiêu cũng gật;"
+      },
+      {
+        "ref": "result",
+        "text": "con số ghi trên tấm giấy ấy là 価 (Giá), tức giá trị, giá cả."
+      }
+    ]
+  },
   "係": {
     "parts": [
       "人",
@@ -2822,6 +2847,31 @@
       }
     ]
   },
+  "句": {
+    "parts": [
+      "勹",
+      "口"
+    ],
+    "story": "Cái bao (勹) ôm trọn lời nói, thắt miệng lại, rồi từ miệng (口) anh thả ra từng tiếng ngắn, tròn trịa, gọn gàng, nghe xong ai cũng hiểu; một lời như thế là 句 (Cú), tức câu nói.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cái bao (勹) ôm trọn lời nói, thắt miệng lại,"
+      },
+      {
+        "ref": "part2",
+        "text": "rồi từ miệng (口) anh thả ra từng tiếng ngắn,"
+      },
+      {
+        "ref": "result",
+        "text": "tròn trịa, gọn gàng, nghe xong ai cũng hiểu;"
+      },
+      {
+        "ref": "result",
+        "text": "một lời như thế là 句 (Cú), tức câu nói."
+      }
+    ]
+  },
   "叫": {
     "parts": [
       "口",
@@ -3914,6 +3964,31 @@
       {
         "ref": "result",
         "text": "thứ bột ấy là muối ăn, chữ 塩 (Diêm) nghĩa là muối ăn."
+      }
+    ]
+  },
+  "墓": {
+    "parts": [
+      "暮",
+      "土"
+    ],
+    "story": "Buổi chiều tối (暮) buông xuống, người ta đắp một đống đất (土) nhỏ bên gốc thông, cắm nén hương, cả nhà đứng lặng cúi đầu; đống đất ấy là 墓 (Mộ), tức nấm mồ, ngôi mộ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Buổi chiều tối (暮) buông xuống, người ta đắp"
+      },
+      {
+        "ref": "part2",
+        "text": "một đống đất (土) nhỏ bên gốc thông,"
+      },
+      {
+        "ref": "result",
+        "text": "cắm nén hương, cả nhà đứng lặng cúi đầu;"
+      },
+      {
+        "ref": "result",
+        "text": "đống đất ấy là 墓 (Mộ), tức nấm mồ, ngôi mộ."
       }
     ]
   },
@@ -5612,6 +5687,31 @@
       }
     ]
   },
+  "弁": {
+    "parts": [
+      "厶",
+      "廾"
+    ],
+    "story": "Bộ khư (厶) như nét khép kín trên đỉnh mũ, hai tay chắp (廾) kính cẩn trước cửa điện, chiếc mũ cao có tua che kín cả trán; mũ ấy là 弁 (Biện), tức mũ lớn của quan văn và quan võ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bộ khư (厶) như nét khép kín trên đỉnh mũ,"
+      },
+      {
+        "ref": "part2",
+        "text": "hai tay chắp (廾) kính cẩn trước cửa điện,"
+      },
+      {
+        "ref": "result",
+        "text": "chiếc mũ cao có tua che kín cả trán;"
+      },
+      {
+        "ref": "result",
+        "text": "mũ ấy là 弁 (Biện), tức mũ lớn của quan văn và quan võ."
+      }
+    ]
+  },
   "式": {
     "parts": [
       "弋",
@@ -5680,6 +5780,31 @@
       {
         "ref": "result",
         "text": "thế là yếu kém, chữ 弱 (Nhược)."
+      }
+    ]
+  },
+  "張": {
+    "parts": [
+      "弓",
+      "長"
+    ],
+    "story": "Cây cung (弓) cong được kéo căng, dây dài (長) hết cỡ, mũi tên vút qua bãi cỏ; động tác ấy là 張 (Trương), tức giương lên, treo lên, cũng là tên một ngôi sao trong Nhị thập bát tú.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cây cung (弓) cong được kéo căng,"
+      },
+      {
+        "ref": "part2",
+        "text": "dây dài (長) hết cỡ, mũi tên vút qua bãi cỏ;"
+      },
+      {
+        "ref": "result",
+        "text": "động tác ấy là 張 (Trương), tức giương lên, treo lên,"
+      },
+      {
+        "ref": "result",
+        "text": "cũng là tên một ngôi sao trong Nhị thập bát tú."
       }
     ]
   },
@@ -5925,6 +6050,31 @@
       }
     ]
   },
+  "志": {
+    "parts": [
+      "土",
+      "心"
+    ],
+    "story": "Mảnh đất (土) khô nứt dưới chân, cắm bút xuống đất, lòng (心) tự nhủ phải học, mỗi ngày ghi thêm một dòng vào sổ; lòng quyết ấy là 志 (Chí), tức ý chí, chí hướng, cũng là ghi chép.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mảnh đất (土) khô nứt dưới chân,"
+      },
+      {
+        "ref": "part2",
+        "text": "cắm bút xuống đất, lòng (心) tự nhủ phải học,"
+      },
+      {
+        "ref": "result",
+        "text": "mỗi ngày ghi thêm một dòng vào sổ;"
+      },
+      {
+        "ref": "result",
+        "text": "lòng quyết ấy là 志 (Chí), tức ý chí, chí hướng, cũng là ghi chép."
+      }
+    ]
+  },
   "忘": {
     "parts": [
       "亡",
@@ -5972,6 +6122,31 @@
       {
         "ref": "result",
         "text": "chữ 忙 (Mang) nghĩa là bận rộn, bề bộn."
+      }
+    ]
+  },
+  "応": {
+    "parts": [
+      "广",
+      "心"
+    ],
+    "story": "Dưới mái nhà (广) rộng, cả nhà quây quần, đứa bé nghe bà kể, lòng (心) thấy ưng ngay, nó gật đầu đáp lại; tiếng đáp ấy là 応 (Ưng), tức ưng, thích, xưa dùng như chữ 應.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dưới mái nhà (广) rộng, cả nhà quây quần,"
+      },
+      {
+        "ref": "part2",
+        "text": "đứa bé nghe bà kể, lòng (心) thấy ưng ngay,"
+      },
+      {
+        "ref": "result",
+        "text": "nó gật đầu đáp lại;"
+      },
+      {
+        "ref": "result",
+        "text": "tiếng đáp ấy là 応 (Ưng), tức ưng, thích, xưa dùng như chữ 應."
       }
     ]
   },
@@ -7857,6 +8032,31 @@
       }
     ]
   },
+  "条": {
+    "parts": [
+      "麦",
+      "木"
+    ],
+    "story": "Bó lúa tẻ (麦) phơi khô trước sân, buộc quanh cành cây (木) thành từng sợi, người ta đếm rồi ghi từng mục vào sổ; mục ghi ấy là 条 (Điều), tức điều khoản, khoản mục, cũng là sọc, sợi, cành cây.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bó lúa tẻ (麦) phơi khô trước sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "buộc quanh cành cây (木) thành từng sợi,"
+      },
+      {
+        "ref": "result",
+        "text": "người ta đếm rồi ghi từng mục vào sổ;"
+      },
+      {
+        "ref": "result",
+        "text": "mục ghi ấy là 条 (Điều), tức điều khoản, khoản mục, cũng là sọc, sợi, cành cây."
+      }
+    ]
+  },
   "杯": {
     "parts": [
       "木",
@@ -8149,6 +8349,31 @@
       }
     ]
   },
+  "桜": {
+    "parts": [
+      "妹",
+      "小"
+    ],
+    "story": "Cô em gái (妹) đứng dưới gốc cây, bé (小) xíu, với tay hái chùm hoa hồng nhạt, cánh rơi đầy vai áo; loài hoa ấy là 桜 (Anh), tức hoa anh đào.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cô em gái (妹) đứng dưới gốc cây,"
+      },
+      {
+        "ref": "part2",
+        "text": "bé (小) xíu, với tay hái chùm hoa hồng nhạt,"
+      },
+      {
+        "ref": "result",
+        "text": "cánh rơi đầy vai áo;"
+      },
+      {
+        "ref": "result",
+        "text": "loài hoa ấy là 桜 (Anh), tức hoa anh đào."
+      }
+    ]
+  },
   "械": {
     "parts": [
       "木",
@@ -8221,6 +8446,31 @@
       {
         "ref": "result",
         "text": "những sinh vật mọc từ đất ấy gọi là thực vật, chữ 植 (Thực)."
+      }
+    ]
+  },
+  "検": {
+    "parts": [
+      "休",
+      "号"
+    ],
+    "story": "Ông gác cổng ngồi nghỉ (休) bên chòi, tay cầm tấm biển hiệu (号), gọi người vào, đối chiếu giấy tờ rồi đánh dấu; việc làm ấy là 検 (Kiểm), tức kiểm tra.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ông gác cổng ngồi nghỉ (休) bên chòi,"
+      },
+      {
+        "ref": "part2",
+        "text": "tay cầm tấm biển hiệu (号), gọi người vào,"
+      },
+      {
+        "ref": "result",
+        "text": "đối chiếu giấy tờ rồi đánh dấu;"
+      },
+      {
+        "ref": "result",
+        "text": "việc làm ấy là 検 (Kiểm), tức kiểm tra."
       }
     ]
   },
@@ -9555,6 +9805,31 @@
       }
     ]
   },
+  "災": {
+    "parts": [
+      "巛",
+      "火"
+    ],
+    "story": "Dòng nước (巛) tràn qua cánh đồng, chưa kịp rút thì lửa (火) bùng lên từ mái rạ, khói đen cuồn cuộn, người chạy tán loạn; cảnh ấy là 災 (Tai), tức cháy nhà, tai ương.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dòng nước (巛) tràn qua cánh đồng,"
+      },
+      {
+        "ref": "part2",
+        "text": "chưa kịp rút thì lửa (火) bùng lên từ mái rạ,"
+      },
+      {
+        "ref": "result",
+        "text": "khói đen cuồn cuộn, người chạy tán loạn;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy là 災 (Tai), tức cháy nhà, tai ương."
+      }
+    ]
+  },
   "炭": {
     "parts": [
       "山",
@@ -10849,6 +11124,31 @@
       }
     ]
   },
+  "票": {
+    "parts": [
+      "襾",
+      "示"
+    ],
+    "story": "Tấm giấy nhỏ che (襾) kín bàn thờ, nơi thần đất (示) ngự, bóc ra thấy chữ mời, cầm tấm giấy lên nhẹ tênh, ai cũng muốn giữ; vật ấy là 票 (Phiếu), tức tấm vé, phiếu, cũng nói sự nhẹ nhàng, nhanh nhẹn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm giấy nhỏ che (襾) kín bàn thờ,"
+      },
+      {
+        "ref": "part2",
+        "text": "nơi thần đất (示) ngự, bóc ra thấy chữ mời,"
+      },
+      {
+        "ref": "result",
+        "text": "cầm tấm giấy lên nhẹ tênh, ai cũng muốn giữ;"
+      },
+      {
+        "ref": "result",
+        "text": "vật ấy là 票 (Phiếu), tức tấm vé, phiếu, cũng nói sự nhẹ nhàng, nhanh nhẹn."
+      }
+    ]
+  },
   "祭": {
     "parts": [
       "月",
@@ -11779,6 +12079,31 @@
       }
     ]
   },
+  "縄": {
+    "parts": [
+      "糸",
+      "日"
+    ],
+    "story": "Sợi tơ (糸) se thật chắc rồi đem phơi, mặt trời (日) sấy khô, bện thành vòng dày, cột mũi thuyền vào cọc gỗ ven sông; cuộn dây ấy là 縄 (Thằng), tức dây thừng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sợi tơ (糸) se thật chắc rồi đem phơi,"
+      },
+      {
+        "ref": "part2",
+        "text": "mặt trời (日) sấy khô, bện thành vòng dày,"
+      },
+      {
+        "ref": "result",
+        "text": "cột mũi thuyền vào cọc gỗ ven sông;"
+      },
+      {
+        "ref": "result",
+        "text": "cuộn dây ấy là 縄 (Thằng), tức dây thừng."
+      }
+    ]
+  },
   "績": {
     "parts": [
       "糸",
@@ -12510,6 +12835,31 @@
       {
         "ref": "result",
         "text": "động tác ấy là gieo, rắc, chữ 芸 (Vân)."
+      }
+    ]
+  },
+  "芽": {
+    "parts": [
+      "艸",
+      "牙"
+    ],
+    "story": "Đám cỏ (艸) ven vườn nhú lên, giữa lá có mũi nhọn trắng như cái răng (牙), đẩy đất nứt ra, vài hôm đã cao bằng đốt tay; mầm non ấy là 芽 (Nha), tức mầm, chồi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đám cỏ (艸) ven vườn nhú lên,"
+      },
+      {
+        "ref": "part2",
+        "text": "giữa lá có mũi nhọn trắng như cái răng (牙),"
+      },
+      {
+        "ref": "result",
+        "text": "đẩy đất nứt ra, vài hôm đã cao bằng đốt tay;"
+      },
+      {
+        "ref": "result",
+        "text": "mầm non ấy là 芽 (Nha), tức mầm, chồi."
       }
     ]
   },
@@ -14996,6 +15346,31 @@
       }
     ]
   },
+  "隊": {
+    "parts": [
+      "阜",
+      "豕"
+    ],
+    "story": "Trên gò đất (阜) cao, người lính giơ tay, lùa đàn lợn (豕) xếp thành hàng thẳng, cả đoàn bước đều theo nhịp trống; hàng ngũ ấy là 隊 (Đội), tức đội quân, dàn thành hàng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trên gò đất (阜) cao, người lính giơ tay,"
+      },
+      {
+        "ref": "part2",
+        "text": "lùa đàn lợn (豕) xếp thành hàng thẳng,"
+      },
+      {
+        "ref": "result",
+        "text": "cả đoàn bước đều theo nhịp trống;"
+      },
+      {
+        "ref": "result",
+        "text": "hàng ngũ ấy là 隊 (Đội), tức đội quân, dàn thành hàng."
+      }
+    ]
+  },
   "階": {
     "parts": [
       "阜",
@@ -15577,6 +15952,31 @@
       {
         "ref": "result",
         "text": "chữ 飲 (Ẩm) nghĩa là uống, là nước uống, thuốc nước."
+      }
+    ]
+  },
+  "養": {
+    "parts": [
+      "羊",
+      "食"
+    ],
+    "story": "Con dê (羊) non mỗi sáng được nắm cỏ tươi, ăn (食) xong còn để dành phần sữa ngon, chờ ngày giỗ đem biếu ông bà; việc chăm ấy là 養 (Dưỡng), tức nuôi dưỡng, cũng là dâng biếu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con dê (羊) non mỗi sáng được nắm cỏ tươi,"
+      },
+      {
+        "ref": "part2",
+        "text": "ăn (食) xong còn để dành phần sữa ngon,"
+      },
+      {
+        "ref": "result",
+        "text": "chờ ngày giỗ đem biếu ông bà;"
+      },
+      {
+        "ref": "result",
+        "text": "việc chăm ấy là 養 (Dưỡng), tức nuôi dưỡng, cũng là dâng biếu."
       }
     ]
   },
