@@ -32,6 +32,16 @@ idea/              # ghi chú ý tưởng
 
 Toàn bộ 1362 chữ tách được 2 phần đã có truyện (theo thứ tự N5 → N4 → N3 → N2 → N1 → bộ thủ), chia thành 87 batch đã validate và merge.
 
+Với các chữ mà dữ liệu gốc không cho tách đúng 2 phần (ví dụ 慎 = 心 + 十 + 具 trong khi 真 được ghi 十 + 目 + 八), dùng pipeline biên soạn riêng:
+
+```bash
+node scripts/parts-batches.js --size 20                 # batch chữ cần biên soạn parts
+node scripts/validate-parts.js <batch> <parts-output>   # kiểm tra 2 phần hợp lệ
+node scripts/merge-parts.js <parts-output>              # gộp vào data/final/parts.json
+```
+
+`data/final/parts.json` lưu cách tách 2 phần do người/agent biên soạn; `story-batches.js` tự dùng file này khi tạo batch truyện cho các chữ đó (stories.json lưu `parts` nên app không cần đổi gì).
+
 ```bash
 node scripts/story-batches.js --jlpt N5 --size 16   # tạo batch trong data/.gen/batches/
 node scripts/validate-stories.js data/.gen/batches/batch-001.json data/.gen/out/batch-001.json

@@ -130,3 +130,8 @@
 2026-11-29  data/final/stories.json  merge batch-086 (16 truyện bộ thủ), tổng 1354 truyện
 2026-11-29  data/final/stories.json  merge batch-087 (8 truyện bộ thủ cuối) — hoàn tất 1362/1362 chữ tách được, 87 batch
 2026-11-29  scripts/validate-stories.js  chạy kiểm tra tổng thể: 1362/1362 chữ có truyện, 0 thiếu, 0 lỗi format ở dữ liệu sinh (6 cảnh báo thuộc 4 truyện gốc giữ nguyên văn)
+2026-11-29  scripts/parts-batches.js  sinh batch biên soạn parts cho chữ chưa tách được 2 phần (638 chữ, 32 batch) + hint biggest_component
+2026-11-29  scripts/validate-parts.js  validate parts: 2 chữ có trong kanji.json, khác nhau/khác chữ ghép, grounded theo components/biggest_component, cảnh báo độ phủ
+2026-11-29  scripts/merge-parts.js  gộp parts vào data/final/parts.json (chuẩn hoá, sắp xếp)
+2026-11-29  scripts/story-batches.js  dùng parts.json cho chữ chưa tách được theo dữ liệu gốc
+2026-11-29  data/.gen/parts-out/parts-pilot.json  pilot 6 parts đã duyệt (慎=心+真, 学=小+子, 京=亠+口, 強=弓+虫, 歌=哥+欠, 春=三+日)

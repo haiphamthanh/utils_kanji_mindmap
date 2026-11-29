@@ -30,6 +30,16 @@ const stories = JSON.parse(
   fs.readFileSync(path.join(ROOT, "data/final/stories.json"), "utf8")
 );
 
+// parts biên soạn riêng cho các chữ dữ liệu gốc không tách được đúng 2 phần.
+let partsOverride = {};
+try {
+  partsOverride = JSON.parse(
+    fs.readFileSync(path.join(ROOT, "data/final/parts.json"), "utf8")
+  );
+} catch (_) {
+  partsOverride = {};
+}
+
 const { kanji, pairOf } = buildPairFinder(kanjiList);
 const JLPT_ORDER = { N5: 0, N4: 1, N3: 2, N2: 3, N1: 4, Rad: 5 };
 
@@ -38,7 +48,17 @@ for (const entry of kanjiList) {
   if (stories[entry.character] && !includeExisting) continue;
   if (jlptFilter && !jlptFilter.includes(entry.jlpt)) continue;
 
-  const parts = pairOf(entry.character, stories);
+  let parts = null;
+  const overlap = partsOverride[entry.character];
+  if (
+    Array.isArray(overlap) &&
+    overlap.length === 2 &&
+    overlap.every((p) => kanji[p])
+  ) {
+    parts = overlap.slice();
+  } else {
+    parts = pairOf(entry.character, stories);
+  }
   if (!parts) continue;
 
   const part1 = kanji[parts[0]];
