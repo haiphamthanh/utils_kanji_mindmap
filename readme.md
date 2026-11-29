@@ -28,6 +28,21 @@ scripts/           # script xử lý dữ liệu nguồn
 idea/              # ghi chú ý tưởng
 ```
 
+## Sinh dữ liệu truyện ghi nhớ
+
+Toàn bộ 1362 chữ tách được 2 phần sẽ có truyện, ưu tiên N5 → N4 → N3 → N2 → N1 → bộ thủ.
+
+```bash
+node scripts/story-batches.js --jlpt N5 --size 16   # tạo batch trong data/.gen/batches/
+node scripts/validate-stories.js data/.gen/batches/batch-001.json data/.gen/out/batch-001.json
+node scripts/merge-stories.js data/.gen/out/batch-001.json
+```
+
+- Quy chuẩn nội dung bắt buộc: `scripts/story-spec.md`.
+- Tiến độ từng batch: `data/.gen/manifest.json` (pending → merged).
+- Ràng buộc format: parts đúng batch; `story = beats.join(" ")`; story 60–400 ký tự, không "…"/emoji/markdown; part beat ≤ 45 ký tự; result ≤ 240 ký tự; story chứa cả 2 phần + chữ ghép.
+- Batch/file trung gian nằm trong `data/.gen/` (gitignored); chỉ `stories.json` được merge và commit.
+
 ## Quy ước
 
 - Dữ liệu runtime lấy trực tiếp từ `data/final/` (server không rebuild).

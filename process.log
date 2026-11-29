@@ -42,3 +42,10 @@
 2026-11-29  readme.md  cập nhật mô tả công thức thu gọn/mở rộng
 2026-11-29  public/js/triple.js  graph: hiển thị đầy đủ nội dung kết quả (bỏ giới hạn 3 dòng gây "…"), wrap 26 ký tự và tự nới chiều cao SVG
 2026-11-29  readme.md  ghi quy ước visualize: không cắt nội dung bằng "…", wrap gọn ~26 ký tự/dòng, khung tự giãn; áp dụng khi tạo mẫu sau này
+2026-11-29  scripts/lib/pairs.js  tách thuật toán tìm cặp 2 phần ra dùng chung cho batch/validate/merge
+2026-11-29  scripts/story-spec.md  quy chuẩn viết truyện (schema, ràng buộc, ví dụ, lệnh kiểm tra)
+2026-11-29  scripts/story-batches.js  sinh batch chữ cần viết truyện (lọc JLPT, chia lô, manifest)
+2026-11-29  scripts/validate-stories.js  kiểm tra output: parts, độ dài, emoji/"…"/markdown, beats khớp story, giới hạn ký tự
+2026-11-29  scripts/merge-stories.js  gộp output hợp lệ vào stories.json (giữ chữ đã có, cập nhật manifest)
+2026-11-29  data/.gen/  tạo batch N5 (32 chữ) + N4 (112 chữ) + pilot 6 truyện mẫu đã validate
+2026-11-29  readme.md  thêm mục pipeline sinh truyện ghi nhớ

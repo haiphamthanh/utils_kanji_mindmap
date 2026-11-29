@@ -12,3 +12,6 @@ data/final/learned.json
 data/final/favorites.json
 data/final/hidden.json
 data/final/ui_setting.json
+
+# Batch trung gian khi sinh truyện (không commit)
+data/.gen/
