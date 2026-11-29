@@ -1396,6 +1396,31 @@
       }
     ]
   },
+  "但": {
+    "parts": [
+      "人",
+      "旦"
+    ],
+    "story": "Người (人) gánh hàng đứng trước hiên, buổi sớm (旦) sương còn chưa tan, định bước đi, nhưng mà trời đổ mưa, đành quay vào, chỉ kịp thở dài; chữ 但 (Đãn) nghĩa là nhưng mà, cũng là chỉ, hễ, nếu như.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) gánh hàng đứng trước hiên,"
+      },
+      {
+        "ref": "part2",
+        "text": "buổi sớm (旦) sương còn chưa tan,"
+      },
+      {
+        "ref": "result",
+        "text": "định bước đi, nhưng mà trời đổ mưa, đành quay vào, chỉ kịp thở dài;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 但 (Đãn) nghĩa là nhưng mà, cũng là chỉ, hễ, nếu như."
+      }
+    ]
+  },
   "位": {
     "parts": [
       "人",
@@ -1572,6 +1597,56 @@
       }
     ]
   },
+  "佳": {
+    "parts": [
+      "人",
+      "土"
+    ],
+    "story": "Dáng người (人) thanh thoát bước chân trần, trên nền đất (土) mới sau mưa, tà áo bay theo gió, cả xóm khen cô đẹp và tốt bụng; chữ 佳 (Giai) nghĩa là đẹp, tốt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dáng người (人) thanh thoát bước chân trần,"
+      },
+      {
+        "ref": "part2",
+        "text": "trên nền đất (土) mới sau mưa,"
+      },
+      {
+        "ref": "result",
+        "text": "tà áo bay theo gió, cả xóm khen cô đẹp và tốt bụng;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 佳 (Giai) nghĩa là đẹp, tốt."
+      }
+    ]
+  },
+  "併": {
+    "parts": [
+      "人",
+      "平"
+    ],
+    "story": "Hai người (人) ngồi hai bên chiếc bàn, mặt bàn bằng (平) phẳng, mỗi bên một xấp giấy, họ dồn cả lại thành một đống, gộp tiền làm chung một quỹ; chữ 併 (Tính) nghĩa là hợp lại, gộp lại, dồn lại.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Hai người (人) ngồi hai bên chiếc bàn,"
+      },
+      {
+        "ref": "part2",
+        "text": "mặt bàn bằng (平) phẳng, mỗi bên một xấp giấy,"
+      },
+      {
+        "ref": "result",
+        "text": "họ dồn cả lại thành một đống, gộp tiền làm chung một quỹ;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 併 (Tính) nghĩa là hợp lại, gộp lại, dồn lại."
+      }
+    ]
+  },
   "例": {
     "parts": [
       "人",
@@ -1594,6 +1669,31 @@
       {
         "ref": "result",
         "text": "năm nào cũng vậy, thành ra lệ thường, chữ 例 (Lệ) nghĩa là lệ thường."
+      }
+    ]
+  },
+  "侍": {
+    "parts": [
+      "人",
+      "寺"
+    ],
+    "story": "Một người (人) áo nâu quét sân từ sáng, chiều xuống, ngồi bên hiên chùa (寺) rót nước, ai tới lễ cũng được ông chỉ đường, hỏi thăm từng người; chữ 侍 (Thị) nghĩa là thân cận, gần gũi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một người (人) áo nâu quét sân từ sáng,"
+      },
+      {
+        "ref": "part2",
+        "text": "chiều xuống, ngồi bên hiên chùa (寺) rót nước,"
+      },
+      {
+        "ref": "result",
+        "text": "ai tới lễ cũng được ông chỉ đường, hỏi thăm từng người;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 侍 (Thị) nghĩa là thân cận, gần gũi."
       }
     ]
   },
@@ -1672,6 +1772,31 @@
       }
     ]
   },
+  "侮": {
+    "parts": [
+      "人",
+      "毎"
+    ],
+    "story": "Người (人) bán rau đầu chợ bị chế giễu, mỗi (毎) lần gã say lại hất đổ sọt, cười nhạo cái lưng còng, hôm ấy cả chợ đứng dậy; chữ 侮 (Vũ) nghĩa là khinh nhờn, kẻ lấn áp.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) bán rau đầu chợ bị chế giễu,"
+      },
+      {
+        "ref": "part2",
+        "text": "mỗi (毎) lần gã say lại hất đổ sọt,"
+      },
+      {
+        "ref": "result",
+        "text": "cười nhạo cái lưng còng, hôm ấy cả chợ đứng dậy;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 侮 (Vũ) nghĩa là khinh nhờn, kẻ lấn áp."
+      }
+    ]
+  },
   "侯": {
     "parts": [
       "人",
@@ -1694,6 +1819,31 @@
       {
         "ref": "result",
         "text": "tước ấy là 侯 (Hầu), tức tước Hầu."
+      }
+    ]
+  },
+  "侶": {
+    "parts": [
+      "人",
+      "史"
+    ],
+    "story": "Hai người (人) bạn cũ ngồi bên hiên, ôn lại lịch sử (史) của làng từ trận lụt, chén trà nguội mà câu chuyện chưa dứt; chữ 侶 (Lữ) nghĩa là bạn bè.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Hai người (人) bạn cũ ngồi bên hiên,"
+      },
+      {
+        "ref": "part2",
+        "text": "ôn lại lịch sử (史) của làng từ trận lụt,"
+      },
+      {
+        "ref": "result",
+        "text": "chén trà nguội mà câu chuyện chưa dứt;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 侶 (Lữ) nghĩa là bạn bè."
       }
     ]
   },
@@ -1868,6 +2018,31 @@
       }
     ]
   },
+  "俸": {
+    "parts": [
+      "人",
+      "丨"
+    ],
+    "story": "Mỗi tháng, người (人) lính giữ cửa thành, nhận một xâu tiền xếp thẳng như nét xổ (丨); ấy là bổng lộc ít ỏi mà cả nhà trông vào; chữ 俸 (Bổng) nghĩa là bổng lộc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mỗi tháng, người (人) lính giữ cửa thành,"
+      },
+      {
+        "ref": "part2",
+        "text": "nhận một xâu tiền xếp thẳng như nét xổ (丨);"
+      },
+      {
+        "ref": "result",
+        "text": "ấy là bổng lộc ít ỏi mà cả nhà trông vào;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 俸 (Bổng) nghĩa là bổng lộc."
+      }
+    ]
+  },
   "俺": {
     "parts": [
       "人",
@@ -2010,6 +2185,31 @@
       }
     ]
   },
+  "倣": {
+    "parts": [
+      "人",
+      "放"
+    ],
+    "story": "Sau lưng người (人) thợ mộc, cậu bé phóng (放) con ngựa gỗ ra sân, làm y hệt; từng nhịp bào, từng cái gõ, cậu bắt chước không sai một ly; chữ 倣 (Phỏng) nghĩa là bắt chước, làm theo, làm giống.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sau lưng người (人) thợ mộc, cậu bé"
+      },
+      {
+        "ref": "part2",
+        "text": "phóng (放) con ngựa gỗ ra sân, làm y hệt;"
+      },
+      {
+        "ref": "result",
+        "text": "từng nhịp bào, từng cái gõ, cậu bắt chước không sai một ly;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 倣 (Phỏng) nghĩa là bắt chước, làm theo, làm giống."
+      }
+    ]
+  },
   "値": {
     "parts": [
       "人",
@@ -2135,6 +2335,56 @@
       }
     ]
   },
+  "偵": {
+    "parts": [
+      "人",
+      "貞"
+    ],
+    "story": "Một người (人) lạ mặt ngồi ở quán nước, giữ vẻ trong trắng, trung thành (貞) để không ai nghi, nhưng mắt vẫn liếc theo từng chuyến xe chở hàng; chữ 偵 (Trinh) nghĩa là thăm dò, do thám, điều tra.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một người (人) lạ mặt ngồi ở quán nước,"
+      },
+      {
+        "ref": "part2",
+        "text": "giữ vẻ trong trắng, trung thành (貞)"
+      },
+      {
+        "ref": "result",
+        "text": "để không ai nghi, nhưng mắt vẫn liếc theo từng chuyến xe chở hàng;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 偵 (Trinh) nghĩa là thăm dò, do thám, điều tra."
+      }
+    ]
+  },
+  "偽": {
+    "parts": [
+      "人",
+      "為"
+    ],
+    "story": "Gã đàn ông (人) mặc áo quan, đóng dấu đỏ, làm (為) ra vẻ là người thu thuế của huyện, dân chợ tin, nộp tiền cho tới khi quan thật đi qua; chữ 偽 (Nguỵ) nghĩa là giả, nguỵ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Gã đàn ông (人) mặc áo quan, đóng dấu đỏ,"
+      },
+      {
+        "ref": "part2",
+        "text": "làm (為) ra vẻ là người thu thuế của huyện,"
+      },
+      {
+        "ref": "result",
+        "text": "dân chợ tin, nộp tiền cho tới khi quan thật đi qua;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 偽 (Nguỵ) nghĩa là giả, nguỵ."
+      }
+    ]
+  },
   "傑": {
     "parts": [
       "休",
@@ -2185,6 +2435,31 @@
       }
     ]
   },
+  "債": {
+    "parts": [
+      "人",
+      "貝"
+    ],
+    "story": "Người (人) chủ nợ ngồi bên chiếc bàn gỗ, tay lần từng xâu tiền, bên đống vỏ sò (貝) cũ, sổ ghi chằng chịt tên, đêm giao thừa vẫn chong đèn tính nợ; chữ 債 (Trái) nghĩa là nợ nần.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) chủ nợ ngồi bên chiếc bàn gỗ,"
+      },
+      {
+        "ref": "part2",
+        "text": "tay lần từng xâu tiền, bên đống vỏ sò (貝) cũ,"
+      },
+      {
+        "ref": "result",
+        "text": "sổ ghi chằng chịt tên, đêm giao thừa vẫn chong đèn tính nợ;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 債 (Trái) nghĩa là nợ nần."
+      }
+    ]
+  },
   "傾": {
     "parts": [
       "人",
@@ -2207,6 +2482,31 @@
       {
         "ref": "result",
         "text": "thế đứng ấy là 傾 (Khuynh), nghĩa là nghiêng, đè úp."
+      }
+    ]
+  },
+  "僅": {
+    "parts": [
+      "僕",
+      "艸"
+    ],
+    "story": "Người đầy tớ (僕) ra sau vườn từ sớm, nhặt được vẻn vẹn một nắm cỏ (艸) khô, đủ lót ổ cho con mèo, cả mùa đông chỉ có thế; chữ 僅 (Cận) nghĩa là chỉ, ít ỏi, vẻn vẹn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người đầy tớ (僕) ra sau vườn từ sớm,"
+      },
+      {
+        "ref": "part2",
+        "text": "nhặt được vẻn vẹn một nắm cỏ (艸) khô,"
+      },
+      {
+        "ref": "result",
+        "text": "đủ lót ổ cho con mèo, cả mùa đông chỉ có thế;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 僅 (Cận) nghĩa là chỉ, ít ỏi, vẻn vẹn."
       }
     ]
   },
@@ -2282,6 +2582,31 @@
       {
         "ref": "result",
         "text": "số ấy là ức, chữ 億 (Ức), cũng có nghĩa liệu lường, yên ổn."
+      }
+    ]
+  },
+  "儒": {
+    "parts": [
+      "人",
+      "需"
+    ],
+    "story": "Người (人) học trò nghèo ngồi dưới mái tranh, đợi (需) mãi mới mượn được bộ sách cũ, mực pha loãng, giấy viết cả hai mặt, nói năng nhỏ nhẹ; chữ 儒 (Nho) nghĩa là học trò, nho nhã, đạo Nho.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) học trò nghèo ngồi dưới mái tranh,"
+      },
+      {
+        "ref": "part2",
+        "text": "đợi (需) mãi mới mượn được bộ sách cũ,"
+      },
+      {
+        "ref": "result",
+        "text": "mực pha loãng, giấy viết cả hai mặt, nói năng nhỏ nhẹ;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 儒 (Nho) nghĩa là học trò, nho nhã, đạo Nho."
       }
     ]
   },
@@ -2736,6 +3061,31 @@
       }
     ]
   },
+  "冶": {
+    "parts": [
+      "厶",
+      "口"
+    ],
+    "story": "Người thợ đúc vẽ bộ khư (厶) lên khuôn đất, rót đồng nóng chảy qua miệng (口) khuôn, chờ nguội, lấy ra chiếc chuông, lửa hắt đỏ như má cô gái đẹp; chữ 冶 (Dã) nghĩa là đúc, cũng là con gái đẹp.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người thợ đúc vẽ bộ khư (厶) lên khuôn đất,"
+      },
+      {
+        "ref": "part2",
+        "text": "rót đồng nóng chảy qua miệng (口) khuôn,"
+      },
+      {
+        "ref": "result",
+        "text": "chờ nguội, lấy ra chiếc chuông, lửa hắt đỏ như má cô gái đẹp;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 冶 (Dã) nghĩa là đúc, cũng là con gái đẹp."
+      }
+    ]
+  },
   "冷": {
     "parts": [
       "人",
@@ -2758,6 +3108,31 @@
       {
         "ref": "result",
         "text": "chữ 冷 (Lãnh) nghĩa là lạnh lẽo, lặng lẽ."
+      }
+    ]
+  },
+  "凄": {
+    "parts": [
+      "彐",
+      "女"
+    ],
+    "story": "Đầu con nhím (彐) lẫn trong đám lá khô, người đàn bà (女) ngồi bên bếp tro, hai tay xoa mãi mà vẫn lạnh, gió lùa qua vách nứa; cảnh ấy thê lương, chữ 凄 (Thê) nghĩa là lạnh, thê lương, thê thảm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đầu con nhím (彐) lẫn trong đám lá khô,"
+      },
+      {
+        "ref": "part2",
+        "text": "người đàn bà (女) ngồi bên bếp tro,"
+      },
+      {
+        "ref": "result",
+        "text": "hai tay xoa mãi mà vẫn lạnh, gió lùa qua vách nứa;"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy thê lương, chữ 凄 (Thê) nghĩa là lạnh, thê lương, thê thảm."
       }
     ]
   },
@@ -3050,6 +3425,31 @@
       {
         "ref": "result",
         "text": "chữ 刊 (Khan) nghĩa là chặt, khắc, in ấn, xuất bản."
+      }
+    ]
+  },
+  "刑": {
+    "parts": [
+      "平",
+      "刀"
+    ],
+    "story": "Giữa sân đình, tấm ván kê bằng (平) phẳng, người bị trói quỳ, lưỡi đao (刀) đặt trên mâm; dân làng nín thở, chờ lệnh thi hành; chữ 刑 (Hình) nghĩa là hình phạt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Giữa sân đình, tấm ván kê bằng (平) phẳng,"
+      },
+      {
+        "ref": "part2",
+        "text": "người bị trói quỳ, lưỡi đao (刀) đặt trên mâm;"
+      },
+      {
+        "ref": "result",
+        "text": "dân làng nín thở, chờ lệnh thi hành;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 刑 (Hình) nghĩa là hình phạt."
       }
     ]
   },
