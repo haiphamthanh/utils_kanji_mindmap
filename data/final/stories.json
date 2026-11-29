@@ -3216,6 +3216,31 @@
       }
     ]
   },
+  "囲": {
+    "parts": [
+      "囗",
+      "井"
+    ],
+    "story": "Bờ rào vây quanh (囗) dựng kín sân đình, cái giếng (井) nằm giữa, dân đứng thành vòng, không ai lọt ra ngoài, tiếng gàu khua nước vọng lên; chữ 囲 (Vy) nghĩa là vây quanh.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bờ rào vây quanh (囗) dựng kín sân đình,"
+      },
+      {
+        "ref": "part2",
+        "text": "cái giếng (井) nằm giữa, dân đứng thành vòng,"
+      },
+      {
+        "ref": "result",
+        "text": "không ai lọt ra ngoài, tiếng gàu khua nước vọng lên;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 囲 (Vy) nghĩa là vây quanh."
+      }
+    ]
+  },
   "図": {
     "parts": [
       "囗",
@@ -4361,6 +4386,31 @@
       }
     ]
   },
+  "導": {
+    "parts": [
+      "道",
+      "寸"
+    ],
+    "story": "Con đường (道) đá dẫn từ cổng làng ra bến, ông lão cầm thước tấc (寸) đo từng đoạn, đánh dấu chỗ rẽ rồi đứng đầu ngõ chỉ tay; việc chỉ đường ấy là dẫn dắt, chữ 導 (Đạo).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con đường (道) đá dẫn từ cổng làng ra bến,"
+      },
+      {
+        "ref": "part2",
+        "text": "ông lão cầm thước tấc (寸) đo từng đoạn,"
+      },
+      {
+        "ref": "result",
+        "text": "đánh dấu chỗ rẽ rồi đứng đầu ngõ chỉ tay;"
+      },
+      {
+        "ref": "result",
+        "text": "việc chỉ đường ấy là dẫn dắt, chữ 導 (Đạo)."
+      }
+    ]
+  },
   "少": {
     "parts": [
       "小",
@@ -5175,6 +5225,31 @@
       }
     ]
   },
+  "復": {
+    "parts": [
+      "彳",
+      "复"
+    ],
+    "story": "Bước chân trái (彳) đưa người thợ về xưởng cũ, anh nhặt gỗ ghép lại (复) thành chiếc bàn, căn phòng như sống lại thuở trước; chữ 復 (Phục) nghĩa là khôi phục, trở lại, làm lại.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bước chân trái (彳) đưa người thợ về xưởng cũ,"
+      },
+      {
+        "ref": "part2",
+        "text": "anh nhặt gỗ ghép lại (复) thành chiếc bàn,"
+      },
+      {
+        "ref": "result",
+        "text": "căn phòng như sống lại thuở trước;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 復 (Phục) nghĩa là khôi phục, trở lại, làm lại."
+      }
+    ]
+  },
   "必": {
     "parts": [
       "心",
@@ -5980,6 +6055,31 @@
       }
     ]
   },
+  "採": {
+    "parts": [
+      "手",
+      "采"
+    ],
+    "story": "Bàn tay (手) cô gái với lên giàn nho, hái (采) từng quả chín mọng bỏ vào sọt, chỉ những quả đẹp nhất được giữ lại; chữ 採 (Thải) nghĩa là hái, ngắt, chọn nhặt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bàn tay (手) cô gái với lên giàn nho,"
+      },
+      {
+        "ref": "part2",
+        "text": "hái (采) từng quả chín mọng bỏ vào sọt,"
+      },
+      {
+        "ref": "result",
+        "text": "chỉ những quả đẹp nhất được giữ lại;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 採 (Thải) nghĩa là hái, ngắt, chọn nhặt."
+      }
+    ]
+  },
   "接": {
     "parts": [
       "拉",
@@ -6002,6 +6102,31 @@
       {
         "ref": "result",
         "text": "chữ 接 (Tiếp) nghĩa là tiếp tục, nối tiếp, tiếp theo."
+      }
+    ]
+  },
+  "損": {
+    "parts": [
+      "手",
+      "員"
+    ],
+    "story": "Bàn tay (手) anh phụ bếp run lên, vại mắm rơi, người (員) quanh đó chỉ thở dài, của một đời tích cóp đổ xuống sàn; chữ 損 (Tổn) nghĩa là tốn, mất.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bàn tay (手) anh phụ bếp run lên,"
+      },
+      {
+        "ref": "part2",
+        "text": "vại mắm rơi, người (員) quanh đó chỉ thở dài,"
+      },
+      {
+        "ref": "result",
+        "text": "của một đời tích cóp đổ xuống sàn;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 損 (Tổn) nghĩa là tốn, mất."
       }
     ]
   },
@@ -7103,6 +7228,31 @@
       }
     ]
   },
+  "査": {
+    "parts": [
+      "木",
+      "且"
+    ],
+    "story": "Khúc gỗ (木) lạ nằm ở góc vườn, ông trưởng thôn cứ (且) đứng lật từng mặt, đo, ghi chép, hỏi han người quanh làng; việc lần theo manh mối ấy là điều tra, chữ 査 (Tra), cũng là kiểm tra.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Khúc gỗ (木) lạ nằm ở góc vườn,"
+      },
+      {
+        "ref": "part2",
+        "text": "ông trưởng thôn cứ (且) đứng lật từng mặt,"
+      },
+      {
+        "ref": "result",
+        "text": "đo, ghi chép, hỏi han người quanh làng;"
+      },
+      {
+        "ref": "result",
+        "text": "việc lần theo manh mối ấy là điều tra, chữ 査 (Tra), cũng là kiểm tra."
+      }
+    ]
+  },
   "校": {
     "parts": [
       "木",
@@ -7700,6 +7850,31 @@
       }
     ]
   },
+  "河": {
+    "parts": [
+      "水",
+      "哥"
+    ],
+    "story": "Dòng nước (水) lớn chảy quanh làng, anh trai (哥) chèo đò chở khách qua bến, mái chèo khua bọt trắng suốt buổi sáng; con sông ấy là 河 (Hà), nghĩa là sông.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dòng nước (水) lớn chảy quanh làng,"
+      },
+      {
+        "ref": "part2",
+        "text": "anh trai (哥) chèo đò chở khách qua bến,"
+      },
+      {
+        "ref": "result",
+        "text": "mái chèo khua bọt trắng suốt buổi sáng;"
+      },
+      {
+        "ref": "result",
+        "text": "con sông ấy là 河 (Hà), nghĩa là sông."
+      }
+    ]
+  },
   "油": {
     "parts": [
       "水",
@@ -8034,6 +8209,56 @@
       }
     ]
   },
+  "液": {
+    "parts": [
+      "水",
+      "夜"
+    ],
+    "story": "Bình nước (水) trên bàn bị nghiêng, ban đêm (夜) nó tràn ra, ánh đèn soi vào, từng giọt trong veo chảy chậm xuống đáy; chất ấy là chất lỏng, chữ 液 (Dịch).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bình nước (水) trên bàn bị nghiêng,"
+      },
+      {
+        "ref": "part2",
+        "text": "ban đêm (夜) nó tràn ra, ánh đèn soi vào,"
+      },
+      {
+        "ref": "result",
+        "text": "từng giọt trong veo chảy chậm xuống đáy;"
+      },
+      {
+        "ref": "result",
+        "text": "chất ấy là chất lỏng, chữ 液 (Dịch)."
+      }
+    ]
+  },
+  "混": {
+    "parts": [
+      "水",
+      "昆"
+    ],
+    "story": "Chỗ nước (水) đọng sau mưa, một đám bọ gậy nhung nhúc (昆) quẫy đạp, bùn với lá mục quyện vào nhau, không phân biệt nổi; mớ ấy lẫn lộn, chữ 混 (Hỗn) nghĩa là hỗn tạp.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chỗ nước (水) đọng sau mưa,"
+      },
+      {
+        "ref": "part2",
+        "text": "một đám bọ gậy nhung nhúc (昆) quẫy đạp,"
+      },
+      {
+        "ref": "result",
+        "text": "bùn với lá mục quyện vào nhau, không phân biệt nổi;"
+      },
+      {
+        "ref": "result",
+        "text": "mớ ấy lẫn lộn, chữ 混 (Hỗn) nghĩa là hỗn tạp."
+      }
+    ]
+  },
   "清": {
     "parts": [
       "水",
@@ -8127,6 +8352,31 @@
       {
         "ref": "result",
         "text": "bát canh ấm áp mãi trong lòng bàn tay, chữ 温 (Ôn) nghĩa là nhắc lại, xem lại, cũng là ấm áp."
+      }
+    ]
+  },
+  "測": {
+    "parts": [
+      "水",
+      "則"
+    ],
+    "story": "Người đo đạc thả dây xuống nước (水), theo đúng quy tắc (則) đã học, anh đọc vạch, ghi con số rồi tính mực nước dâng mùa lũ tới; việc lường trước ấy là 測 (Trắc).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người đo đạc thả dây xuống nước (水),"
+      },
+      {
+        "ref": "part2",
+        "text": "theo đúng quy tắc (則) đã học, anh đọc vạch,"
+      },
+      {
+        "ref": "result",
+        "text": "ghi con số rồi tính mực nước dâng mùa lũ tới;"
+      },
+      {
+        "ref": "result",
+        "text": "việc lường trước ấy là 測 (Trắc)."
       }
     ]
   },
@@ -8348,6 +8598,31 @@
       {
         "ref": "result",
         "text": "lửa cháy hết, chỉ còn tro, chẳng còn gì; chữ 無 (Vô) nghĩa là không có."
+      }
+    ]
+  },
+  "版": {
+    "parts": [
+      "片",
+      "反"
+    ],
+    "story": "Tấm (片) gỗ khắc chữ nằm trên bàn, lật ngược (反), thợ quét mực rồi ép lên giấy, từng con chữ hiện ra sắc nét; tờ giấy ấy là bản in, chữ 版 (Bản), cũng chỉ lần xuất bản.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm (片) gỗ khắc chữ nằm trên bàn,"
+      },
+      {
+        "ref": "part2",
+        "text": "lật ngược (反), thợ quét mực rồi ép lên giấy,"
+      },
+      {
+        "ref": "result",
+        "text": "từng con chữ hiện ra sắc nét;"
+      },
+      {
+        "ref": "result",
+        "text": "tờ giấy ấy là bản in, chữ 版 (Bản), cũng chỉ lần xuất bản."
       }
     ]
   },
@@ -8745,6 +9020,31 @@
       {
         "ref": "result",
         "text": "loài được nuôi trong nhà ấy là súc vật, chữ 畜 (Súc)."
+      }
+    ]
+  },
+  "略": {
+    "parts": [
+      "田",
+      "各"
+    ],
+    "story": "Thửa ruộng (田) nhà nào cũng được gặt, mỗi (各) nhà góp một buổi, làm qua loa, gốc rạ còn nguyên, thóc rơi vãi khắp bờ; cách làm sơ sài ấy là 略 (Lược), còn nghĩa khác là mưu lược.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thửa ruộng (田) nhà nào cũng được gặt,"
+      },
+      {
+        "ref": "part2",
+        "text": "mỗi (各) nhà góp một buổi, làm qua loa,"
+      },
+      {
+        "ref": "result",
+        "text": "gốc rạ còn nguyên, thóc rơi vãi khắp bờ;"
+      },
+      {
+        "ref": "result",
+        "text": "cách làm sơ sài ấy là 略 (Lược), còn nghĩa khác là mưu lược."
       }
     ]
   },
@@ -9395,6 +9695,31 @@
       }
     ]
   },
+  "禁": {
+    "parts": [
+      "木",
+      "示"
+    ],
+    "story": "Trước miếu, cây (木) cổ thụ tỏa bóng mát, tấm bảng của thần đất (示) ghi rõ lời dặn, chớ chặt cành, chớ đốt lửa trong sân miếu; ai trái lời đều bị làng cấm đoán, chữ 禁 (Cấm), cũng là kiêng kị.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trước miếu, cây (木) cổ thụ tỏa bóng mát,"
+      },
+      {
+        "ref": "part2",
+        "text": "tấm bảng của thần đất (示) ghi rõ lời dặn,"
+      },
+      {
+        "ref": "result",
+        "text": "chớ chặt cành, chớ đốt lửa trong sân miếu;"
+      },
+      {
+        "ref": "result",
+        "text": "ai trái lời đều bị làng cấm đoán, chữ 禁 (Cấm), cũng là kiêng kị."
+      }
+    ]
+  },
   "私": {
     "parts": [
       "禾",
@@ -9484,6 +9809,31 @@
       {
         "ref": "result",
         "text": "sợi tua ấy là tua lúa, còn đơn vị ngắn ấy là giây, chữ 秒 (Miểu)."
+      }
+    ]
+  },
+  "移": {
+    "parts": [
+      "禾",
+      "夕"
+    ],
+    "story": "Đồng lúa (禾) chín vàng dưới nắng, chiều (夕) buông, cả nhà gánh từng bó về sân, rồi chuyển đống rơm sang góc mới; việc dời chỗ ấy là di chuyển, chữ 移 (Di), còn nghĩa khác là khen ngợi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đồng lúa (禾) chín vàng dưới nắng,"
+      },
+      {
+        "ref": "part2",
+        "text": "chiều (夕) buông, cả nhà gánh từng bó về sân,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi chuyển đống rơm sang góc mới;"
+      },
+      {
+        "ref": "result",
+        "text": "việc dời chỗ ấy là di chuyển, chữ 移 (Di), còn nghĩa khác là khen ngợi."
       }
     ]
   },
@@ -9800,6 +10150,31 @@
       }
     ]
   },
+  "粉": {
+    "parts": [
+      "米",
+      "分"
+    ],
+    "story": "Hạt gạo (米) được đổ vào cối đá, chia (分) thành từng mẻ nhỏ, xay nhuyễn, bột trắng mịn bay lấp lánh trong nắng; thứ bột ấy là 粉 (Phấn), cũng dùng nói son phấn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Hạt gạo (米) được đổ vào cối đá,"
+      },
+      {
+        "ref": "part2",
+        "text": "chia (分) thành từng mẻ nhỏ, xay nhuyễn,"
+      },
+      {
+        "ref": "result",
+        "text": "bột trắng mịn bay lấp lánh trong nắng;"
+      },
+      {
+        "ref": "result",
+        "text": "thứ bột ấy là 粉 (Phấn), cũng dùng nói son phấn."
+      }
+    ]
+  },
   "粒": {
     "parts": [
       "米",
@@ -10068,6 +10443,31 @@
       {
         "ref": "result",
         "text": "tấm ấy là lụa trắng, chữ 練 (Luyện), còn nghĩa khác là rèn luyện."
+      }
+    ]
+  },
+  "績": {
+    "parts": [
+      "糸",
+      "貝"
+    ],
+    "story": "Sợi chỉ (糸) được xe chặt từng vòng, người thợ đổi những con sò (貝) lấy tơ, rồi ngồi se suốt đêm, cuộn thành từng búi; công việc ấy là đánh sợi, chữ 績 (Tích), cũng là tích luỹ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sợi chỉ (糸) được xe chặt từng vòng,"
+      },
+      {
+        "ref": "part2",
+        "text": "người thợ đổi những con sò (貝) lấy tơ,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi ngồi se suốt đêm, cuộn thành từng búi;"
+      },
+      {
+        "ref": "result",
+        "text": "công việc ấy là đánh sợi, chữ 績 (Tích), cũng là tích luỹ."
       }
     ]
   },
