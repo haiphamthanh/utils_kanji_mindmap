@@ -25,6 +25,7 @@ export function createTripleTab(deps) {
   let pool = null; // các chữ tách được đúng 2 phần
   let current = null; // chữ đang phân tích
   let editing = false; // đang sửa truyện?
+  let expanded = false; // đoạn văn đang mở rộng? (mặc định thu gọn)
 
   // -------------------------------------------------------------
   // Phân tích: tách chữ thành đúng 2 phần kanji
@@ -139,8 +140,88 @@ export function createTripleTab(deps) {
       pair = saved.parts.slice();
     }
 
-    if (!pair) return { entry, pair: null, story: saved ? saved.story : "" };
-    return { entry, pair, story: saved ? saved.story : "" };
+    const story = saved && typeof saved.story === "string" ? saved.story : "";
+    if (!pair) return { entry, pair: null, story, beats: [] };
+
+    // Beats đã lưu; nếu chưa có thì tự tách từ đoạn văn (không bịa nội dung).
+    const stored = saved && Array.isArray(saved.beats) ? saved.beats : null;
+    const beats =
+      stored && stored.length
+        ? stored
+            .filter((b) => b && typeof b.text === "string" && b.text.trim())
+            .map((b) => ({
+              ref: ["part1", "part2", "result"].includes(b.ref) ? b.ref : "result",
+              text: b.text.trim(),
+            }))
+        : autoBeats(story, pair);
+
+    return { entry, pair, story, beats };
+  }
+
+  // -------------------------------------------------------------
+  // Beats: tách đoạn văn thành các nhịp gắn với 3 chữ
+  // -------------------------------------------------------------
+
+  function splitStory(text) {
+    const s = String(text || "").replace(/\s+/g, " ").trim();
+    if (!s) return [];
+
+    const out = [];
+    let buf = "";
+    let depth = 0;
+
+    for (let i = 0; i < s.length; i++) {
+      const ch = s[i];
+
+      if (ch === "(" || ch === "（") depth++;
+      else if (ch === ")" || ch === "）") depth = Math.max(0, depth - 1);
+
+      if (depth === 0 && (ch === "=" && s[i + 1] === ">")) {
+        out.push(buf);
+        buf = "";
+        i++; // bỏ ">"
+        continue;
+      }
+
+      const isSep = ch === "." || ch === "!" || ch === "?" || ch === ";" || ch === ",";
+      if (depth === 0 && isSep) {
+        out.push(buf);
+        buf = "";
+        continue;
+      }
+
+      buf += ch;
+    }
+    if (buf) out.push(buf);
+
+    return out.map((x) => x.trim()).filter((x) => x.length > 0);
+  }
+
+  // Gán nhịp vào phần 1 / phần 2 / kết quả dựa trên chữ xuất hiện trong nhịp.
+  function guessRef(text, pair) {
+    if (!pair || pair.length !== 2) return "result";
+    const [a, b] = pair;
+    const hasA = text.includes(a);
+    const hasB = text.includes(b);
+    if (hasA && !hasB) return "part1";
+    if (hasB && !hasA) return "part2";
+    if (!hasA && !hasB) return "result";
+    return text.indexOf(a) <= text.indexOf(b) ? "part1" : "part2";
+  }
+
+  function autoBeats(text, pair) {
+    return splitStory(text).map((chunk) => ({
+      ref: guessRef(chunk, pair),
+      text: chunk,
+    }));
+  }
+
+  function refChar(ref, pair, composite) {
+    if (pair && pair.length === 2) {
+      if (ref === "part1") return pair[0];
+      if (ref === "part2") return pair[1];
+    }
+    return composite;
   }
 
   // -------------------------------------------------------------
@@ -159,9 +240,9 @@ export function createTripleTab(deps) {
     return stories;
   }
 
-  async function saveStory(text) {
+  async function saveStory(text, beats = []) {
     if (!current) return;
-    const body = { character: current, story: text.trim() };
+    const body = { character: current, story: text.trim(), beats };
     const pair = analyze(current);
     if (pair && pair.pair) body.parts = pair.pair;
 
@@ -246,35 +327,160 @@ export function createTripleTab(deps) {
     `;
   }
 
+  // Storyboard: các nhịp truyện xếp thành từng bước, gắn chữ tương ứng.
+  function boardHtml(result) {
+    const beats = result.beats || [];
+    if (!beats.length) return "";
+    const composite = result.entry.character;
+
+    const steps = beats
+      .map((beat, i) => {
+        const ch = refChar(beat.ref, result.pair, composite);
+        const info = deps.getData().kanji[ch] || { character: ch };
+        return `
+          <div class="bd-step" style="--jlpt:${deps.jlptColor(info.jlpt)}">
+            <span class="bd-num">${i + 1}</span>
+            <span class="bd-char" title="${escapeHtml(info.chosen_name || ch)}">${ch}</span>
+            <span class="bd-text">${escapeHtml(beat.text)}</span>
+          </div>`;
+      })
+      .join("");
+
+    return `
+      <div class="t-board">
+        <div class="t-board-title">Diễn biến <span>nhìn theo từng bước</span></div>
+        ${steps}
+      </div>`;
+  }
+
+  function beatOptions(ref, pair, composite) {
+    const defs = [
+      ["part1", pair ? pair[0] : composite],
+      ["part2", pair ? pair[1] : composite],
+      ["result", composite],
+    ];
+    return defs
+      .map(([key, ch]) => {
+        const info = deps.getData().kanji[ch] || { character: ch };
+        return `<option value="${key}"${ref === key ? " selected" : ""}>${ch} · ${escapeHtml(
+          info.chosen_name || "?"
+        )}</option>`;
+      })
+      .join("");
+  }
+
+  function beatRowHtml(beat, pair, composite) {
+    return `
+      <div class="be-row">
+        <select class="be-ref">${beatOptions(beat.ref, pair, composite)}</select>
+        <input class="be-text" type="text" value="${escapeHtml(beat.text || "")}" placeholder="Nhịp truyện…" />
+        <button class="be-del" type="button" data-action="del-beat" title="Xóa nhịp">×</button>
+      </div>`;
+  }
+
   function renderStory(result) {
     const box = el.story;
     const hasStory = Boolean(result.story);
+    const composite = result.entry.character;
 
+    // Chế độ soạn: đoạn văn + danh sách nhịp sửa được.
     if (editing || !hasStory) {
+      const beats = result.beats || [];
       box.innerHTML = `
         <div class="t-story-head">
           <h3>Truyện ghi nhớ</h3>
           <span class="t-story-hint">Ghép nghĩa 2 phần thành 1 câu chuyện để nhớ cả 3 chữ.</span>
         </div>
-        <textarea class="t-story-input" rows="4" placeholder="Ví dụ: Có tiền (貝) mới chiếm (占) được…">${hasStory ? escapeHtml(result.story) : ""}</textarea>
+        <textarea class="t-story-input" rows="4" placeholder="Ví dụ: Có tiền (貝) mới chiếm (占) được…">${escapeHtml(
+          result.story
+        )}</textarea>
+        <div class="be-head">
+          <span class="be-title">Các nhịp truyện</span>
+          <div class="be-actions">
+            <button class="ghost-btn" data-action="add-beat">＋ Nhịp</button>
+            <button class="ghost-btn" data-action="resplit">Tự tách từ đoạn văn</button>
+          </div>
+        </div>
+        <div class="be-list">${beats
+          .map((b) => beatRowHtml(b, result.pair, composite))
+          .join("")}</div>
         <div class="t-story-actions">
           <button class="primary-btn" data-action="save">Lưu truyện</button>
           ${hasStory ? `<button class="ghost-btn" data-action="cancel">Hủy</button>` : ""}
         </div>`;
       const input = box.querySelector(".t-story-input");
-      input.focus();
+      if (input) input.focus();
       return;
     }
 
+    // Chế độ xem: đoạn văn thu gọn/mở rộng + storyboard luôn hiển thị.
     box.innerHTML = `
       <div class="t-story-head">
         <h3>Truyện ghi nhớ</h3>
         <div class="t-story-actions">
+          <button class="ghost-btn" data-action="toggle-story">${
+            expanded ? "Thu gọn" : "Mở rộng"
+          }</button>
           <button class="ghost-btn" data-action="edit">Sửa</button>
           <button class="ghost-btn" data-action="delete">Xóa</button>
         </div>
       </div>
-      <p class="t-story-text">${escapeHtml(result.story)}</p>`;
+      ${
+        expanded
+          ? `<p class="t-story-text">${escapeHtml(result.story)}</p>`
+          : `<p class="t-story-preview" title="${escapeHtml(result.story)}">${escapeHtml(
+              result.story
+            )}</p>`
+      }
+      ${boardHtml(result)}`;
+  }
+
+  // Đọc các nhịp đang soạn trong DOM (bỏ nhịp rỗng).
+  function collectBeats() {
+    const rows = [...el.story.querySelectorAll(".be-row")];
+    return rows
+      .map((row) => ({
+        ref: row.querySelector(".be-ref").value,
+        text: row.querySelector(".be-text").value.trim(),
+      }))
+      .filter((beat) => beat.text);
+  }
+
+  function pairForCurrent() {
+    const result = current ? analyze(current) : null;
+    return result ? result.pair : null;
+  }
+
+  function addBeatRow() {
+    const list = el.story.querySelector(".be-list");
+    if (!list) return;
+    const wrap = document.createElement("div");
+    wrap.innerHTML = beatRowHtml(
+      { ref: "result", text: "" },
+      pairForCurrent(),
+      current
+    ).trim();
+    const row = wrap.firstElementChild;
+    if (!row) return;
+    list.appendChild(row);
+    row.querySelector(".be-text")?.focus();
+  }
+
+  function resplitBeats() {
+    const textarea = el.story.querySelector(".t-story-input");
+    const list = el.story.querySelector(".be-list");
+    if (!textarea || !list) return;
+
+    const pair = pairForCurrent();
+    const beats = autoBeats(textarea.value, pair);
+    list.innerHTML = beats
+      .map((beat) => beatRowHtml(beat, pair, current))
+      .join("");
+    setStatus(
+      beats.length
+        ? `Đã tách ${beats.length} nhịp — chỉnh lại nếu cần rồi bấm Lưu truyện.`
+        : "Chưa tách được nhịp nào — viết đoạn văn rồi thử lại."
+    );
   }
 
   function renderChips() {
@@ -363,6 +569,7 @@ export function createTripleTab(deps) {
   function show(ch) {
     current = ch;
     editing = false;
+    expanded = false;
     el.sugs.hidden = true;
     setStatus("");
     render();
@@ -440,7 +647,16 @@ export function createTripleTab(deps) {
       if (!action) return;
       if (action.dataset.action === "save") {
         const input = el.story.querySelector(".t-story-input");
-        if (input) saveStory(input.value);
+        if (input) saveStory(input.value, collectBeats());
+      } else if (action.dataset.action === "toggle-story") {
+        expanded = !expanded;
+        render();
+      } else if (action.dataset.action === "add-beat") {
+        addBeatRow();
+      } else if (action.dataset.action === "del-beat") {
+        action.closest(".be-row")?.remove();
+      } else if (action.dataset.action === "resplit") {
+        resplitBeats();
       } else if (action.dataset.action === "edit") {
         editing = true;
         render();
@@ -476,6 +692,7 @@ export function createTripleTab(deps) {
     setStatus("");
     await ensureStories();
     editing = false;
+    expanded = false;
 
     if (!current) {
       const center = deps.currentCenter();
@@ -498,6 +715,7 @@ export function createTripleTab(deps) {
     setStatus("");
     await ensureStories();
     editing = false;
+    expanded = false;
     current = ch;
     render();
     el.search.focus();

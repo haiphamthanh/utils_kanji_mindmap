@@ -4,13 +4,53 @@
       "目",
       "民"
     ],
-    "story": "Người dân thì thích ngủ, mà ngủ thì phải nhắm mắt. Ngủ 1 (số 1) giấc dài cả thước (chữ xích) => dùng chữ miên (眠) để mô tả giấc ngủ dài miên man."
+    "story": "Người dân thì thích ngủ, mà ngủ thì phải nhắm mắt. Ngủ 1 (số 1) giấc dài cả thước (chữ xích) => dùng chữ miên (眠) để mô tả giấc ngủ dài miên man.",
+    "beats": [
+      {
+        "ref": "part2",
+        "text": "Người dân thì thích ngủ"
+      },
+      {
+        "ref": "part1",
+        "text": "mà ngủ thì phải nhắm mắt"
+      },
+      {
+        "ref": "result",
+        "text": "Ngủ 1 (số 1) giấc dài cả thước (chữ xích)"
+      },
+      {
+        "ref": "result",
+        "text": "dùng chữ miên (眠) để mô tả giấc ngủ dài miên man"
+      }
+    ]
   },
   "貼": {
     "parts": [
       "貝",
       "占"
     ],
-    "story": "Có tiền (貝) mới chiếm (占) được một việc, mới làm cho vật đó không thể tách rời (đây là sự dán chặt lại) (dùng chữ 貼 để mô tả ý nghĩa này - đọc là Thiếp)."
+    "story": "Có tiền (貝) mới chiếm (占) được một việc, mới làm cho vật đó không thể tách rời (đây là sự dán chặt lại) (dùng chữ 貼 để mô tả ý nghĩa này - đọc là Thiếp).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Có tiền (貝)"
+      },
+      {
+        "ref": "part2",
+        "text": "mới chiếm (占) được một việc"
+      },
+      {
+        "ref": "result",
+        "text": "mới làm cho vật đó không thể tách rời"
+      },
+      {
+        "ref": "result",
+        "text": "(đây là sự dán chặt lại)"
+      },
+      {
+        "ref": "result",
+        "text": "(dùng chữ 貼 để mô tả ý nghĩa này - đọc là Thiếp)"
+      }
+    ]
   }
 }

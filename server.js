@@ -123,9 +123,10 @@ app.get("/api/stories", (req, res) => {
   res.json(readStories());
 });
 
-// Lưu/xóa truyện cho 1 chữ: { character, parts?, story }
+// Lưu/xóa truyện cho 1 chữ: { character, parts?, story, beats? }
 // - story rỗng => xóa truyện của chữ đó.
 // - parts (tùy chọn): tối đa 2 ký tự, kiểu tách riêng do người dùng chọn.
+// - beats (tùy chọn): các nhịp truyện cho storyboard, tối đa 30 nhịp.
 app.post("/api/stories", (req, res) => {
   const body = req.body || {};
   const character = body.character;
@@ -135,6 +136,15 @@ app.post("/api/stories", (req, res) => {
     ? body.parts
         .filter((p) => typeof p === "string" && [...p].length === 1)
         .slice(0, 2)
+    : [];
+  const beats = Array.isArray(body.beats)
+    ? body.beats
+        .filter((b) => b && typeof b.text === "string" && b.text.trim())
+        .slice(0, 30)
+        .map((b) => ({
+          ref: ["part1", "part2", "result"].includes(b.ref) ? b.ref : "result",
+          text: b.text.trim().slice(0, 300),
+        }))
     : [];
 
   if (typeof character !== "string" || !character || [...character].length > 2) {
@@ -150,6 +160,7 @@ app.post("/api/stories", (req, res) => {
   } else {
     const entry = { story };
     if (parts.length === 2) entry.parts = parts;
+    if (beats.length) entry.beats = beats;
     stories[character] = entry;
   }
 
