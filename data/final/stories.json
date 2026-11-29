@@ -16324,6 +16324,31 @@
       }
     ]
   },
+  "楷": {
+    "parts": [
+      "木",
+      "皆"
+    ],
+    "story": "Thầy đồ kê cây gỗ (木) làm giá đỡ, cả lớp cùng (皆) nghiêng đầu nhìn. Ai nấy ngồi thẳng lưng, nét chữ đều như kẻ ô. Lối viết ấy là 楷 (Giai), nghĩa là chữ viết ngay ngắn, khuôn phép, cũng là tên loài cây giai.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thầy đồ kê cây gỗ (木) làm giá đỡ,"
+      },
+      {
+        "ref": "part2",
+        "text": "cả lớp cùng (皆) nghiêng đầu nhìn."
+      },
+      {
+        "ref": "result",
+        "text": "Ai nấy ngồi thẳng lưng, nét chữ đều như kẻ ô."
+      },
+      {
+        "ref": "result",
+        "text": "Lối viết ấy là 楷 (Giai), nghĩa là chữ viết ngay ngắn, khuôn phép, cũng là tên loài cây giai."
+      }
+    ]
+  },
   "楼": {
     "parts": [
       "妹",
@@ -16346,6 +16371,35 @@
       {
         "ref": "result",
         "text": "căn nhà ấy là 楼 (Lâu), nghĩa là cái lầu."
+      }
+    ]
+  },
+  "概": {
+    "parts": [
+      "木",
+      "既"
+    ],
+    "story": "Người thợ bào tấm gỗ (木) trên bàn, đã (既) đo xong từ sáng. Lưỡi bào gạt một đường, mặt ván phẳng lì. Anh lui lại ngắm, thấy rõ bao quát cả căn nhà rồi tóm tắt trong mấy câu. Chữ 概 (Khái) nghĩa là gạt phẳng, đo đạc, bao quát, tóm tắt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người thợ bào tấm gỗ (木) trên bàn,"
+      },
+      {
+        "ref": "part2",
+        "text": "đã (既) đo xong từ sáng."
+      },
+      {
+        "ref": "result",
+        "text": "Lưỡi bào gạt một đường, mặt ván phẳng lì."
+      },
+      {
+        "ref": "result",
+        "text": "Anh lui lại ngắm, thấy rõ bao quát cả căn nhà rồi tóm tắt trong mấy câu."
+      },
+      {
+        "ref": "result",
+        "text": "Chữ 概 (Khái) nghĩa là gạt phẳng, đo đạc, bao quát, tóm tắt."
       }
     ]
   },
@@ -16537,6 +16591,31 @@
       }
     ]
   },
+  "欺": {
+    "parts": [
+      "其",
+      "欠"
+    ],
+    "story": "Kẻ ấy (其) đứng trước quán, túi rỗng, còn thiếu (欠) chủ quán mấy đồng. Hắn nói dối, còn bắt nạt đứa trẻ trông quán. Thói ấy là 欺 (Khi), nghĩa là lừa dối, bắt nạt, ức hiếp.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Kẻ ấy (其) đứng trước quán,"
+      },
+      {
+        "ref": "part2",
+        "text": "túi rỗng, còn thiếu (欠) chủ quán mấy đồng."
+      },
+      {
+        "ref": "result",
+        "text": "Hắn nói dối, còn bắt nạt đứa trẻ trông quán."
+      },
+      {
+        "ref": "result",
+        "text": "Thói ấy là 欺 (Khi), nghĩa là lừa dối, bắt nạt, ức hiếp."
+      }
+    ]
+  },
   "歓": {
     "parts": [
       "隹",
@@ -16651,6 +16730,81 @@
       {
         "ref": "result",
         "text": "chữ 死 (Tử) nghĩa là chết."
+      }
+    ]
+  },
+  "殉": {
+    "parts": [
+      "歹",
+      "易"
+    ],
+    "story": "Người vợ quỳ bên mộ, cạnh đám xương tàn (歹), lòng như đã đổi (易) hẳn, chẳng thiết sống. Nàng xin theo chồng xuống dưới, chết cùng một chỗ. Cái chết theo ấy là 殉 (Tuẫn), nghĩa là chết theo người khác.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người vợ quỳ bên mộ, cạnh đám xương tàn (歹),"
+      },
+      {
+        "ref": "part2",
+        "text": "lòng như đã đổi (易) hẳn, chẳng thiết sống."
+      },
+      {
+        "ref": "result",
+        "text": "Nàng xin theo chồng xuống dưới, chết cùng một chỗ."
+      },
+      {
+        "ref": "result",
+        "text": "Cái chết theo ấy là 殉 (Tuẫn), nghĩa là chết theo người khác."
+      }
+    ]
+  },
+  "殊": {
+    "parts": [
+      "歹",
+      "未"
+    ],
+    "story": "Đám tang vừa dứt, đám xương tàn (歹) đã lấp, việc làng thì chưa (未) xong. Mọi người gạt nước mắt dọn nốt; lần này khác hẳn lần trước, buồn lắm. Chữ 殊 (Thù) nghĩa là chấm dứt, xong hết; cũng là khác biệt, rất, lắm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đám tang vừa dứt, đám xương tàn (歹) đã lấp,"
+      },
+      {
+        "ref": "part2",
+        "text": "việc làng thì chưa (未) xong."
+      },
+      {
+        "ref": "result",
+        "text": "Mọi người gạt nước mắt dọn nốt; lần này khác hẳn lần trước, buồn lắm."
+      },
+      {
+        "ref": "result",
+        "text": "Chữ 殊 (Thù) nghĩa là chấm dứt, xong hết; cũng là khác biệt, rất, lắm."
+      }
+    ]
+  },
+  "殖": {
+    "parts": [
+      "歹",
+      "直"
+    ],
+    "story": "Mảnh đất lẫn xương tàn (歹) thú vật, người nông dân cày thẳng (直) từng luống. Mùa sau mầm non mọc kín, gà con nở đầy sân. Cảnh ấy là 殖 (Thực), nghĩa là sinh sôi nảy nở, nhiều và đông.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mảnh đất lẫn xương tàn (歹) thú vật,"
+      },
+      {
+        "ref": "part2",
+        "text": "người nông dân cày thẳng (直) từng luống."
+      },
+      {
+        "ref": "result",
+        "text": "Mùa sau mầm non mọc kín, gà con nở đầy sân."
+      },
+      {
+        "ref": "result",
+        "text": "Cảnh ấy là 殖 (Thực), nghĩa là sinh sôi nảy nở, nhiều và đông."
       }
     ]
   },
@@ -16825,6 +16979,31 @@
       }
     ]
   },
+  "汎": {
+    "parts": [
+      "水",
+      "凡"
+    ],
+    "story": "Mặt nước (水) phẳng lặng, chiếc thuyền nhỏ, người lái chèo ra, buông lời thường (凡) ngày. Toàn lời rỗng tuếch, chẳng đâu vào đâu. Chữ 汎 (Phiếm) nghĩa là phù phiếm, cũng là chèo thuyền.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mặt nước (水) phẳng lặng, chiếc thuyền nhỏ,"
+      },
+      {
+        "ref": "part2",
+        "text": "người lái chèo ra, buông lời thường (凡) ngày."
+      },
+      {
+        "ref": "result",
+        "text": "Toàn lời rỗng tuếch, chẳng đâu vào đâu."
+      },
+      {
+        "ref": "result",
+        "text": "Chữ 汎 (Phiếm) nghĩa là phù phiếm, cũng là chèo thuyền."
+      }
+    ]
+  },
   "汗": {
     "parts": [
       "水",
@@ -16925,6 +17104,31 @@
       }
     ]
   },
+  "汰": {
+    "parts": [
+      "水",
+      "太"
+    ],
+    "story": "Nước (水) trong chum đầy tràn ra sân, bà thấy thế là quá (太) nhiều, bèn múc bớt. Nước đục thải đi, chỉ giữ lại phần trong. Việc ấy là 汰 (Thái), nghĩa là thải đi, bỏ đi, cũng là quá mức.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nước (水) trong chum đầy tràn ra sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "bà thấy thế là quá (太) nhiều, bèn múc bớt."
+      },
+      {
+        "ref": "result",
+        "text": "Nước đục thải đi, chỉ giữ lại phần trong."
+      },
+      {
+        "ref": "result",
+        "text": "Việc ấy là 汰 (Thái), nghĩa là thải đi, bỏ đi, cũng là quá mức."
+      }
+    ]
+  },
   "決": {
     "parts": [
       "水",
@@ -16972,6 +17176,31 @@
       {
         "ref": "result",
         "text": "làn hơi ấy là 汽 (Khí), tức hơi nước."
+      }
+    ]
+  },
+  "沃": {
+    "parts": [
+      "水",
+      "失"
+    ],
+    "story": "Ruộng khô, người nông dân gánh nước (水) tưới, sợ mất (失) cả vụ lúa. Ít lâu sau đất mềm, lá xanh mướt, mùa màng tốt tươi. Việc tưới bón ấy là 沃 (Ốc), nghĩa là bón, tưới, tốt, màu mỡ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ruộng khô, người nông dân gánh nước (水) tưới,"
+      },
+      {
+        "ref": "part2",
+        "text": "sợ mất (失) cả vụ lúa."
+      },
+      {
+        "ref": "result",
+        "text": "Ít lâu sau đất mềm, lá xanh mướt, mùa màng tốt tươi."
+      },
+      {
+        "ref": "result",
+        "text": "Việc tưới bón ấy là 沃 (Ốc), nghĩa là bón, tưới, tốt, màu mỡ."
       }
     ]
   },
@@ -17025,6 +17254,31 @@
       }
     ]
   },
+  "沙": {
+    "parts": [
+      "水",
+      "少"
+    ],
+    "story": "Nước (水) rút dần, chỉ còn lại vài vũng, ít (少) nước đọng trên bãi. Nắng khô, để lại dải cát mịn, gió thổi nghe rè rè. Bãi ấy là 沙 (Sa), nghĩa là cát, bãi cát; cũng là giọng khàn đục.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nước (水) rút dần, chỉ còn lại vài vũng,"
+      },
+      {
+        "ref": "part2",
+        "text": "ít (少) nước đọng trên bãi."
+      },
+      {
+        "ref": "result",
+        "text": "Nắng khô, để lại dải cát mịn, gió thổi nghe rè rè."
+      },
+      {
+        "ref": "result",
+        "text": "Bãi ấy là 沙 (Sa), nghĩa là cát, bãi cát; cũng là giọng khàn đục."
+      }
+    ]
+  },
   "没": {
     "parts": [
       "水",
@@ -17047,6 +17301,31 @@
       {
         "ref": "result",
         "text": "cảnh ấy là 没 (Một), nghĩa là chìm mất, lặn, cũng là không."
+      }
+    ]
+  },
+  "沢": {
+    "parts": [
+      "水",
+      "尺"
+    ],
+    "story": "Nước (水) đọng thành vũng lớn giữa đồng, người ta lấy thước (尺) đo ngang dọc. Đo mãi vẫn chưa hết, nước sâu tới ngực. Chỗ ấy là 沢 (Trạch), nghĩa là cái đầm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nước (水) đọng thành vũng lớn giữa đồng,"
+      },
+      {
+        "ref": "part2",
+        "text": "người ta lấy thước (尺) đo ngang dọc."
+      },
+      {
+        "ref": "result",
+        "text": "Đo mãi vẫn chưa hết, nước sâu tới ngực."
+      },
+      {
+        "ref": "result",
+        "text": "Chỗ ấy là 沢 (Trạch), nghĩa là cái đầm."
       }
     ]
   },
@@ -17122,6 +17401,31 @@
       {
         "ref": "result",
         "text": "chữ 治 (Trì) nghĩa là cai trị."
+      }
+    ]
+  },
+  "沼": {
+    "parts": [
+      "水",
+      "召"
+    ],
+    "story": "Nước (水) đọng thành ao, bờ cong như trăng. Đàn vịt nghe tiếng gọi (召) quen, kéo tới bờ. Chúng nhảy xuống, bơi một vòng quanh bờ cong. Cái ao ấy là 沼 (Chiểu), nghĩa là cái ao hình cong.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nước (水) đọng thành ao, bờ cong như trăng."
+      },
+      {
+        "ref": "part2",
+        "text": "Đàn vịt nghe tiếng gọi (召) quen, kéo tới bờ."
+      },
+      {
+        "ref": "result",
+        "text": "Chúng nhảy xuống, bơi một vòng quanh bờ cong."
+      },
+      {
+        "ref": "result",
+        "text": "Cái ao ấy là 沼 (Chiểu), nghĩa là cái ao hình cong."
       }
     ]
   },
@@ -17225,6 +17529,31 @@
       }
     ]
   },
+  "泌": {
+    "parts": [
+      "水",
+      "必"
+    ],
+    "story": "Con sông (水) nhỏ chảy qua làng, nhất định (必) mỗi mùa lũ lại dâng lên. Người làng đắp bờ, dẫn nước vào ruộng. Con sông ấy là 泌 (Bí), nghĩa là sông Bí.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con sông (水) nhỏ chảy qua làng,"
+      },
+      {
+        "ref": "part2",
+        "text": "nhất định (必) mỗi mùa lũ lại dâng lên."
+      },
+      {
+        "ref": "result",
+        "text": "Người làng đắp bờ, dẫn nước vào ruộng."
+      },
+      {
+        "ref": "result",
+        "text": "Con sông ấy là 泌 (Bí), nghĩa là sông Bí."
+      }
+    ]
+  },
   "法": {
     "parts": [
       "水",
@@ -17247,6 +17576,31 @@
       {
         "ref": "result",
         "text": "chữ 法 (Pháp) nghĩa là phép tắc, khuôn phép, khuôn mẫu."
+      }
+    ]
+  },
+  "泡": {
+    "parts": [
+      "水",
+      "包"
+    ],
+    "story": "Nước (水) trong chậu ngâm nắm gạo, hạt nào cũng được bao (包) kín như túi vải. Mặt nước nổi lên từng chùm bọt, vỡ rồi lại tan. Những bong bóng ấy là 泡 (Phao), nghĩa là ngâm nước, bọt nước, bong bóng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nước (水) trong chậu ngâm nắm gạo,"
+      },
+      {
+        "ref": "part2",
+        "text": "hạt nào cũng được bao (包) kín như túi vải."
+      },
+      {
+        "ref": "result",
+        "text": "Mặt nước nổi lên từng chùm bọt, vỡ rồi lại tan."
+      },
+      {
+        "ref": "result",
+        "text": "Những bong bóng ấy là 泡 (Phao), nghĩa là ngâm nước, bọt nước, bong bóng."
       }
     ]
   },
@@ -17417,6 +17771,31 @@
       }
     ]
   },
+  "洞": {
+    "parts": [
+      "水",
+      "同"
+    ],
+    "story": "Dòng nước (水) chảy vào lòng núi, cùng (同) nhau khoét mãi thành một khoảng tối. Người làng rọi đuốc bước vào, nghe nước nhỏ giọt. Khoảng trống ấy là 洞 (Động), nghĩa là hang động.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dòng nước (水) chảy vào lòng núi,"
+      },
+      {
+        "ref": "part2",
+        "text": "cùng (同) nhau khoét mãi thành một khoảng tối."
+      },
+      {
+        "ref": "result",
+        "text": "Người làng rọi đuốc bước vào, nghe nước nhỏ giọt."
+      },
+      {
+        "ref": "result",
+        "text": "Khoảng trống ấy là 洞 (Động), nghĩa là hang động."
+      }
+    ]
+  },
   "津": {
     "parts": [
       "水",
@@ -17510,6 +17889,31 @@
       {
         "ref": "result",
         "text": "nhánh ấy là 派 (Phái), tức dòng nước, cũng là phái, phe, ngành."
+      }
+    ]
+  },
+  "浄": {
+    "parts": [
+      "水",
+      "争"
+    ],
+    "story": "Chị dội nước (水) rửa sân, em lại tranh (争) cái chậu để nghịch. Nước trôi hết bùn, sân sáng bóng như mới. Sạch sẽ như thế là 浄 (Tịnh); chữ này cũng dùng khi nói đóng vai hề.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chị dội nước (水) rửa sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "em lại tranh (争) cái chậu để nghịch."
+      },
+      {
+        "ref": "result",
+        "text": "Nước trôi hết bùn, sân sáng bóng như mới."
+      },
+      {
+        "ref": "result",
+        "text": "Sạch sẽ như thế là 浄 (Tịnh); chữ này cũng dùng khi nói đóng vai hề."
       }
     ]
   },
