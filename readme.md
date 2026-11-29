@@ -15,6 +15,7 @@
 - **Viết tay**: pad viết tay nhận diện 5 chữ gần nhất (KanjiCanvas offline, Google IME fallback online).
 - **Danh sách / đánh dấu**: modal danh sách toàn bộ chữ; đánh dấu đã nhớ (✓) và yêu thích (★) lưu server-side.
 - **Học 1 được 3 (nút 1→3)**: tab phân tích kiểu mới — tách 1 chữ ghép thành đúng 2 phần kanji, hiển thị công thức `A + B = C` (3 chữ cùng lúc), kèm **truyện ghi nhớ** do người dùng viết; lưu/xóa qua `data/final/stories.json`.
+- **Menu chuột phải**: chuột phải trên node Kanji (hoặc thẻ trong tab 1→3) mở menu ngữ cảnh: Phân tích — Học 1 được 3, đặt làm trung tâm, đánh dấu đã nhớ, yêu thích, ẩn/hiện node, sao chép liên kết; chuột phải nền sơ đồ có menu xem nhanh (phân tích chữ trung tâm, danh sách, lịch sử, vừa vặn màn hình).
 
 ## Cấu trúc
 

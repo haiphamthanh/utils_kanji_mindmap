@@ -12,8 +12,11 @@ export function createTripleTab(deps) {
 
   const tab = {
     open,
+    openFor,
     close,
     isOpen,
+    canAnalyze,
+    preload,
     refreshMarks,
   };
 
@@ -403,6 +406,19 @@ export function createTripleTab(deps) {
       }
     });
 
+    // Chuột phải trên thẻ chữ: menu ngữ cảnh của app.
+    el.body.addEventListener("contextmenu", (e) => {
+      const card = e.target.closest(".t-card");
+      if (!card || !deps.onContextMenu) return;
+      const charEl = card.querySelector(".t-char");
+      const ch =
+        (charEl && charEl.dataset.ch) ||
+        (card.classList.contains("is-result") ? current : null);
+      if (!ch) return;
+      e.preventDefault();
+      deps.onContextMenu(ch, e.clientX, e.clientY);
+    });
+
     el.body.addEventListener("click", (e) => {
       const learnedBtn = e.target.closest("[data-learned]");
       if (learnedBtn) {
@@ -471,6 +487,28 @@ export function createTripleTab(deps) {
 
     render();
     el.search.focus();
+  }
+
+  // Mở tab cho đúng 1 chữ (dùng từ menu chuột phải).
+  async function openFor(ch) {
+    if (!deps.getData() || !deps.getData().kanji[ch]) return;
+    el.modal.hidden = false;
+    el.search.value = ch;
+    el.sugs.hidden = true;
+    setStatus("");
+    await ensureStories();
+    editing = false;
+    current = ch;
+    render();
+    el.search.focus();
+  }
+
+  function canAnalyze(ch) {
+    return Boolean(findPair(ch)) || Boolean(stories && stories[ch]);
+  }
+
+  function preload() {
+    return ensureStories();
   }
 
   function close() {

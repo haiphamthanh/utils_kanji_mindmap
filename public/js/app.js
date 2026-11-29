@@ -97,6 +97,7 @@ let nodeClickTimer = null;
 let posAnim = null;
 let currentPositions = new Map();
 let pad = null;
+let contextMenu = null;
 
 const viewport = createViewport(dom.svg, dom.viewport);
 
@@ -124,6 +125,7 @@ const tripleTab = createTripleTab({
   jlptColor,
   searchKanji,
   currentCenter: () => state.center,
+  onContextMenu: (ch, x, y) => openContextMenu(ch, x, y),
   onOpenMap: (ch) => {
     closeTriple();
     selectKanji(ch);
@@ -154,6 +156,7 @@ async function init() {
   }
 
   await loadMarks();
+  await tripleTab.preload();
   setupHandwriting();
   const ui = await loadUISettings();
   applyUISettings(ui);
@@ -560,8 +563,7 @@ function renderDetailPanel(id) {
   const copyBtn = dom.detailPanel.querySelector("[data-action='copy']");
   if (copyBtn) {
     copyBtn.addEventListener("click", () => {
-      const url = `${location.origin}${location.pathname}?kanji=${encodeURIComponent(id)}`;
-      navigator.clipboard?.writeText(url);
+      copyKanjiLink(id);
       copyBtn.textContent = "Đã sao chép!";
       setTimeout(() => (copyBtn.textContent = "Sao chép liên kết"), 1200);
     });
@@ -1022,6 +1024,26 @@ function wireToolbar() {
     if (id === state.center) return;
     setCenter(id, { mode: "navigate" });
   });
+
+  // Chuột phải: menu ngữ cảnh cho node / nền sơ đồ.
+  dom.svg.addEventListener("contextmenu", (e) => {
+    if (!state.data) return;
+    e.preventDefault();
+    const node = nodeFromEvent(e);
+    if (node) openContextMenu(node.dataset.id, e.clientX, e.clientY);
+    else openViewContextMenu(e.clientX, e.clientY);
+  });
+
+  // Đóng menu khi bấm ra ngoài, cuộn/zoom hoặc đổi kích thước.
+  document.addEventListener("pointerdown", (e) => {
+    if (!contextMenu || contextMenu.hidden) return;
+    if (!contextMenu.contains(e.target)) closeContextMenu();
+  });
+  window.addEventListener("wheel", closeContextMenu, {
+    capture: true,
+    passive: true,
+  });
+  window.addEventListener("resize", closeContextMenu);
 }
 
 function buildJlptChips() {
@@ -1155,6 +1177,181 @@ function selectKanji(id) {
   dom.search.value = id;
   dom.clearSearch.hidden = false;
   setCenter(id, { mode: "reset" });
+}
+
+// =============================================================
+// Context menu (chuột phải trên node / nền sơ đồ / thẻ 1→3)
+// =============================================================
+
+function ensureContextMenu() {
+  if (contextMenu) return contextMenu;
+  contextMenu = document.createElement("div");
+  contextMenu.className = "context-menu";
+  contextMenu.hidden = true;
+  document.body.appendChild(contextMenu);
+  return contextMenu;
+}
+
+function closeContextMenu() {
+  if (!contextMenu || contextMenu.hidden) return;
+  contextMenu.hidden = true;
+  contextMenu.replaceChildren();
+}
+
+function menuItemEl({ label, hint, check, disabled, action }) {
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "ctx-item";
+  btn.disabled = Boolean(disabled);
+
+  const checkEl = document.createElement("span");
+  checkEl.className = "ctx-check";
+  checkEl.textContent = check ? "✓" : "";
+
+  const labelEl = document.createElement("span");
+  labelEl.className = "ctx-label";
+  labelEl.textContent = label;
+
+  btn.append(checkEl, labelEl);
+
+  if (hint) {
+    const hintEl = document.createElement("span");
+    hintEl.className = "ctx-hint";
+    hintEl.textContent = hint;
+    btn.appendChild(hintEl);
+  }
+
+  if (!disabled) {
+    btn.addEventListener("click", () => {
+      closeContextMenu();
+      if (action) action();
+    });
+  }
+  return btn;
+}
+
+function showMenu(headerEl, items, x, y) {
+  closeContextMenu();
+  const menu = ensureContextMenu();
+
+  if (headerEl) menu.appendChild(headerEl);
+  for (const item of items) {
+    if (item.sep) {
+      const sep = document.createElement("div");
+      sep.className = "ctx-sep";
+      menu.appendChild(sep);
+    } else {
+      menu.appendChild(menuItemEl(item));
+    }
+  }
+
+  // Đo rồi kẹp trong viewport để menu không tràn mép.
+  menu.style.visibility = "hidden";
+  menu.hidden = false;
+  const rect = menu.getBoundingClientRect();
+  const margin = 8;
+  let left = x;
+  let top = y;
+  if (left + rect.width + margin > window.innerWidth) {
+    left = Math.max(margin, x - rect.width);
+  }
+  if (top + rect.height + margin > window.innerHeight) {
+    top = Math.max(margin, y - rect.height);
+  }
+  menu.style.left = `${left}px`;
+  menu.style.top = `${top}px`;
+  menu.style.visibility = "";
+}
+
+function charHeader(entry) {
+  const lv = state.data.level[entry.character]?.level;
+
+  const head = document.createElement("div");
+  head.className = "ctx-head";
+
+  const chEl = document.createElement("span");
+  chEl.className = "ctx-char";
+  chEl.style.setProperty("--jlpt", jlptColor(entry.jlpt));
+  chEl.textContent = entry.character;
+
+  const meta = document.createElement("span");
+  meta.className = "ctx-meta";
+
+  const name = document.createElement("b");
+  name.textContent = `${entry.chosen_name || "—"}${
+    entry.jlpt ? ` · ${entry.jlpt}` : ""
+  }${lv ? ` · Cấp ${lv}` : ""}`;
+
+  const meaning = document.createElement("span");
+  meaning.textContent = (entry.meanings_vi || []).slice(0, 2).join(", ") || "—";
+
+  meta.append(name, meaning);
+  head.append(chEl, meta);
+  return head;
+}
+
+function openContextMenu(id, x, y) {
+  const entry = state.data.kanji[id];
+  if (!entry) return;
+
+  const items = [
+    {
+      label: "Phân tích — Học 1 được 3",
+      hint: "A + B = C",
+      disabled: !tripleTab.canAnalyze(id),
+      action: () => tripleTab.openFor(id),
+    },
+    { sep: true },
+    {
+      label: "Đặt làm trung tâm",
+      disabled: id === state.center,
+      action: () => setCenter(id, { mode: "reset" }),
+    },
+    {
+      label: state.learned.has(id) ? "Bỏ đánh dấu đã nhớ" : "Đánh dấu đã nhớ",
+      check: state.learned.has(id),
+      action: () => toggleMark("learned", id),
+    },
+    {
+      label: state.favorites.has(id) ? "Bỏ yêu thích" : "Yêu thích",
+      check: state.favorites.has(id),
+      action: () => toggleMark("favorites", id),
+    },
+    ...(id === state.center
+      ? []
+      : [
+          {
+            label: state.hidden.has(id) ? "Hiện node" : "Ẩn node",
+            check: state.hidden.has(id),
+            action: () => toggleHidden(id),
+          },
+        ]),
+    { sep: true },
+    { label: "Sao chép liên kết", action: () => copyKanjiLink(id) },
+  ];
+
+  showMenu(charHeader(entry), items, x, y);
+}
+
+function openViewContextMenu(x, y) {
+  if (!state.data) return;
+  const items = [
+    {
+      label: "Phân tích chữ trung tâm",
+      hint: state.center || "",
+      action: () => tripleTab.openFor(state.center),
+    },
+    { sep: true },
+    { label: "Danh sách Kanji", action: openList },
+    { label: "Lịch sử", action: openHistoryMenu },
+    { label: "Vừa vặn màn hình", action: fitToContent },
+  ];
+  showMenu(null, items, x, y);
+}
+
+function copyKanjiLink(id) {
+  const url = `${location.origin}${location.pathname}?kanji=${encodeURIComponent(id)}`;
+  navigator.clipboard?.writeText(url);
 }
 
 // =============================================================
@@ -1367,6 +1564,10 @@ function wireKeyboard() {
       e.preventDefault();
       dom.search.focus();
     } else if (e.key === "Escape") {
+      if (contextMenu && !contextMenu.hidden) {
+        closeContextMenu();
+        return;
+      }
       if (pad && pad.isOpen()) {
         closeHandwriting();
         return;
