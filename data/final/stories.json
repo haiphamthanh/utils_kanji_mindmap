@@ -287,6 +287,27 @@
       }
     ]
   },
+  "会": {
+    "parts": [
+      "人",
+      "云"
+    ],
+    "story": "Từ các ngả, người (人) kéo về, đứng đông như mây (云) trước đình, cùng dự một cái hội; chữ 会 (Hội) nghĩa là tụ hội, hội hè.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Từ các ngả, người (人) kéo về,"
+      },
+      {
+        "ref": "part2",
+        "text": "đứng đông như mây (云) trước đình,"
+      },
+      {
+        "ref": "result",
+        "text": "cùng dự một cái hội; chữ 会 (Hội) nghĩa là tụ hội, hội hè."
+      }
+    ]
+  },
   "住": {
     "parts": [
       "全",
@@ -527,6 +548,27 @@
       {
         "ref": "result",
         "text": "chữ 分 (Phân) nghĩa là phân chia, cũng là thân phận, số phận của mỗi người."
+      }
+    ]
+  },
+  "切": {
+    "parts": [
+      "一",
+      "刀"
+    ],
+    "story": "Đặt một (一) tấm gỗ lên bàn, lấy dao (刀) cắt dứt một nhát, việc ấy cần kíp nên làm ngay; chữ 切 (Thiết) nghĩa là cắt, chạm khắc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đặt một (一) tấm gỗ lên bàn,"
+      },
+      {
+        "ref": "part2",
+        "text": "lấy dao (刀) cắt dứt một nhát,"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy cần kíp nên làm ngay; chữ 切 (Thiết) nghĩa là cắt, chạm khắc."
       }
     ]
   },
@@ -903,6 +945,48 @@
       }
     ]
   },
+  "地": {
+    "parts": [
+      "土",
+      "乙"
+    ],
+    "story": "Đất (土) đào lên đổ thành đống, người mang tuổi Ất (乙) trong làng được chia phần đất ấy; chữ 地 (Địa) nghĩa là đất, cũng là địa vị.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đất (土) đào lên đổ thành đống,"
+      },
+      {
+        "ref": "part2",
+        "text": "người mang tuổi Ất (乙) trong làng"
+      },
+      {
+        "ref": "result",
+        "text": "được chia phần đất ấy; chữ 地 (Địa) nghĩa là đất, cũng là địa vị."
+      }
+    ]
+  },
+  "場": {
+    "parts": [
+      "壇",
+      "勿"
+    ],
+    "story": "Giữa đàn cúng tế (壇) lát đá, tấm biển nhắc đừng (勿) giẫm lên, cả khoảng ấy là cái sân chung; chữ 場 (Tràng) nghĩa là cái sân, vùng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Giữa đàn cúng tế (壇) lát đá,"
+      },
+      {
+        "ref": "part2",
+        "text": "tấm biển nhắc đừng (勿) giẫm lên,"
+      },
+      {
+        "ref": "result",
+        "text": "cả khoảng ấy là cái sân chung; chữ 場 (Tràng) nghĩa là cái sân, vùng."
+      }
+    ]
+  },
   "売": {
     "parts": [
       "土",
@@ -988,6 +1072,27 @@
       {
         "ref": "result",
         "text": "dáng nhỏ nhắn ấy là em gái; chữ 妹 (Muội) nghĩa là em gái."
+      }
+    ]
+  },
+  "姉": {
+    "parts": [
+      "女",
+      "市"
+    ],
+    "story": "Người con gái (女) dậy từ sớm, ra chợ (市) gánh hàng về kịp bữa cơm; chị gái tôi là vậy; chữ 姉 (Tỷ) nghĩa là chị gái.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người con gái (女) dậy từ sớm,"
+      },
+      {
+        "ref": "part2",
+        "text": "ra chợ (市) gánh hàng về kịp bữa cơm;"
+      },
+      {
+        "ref": "result",
+        "text": "chị gái tôi là vậy; chữ 姉 (Tỷ) nghĩa là chị gái."
       }
     ]
   },
@@ -1242,6 +1347,48 @@
       }
     ]
   },
+  "店": {
+    "parts": [
+      "广",
+      "占"
+    ],
+    "story": "Dưới mái nhà (广) rộng, chủ nhà xem điềm (占) ngày tốt rồi kê quầy, mở tiệm bán hàng; chữ 店 (Điếm) nghĩa là quán trọ, tiệm hàng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dưới mái nhà (广) rộng,"
+      },
+      {
+        "ref": "part2",
+        "text": "chủ nhà xem điềm (占) ngày tốt rồi kê quầy,"
+      },
+      {
+        "ref": "result",
+        "text": "mở tiệm bán hàng; chữ 店 (Điếm) nghĩa là quán trọ, tiệm hàng."
+      }
+    ]
+  },
+  "建": {
+    "parts": [
+      "聿",
+      "廴"
+    ],
+    "story": "Cầm cái bút (聿) kẻ đường móng, rồi bước dài (廴) dọc theo đó mà dựng từng bức tường; chữ 建 (Kiến) nghĩa là xây dựng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cầm cái bút (聿) kẻ đường móng,"
+      },
+      {
+        "ref": "part2",
+        "text": "rồi bước dài (廴) dọc theo đó"
+      },
+      {
+        "ref": "result",
+        "text": "mà dựng từng bức tường; chữ 建 (Kiến) nghĩa là xây dựng."
+      }
+    ]
+  },
   "待": {
     "parts": [
       "彳",
@@ -1344,6 +1491,48 @@
       {
         "ref": "result",
         "text": "giữ mãi vật ấy bên mình; chữ 持 (Trì) nghĩa là cầm, giữ, nắm."
+      }
+    ]
+  },
+  "教": {
+    "parts": [
+      "孝",
+      "攴"
+    ],
+    "story": "Đứa trẻ học lòng hiếu (孝) với cha mẹ, thầy cầm roi đánh khẽ (攴) vào vai, nhắc lại từng lời dạy; chữ 教 (Giáo) nghĩa là dạy dỗ, truyền thụ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đứa trẻ học lòng hiếu (孝) với cha mẹ,"
+      },
+      {
+        "ref": "part2",
+        "text": "thầy cầm roi đánh khẽ (攴) vào vai,"
+      },
+      {
+        "ref": "result",
+        "text": "nhắc lại từng lời dạy; chữ 教 (Giáo) nghĩa là dạy dỗ, truyền thụ."
+      }
+    ]
+  },
+  "料": {
+    "parts": [
+      "米",
+      "斗"
+    ],
+    "story": "Gạo (米) đong vào cái đấu (斗) đầy đến miệng, mỗi lần đong một đấu là một liều nấu; chữ 料 (Liêu) nghĩa là đo lường, cũng là vật liệu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Gạo (米) đong vào"
+      },
+      {
+        "ref": "part2",
+        "text": "cái đấu (斗) đầy đến miệng,"
+      },
+      {
+        "ref": "result",
+        "text": "mỗi lần đong một đấu là một liều nấu; chữ 料 (Liêu) nghĩa là đo lường, cũng là vật liệu."
       }
     ]
   },
@@ -1457,6 +1646,27 @@
       {
         "ref": "result",
         "text": "cũng là tên đời nhà Minh."
+      }
+    ]
+  },
+  "昼": {
+    "parts": [
+      "尺",
+      "旦"
+    ],
+    "story": "Người thợ cầm thước (尺) đo từng tấm ván, từ buổi sớm (旦) đến khi nắng đứng bóng; khoảng ấy là cả một ngày; chữ 昼 (Trú) nghĩa là ban ngày.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người thợ cầm thước (尺) đo từng tấm ván,"
+      },
+      {
+        "ref": "part2",
+        "text": "từ buổi sớm (旦) đến khi nắng đứng bóng;"
+      },
+      {
+        "ref": "result",
+        "text": "khoảng ấy là cả một ngày; chữ 昼 (Trú) nghĩa là ban ngày."
       }
     ]
   },
@@ -1749,6 +1959,27 @@
       }
     ]
   },
+  "無": {
+    "parts": [
+      "丈",
+      "火"
+    ],
+    "story": "Đo thử một trượng (丈) vải rồi ném vào lửa (火), lửa cháy hết, chỉ còn tro, chẳng còn gì; chữ 無 (Vô) nghĩa là không có.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đo thử một trượng (丈) vải"
+      },
+      {
+        "ref": "part2",
+        "text": "rồi ném vào lửa (火),"
+      },
+      {
+        "ref": "result",
+        "text": "lửa cháy hết, chỉ còn tro, chẳng còn gì; chữ 無 (Vô) nghĩa là không có."
+      }
+    ]
+  },
   "物": {
     "parts": [
       "牛",
@@ -1817,6 +2048,27 @@
       {
         "ref": "result",
         "text": "chữ 男 (Nam) nghĩa là đàn ông, con trai."
+      }
+    ]
+  },
+  "町": {
+    "parts": [
+      "田",
+      "丁"
+    ],
+    "story": "Bờ ruộng (田) thẳng tắp, cậu con trai (丁) đứng đó đếm từng thửa, mỗi bờ ruộng ấy là một đinh; chữ 町 (Đinh) nghĩa là bờ ruộng, cũng là đơn vị đo ruộng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bờ ruộng (田) thẳng tắp,"
+      },
+      {
+        "ref": "part2",
+        "text": "cậu con trai (丁) đứng đó đếm từng thửa,"
+      },
+      {
+        "ref": "result",
+        "text": "mỗi bờ ruộng ấy là một đinh; chữ 町 (Đinh) nghĩa là bờ ruộng, cũng là đơn vị đo ruộng."
       }
     ]
   },
@@ -2050,6 +2302,27 @@
       }
     ]
   },
+  "私": {
+    "parts": [
+      "禾",
+      "厶"
+    ],
+    "story": "Ruộng lúa (禾) chín vàng, lấy que vạch nét khư (厶) quanh góc ruộng, phần ấy để dành riêng cho nhà mình; chữ 私 (Tư) nghĩa là riêng, của riêng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ruộng lúa (禾) chín vàng,"
+      },
+      {
+        "ref": "part2",
+        "text": "lấy que vạch nét khư (厶) quanh góc ruộng,"
+      },
+      {
+        "ref": "result",
+        "text": "phần ấy để dành riêng cho nhà mình; chữ 私 (Tư) nghĩa là riêng, của riêng."
+      }
+    ]
+  },
   "秋": {
     "parts": [
       "禾",
@@ -2255,6 +2528,27 @@
       }
     ]
   },
+  "花": {
+    "parts": [
+      "艸",
+      "化"
+    ],
+    "story": "Bụi cỏ (艸) ven đường, qua một đêm mưa bỗng biến hoá (化), nở ra những bông hoa; chữ 花 (Hoa) nghĩa là bông hoa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bụi cỏ (艸) ven đường,"
+      },
+      {
+        "ref": "part2",
+        "text": "qua một đêm mưa bỗng biến hoá (化),"
+      },
+      {
+        "ref": "result",
+        "text": "nở ra những bông hoa; chữ 花 (Hoa) nghĩa là bông hoa."
+      }
+    ]
+  },
   "茶": {
     "parts": [
       "艸",
@@ -2377,6 +2671,27 @@
       {
         "ref": "result",
         "text": "(dùng chữ 貼 để mô tả ý nghĩa này - đọc là Thiếp)"
+      }
+    ]
+  },
+  "質": {
+    "parts": [
+      "斤",
+      "貝"
+    ],
+    "story": "Vung rìu (斤) chẻ đôi vỏ sò, soi thớ trong vỏ (貝) mới rõ, nhìn ra chất bên trong; chữ 質 (Chất) nghĩa là thể chất, tư chất, cũng là chất phác.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Vung rìu (斤) chẻ đôi vỏ sò,"
+      },
+      {
+        "ref": "part2",
+        "text": "soi thớ trong vỏ (貝) mới rõ,"
+      },
+      {
+        "ref": "result",
+        "text": "nhìn ra chất bên trong; chữ 質 (Chất) nghĩa là thể chất, tư chất, cũng là chất phác."
       }
     ]
   },
@@ -2607,6 +2922,27 @@
       {
         "ref": "result",
         "text": "chữ 飲 (Ẩm) nghĩa là uống, là nước uống, thuốc nước."
+      }
+    ]
+  },
+  "験": {
+    "parts": [
+      "馬",
+      "合"
+    ],
+    "story": "Con ngựa (馬) chạy thử một vòng, nhịp chân hợp (合) với tiếng trống, kết quả rõ ràng, ấy là chứng nghiệm; chữ 験 (Nghiệm) nghĩa là chứng nghiệm, kiểm nghiệm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con ngựa (馬) chạy thử một vòng,"
+      },
+      {
+        "ref": "part2",
+        "text": "nhịp chân hợp (合) với tiếng trống,"
+      },
+      {
+        "ref": "result",
+        "text": "kết quả rõ ràng, ấy là chứng nghiệm; chữ 験 (Nghiệm) nghĩa là chứng nghiệm, kiểm nghiệm."
       }
     ]
   },
