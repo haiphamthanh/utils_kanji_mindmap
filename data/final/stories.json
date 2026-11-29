@@ -258,6 +258,27 @@
       }
     ]
   },
+  "付": {
+    "parts": [
+      "人",
+      "寸"
+    ],
+    "story": "Bên bàn may, người (人) thợ cả đo đúng một tấc (寸) vải rồi cắt, xong liền trao gói đồ cho cậu học việc mang đi; chữ 付 (Phó) nghĩa là giao phó.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bên bàn may, người (人) thợ cả"
+      },
+      {
+        "ref": "part2",
+        "text": "đo đúng một tấc (寸) vải rồi cắt,"
+      },
+      {
+        "ref": "result",
+        "text": "xong liền trao gói đồ cho cậu học việc mang đi; chữ 付 (Phó) nghĩa là giao phó."
+      }
+    ]
+  },
   "代": {
     "parts": [
       "人",
@@ -350,6 +371,27 @@
       }
     ]
   },
+  "位": {
+    "parts": [
+      "人",
+      "立"
+    ],
+    "story": "Giữa hội trường chật kín, một người (人) đứng thẳng (立) ở hàng ghế đầu, không ai nhường, cứ thế giữ chỗ của mình suốt buổi; chữ 位 (Vị) nghĩa là vị trí.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Giữa hội trường chật kín, một người (人)"
+      },
+      {
+        "ref": "part2",
+        "text": "đứng thẳng (立) ở hàng ghế đầu,"
+      },
+      {
+        "ref": "result",
+        "text": "không ai nhường, cứ thế giữ chỗ của mình suốt buổi; chữ 位 (Vị) nghĩa là vị trí."
+      }
+    ]
+  },
   "住": {
     "parts": [
       "全",
@@ -431,6 +473,48 @@
       {
         "ref": "result",
         "text": "rồi cưa đục cả ngày để làm ra cái bàn; chữ 作 (Tác) nghĩa là làm, tạo nên."
+      }
+    ]
+  },
+  "信": {
+    "parts": [
+      "人",
+      "言"
+    ],
+    "story": "Người (人) đứng giữa đình, nói (言) một câu rồi giữ đúng lời ấy, bao năm không đổi, cả làng đem việc lớn giao cho; chữ 信 (Tín) nghĩa là tin tưởng, lòng tin.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) đứng giữa đình,"
+      },
+      {
+        "ref": "part2",
+        "text": "nói (言) một câu rồi giữ đúng lời ấy,"
+      },
+      {
+        "ref": "result",
+        "text": "bao năm không đổi, cả làng đem việc lớn giao cho; chữ 信 (Tín) nghĩa là tin tưởng, lòng tin."
+      }
+    ]
+  },
+  "候": {
+    "parts": [
+      "侯",
+      "丨"
+    ],
+    "story": "Vị Hầu (侯) đứng trước cổng, cắm một nét thẳng (丨) xuống đất làm cọc, ngóng xem trời mưa hay nắng để chọn ngày; chữ 候 (Hậu) nghĩa là thời gian, khí hậu, dò ngóng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Vị Hầu (侯) đứng trước cổng,"
+      },
+      {
+        "ref": "part2",
+        "text": "cắm một nét thẳng (丨) xuống đất làm cọc,"
+      },
+      {
+        "ref": "result",
+        "text": "ngóng xem trời mưa hay nắng để chọn ngày; chữ 候 (Hậu) nghĩa là thời gian, khí hậu, dò ngóng."
       }
     ]
   },
@@ -719,6 +803,27 @@
       }
     ]
   },
+  "初": {
+    "parts": [
+      "衣",
+      "刀"
+    ],
+    "story": "Manh áo (衣) mới may còn thơm mùi vải, người thợ cầm dao (刀) cắt đường chỉ đầu tiên, tay run vì đây là lần đầu; chữ 初 (Sơ) nghĩa là lần đầu, vừa mới, bắt đầu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Manh áo (衣) mới may còn thơm mùi vải,"
+      },
+      {
+        "ref": "part2",
+        "text": "người thợ cầm dao (刀) cắt đường chỉ đầu tiên,"
+      },
+      {
+        "ref": "result",
+        "text": "tay run vì đây là lần đầu; chữ 初 (Sơ) nghĩa là lần đầu, vừa mới, bắt đầu."
+      }
+    ]
+  },
   "別": {
     "parts": [
       "句",
@@ -744,6 +849,27 @@
       }
     ]
   },
+  "利": {
+    "parts": [
+      "禾",
+      "刀"
+    ],
+    "story": "Ruộng lúa (禾) chín vàng, bác nông dân mài dao (刀) thật bén rồi gặt, thóc rơi đầy sân, đem lại mối lợi cả năm; chữ 利 (Lợi) nghĩa là lợi ích, sắc nhọn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ruộng lúa (禾) chín vàng,"
+      },
+      {
+        "ref": "part2",
+        "text": "bác nông dân mài dao (刀) thật bén rồi gặt,"
+      },
+      {
+        "ref": "result",
+        "text": "thóc rơi đầy sân, đem lại mối lợi cả năm; chữ 利 (Lợi) nghĩa là lợi ích, sắc nhọn."
+      }
+    ]
+  },
   "前": {
     "parts": [
       "分",
@@ -762,6 +888,27 @@
       {
         "ref": "result",
         "text": "trang đã qua luôn nằm phía trước mặt; chữ 前 (Tiền) nghĩa là phía trước."
+      }
+    ]
+  },
+  "加": {
+    "parts": [
+      "力",
+      "口"
+    ],
+    "story": "Gồng hết sức (力) nâng tảng đá, miệng (口) hét một tiếng cho thêm khí thế, hai người bạn liền chạy tới đỡ cùng; chữ 加 (Gia) nghĩa là thêm vào, tăng thêm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Gồng hết sức (力) nâng tảng đá,"
+      },
+      {
+        "ref": "part2",
+        "text": "miệng (口) hét một tiếng cho thêm khí thế,"
+      },
+      {
+        "ref": "result",
+        "text": "hai người bạn liền chạy tới đỡ cùng; chữ 加 (Gia) nghĩa là thêm vào, tăng thêm."
       }
     ]
   },
@@ -3145,6 +3292,27 @@
       }
     ]
   },
+  "登": {
+    "parts": [
+      "癶",
+      "豆"
+    ],
+    "story": "Đạp (癶) mạnh một bước lên tảng đá, giỏ đậu (豆) trên lưng nhẹ hẳn, người leo dốc cứ thế mà lên; chữ 登 (Đăng) nghĩa là lên, leo lên.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đạp (癶) mạnh một bước lên tảng đá,"
+      },
+      {
+        "ref": "part2",
+        "text": "giỏ đậu (豆) trên lưng nhẹ hẳn,"
+      },
+      {
+        "ref": "result",
+        "text": "người leo dốc cứ thế mà lên; chữ 登 (Đăng) nghĩa là lên, leo lên."
+      }
+    ]
+  },
   "百": {
     "parts": [
       "一",
@@ -3188,6 +3356,31 @@
       {
         "ref": "result",
         "text": "đi mãi không lệch bên nào, đường ấy thẳng; chữ 直 (Trực) nghĩa là thẳng."
+      }
+    ]
+  },
+  "相": {
+    "parts": [
+      "木",
+      "目"
+    ],
+    "story": "Đứng dưới gốc cây (木), đưa mắt (目) nhìn sang bên kia, hai người nhìn nhau qua lại; chữ 相 (Tương) nghĩa là qua lại lẫn nhau, cũng là tự mình xem xét và vẻ mặt, tướng mạo.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đứng dưới gốc cây (木),"
+      },
+      {
+        "ref": "part2",
+        "text": "đưa mắt (目) nhìn sang bên kia,"
+      },
+      {
+        "ref": "result",
+        "text": "hai người nhìn nhau qua lại; chữ 相 (Tương) nghĩa là qua lại lẫn nhau,"
+      },
+      {
+        "ref": "result",
+        "text": "cũng là tự mình xem xét và vẻ mặt, tướng mạo."
       }
     ]
   },
@@ -3301,6 +3494,27 @@
       {
         "ref": "result",
         "text": "mài mãi cho nhẵn bóng, còn tìm tòi từng thớ; chữ 研 (Nghiên) nghĩa là nghiền, mài, tìm tòi."
+      }
+    ]
+  },
+  "礼": {
+    "parts": [
+      "示",
+      "乙"
+    ],
+    "story": "Trước bàn thờ thần đất (示), người đứng hàng thứ hai (乙) chắp tay, cúi đầu thật sâu, đợi tới lượt mình dâng hương; chữ 礼 (Lễ) nghĩa là lễ nghi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trước bàn thờ thần đất (示),"
+      },
+      {
+        "ref": "part2",
+        "text": "người đứng hàng thứ hai (乙) chắp tay,"
+      },
+      {
+        "ref": "result",
+        "text": "cúi đầu thật sâu, đợi tới lượt mình dâng hương; chữ 礼 (Lễ) nghĩa là lễ nghi."
       }
     ]
   },
@@ -3477,6 +3691,27 @@
       {
         "ref": "result",
         "text": "phơi khô thành tờ để viết; chữ 紙 (Chỉ) nghĩa là giấy viết."
+      }
+    ]
+  },
+  "美": {
+    "parts": [
+      "羊",
+      "大"
+    ],
+    "story": "Con dê (羊) béo khỏe, cặp sừng to (大) vểnh lên, đứng giữa đồng cỏ xanh trông thật cân đối; chữ 美 (Mĩ) nghĩa là đẹp, cũng là nước Mỹ, châu Mỹ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con dê (羊) béo khỏe,"
+      },
+      {
+        "ref": "part2",
+        "text": "cặp sừng to (大) vểnh lên,"
+      },
+      {
+        "ref": "result",
+        "text": "đứng giữa đồng cỏ xanh trông thật cân đối; chữ 美 (Mĩ) nghĩa là đẹp, cũng là nước Mỹ, châu Mỹ."
       }
     ]
   },
@@ -3752,6 +3987,27 @@
       }
     ]
   },
+  "負": {
+    "parts": [
+      "勹",
+      "貝"
+    ],
+    "story": "Chiếc bao (勹) trùm kín cả lưng, bên trong đầy vỏ sò (貝) quý, người ấy cõng nặng mà vẫn ỷ thế khoe khoang; chữ 負 (Phụ) nghĩa là vác, cõng, cũng là cậy thế và thua.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chiếc bao (勹) trùm kín cả lưng,"
+      },
+      {
+        "ref": "part2",
+        "text": "bên trong đầy vỏ sò (貝) quý,"
+      },
+      {
+        "ref": "result",
+        "text": "người ấy cõng nặng mà vẫn ỷ thế khoe khoang; chữ 負 (Phụ) nghĩa là vác, cõng, cũng là cậy thế và thua."
+      }
+    ]
+  },
   "買": {
     "parts": [
       "网",
@@ -3915,6 +4171,27 @@
       }
     ]
   },
+  "追": {
+    "parts": [
+      "丿",
+      "辵"
+    ],
+    "story": "Thoáng một nét (丿) phất qua góc chợ, người ấy bước (辵) thật nhanh đuổi theo, vừa chạy vừa nhớ lại chuyện cũ; chữ 追 (Truy) nghĩa là đuổi theo, truy tìm, hồi tưởng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thoáng một nét (丿) phất qua góc chợ,"
+      },
+      {
+        "ref": "part2",
+        "text": "người ấy bước (辵) thật nhanh đuổi theo,"
+      },
+      {
+        "ref": "result",
+        "text": "vừa chạy vừa nhớ lại chuyện cũ; chữ 追 (Truy) nghĩa là đuổi theo, truy tìm, hồi tưởng."
+      }
+    ]
+  },
   "通": {
     "parts": [
       "用",
@@ -3933,6 +4210,27 @@
       {
         "ref": "result",
         "text": "cuối cùng chui tọt sang bên kia núi; chữ 通 (Thông) nghĩa là xuyên qua."
+      }
+    ]
+  },
+  "進": {
+    "parts": [
+      "隹",
+      "辵"
+    ],
+    "story": "Chim đuôi ngắn (隹) nhảy mãi về phía trước, chân bước (辵) chẳng chịu đứng yên, cứ thế mà đi lên; chữ 進 (Tiến) nghĩa là đi lên, tiến lên.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chim đuôi ngắn (隹) nhảy mãi về phía trước,"
+      },
+      {
+        "ref": "part2",
+        "text": "chân bước (辵) chẳng chịu đứng yên,"
+      },
+      {
+        "ref": "result",
+        "text": "cứ thế mà đi lên; chữ 進 (Tiến) nghĩa là đi lên, tiến lên."
       }
     ]
   },
@@ -3975,6 +4273,48 @@
       {
         "ref": "result",
         "text": "đi mãi giữa ruộng thành con đường; chữ 道 (Đạo) nghĩa là đường, tia, đạo, nói."
+      }
+    ]
+  },
+  "配": {
+    "parts": [
+      "酉",
+      "己"
+    ],
+    "story": "Đến giờ Dậu (酉), mỗi người tự (己) bưng bát của mình, đầu bếp pha nước chấm rồi chia đều cho từng mâm; chữ 配 (Phối) nghĩa là kết hợp, pha hoà, phân phối.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đến giờ Dậu (酉),"
+      },
+      {
+        "ref": "part2",
+        "text": "mỗi người tự (己) bưng bát của mình,"
+      },
+      {
+        "ref": "result",
+        "text": "đầu bếp pha nước chấm rồi chia đều cho từng mâm; chữ 配 (Phối) nghĩa là kết hợp, pha hoà, phân phối."
+      }
+    ]
+  },
+  "酒": {
+    "parts": [
+      "水",
+      "酉"
+    ],
+    "story": "Nước (水) giếng múc lên đổ đầy chum, đợi tới giờ Dậu (酉) là men chín, cả xóm ngửi thấy mùi nồng; chữ 酒 (Tửu) nghĩa là rượu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nước (水) giếng múc lên đổ đầy chum,"
+      },
+      {
+        "ref": "part2",
+        "text": "đợi tới giờ Dậu (酉) là men chín,"
+      },
+      {
+        "ref": "result",
+        "text": "cả xóm ngửi thấy mùi nồng; chữ 酒 (Tửu) nghĩa là rượu."
       }
     ]
   },
