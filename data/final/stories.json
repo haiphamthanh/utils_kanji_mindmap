@@ -25759,6 +25759,31 @@
       }
     ]
   },
+  "藍": {
+    "parts": [
+      "艸",
+      "監"
+    ],
+    "story": "Đám cỏ (艸) mọc kín bờ rào sau nhà tù, người tù (監) hái lá, vò nát trong chậu nước. Nước lá loang ra một sắc xanh đậm, nhúng tấm vải trắng vào là thành màu xanh lam. Chữ 藍 (Lam) nghĩa là màu xanh lam, cũng là cây chàm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đám cỏ (艸) mọc kín bờ rào sau nhà tù,"
+      },
+      {
+        "ref": "part2",
+        "text": "người tù (監) hái lá, vò nát trong chậu nước."
+      },
+      {
+        "ref": "result",
+        "text": "Nước lá loang ra một sắc xanh đậm, nhúng tấm vải trắng vào là thành màu xanh lam."
+      },
+      {
+        "ref": "result",
+        "text": "Chữ 藍 (Lam) nghĩa là màu xanh lam, cũng là cây chàm."
+      }
+    ]
+  },
   "虎": {
     "parts": [
       "虚",
@@ -25781,6 +25806,56 @@
       {
         "ref": "result",
         "text": "nó là 虎 (Hổ), nghĩa là con hổ."
+      }
+    ]
+  },
+  "虜": {
+    "parts": [
+      "虚",
+      "男"
+    ],
+    "story": "Ngôi làng trống rỗng (虚) sau trận cướp, chỉ còn một người đàn ông (男) bị trói tay. Lính dắt anh đi, buộc vào lưng ngựa, đêm ấy cả đoàn dừng lại bên bờ sông. Anh là 虜 (Lỗ), nghĩa là tù binh, cũng là giặc giã.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ngôi làng trống rỗng (虚) sau trận cướp,"
+      },
+      {
+        "ref": "part2",
+        "text": "chỉ còn một người đàn ông (男) bị trói tay."
+      },
+      {
+        "ref": "result",
+        "text": "Lính dắt anh đi, buộc vào lưng ngựa, đêm ấy cả đoàn dừng lại bên bờ sông."
+      },
+      {
+        "ref": "result",
+        "text": "Anh là 虜 (Lỗ), nghĩa là tù binh, cũng là giặc giã."
+      }
+    ]
+  },
+  "虞": {
+    "parts": [
+      "虎",
+      "口"
+    ],
+    "story": "Con hổ (虎) nằm phục trước cổng làng, há mồm (口) chờ người đi qua. Người thợ săn đếm từng bước chân, tính sẵn đường lùi, không ai dám ra khỏi cửa. Việc tính trước ấy là 虞 (Ngu), cũng là yên vui, là họ Ngu, nước Ngu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con hổ (虎) nằm phục trước cổng làng,"
+      },
+      {
+        "ref": "part2",
+        "text": "há mồm (口) chờ người đi qua."
+      },
+      {
+        "ref": "result",
+        "text": "Người thợ săn đếm từng bước chân, tính sẵn đường lùi, không ai dám ra khỏi cửa."
+      },
+      {
+        "ref": "result",
+        "text": "Việc tính trước ấy là 虞 (Ngu), cũng là yên vui, là họ Ngu, nước Ngu."
       }
     ]
   },
@@ -25856,6 +25931,31 @@
       {
         "ref": "result",
         "text": "con ấy là 蚕 (Tàm), tức con tằm."
+      }
+    ]
+  },
+  "蛮": {
+    "parts": [
+      "亦",
+      "虫"
+    ],
+    "story": "Thằng bé cũng (亦) bắt sâu trong vườn, nhốt cả bụi sâu bọ (虫) vào hộp gỗ. Nó mang hộp ấy đặt lên mâm khách, cười khành khạch, nói năng cộc lốc. Kiểu người ấy là 蛮 (Man), nghĩa là thô lỗ, ngang ngạnh, cũng là rất, lắm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thằng bé cũng (亦) bắt sâu trong vườn,"
+      },
+      {
+        "ref": "part2",
+        "text": "nhốt cả bụi sâu bọ (虫) vào hộp gỗ."
+      },
+      {
+        "ref": "result",
+        "text": "Nó mang hộp ấy đặt lên mâm khách, cười khành khạch, nói năng cộc lốc."
+      },
+      {
+        "ref": "result",
+        "text": "Kiểu người ấy là 蛮 (Man), nghĩa là thô lỗ, ngang ngạnh, cũng là rất, lắm."
       }
     ]
   },
@@ -26084,6 +26184,31 @@
       }
     ]
   },
+  "袖": {
+    "parts": [
+      "衣",
+      "由"
+    ],
+    "story": "Tấm áo (衣) cũ được cắt lại thành áo mới, ống tay rộng, do (由) bà nội tự may lấy. Mỗi lần ra chợ, cô gái giấu bàn tay vào ống ấy, chỉ thò ra mấy đầu ngón. Ống ấy là 袖 (Tụ), nghĩa là tay áo.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm áo (衣) cũ được cắt lại thành áo mới,"
+      },
+      {
+        "ref": "part2",
+        "text": "ống tay rộng, do (由) bà nội tự may lấy."
+      },
+      {
+        "ref": "result",
+        "text": "Mỗi lần ra chợ, cô gái giấu bàn tay vào ống ấy, chỉ thò ra mấy đầu ngón."
+      },
+      {
+        "ref": "result",
+        "text": "Ống ấy là 袖 (Tụ), nghĩa là tay áo."
+      }
+    ]
+  },
   "被": {
     "parts": [
       "衣",
@@ -26106,6 +26231,31 @@
       {
         "ref": "result",
         "text": "chữ 被 (Bị) nghĩa là áo ngủ, chăn mền, phủ lấp, cũng nói bị, mắc phải."
+      }
+    ]
+  },
+  "裂": {
+    "parts": [
+      "列",
+      "衣"
+    ],
+    "story": "Áo phơi xếp thành hàng (列) trên dây thép, gió giật, vạt áo (衣) vướng cọc rách toạc. Tiếng vải đứt nghe một tiếng soạt, mẹ phải ngồi khâu lại cả buổi chiều. Chữ 裂 (Liệt) nghĩa là xé ra, rách.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Áo phơi xếp thành hàng (列) trên dây thép,"
+      },
+      {
+        "ref": "part2",
+        "text": "gió giật, vạt áo (衣) vướng cọc rách toạc."
+      },
+      {
+        "ref": "result",
+        "text": "Tiếng vải đứt nghe một tiếng soạt, mẹ phải ngồi khâu lại cả buổi chiều."
+      },
+      {
+        "ref": "result",
+        "text": "Chữ 裂 (Liệt) nghĩa là xé ra, rách."
       }
     ]
   },
@@ -26206,6 +26356,31 @@
       {
         "ref": "result",
         "text": "việc thêm vào ấy là 補 (Bổ), cũng là vá, bổ thuốc."
+      }
+    ]
+  },
+  "裸": {
+    "parts": [
+      "衣",
+      "果"
+    ],
+    "story": "Đứa bé cởi áo (衣) vắt lên cành, trèo lên cây hái quả (果) chín mọng. Cả người nó lấm tấm nắng, lộ ra giữa vườn, ai đi qua cũng thấy. Cảnh ấy là 裸 (Loả), nghĩa là lộ ra, hiện ra, cũng là trần truồng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đứa bé cởi áo (衣) vắt lên cành,"
+      },
+      {
+        "ref": "part2",
+        "text": "trèo lên cây hái quả (果) chín mọng."
+      },
+      {
+        "ref": "result",
+        "text": "Cả người nó lấm tấm nắng, lộ ra giữa vườn, ai đi qua cũng thấy."
+      },
+      {
+        "ref": "result",
+        "text": "Cảnh ấy là 裸 (Loả), nghĩa là lộ ra, hiện ra, cũng là trần truồng."
       }
     ]
   },
@@ -26430,6 +26605,31 @@
       }
     ]
   },
+  "訂": {
+    "parts": [
+      "言",
+      "丁"
+    ],
+    "story": "Hai bên ngồi nói (言) với nhau bên bàn gỗ, chàng trai (丁) cầm bút ghi từng điều. Giá cả, ngày giao, tiền đặt trước, ai cũng gật đầu rồi ký tên. Bản ấy là 訂 (Đính), nghĩa là thoả thuận hai bên.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Hai bên ngồi nói (言) với nhau bên bàn gỗ,"
+      },
+      {
+        "ref": "part2",
+        "text": "chàng trai (丁) cầm bút ghi từng điều."
+      },
+      {
+        "ref": "result",
+        "text": "Giá cả, ngày giao, tiền đặt trước, ai cũng gật đầu rồi ký tên."
+      },
+      {
+        "ref": "result",
+        "text": "Bản ấy là 訂 (Đính), nghĩa là thoả thuận hai bên."
+      }
+    ]
+  },
   "訃": {
     "parts": [
       "言",
@@ -26547,6 +26747,31 @@
       }
     ]
   },
+  "訟": {
+    "parts": [
+      "言",
+      "公"
+    ],
+    "story": "Hai nhà đứng giữa sân, lời nói (言) chen nhau, cụ (公) ngồi ghế trên, tay cầm sổ đất. Bên nào cũng đòi phần hơn, tiếng cãi dội ra tận cổng, quan phải mở phiên. Việc ấy là 訟 (Tụng), nghĩa là kiện tụng, tranh cãi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Hai nhà đứng giữa sân, lời nói (言) chen nhau,"
+      },
+      {
+        "ref": "part2",
+        "text": "cụ (公) ngồi ghế trên, tay cầm sổ đất."
+      },
+      {
+        "ref": "result",
+        "text": "Bên nào cũng đòi phần hơn, tiếng cãi dội ra tận cổng, quan phải mở phiên."
+      },
+      {
+        "ref": "result",
+        "text": "Việc ấy là 訟 (Tụng), nghĩa là kiện tụng, tranh cãi."
+      }
+    ]
+  },
   "訪": {
     "parts": [
       "言",
@@ -26643,6 +26868,31 @@
       }
     ]
   },
+  "訴": {
+    "parts": [
+      "言",
+      "斥"
+    ],
+    "story": "Cậu bé kể (言) lại chuyện đêm qua, khi bị cả làng bác bỏ (斥) và đuổi ra cổng. Cậu nói rành rọt từng tiếng, chỉ tay vào kẻ trộm, đòi quan xét cho. Việc kể tội ấy là 訴 (Tố), nghĩa là kể, thuật, cũng là tố giác, mách.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cậu bé kể (言) lại chuyện đêm qua,"
+      },
+      {
+        "ref": "part2",
+        "text": "khi bị cả làng bác bỏ (斥) và đuổi ra cổng."
+      },
+      {
+        "ref": "result",
+        "text": "Cậu nói rành rọt từng tiếng, chỉ tay vào kẻ trộm, đòi quan xét cho."
+      },
+      {
+        "ref": "result",
+        "text": "Việc kể tội ấy là 訴 (Tố), nghĩa là kể, thuật, cũng là tố giác, mách."
+      }
+    ]
+  },
   "診": {
     "parts": [
       "信",
@@ -26718,6 +26968,31 @@
       }
     ]
   },
+  "詔": {
+    "parts": [
+      "言",
+      "召"
+    ],
+    "story": "Lính cầm loa đứng đầu làng, lời (言) vang ra, kêu gọi (召) mọi người về kinh nghe lệnh. Tờ giấy dán trước đình, dấu son đỏ chói, ai đọc cũng phải cúi đầu. Tờ ấy là 詔 (Chiếu), nghĩa là chiếu chỉ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lính cầm loa đứng đầu làng, lời (言) vang ra,"
+      },
+      {
+        "ref": "part2",
+        "text": "kêu gọi (召) mọi người về kinh nghe lệnh."
+      },
+      {
+        "ref": "result",
+        "text": "Tờ giấy dán trước đình, dấu son đỏ chói, ai đọc cũng phải cúi đầu."
+      },
+      {
+        "ref": "result",
+        "text": "Tờ ấy là 詔 (Chiếu), nghĩa là chiếu chỉ."
+      }
+    ]
+  },
   "評": {
     "parts": [
       "言",
@@ -26768,6 +27043,56 @@
       }
     ]
   },
+  "詠": {
+    "parts": [
+      "言",
+      "氷"
+    ],
+    "story": "Thi sĩ đứng giữa sân, cất lời (言) ngâm nga, dưới chân là lớp nước đá (氷) lạnh buốt. Từng câu thơ về mùa đông buông ra, hơi thở tan dần trong giá. Việc ngâm thơ ấy là 詠 (Vịnh), nghĩa là vịnh thơ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thi sĩ đứng giữa sân, cất lời (言) ngâm nga,"
+      },
+      {
+        "ref": "part2",
+        "text": "dưới chân là lớp nước đá (氷) lạnh buốt."
+      },
+      {
+        "ref": "result",
+        "text": "Từng câu thơ về mùa đông buông ra, hơi thở tan dần trong giá."
+      },
+      {
+        "ref": "result",
+        "text": "Việc ngâm thơ ấy là 詠 (Vịnh), nghĩa là vịnh thơ."
+      }
+    ]
+  },
+  "詣": {
+    "parts": [
+      "言",
+      "旨"
+    ],
+    "story": "Người con mang lời (言) dặn của mẹ lên đường, theo đúng ý chỉ (旨) mà bà đã ghi trong thư. Anh đi bộ mấy chục dặm, tới tận cổng chùa mới dừng, quỳ xuống thắp hương. Việc tới tận nơi ấy là 詣 (Nghệ).",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người con mang lời (言) dặn của mẹ lên đường,"
+      },
+      {
+        "ref": "part2",
+        "text": "theo đúng ý chỉ (旨) mà bà đã ghi trong thư."
+      },
+      {
+        "ref": "result",
+        "text": "Anh đi bộ mấy chục dặm, tới tận cổng chùa mới dừng, quỳ xuống thắp hương."
+      },
+      {
+        "ref": "result",
+        "text": "Việc tới tận nơi ấy là 詣 (Nghệ)."
+      }
+    ]
+  },
   "試": {
     "parts": [
       "言",
@@ -26811,6 +27136,31 @@
       {
         "ref": "result",
         "text": "chữ 詩 (Thi) nghĩa là thơ."
+      }
+    ]
+  },
+  "詮": {
+    "parts": [
+      "言",
+      "全"
+    ],
+    "story": "Thầy giáo cầm phấn, lời (言) giảng chậm rãi, bóc toàn bộ (全) bài toán ra từng bước. Chỗ nào học trò chưa hiểu, thầy nói lại, vẽ cả hình ra bảng cho rõ. Cách giảng ấy là 詮 (Thuyên), nghĩa là giải thích kỹ càng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thầy giáo cầm phấn, lời (言) giảng chậm rãi,"
+      },
+      {
+        "ref": "part2",
+        "text": "bóc toàn bộ (全) bài toán ra từng bước."
+      },
+      {
+        "ref": "result",
+        "text": "Chỗ nào học trò chưa hiểu, thầy nói lại, vẽ cả hình ra bảng cho rõ."
+      },
+      {
+        "ref": "result",
+        "text": "Cách giảng ấy là 詮 (Thuyên), nghĩa là giải thích kỹ càng."
       }
     ]
   },
@@ -26878,6 +27228,31 @@
       {
         "ref": "result",
         "text": "lời ấy là 詳 (Tường), nghĩa là rõ ràng, tường tận."
+      }
+    ]
+  },
+  "誓": {
+    "parts": [
+      "折",
+      "言"
+    ],
+    "story": "Hai người bẻ gãy (折) một cành tre làm dấu, rồi nói (言) lời hứa trước bàn thờ. Họ cắm cành gãy xuống đất, mỗi người giữ một nửa, hẹn ngày quay lại. Lời ấy là 誓 (Thệ), nghĩa là thề, hứa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Hai người bẻ gãy (折) một cành tre làm dấu,"
+      },
+      {
+        "ref": "part2",
+        "text": "rồi nói (言) lời hứa trước bàn thờ."
+      },
+      {
+        "ref": "result",
+        "text": "Họ cắm cành gãy xuống đất, mỗi người giữ một nửa, hẹn ngày quay lại."
+      },
+      {
+        "ref": "result",
+        "text": "Lời ấy là 誓 (Thệ), nghĩa là thề, hứa."
       }
     ]
   },
@@ -27003,6 +27378,31 @@
       {
         "ref": "result",
         "text": "họ bàn bạc tới khi trăng lên, chữ 談 (Đàm) nghĩa là bàn bạc."
+      }
+    ]
+  },
+  "請": {
+    "parts": [
+      "言",
+      "月"
+    ],
+    "story": "Chủ nhà đứng trước cổng, nói (言) một câu, dưới ánh trăng (月) tròn vành vạnh trên mái. Khách theo chủ vào sân, chén trà nóng đặt sẵn, tiếng cười kéo tới khuya. Lời ấy là 請 (Thỉnh), nghĩa là mời mọc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chủ nhà đứng trước cổng, nói (言) một câu,"
+      },
+      {
+        "ref": "part2",
+        "text": "dưới ánh trăng (月) tròn vành vạnh trên mái."
+      },
+      {
+        "ref": "result",
+        "text": "Khách theo chủ vào sân, chén trà nóng đặt sẵn, tiếng cười kéo tới khuya."
+      },
+      {
+        "ref": "result",
+        "text": "Lời ấy là 請 (Thỉnh), nghĩa là mời mọc."
       }
     ]
   },
