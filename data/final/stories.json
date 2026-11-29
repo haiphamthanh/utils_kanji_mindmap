@@ -199,6 +199,31 @@
       }
     ]
   },
+  "丗": {
+    "parts": [
+      "卅",
+      "廿"
+    ],
+    "story": "Ông kể chuyện ba mươi (卅) năm trước, bố tiếp lời bằng hai mươi (廿) năm sau đó. Ba thế hệ ngồi quanh bếp, chuyện nối tiếp nhau, còn chỗ quen biết cũ thì ai cũng nhớ. Mạch ấy là 丗 (Thế), nghĩa là đời, trên đời, cũng là nối đời nhau.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ông kể chuyện ba mươi (卅) năm trước,"
+      },
+      {
+        "ref": "part2",
+        "text": "bố tiếp lời bằng hai mươi (廿) năm sau đó."
+      },
+      {
+        "ref": "result",
+        "text": "Ba thế hệ ngồi quanh bếp, chuyện nối tiếp nhau, còn chỗ quen biết cũ thì ai cũng nhớ."
+      },
+      {
+        "ref": "result",
+        "text": "Mạch ấy là 丗 (Thế), nghĩa là đời, trên đời, cũng là nối đời nhau."
+      }
+    ]
+  },
   "丘": {
     "parts": [
       "斤",
@@ -1644,6 +1669,31 @@
       {
         "ref": "result",
         "text": "rồi cưa đục cả ngày để làm ra cái bàn; chữ 作 (Tác) nghĩa là làm, tạo nên."
+      }
+    ]
+  },
+  "佰": {
+    "parts": [
+      "人",
+      "白"
+    ],
+    "story": "Một người (人) tóc đã bạc, ngồi trước sân đếm từng bao thóc trắng (白). Đếm mãi, ông bảo đủ một trăm bao, không thiếu bao nào. Con số ấy viết là 佰 (Bách), nghĩa là trăm, 100, cũng chỉ rất nhiều.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một người (人) tóc đã bạc,"
+      },
+      {
+        "ref": "part2",
+        "text": "ngồi trước sân đếm từng bao thóc trắng (白)."
+      },
+      {
+        "ref": "result",
+        "text": "Đếm mãi, ông bảo đủ một trăm bao, không thiếu bao nào."
+      },
+      {
+        "ref": "result",
+        "text": "Con số ấy viết là 佰 (Bách), nghĩa là trăm, 100, cũng chỉ rất nhiều."
       }
     ]
   },
@@ -5694,6 +5744,31 @@
       }
     ]
   },
+  "呑": {
+    "parts": [
+      "失",
+      "口"
+    ],
+    "story": "Con cá lỡ (失) há miệng đớp mồi, cái miệng (口) ấy nuốt luôn cả lưỡi câu. Nó trôi đi, mồm vẫn ngậm chặt, đàn cá nhỏ sợ tán loạn. Nuốt trọn như thế là 呑 (Thôn), nghĩa là nuốt, cũng là tiêu diệt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con cá lỡ (失) há miệng đớp mồi,"
+      },
+      {
+        "ref": "part2",
+        "text": "cái miệng (口) ấy nuốt luôn cả lưỡi câu."
+      },
+      {
+        "ref": "result",
+        "text": "Nó trôi đi, mồm vẫn ngậm chặt, đàn cá nhỏ sợ tán loạn."
+      },
+      {
+        "ref": "result",
+        "text": "Nuốt trọn như thế là 呑 (Thôn), nghĩa là nuốt, cũng là tiêu diệt."
+      }
+    ]
+  },
   "呪": {
     "parts": [
       "口",
@@ -5800,6 +5875,31 @@
       {
         "ref": "result",
         "text": "rộn ràng bên mâm cơm; chữ 和 (Hoà) nghĩa là cùng, và, hoà theo."
+      }
+    ]
+  },
+  "咸": {
+    "parts": [
+      "戌",
+      "口"
+    ],
+    "story": "Trời đã sang giờ Tuất (戌), cả nhà quây mâm, ai cũng mở miệng (口) nếm thử bát canh. Vị mặn vừa phải, mọi người đều gật gù, không ai chê. Bát canh ấy là 咸 (Hàm), nghĩa là mặn, vị mặn, cũng có nghĩa là đều.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trời đã sang giờ Tuất (戌), cả nhà quây mâm,"
+      },
+      {
+        "ref": "part2",
+        "text": "ai cũng mở miệng (口) nếm thử bát canh."
+      },
+      {
+        "ref": "result",
+        "text": "Vị mặn vừa phải, mọi người đều gật gù, không ai chê."
+      },
+      {
+        "ref": "result",
+        "text": "Bát canh ấy là 咸 (Hàm), nghĩa là mặn, vị mặn, cũng có nghĩa là đều."
       }
     ]
   },
@@ -14774,6 +14874,31 @@
       {
         "ref": "result",
         "text": "ông kể chuyện của những ngày rất cũ; chữ 昔 (Tích) nghĩa là xưa, cũ, trước kia."
+      }
+    ]
+  },
+  "昜": {
+    "parts": [
+      "易",
+      "一"
+    ],
+    "story": "Đổi (易) chỗ đứng là thấy cảnh khác ngay, chỉ một (一) bước ra sân, nắng đã tràn. Nắng lên tới đỉnh, bóng người co lại dưới chân. Vầng sáng ấy là 昜 (Dương), nghĩa là mặt trời, cũng là dương.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đổi (易) chỗ đứng là thấy cảnh khác ngay,"
+      },
+      {
+        "ref": "part2",
+        "text": "chỉ một (一) bước ra sân, nắng đã tràn."
+      },
+      {
+        "ref": "result",
+        "text": "Nắng lên tới đỉnh, bóng người co lại dưới chân."
+      },
+      {
+        "ref": "result",
+        "text": "Vầng sáng ấy là 昜 (Dương), nghĩa là mặt trời, cũng là dương."
       }
     ]
   },
@@ -25792,6 +25917,31 @@
       }
     ]
   },
+  "苟": {
+    "parts": [
+      "若",
+      "勹"
+    ],
+    "story": "Nếu (若) chỉ buộc túm sợi dây cho xong, cái bao (勹) sẽ bung, hàng rơi đầy ngõ. Quán vẫn bán, khách nhặt hàng dưới đất mà cười. Làm việc kiểu ấy là 苟 (Cẩu), nghĩa là ẩu, tuỳ tiện.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nếu (若) chỉ buộc túm sợi dây cho xong,"
+      },
+      {
+        "ref": "part2",
+        "text": "cái bao (勹) sẽ bung, hàng rơi đầy ngõ."
+      },
+      {
+        "ref": "result",
+        "text": "Quán vẫn bán, khách nhặt hàng dưới đất mà cười."
+      },
+      {
+        "ref": "result",
+        "text": "Làm việc kiểu ấy là 苟 (Cẩu), nghĩa là ẩu, tuỳ tiện."
+      }
+    ]
+  },
   "若": {
     "parts": [
       "艸",
@@ -30162,6 +30312,31 @@
       }
     ]
   },
+  "酋": {
+    "parts": [
+      "八",
+      "酉"
+    ],
+    "story": "Tám (八) vò rượu xếp thẳng hàng bên bếp, đến giờ Dậu (酉), ông quan coi rượu đi kiểm. Mở nắp, ông nếm từng vò, vò nào cũng thơm nồng, đủ tuổi. Người giữ việc ấy là 酋 (Tù), nghĩa là chức quan coi về việc rượu, cũng gọi là ông tướng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tám (八) vò rượu xếp thẳng hàng bên bếp,"
+      },
+      {
+        "ref": "part2",
+        "text": "đến giờ Dậu (酉), ông quan coi rượu đi kiểm."
+      },
+      {
+        "ref": "result",
+        "text": "Mở nắp, ông nếm từng vò, vò nào cũng thơm nồng, đủ tuổi."
+      },
+      {
+        "ref": "result",
+        "text": "Người giữ việc ấy là 酋 (Tù), nghĩa là chức quan coi về việc rượu, cũng gọi là ông tướng."
+      }
+    ]
+  },
   "配": {
     "parts": [
       "酉",
@@ -31289,6 +31464,31 @@
       {
         "ref": "result",
         "text": "chữ 降 (Hàng) nghĩa là sa xuống, rớt xuống, cũng là hàng phục, đầu hàng."
+      }
+    ]
+  },
+  "陏": {
+    "parts": [
+      "阜",
+      "月"
+    ],
+    "story": "Gò đất (阜) sau làng được đắp cao, dưới trăng (月) họ trồng một giống dưa. Quả chín, ruột vàng ươm, ăn giòn mà thơm hơn dưa hấu. Người đời gọi quả ấy là 陏 (Tuỳ), nghĩa là một loại quả giống như dưa, cũng để chỉ đời nhà Tuỳ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Gò đất (阜) sau làng được đắp cao,"
+      },
+      {
+        "ref": "part2",
+        "text": "dưới trăng (月) họ trồng một giống dưa."
+      },
+      {
+        "ref": "result",
+        "text": "Quả chín, ruột vàng ươm, ăn giòn mà thơm hơn dưa hấu."
+      },
+      {
+        "ref": "result",
+        "text": "Người đời gọi quả ấy là 陏 (Tuỳ), nghĩa là một loại quả giống như dưa, cũng để chỉ đời nhà Tuỳ."
       }
     ]
   },
