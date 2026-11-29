@@ -149,6 +149,56 @@
       }
     ]
   },
+  "且": {
+    "parts": [
+      "月",
+      "一"
+    ],
+    "story": "Dưới ánh trăng (月) treo trên mái rạ, một (一) người ngồi đợi bên chõng tre, trà nguội mà ông vẫn cứ rót thêm, vừa uống vừa nghe dế; thế ngồi ấy là 且 (Thả), nghĩa là vừa, cứ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dưới ánh trăng (月) treo trên mái rạ,"
+      },
+      {
+        "ref": "part2",
+        "text": "một (一) người ngồi đợi bên chõng tre,"
+      },
+      {
+        "ref": "result",
+        "text": "trà nguội mà ông vẫn cứ rót thêm, vừa uống vừa nghe dế;"
+      },
+      {
+        "ref": "result",
+        "text": "thế ngồi ấy là 且 (Thả), nghĩa là vừa, cứ."
+      }
+    ]
+  },
+  "丘": {
+    "parts": [
+      "斤",
+      "一"
+    ],
+    "story": "Người thợ vác cái rìu (斤) qua bờ ruộng, chỉ một (一) nhát đã đắp thành đống đất cao, mấy hôm sau cỏ mọc xanh, trẻ chăn trâu ngồi chơi trên đỉnh; đống đất ấy là 丘 (Khâu), nghĩa là gò, đống, cũng là thửa ruộng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người thợ vác cái rìu (斤) qua bờ ruộng,"
+      },
+      {
+        "ref": "part2",
+        "text": "chỉ một (一) nhát đã đắp thành đống đất cao,"
+      },
+      {
+        "ref": "result",
+        "text": "mấy hôm sau cỏ mọc xanh, trẻ chăn trâu ngồi chơi trên đỉnh;"
+      },
+      {
+        "ref": "result",
+        "text": "đống đất ấy là 丘 (Khâu), nghĩa là gò, đống, cũng là thửa ruộng."
+      }
+    ]
+  },
   "両": {
     "parts": [
       "一",
@@ -245,6 +295,31 @@
       }
     ]
   },
+  "丹": {
+    "parts": [
+      "冂",
+      "丶"
+    ],
+    "story": "Ngoài đồng (冂) xa, sương đọng trên ngọn cỏ, thầy thuốc chấm nét (丶) son lên tờ giấy, rồi vo tròn mấy viên thuốc, sắc đỏ như máu; màu ấy và viên ấy là 丹 (Đan), nghĩa là đỏ, thuốc viên.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ngoài đồng (冂) xa, sương đọng trên ngọn cỏ,"
+      },
+      {
+        "ref": "part2",
+        "text": "thầy thuốc chấm nét (丶) son lên tờ giấy,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi vo tròn mấy viên thuốc, sắc đỏ như máu;"
+      },
+      {
+        "ref": "result",
+        "text": "màu ấy và viên ấy là 丹 (Đan), nghĩa là đỏ, thuốc viên."
+      }
+    ]
+  },
   "主": {
     "parts": [
       "亠",
@@ -263,6 +338,31 @@
       {
         "ref": "result",
         "text": "ai giữ được nó thì ngồi giữa chiếu, làm người đứng đầu; chữ 主 (Chủ) nghĩa là người đứng đầu."
+      }
+    ]
+  },
+  "乏": {
+    "parts": [
+      "丿",
+      "丶"
+    ],
+    "story": "Một nét phảy (丿) hụt trên trang giấy, thêm dấu chấm (丶) đặt lệch bên dưới, bức chữ khuyết mất một góc, nhìn mãi không ra nghĩa; sự hụt hẫng ấy là 乏 (Phạp), nghĩa là thiếu, không đủ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một nét phảy (丿) hụt trên trang giấy,"
+      },
+      {
+        "ref": "part2",
+        "text": "thêm dấu chấm (丶) đặt lệch bên dưới,"
+      },
+      {
+        "ref": "result",
+        "text": "bức chữ khuyết mất một góc, nhìn mãi không ra nghĩa;"
+      },
+      {
+        "ref": "result",
+        "text": "sự hụt hẫng ấy là 乏 (Phạp), nghĩa là thiếu, không đủ."
       }
     ]
   },
@@ -366,6 +466,31 @@
       }
     ]
   },
+  "亀": {
+    "parts": [
+      "勹",
+      "日"
+    ],
+    "story": "Cái bao (勹) cong cong như mai rùa, phơi mình dưới nắng mặt trời (日) trên cát, bốn chân chậm rãi bò xuống mép nước, để lại vệt dài; con vật ấy là 亀 (Quy), tức con rùa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cái bao (勹) cong cong như mai rùa,"
+      },
+      {
+        "ref": "part2",
+        "text": "phơi mình dưới nắng mặt trời (日) trên cát,"
+      },
+      {
+        "ref": "result",
+        "text": "bốn chân chậm rãi bò xuống mép nước, để lại vệt dài;"
+      },
+      {
+        "ref": "result",
+        "text": "con vật ấy là 亀 (Quy), tức con rùa."
+      }
+    ]
+  },
   "互": {
     "parts": [
       "二",
@@ -413,6 +538,31 @@
       {
         "ref": "result",
         "text": "cái hố vuông ấy là 井 (Tỉnh), tức cái giếng, cũng là tên một ngôi sao."
+      }
+    ]
+  },
+  "亜": {
+    "parts": [
+      "二",
+      "口"
+    ],
+    "story": "Hai (二) vạch kẻ ngang trên tấm bản đồ, cửa (口) biển mở phía đông, tàu buôn ken đặc, người ta xếp vùng đất ấy đứng hàng thứ hai sau châu Âu; tên gọi ấy là 亜 (Á), nghĩa là thứ hai, cũng chỉ châu Á.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Hai (二) vạch kẻ ngang trên tấm bản đồ,"
+      },
+      {
+        "ref": "part2",
+        "text": "cửa (口) biển mở phía đông, tàu buôn ken đặc,"
+      },
+      {
+        "ref": "result",
+        "text": "người ta xếp vùng đất ấy đứng hàng thứ hai sau châu Âu;"
+      },
+      {
+        "ref": "result",
+        "text": "tên gọi ấy là 亜 (Á), nghĩa là thứ hai, cũng chỉ châu Á."
       }
     ]
   },
@@ -629,6 +779,31 @@
       }
     ]
   },
+  "仙": {
+    "parts": [
+      "人",
+      "山"
+    ],
+    "story": "Người (人) ẩn cư lên tận đỉnh núi, ngồi trên núi (山) cao, quên cả năm tháng, tóc bạc mà da vẫn hồng, chim hạc đậu bên vai; bậc ấy là 仙 (Tiên), tức tiên, người đã tu luyện; chữ này cũng chỉ đồng xu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) ẩn cư lên tận đỉnh núi,"
+      },
+      {
+        "ref": "part2",
+        "text": "ngồi trên núi (山) cao, quên cả năm tháng,"
+      },
+      {
+        "ref": "result",
+        "text": "tóc bạc mà da vẫn hồng, chim hạc đậu bên vai;"
+      },
+      {
+        "ref": "result",
+        "text": "bậc ấy là 仙 (Tiên), tức tiên, người đã tu luyện; chữ này cũng chỉ đồng xu."
+      }
+    ]
+  },
   "代": {
     "parts": [
       "人",
@@ -697,6 +872,31 @@
       {
         "ref": "result",
         "text": "chữ 以 (Dĩ) nghĩa là dùng, sử dụng, cũng là bởi vì, lý do."
+      }
+    ]
+  },
+  "仰": {
+    "parts": [
+      "人",
+      "卩"
+    ],
+    "story": "Người (人) đứng dưới chân tượng đá, nét khắc cong như bộ tiết (卩) trên tấm bia, ai đi qua cũng ngẩng đầu nhìn lên, lòng kính mến; động tác ấy là 仰 (Ngưỡng), nghĩa là ngẩng lên, kính mến.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) đứng dưới chân tượng đá,"
+      },
+      {
+        "ref": "part2",
+        "text": "nét khắc cong như bộ tiết (卩) trên tấm bia,"
+      },
+      {
+        "ref": "result",
+        "text": "ai đi qua cũng ngẩng đầu nhìn lên, lòng kính mến;"
+      },
+      {
+        "ref": "result",
+        "text": "động tác ấy là 仰 (Ngưỡng), nghĩa là ngẩng lên, kính mến."
       }
     ]
   },
@@ -772,6 +972,106 @@
       {
         "ref": "result",
         "text": "chữ 任 (Nhâm) nghĩa là gánh vác, đảm nhận, chịu đựng, để mặc cho, chủ nhiệm."
+      }
+    ]
+  },
+  "企": {
+    "parts": [
+      "人",
+      "止"
+    ],
+    "story": "Người (人) đứng trước cổng chợ từ sáng, chân không dừng (止) lại được, cứ nhón lên, mắt dõi theo đoàn xe từ xa, mong ngóng người nhà; tư thế ấy là 企 (Xí), nghĩa là kiễng chân, mong ngóng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) đứng trước cổng chợ từ sáng,"
+      },
+      {
+        "ref": "part2",
+        "text": "chân không dừng (止) lại được, cứ nhón lên,"
+      },
+      {
+        "ref": "result",
+        "text": "mắt dõi theo đoàn xe từ xa, mong ngóng người nhà;"
+      },
+      {
+        "ref": "result",
+        "text": "tư thế ấy là 企 (Xí), nghĩa là kiễng chân, mong ngóng."
+      }
+    ]
+  },
+  "伎": {
+    "parts": [
+      "人",
+      "支"
+    ],
+    "story": "Người (人) thợ múa rối đứng sau rèm, chủ gánh hát chi (支) cây gậy và sợi chỉ, mười ngón tay thoăn thoắt, con rối cúi chào khán giả; cái tài ấy là 伎 (Kĩ), nghĩa là tài, khéo.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) thợ múa rối đứng sau rèm,"
+      },
+      {
+        "ref": "part2",
+        "text": "chủ gánh hát chi (支) cây gậy và sợi chỉ,"
+      },
+      {
+        "ref": "result",
+        "text": "mười ngón tay thoăn thoắt, con rối cúi chào khán giả;"
+      },
+      {
+        "ref": "result",
+        "text": "cái tài ấy là 伎 (Kĩ), nghĩa là tài, khéo."
+      }
+    ]
+  },
+  "伏": {
+    "parts": [
+      "人",
+      "犬"
+    ],
+    "story": "Người (人) nằm rạp xuống bụi cỏ, con chó (犬) cũng cúi đầu nằm im bên cạnh, cả hai nín thở chờ tiếng chân đi qua rồi mới nhỏm dậy; thế nằm ấy là 伏 (Phục), nghĩa là áp mặt vào, ẩn nấp, bái phục.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) nằm rạp xuống bụi cỏ,"
+      },
+      {
+        "ref": "part2",
+        "text": "con chó (犬) cũng cúi đầu nằm im bên cạnh,"
+      },
+      {
+        "ref": "result",
+        "text": "cả hai nín thở chờ tiếng chân đi qua rồi mới nhỏm dậy;"
+      },
+      {
+        "ref": "result",
+        "text": "thế nằm ấy là 伏 (Phục), nghĩa là áp mặt vào, ẩn nấp, bái phục."
+      }
+    ]
+  },
+  "伐": {
+    "parts": [
+      "人",
+      "戈"
+    ],
+    "story": "Người (人) lính bước vào rừng sâu, vung cây mác (戈) chặt từng gốc cây già, thân gỗ đổ rầm, mở đường cho đoàn quân đi qua; việc ấy là 伐 (Phạt), nghĩa là chinh phạt, chặt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) lính bước vào rừng sâu,"
+      },
+      {
+        "ref": "part2",
+        "text": "vung cây mác (戈) chặt từng gốc cây già,"
+      },
+      {
+        "ref": "result",
+        "text": "thân gỗ đổ rầm, mở đường cho đoàn quân đi qua;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là 伐 (Phạt), nghĩa là chinh phạt, chặt."
       }
     ]
   },
@@ -14105,6 +14405,56 @@
       }
     ]
   },
+  "視": {
+    "parts": [
+      "示",
+      "見"
+    ],
+    "story": "Bàn thờ thần đất (示) khói hương còn vương, ông đồ cúi sát, đôi mắt thấy (見) từng nét mờ, nheo mắt nhìn mãi mới đọc ra lời khấn; động tác ấy là 視 (Thị), nghĩa là nhìn kỹ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bàn thờ thần đất (示) khói hương còn vương,"
+      },
+      {
+        "ref": "part2",
+        "text": "ông đồ cúi sát, đôi mắt thấy (見) từng nét mờ,"
+      },
+      {
+        "ref": "result",
+        "text": "nheo mắt nhìn mãi mới đọc ra lời khấn;"
+      },
+      {
+        "ref": "result",
+        "text": "động tác ấy là 視 (Thị), nghĩa là nhìn kỹ."
+      }
+    ]
+  },
+  "覧": {
+    "parts": [
+      "臣",
+      "見"
+    ],
+    "story": "Vị quan bề tôi (臣) đứng chắp tay sau rèm, dâng sổ lên vua, mắt thấy (見) từng dòng chữ, vua mở ra xem hết một lượt rồi gật đầu khen; việc ấy là 覧 (Lãm), nghĩa là xem, ngắm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Vị quan bề tôi (臣) đứng chắp tay sau rèm,"
+      },
+      {
+        "ref": "part2",
+        "text": "dâng sổ lên vua, mắt thấy (見) từng dòng chữ,"
+      },
+      {
+        "ref": "result",
+        "text": "vua mở ra xem hết một lượt rồi gật đầu khen;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là 覧 (Lãm), nghĩa là xem, ngắm."
+      }
+    ]
+  },
   "観": {
     "parts": [
       "隹",
@@ -14173,6 +14523,31 @@
       {
         "ref": "result",
         "text": "chữ 計 (Kế) nghĩa là mưu kế, kế sách."
+      }
+    ]
+  },
+  "討": {
+    "parts": [
+      "言",
+      "寸"
+    ],
+    "story": "Lời nói (言) của lý trưởng vang giữa sân đình, ông giơ tấc (寸) thước, đọc tên kẻ trộm, rồi sai lính đánh và đòi lại số gạo đã mất; việc ấy là 討 (Thảo), nghĩa là đánh, trừng phạt người có tội.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lời nói (言) của lý trưởng vang giữa sân đình,"
+      },
+      {
+        "ref": "part2",
+        "text": "ông giơ tấc (寸) thước, đọc tên kẻ trộm,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi sai lính đánh và đòi lại số gạo đã mất;"
+      },
+      {
+        "ref": "result",
+        "text": "việc ấy là 討 (Thảo), nghĩa là đánh, trừng phạt người có tội."
       }
     ]
   },
@@ -15638,6 +16013,31 @@
       {
         "ref": "result",
         "text": "vùng đất ngoài thành ấy là 郊 (Giao), tức ngoại thành, ngoại ô."
+      }
+    ]
+  },
+  "郷": {
+    "parts": [
+      "彡",
+      "郎"
+    ],
+    "story": "Lông dài (彡) buông trên vai người lữ khách, chàng trai (郎) đầu làng đón khách trở về, đường đất dẫn qua luỹ tre, tiếng gà trưa vọng lại; nơi ấy là 郷 (Hương), tức làng, thôn quê, quê hương.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lông dài (彡) buông trên vai người lữ khách,"
+      },
+      {
+        "ref": "part2",
+        "text": "chàng trai (郎) đầu làng đón khách trở về,"
+      },
+      {
+        "ref": "result",
+        "text": "đường đất dẫn qua luỹ tre, tiếng gà trưa vọng lại;"
+      },
+      {
+        "ref": "result",
+        "text": "nơi ấy là 郷 (Hương), tức làng, thôn quê, quê hương."
       }
     ]
   },
