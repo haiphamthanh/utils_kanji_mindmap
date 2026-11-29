@@ -199,6 +199,31 @@
       }
     ]
   },
+  "丙": {
+    "parts": [
+      "一",
+      "内"
+    ],
+    "story": "Một (一) vạch kẻ ngang trên phiến đá, người xưa khắc thêm nét vào bên trong (内), đếm từ Giáp, Ất tới lượt thứ ba; chữ ấy là 丙 (Bính), ngôi thứ ba của hàng Can.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một (一) vạch kẻ ngang trên phiến đá,"
+      },
+      {
+        "ref": "part2",
+        "text": "người xưa khắc thêm nét vào bên trong (内),"
+      },
+      {
+        "ref": "result",
+        "text": "đếm từ Giáp, Ất tới lượt thứ ba;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ ấy là 丙 (Bính), ngôi thứ ba của hàng Can."
+      }
+    ]
+  },
   "両": {
     "parts": [
       "一",
@@ -270,6 +295,31 @@
       }
     ]
   },
+  "串": {
+    "parts": [
+      "口",
+      "丨"
+    ],
+    "story": "Bánh tròn như miệng (口) chén, xâu vào que thẳng (丨), năm chiếc một xiên, treo trước hiên cho khô, ai đi qua cũng thấy một dãy dài; cách xâu suốt ấy là 串 (Xuyến), nghĩa là suốt, xâu, chuỗi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bánh tròn như miệng (口) chén,"
+      },
+      {
+        "ref": "part2",
+        "text": "xâu vào que thẳng (丨), năm chiếc một xiên,"
+      },
+      {
+        "ref": "result",
+        "text": "treo trước hiên cho khô, ai đi qua cũng thấy một dãy dài;"
+      },
+      {
+        "ref": "result",
+        "text": "cách xâu suốt ấy là 串 (Xuyến), nghĩa là suốt, xâu, chuỗi."
+      }
+    ]
+  },
   "丸": {
     "parts": [
       "九",
@@ -338,6 +388,31 @@
       {
         "ref": "result",
         "text": "ai giữ được nó thì ngồi giữa chiếu, làm người đứng đầu; chữ 主 (Chủ) nghĩa là người đứng đầu."
+      }
+    ]
+  },
+  "丼": {
+    "parts": [
+      "井",
+      "丶"
+    ],
+    "story": "Bên miệng giếng (井) đá rêu phủ, người nông dân chấm (丶) một dấu lên thành, rồi thả gàu xuống, tiếng tõm vọng lên từ đáy sâu; tiếng ấy là 丼 (Tỉnh), tiếng đồ vật quăng xuống giếng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bên miệng giếng (井) đá rêu phủ,"
+      },
+      {
+        "ref": "part2",
+        "text": "người nông dân chấm (丶) một dấu lên thành,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi thả gàu xuống, tiếng tõm vọng lên từ đáy sâu;"
+      },
+      {
+        "ref": "result",
+        "text": "tiếng ấy là 丼 (Tỉnh), tiếng đồ vật quăng xuống giếng."
       }
     ]
   },
@@ -1218,6 +1293,31 @@
       {
         "ref": "result",
         "text": "tiếng gọi ấy là 伯 (Bá), tức bác ruột, anh của bố, cũng là tước Bá."
+      }
+    ]
+  },
+  "伴": {
+    "parts": [
+      "仁",
+      "十"
+    ],
+    "story": "Một người có lòng thương người (仁), đứng ra gánh giúp mười (十) bao gạo, đường xa, vai đỏ ửng, nhưng không ai bị bỏ lại; những người đi cùng như thế là 伴 (Bạn), tức bạn bè, người đồng sự.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một người có lòng thương người (仁),"
+      },
+      {
+        "ref": "part2",
+        "text": "đứng ra gánh giúp mười (十) bao gạo,"
+      },
+      {
+        "ref": "result",
+        "text": "đường xa, vai đỏ ửng, nhưng không ai bị bỏ lại;"
+      },
+      {
+        "ref": "result",
+        "text": "những người đi cùng như thế là 伴 (Bạn), tức bạn bè, người đồng sự."
       }
     ]
   },
@@ -17666,6 +17766,27 @@
       }
     ]
   },
+  "秘": {
+    "parts": [
+      "秀",
+      "心"
+    ],
+    "story": "Hoa (秀) nở kín trong góc vườn, chỉ lòng (心) người trồng biết đêm nó nở. Điều giữ kín trong tim ấy gọi là 秘 (Bí), nghĩa là bí mật, cũng là thần.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Hoa (秀) nở kín trong góc vườn,"
+      },
+      {
+        "ref": "part2",
+        "text": "chỉ lòng (心) người trồng biết đêm nó nở."
+      },
+      {
+        "ref": "result",
+        "text": "Điều giữ kín trong tim ấy gọi là 秘 (Bí), nghĩa là bí mật, cũng là thần."
+      }
+    ]
+  },
   "称": {
     "parts": [
       "秀",
@@ -18383,6 +18504,31 @@
       }
     ]
   },
+  "糖": {
+    "parts": [
+      "米",
+      "唐"
+    ],
+    "story": "Gạo (米) nếp ngâm mềm, nấu thành chè, cách làm học từ đời nhà Đường (唐), nước sánh vàng, ngọt lịm đầu lưỡi; món ấy là 糖 (Đường), tức đường ăn, chất ngọt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Gạo (米) nếp ngâm mềm, nấu thành chè,"
+      },
+      {
+        "ref": "part2",
+        "text": "cách làm học từ đời nhà Đường (唐),"
+      },
+      {
+        "ref": "result",
+        "text": "nước sánh vàng, ngọt lịm đầu lưỡi;"
+      },
+      {
+        "ref": "result",
+        "text": "món ấy là 糖 (Đường), tức đường ăn, chất ngọt."
+      }
+    ]
+  },
   "系": {
     "parts": [
       "丿",
@@ -18505,6 +18651,31 @@
       {
         "ref": "result",
         "text": "những đường ấy là 紋 (Văn), nghĩa là đường, vết, vằn, cũng là nếp nhăn."
+      }
+    ]
+  },
+  "納": {
+    "parts": [
+      "糸",
+      "内"
+    ],
+    "story": "Sợi chỉ (糸) buộc miệng bao gạo, thu thuế kéo bao vào tận bên trong (内). Cửa kho đóng sập, bao thóc nằm im trong bóng tối; chữ 納 (Nạp) nghĩa là thu vào, giao nộp.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sợi chỉ (糸) buộc miệng bao gạo,"
+      },
+      {
+        "ref": "part2",
+        "text": "thu thuế kéo bao vào tận bên trong (内)."
+      },
+      {
+        "ref": "result",
+        "text": "Cửa kho đóng sập, bao thóc nằm im trong bóng tối;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 納 (Nạp) nghĩa là thu vào, giao nộp."
       }
     ]
   },
@@ -19001,6 +19172,31 @@
       {
         "ref": "result",
         "text": "cuộn dây ấy là 縄 (Thằng), tức dây thừng."
+      }
+    ]
+  },
+  "縦": {
+    "parts": [
+      "糸",
+      "従"
+    ],
+    "story": "Sợi dây (糸) thả lỏng, con diều đi theo (従) chiều gió, vọt lên cao, người cầm dây buông thêm, mặc nó lượn; chữ 縦 (Túng) nghĩa là thả ra, tung lên, nuông chiều, cũng là chiều dọc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sợi dây (糸) thả lỏng,"
+      },
+      {
+        "ref": "part2",
+        "text": "con diều đi theo (従) chiều gió, vọt lên cao,"
+      },
+      {
+        "ref": "result",
+        "text": "người cầm dây buông thêm, mặc nó lượn;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 縦 (Túng) nghĩa là thả ra, tung lên, nuông chiều, cũng là chiều dọc."
       }
     ]
   },
@@ -19693,6 +19889,31 @@
       {
         "ref": "result",
         "text": "gật đầu như thế là được, là đồng ý, chữ 肯 (Khẳng)."
+      }
+    ]
+  },
+  "肺": {
+    "parts": [
+      "肉",
+      "市"
+    ],
+    "story": "Miếng thịt (肉) tươi bày trên sạp gỗ, chợ (市) sáng sớm, người bán thở khói trắng, ngực phập phồng theo từng hơi thở; chữ 肺 (Phế) nghĩa là lá phổi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Miếng thịt (肉) tươi bày trên sạp gỗ,"
+      },
+      {
+        "ref": "part2",
+        "text": "chợ (市) sáng sớm, người bán thở khói trắng,"
+      },
+      {
+        "ref": "result",
+        "text": "ngực phập phồng theo từng hơi thở;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 肺 (Phế) nghĩa là lá phổi."
       }
     ]
   },
@@ -20805,6 +21026,31 @@
       }
     ]
   },
+  "蚕": {
+    "parts": [
+      "天",
+      "虫"
+    ],
+    "story": "Dưới gầm trời (天) ấm, đám sâu bọ (虫) nhả tơ trắng quấn mình, ăn lá dâu non tới rỗ, người làng ngồi quay tơ; con ấy là 蚕 (Tàm), tức con tằm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dưới gầm trời (天) ấm,"
+      },
+      {
+        "ref": "part2",
+        "text": "đám sâu bọ (虫) nhả tơ trắng quấn mình,"
+      },
+      {
+        "ref": "result",
+        "text": "ăn lá dâu non tới rỗ, người làng ngồi quay tơ;"
+      },
+      {
+        "ref": "result",
+        "text": "con ấy là 蚕 (Tàm), tức con tằm."
+      }
+    ]
+  },
   "融": {
     "parts": [
       "鬲",
@@ -21564,6 +21810,31 @@
       }
     ]
   },
+  "訳": {
+    "parts": [
+      "言",
+      "尺"
+    ],
+    "story": "Lời nói (言) lạ của người khách, ông đồ lấy thước (尺) gõ nhịp lên bàn, đo từng câu rồi đổi sang tiếng Việt; việc đổi ấy là 訳 (Dịch), tức thông dịch từ tiếng nước ngoài.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lời nói (言) lạ của người khách,"
+      },
+      {
+        "ref": "part2",
+        "text": "ông đồ lấy thước (尺) gõ nhịp lên bàn,"
+      },
+      {
+        "ref": "result",
+        "text": "đo từng câu rồi đổi sang tiếng Việt;"
+      },
+      {
+        "ref": "result",
+        "text": "việc đổi ấy là 訳 (Dịch), tức thông dịch từ tiếng nước ngoài."
+      }
+    ]
+  },
   "診": {
     "parts": [
       "信",
@@ -21799,6 +22070,31 @@
       {
         "ref": "result",
         "text": "lời ấy là 詳 (Tường), nghĩa là rõ ràng, tường tận."
+      }
+    ]
+  },
+  "誠": {
+    "parts": [
+      "言",
+      "成"
+    ],
+    "story": "Lời nói (言) hứa trả nợ, anh giữ đúng, làm xong (成) trước buổi chợ, đem tiền tới tận nhà, cả xóm tin anh; chữ 誠 (Thành) nghĩa là thật thà, thành thật.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lời nói (言) hứa trả nợ,"
+      },
+      {
+        "ref": "part2",
+        "text": "anh giữ đúng, làm xong (成) trước buổi chợ,"
+      },
+      {
+        "ref": "result",
+        "text": "đem tiền tới tận nhà, cả xóm tin anh;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 誠 (Thành) nghĩa là thật thà, thành thật."
       }
     ]
   },
@@ -22370,6 +22666,31 @@
       {
         "ref": "result",
         "text": "việc ấy là 賀 (Hạ), nghĩa là đưa đồ mừng, chúc tụng."
+      }
+    ]
+  },
+  "賃": {
+    "parts": [
+      "債",
+      "壬"
+    ],
+    "story": "Món nợ (債) chồng chất, dòng tên Nhâm (壬) đứng đầu sổ, anh nhận việc nặng nhất, tháng nào cũng đủ công; việc đổi sức lấy đồng lương ấy là 賃 (Nhẫm), nghĩa là làm thuê, thuê mướn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Món nợ (債) chồng chất,"
+      },
+      {
+        "ref": "part2",
+        "text": "dòng tên Nhâm (壬) đứng đầu sổ,"
+      },
+      {
+        "ref": "result",
+        "text": "anh nhận việc nặng nhất, tháng nào cũng đủ công;"
+      },
+      {
+        "ref": "result",
+        "text": "việc đổi sức lấy đồng lương ấy là 賃 (Nhẫm), nghĩa là làm thuê, thuê mướn."
       }
     ]
   },
@@ -23483,6 +23804,31 @@
       }
     ]
   },
+  "遺": {
+    "parts": [
+      "貴",
+      "辵"
+    ],
+    "story": "Chiếc nhẫn quý (貴) tuột khỏi tay, khi chạy (辵) qua cầu, rơi xuống đám cỏ, tìm mãi không thấy, chỉ còn vết cỏ rạp; đồ quý bị mất như thế gọi là 遺 (Di), nghĩa là mất, thất lạc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chiếc nhẫn quý (貴) tuột khỏi tay,"
+      },
+      {
+        "ref": "part2",
+        "text": "khi chạy (辵) qua cầu, rơi xuống đám cỏ,"
+      },
+      {
+        "ref": "result",
+        "text": "tìm mãi không thấy, chỉ còn vết cỏ rạp;"
+      },
+      {
+        "ref": "result",
+        "text": "đồ quý bị mất như thế gọi là 遺 (Di), nghĩa là mất, thất lạc."
+      }
+    ]
+  },
   "避": {
     "parts": [
       "辛",
@@ -24071,6 +24417,31 @@
       }
     ]
   },
+  "鋼": {
+    "parts": [
+      "金",
+      "岡"
+    ],
+    "story": "Khối kim loại (金) nung đỏ trên lò, quặng ở sườn núi (岡), lửa bắn như sao; búa giáng xuống đe, miếng sắt nguội dần, cứng đến mức dao chém không đứt; ấy là 鋼 (Cương), tức thép.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Khối kim loại (金) nung đỏ trên lò,"
+      },
+      {
+        "ref": "part2",
+        "text": "quặng ở sườn núi (岡), lửa bắn như sao;"
+      },
+      {
+        "ref": "result",
+        "text": "búa giáng xuống đe, miếng sắt nguội dần, cứng đến mức dao chém không đứt;"
+      },
+      {
+        "ref": "result",
+        "text": "ấy là 鋼 (Cương), tức thép."
+      }
+    ]
+  },
   "鍛": {
     "parts": [
       "金",
@@ -24185,6 +24556,31 @@
       {
         "ref": "result",
         "text": "khoảng trống ấy là gian, chữ 間 (Gian) nghĩa là khoảng không gian, kẽ hở."
+      }
+    ]
+  },
+  "閣": {
+    "parts": [
+      "門",
+      "各"
+    ],
+    "story": "Cánh cổng (門) son mở ra, mỗi (各) bậc đá dẫn lên tầng trên, sàn gỗ thơm, chuông gió kêu leng keng, quan ngồi đọc sách; tòa nhà cao ấy là 閣 (Các), tức cái lầu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cánh cổng (門) son mở ra,"
+      },
+      {
+        "ref": "part2",
+        "text": "mỗi (各) bậc đá dẫn lên tầng trên,"
+      },
+      {
+        "ref": "result",
+        "text": "sàn gỗ thơm, chuông gió kêu leng keng, quan ngồi đọc sách;"
+      },
+      {
+        "ref": "result",
+        "text": "tòa nhà cao ấy là 閣 (Các), tức cái lầu."
       }
     ]
   },
