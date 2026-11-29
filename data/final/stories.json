@@ -30450,6 +30450,31 @@
       }
     ]
   },
+  "錯": {
+    "parts": [
+      "金",
+      "昔"
+    ],
+    "story": "Thỏi vàng (金) cất trong hộp gỗ đã lâu, món đồ xưa (昔) ấy được đem ra mài. Mài xong, nó bóng đến mức giống hệt thỏi mới bên cạnh. Ông chủ cầm nhầm, nên 錯 (Thác) nghĩa là hòn đá mài, cũng là lẫn lộn, nhầm lẫn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thỏi vàng (金) cất trong hộp gỗ đã lâu,"
+      },
+      {
+        "ref": "part2",
+        "text": "món đồ xưa (昔) ấy được đem ra mài."
+      },
+      {
+        "ref": "result",
+        "text": "Mài xong, nó bóng đến mức giống hệt thỏi mới bên cạnh."
+      },
+      {
+        "ref": "result",
+        "text": "Ông chủ cầm nhầm, nên 錯 (Thác) nghĩa là hòn đá mài, cũng là lẫn lộn, nhầm lẫn."
+      }
+    ]
+  },
   "鍛": {
     "parts": [
       "金",
@@ -30472,6 +30497,106 @@
       {
         "ref": "result",
         "text": "chữ 鍛 (Đoán) nghĩa là rèn kim loại."
+      }
+    ]
+  },
+  "鍵": {
+    "parts": [
+      "金",
+      "建"
+    ],
+    "story": "Chiếc chìa bằng vàng (金) giắt bên hông, theo đoàn thợ đi xây (建) cổng làng. Cổng dựng xong, chỉ chiếc ấy mở được ổ khoá. Dân làng gọi nó là 鍵 (Kiện), nghĩa là cái chìa khoá.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chiếc chìa bằng vàng (金) giắt bên hông,"
+      },
+      {
+        "ref": "part2",
+        "text": "theo đoàn thợ đi xây (建) cổng làng."
+      },
+      {
+        "ref": "result",
+        "text": "Cổng dựng xong, chỉ chiếc ấy mở được ổ khoá."
+      },
+      {
+        "ref": "result",
+        "text": "Dân làng gọi nó là 鍵 (Kiện), nghĩa là cái chìa khoá."
+      }
+    ]
+  },
+  "鎌": {
+    "parts": [
+      "金",
+      "兼"
+    ],
+    "story": "Lưỡi thép (金) cong như vành trăng non, một tay kiêm (兼) hai việc gặt lúa và cắt cỏ. Bác nông dân vung nhẹ, cả vạt lúa nghiêng rạp. Người ta viết chữ 鎌 (Liêm) để chỉ nó, nghĩa là cái liềm, lưỡi liềm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lưỡi thép (金) cong như vành trăng non,"
+      },
+      {
+        "ref": "part2",
+        "text": "một tay kiêm (兼) hai việc gặt lúa và cắt cỏ."
+      },
+      {
+        "ref": "result",
+        "text": "Bác nông dân vung nhẹ, cả vạt lúa nghiêng rạp."
+      },
+      {
+        "ref": "result",
+        "text": "Người ta viết chữ 鎌 (Liêm) để chỉ nó, nghĩa là cái liềm, lưỡi liềm."
+      }
+    ]
+  },
+  "鐘": {
+    "parts": [
+      "金",
+      "童"
+    ],
+    "story": "Quả chuông đồng (金) treo trên gác chợ, lũ trẻ (童) đứng dưới sân ngóng. Cứ mỗi phút trôi, chuông ngân một tiếng, đứa nào cũng đếm. Tiếng ngân dài ấy gọi là 鐘 (Chung), nghĩa là cái chuông, cũng là phút thời gian.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Quả chuông đồng (金) treo trên gác chợ,"
+      },
+      {
+        "ref": "part2",
+        "text": "lũ trẻ (童) đứng dưới sân ngóng."
+      },
+      {
+        "ref": "result",
+        "text": "Cứ mỗi phút trôi, chuông ngân một tiếng, đứa nào cũng đếm."
+      },
+      {
+        "ref": "result",
+        "text": "Tiếng ngân dài ấy gọi là 鐘 (Chung), nghĩa là cái chuông, cũng là phút thời gian."
+      }
+    ]
+  },
+  "鑑": {
+    "parts": [
+      "金",
+      "監"
+    ],
+    "story": "Tấm đồng (金) được đánh bóng loáng, treo trước cửa ngục (監) cho lính soi mặt. Ai bước vào cũng liếc, thấy rõ vết bẩn trên má mình. Tấm gương đồng ấy là 鑑 (Giám), nghĩa là cái gương soi bằng đồng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm đồng (金) được đánh bóng loáng,"
+      },
+      {
+        "ref": "part2",
+        "text": "treo trước cửa ngục (監) cho lính soi mặt."
+      },
+      {
+        "ref": "result",
+        "text": "Ai bước vào cũng liếc, thấy rõ vết bẩn trên má mình."
+      },
+      {
+        "ref": "result",
+        "text": "Tấm gương đồng ấy là 鑑 (Giám), nghĩa là cái gương soi bằng đồng."
       }
     ]
   },
@@ -30592,6 +30717,31 @@
       }
     ]
   },
+  "閥": {
+    "parts": [
+      "門",
+      "伐"
+    ],
+    "story": "Trước cửa (門) nhà quan treo một tấm biển, ghi tên những người từng đi chinh phạt (伐). Mỗi dịp lễ, người ta đứng đọc lại từng dòng chữ mờ. Tờ giấy treo cửa ấy là 閥 (Phiệt), nghĩa là tờ ghi công trạng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trước cửa (門) nhà quan treo một tấm biển,"
+      },
+      {
+        "ref": "part2",
+        "text": "ghi tên những người từng đi chinh phạt (伐)."
+      },
+      {
+        "ref": "result",
+        "text": "Mỗi dịp lễ, người ta đứng đọc lại từng dòng chữ mờ."
+      },
+      {
+        "ref": "result",
+        "text": "Tờ giấy treo cửa ấy là 閥 (Phiệt), nghĩa là tờ ghi công trạng."
+      }
+    ]
+  },
   "闇": {
     "parts": [
       "門",
@@ -30664,6 +30814,56 @@
       {
         "ref": "result",
         "text": "chữ 防 (Phòng) nghĩa là phòng ngừa, giữ gìn, cũng là cái đê ngăn nước."
+      }
+    ]
+  },
+  "阻": {
+    "parts": [
+      "阜",
+      "且"
+    ],
+    "story": "Gò đất (阜) cao dựng giữa con đường, cứ (且) thế chắn ngang lối về. Xe chở muối phải vòng xa, người đi bộ leo mỏi chân. Sự chắn ngang ấy là 阻 (Trở), nghĩa là cản trở, cũng là hiểm trở.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Gò đất (阜) cao dựng giữa con đường,"
+      },
+      {
+        "ref": "part2",
+        "text": "cứ (且) thế chắn ngang lối về."
+      },
+      {
+        "ref": "result",
+        "text": "Xe chở muối phải vòng xa, người đi bộ leo mỏi chân."
+      },
+      {
+        "ref": "result",
+        "text": "Sự chắn ngang ấy là 阻 (Trở), nghĩa là cản trở, cũng là hiểm trở."
+      }
+    ]
+  },
+  "附": {
+    "parts": [
+      "阜",
+      "付"
+    ],
+    "story": "Dây leo bám lấy gò đất (阜) sau nhà, như kẻ giao phó (付) cả thân mình cho đất. Mưa bão mấy ngày, dây vẫn níu, không chịu buông. Sự ấy là 附 (Phụ), nghĩa là bám, nương cậy, cũng là phụ thêm, góp vào.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dây leo bám lấy gò đất (阜) sau nhà,"
+      },
+      {
+        "ref": "part2",
+        "text": "như kẻ giao phó (付) cả thân mình cho đất."
+      },
+      {
+        "ref": "result",
+        "text": "Mưa bão mấy ngày, dây vẫn níu, không chịu buông."
+      },
+      {
+        "ref": "result",
+        "text": "Sự ấy là 附 (Phụ), nghĩa là bám, nương cậy, cũng là phụ thêm, góp vào."
       }
     ]
   },
@@ -30764,6 +30964,31 @@
       {
         "ref": "result",
         "text": "chữ 除 (Trừ) nghĩa là thềm, cũng là loại bỏ, phép trừ."
+      }
+    ]
+  },
+  "陳": {
+    "parts": [
+      "阜",
+      "東"
+    ],
+    "story": "Mảnh gò đất (阜) sau chợ được san phẳng, phía đông (東) có nắng sớm tràn vào. Hàng hoá để lâu đã cũ kỹ, được bày ra xếp thẳng từng dãy. Lối bày biện ấy là 陳 (Trần), nghĩa là xếp đặt, bày biện, cũng là cũ kỹ, lâu năm, và là họ Trần.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mảnh gò đất (阜) sau chợ được san phẳng,"
+      },
+      {
+        "ref": "part2",
+        "text": "phía đông (東) có nắng sớm tràn vào."
+      },
+      {
+        "ref": "result",
+        "text": "Hàng hoá để lâu đã cũ kỹ, được bày ra xếp thẳng từng dãy."
+      },
+      {
+        "ref": "result",
+        "text": "Lối bày biện ấy là 陳 (Trần), nghĩa là xếp đặt, bày biện, cũng là cũ kỹ, lâu năm, và là họ Trần."
       }
     ]
   },
@@ -31113,6 +31338,31 @@
       }
     ]
   },
+  "雰": {
+    "parts": [
+      "雨",
+      "分"
+    ],
+    "story": "Mưa (雨) phùn từ sáng sớm, chia (分) thành từng hạt li ti khắp ngõ. Nhìn ra xa, cả cánh đồng mờ như có khói trắng phủ. Màn hơi nước ấy là 雰 (Phân), nghĩa là khí sương mù.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mưa (雨) phùn từ sáng sớm,"
+      },
+      {
+        "ref": "part2",
+        "text": "chia (分) thành từng hạt li ti khắp ngõ."
+      },
+      {
+        "ref": "result",
+        "text": "Nhìn ra xa, cả cánh đồng mờ như có khói trắng phủ."
+      },
+      {
+        "ref": "result",
+        "text": "Màn hơi nước ấy là 雰 (Phân), nghĩa là khí sương mù."
+      }
+    ]
+  },
   "雲": {
     "parts": [
       "雨",
@@ -31288,6 +31538,56 @@
       }
     ]
   },
+  "霜": {
+    "parts": [
+      "雨",
+      "相"
+    ],
+    "story": "Đêm mưa (雨) tạnh, trời trở lạnh, cỏ và mái nhà nhìn nhau (相) qua làn trắng. Sáng ra, ngọn cỏ nào cũng đọng hạt trắng xoá, chạm vào là tan. Lớp trắng ấy là 霜 (Sương), nghĩa là sương.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đêm mưa (雨) tạnh, trời trở lạnh,"
+      },
+      {
+        "ref": "part2",
+        "text": "cỏ và mái nhà nhìn nhau (相) qua làn trắng."
+      },
+      {
+        "ref": "result",
+        "text": "Sáng ra, ngọn cỏ nào cũng đọng hạt trắng xoá, chạm vào là tan."
+      },
+      {
+        "ref": "result",
+        "text": "Lớp trắng ấy là 霜 (Sương), nghĩa là sương."
+      }
+    ]
+  },
+  "霧": {
+    "parts": [
+      "雨",
+      "務"
+    ],
+    "story": "Cơn mưa (雨) đêm để lại hơi nước, sáng ra, kẻ đi làm (務) phải dò từng bước. Sương dày đến mức chỉ thấy bóng người ngay trước mặt. Màn trắng đặc ấy là 霧 (Vụ), nghĩa là sương mù.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cơn mưa (雨) đêm để lại hơi nước,"
+      },
+      {
+        "ref": "part2",
+        "text": "sáng ra, kẻ đi làm (務) phải dò từng bước."
+      },
+      {
+        "ref": "result",
+        "text": "Sương dày đến mức chỉ thấy bóng người ngay trước mặt."
+      },
+      {
+        "ref": "result",
+        "text": "Màn trắng đặc ấy là 霧 (Vụ), nghĩa là sương mù."
+      }
+    ]
+  },
   "静": {
     "parts": [
       "月",
@@ -31335,6 +31635,56 @@
       {
         "ref": "result",
         "text": "chữ 靴 (Ngoa) nghĩa là giày ủng."
+      }
+    ]
+  },
+  "韻": {
+    "parts": [
+      "音",
+      "員"
+    ],
+    "story": "Tiếng đàn (音) ngân lên trong quán trà, mỗi người (員) ngồi nghe, gõ nhịp theo. Câu hát lặp lại một âm cuối, nghe êm như gió lùa qua liếp. Âm cuối lặp lại ấy là 韻 (Vận), nghĩa là vần, cũng là phong nhã.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tiếng đàn (音) ngân lên trong quán trà,"
+      },
+      {
+        "ref": "part2",
+        "text": "mỗi người (員) ngồi nghe, gõ nhịp theo."
+      },
+      {
+        "ref": "result",
+        "text": "Câu hát lặp lại một âm cuối, nghe êm như gió lùa qua liếp."
+      },
+      {
+        "ref": "result",
+        "text": "Âm cuối lặp lại ấy là 韻 (Vận), nghĩa là vần, cũng là phong nhã."
+      }
+    ]
+  },
+  "響": {
+    "parts": [
+      "郷",
+      "音"
+    ],
+    "story": "Làng (郷) im phăng phắc dưới chân núi, một tiếng (音) chuông vừa buông. Âm ấy dội vào vách đá rồi trở về, nghe như có hai người cùng gõ. Tiếng dội ấy là 響 (Hưởng), nghĩa là vọng lại, tiếng vọng tiếng vang, cũng là điểm giờ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Làng (郷) im phăng phắc dưới chân núi,"
+      },
+      {
+        "ref": "part2",
+        "text": "một tiếng (音) chuông vừa buông."
+      },
+      {
+        "ref": "result",
+        "text": "Âm ấy dội vào vách đá rồi trở về, nghe như có hai người cùng gõ."
+      },
+      {
+        "ref": "result",
+        "text": "Tiếng dội ấy là 響 (Hưởng), nghĩa là vọng lại, tiếng vọng tiếng vang, cũng là điểm giờ."
       }
     ]
   },
@@ -31485,6 +31835,56 @@
       {
         "ref": "result",
         "text": "việc làm trước ấy là 預 (Dự), cũng là tham gia."
+      }
+    ]
+  },
+  "頑": {
+    "parts": [
+      "元",
+      "頁"
+    ],
+    "story": "Từ trang giấy đầu tiên (元), cậu học trò đọc đúng một tờ (頁) rồi gấp lại. Thầy giảng lại, cậu vẫn khăng khăng giữ ý cũ, không chịu sửa. Đầu óc lì lợm ấy là 頑 (Ngoan), nghĩa là dốt nát, ngu xuẩn, cũng là ngoan cố, bảo thủ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Từ trang giấy đầu tiên (元),"
+      },
+      {
+        "ref": "part2",
+        "text": "cậu học trò đọc đúng một tờ (頁) rồi gấp lại."
+      },
+      {
+        "ref": "result",
+        "text": "Thầy giảng lại, cậu vẫn khăng khăng giữ ý cũ, không chịu sửa."
+      },
+      {
+        "ref": "result",
+        "text": "Đầu óc lì lợm ấy là 頑 (Ngoan), nghĩa là dốt nát, ngu xuẩn, cũng là ngoan cố, bảo thủ."
+      }
+    ]
+  },
+  "頒": {
+    "parts": [
+      "分",
+      "頁"
+    ],
+    "story": "Người ta chia (分) giấy thành từng xấp, mỗi nhà một trang (頁) in lệnh mới. Chiều đến, người đi từng ngõ, đưa tận tay từng tờ. Việc phát giấy ấy là 頒 (Ban), nghĩa là ban bố ra, ban phát.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người ta chia (分) giấy thành từng xấp,"
+      },
+      {
+        "ref": "part2",
+        "text": "mỗi nhà một trang (頁) in lệnh mới."
+      },
+      {
+        "ref": "result",
+        "text": "Chiều đến, người đi từng ngõ, đưa tận tay từng tờ."
+      },
+      {
+        "ref": "result",
+        "text": "Việc phát giấy ấy là 頒 (Ban), nghĩa là ban bố ra, ban phát."
       }
     ]
   },
