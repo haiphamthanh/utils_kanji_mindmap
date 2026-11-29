@@ -27,6 +27,7 @@
 2026-11-29  public/js/triple.js  graph liên kết đa lớp: cây tách chữ tối đa 4 lớp (dừng ở lớp 4, hiển thị nghĩa thay vì tách tiếp), node hiển thị tên + nghĩa, nhãn cạnh theo nhịp truyện từng node, căn giữa cây theo độ sâu, tránh block kết quả đè nhãn
 2026-11-29  public/style.css  thêm style nghĩa dưới node (.t-g-meaning)
 2026-11-29  readme.md  cập nhật quy tắc 4 lớp + nghĩa tại node dừng
-2026-11-29  public/js/triple.js  hàng mẫu truyện: tối đa 10 chip đại diện theo kiểu kết hợp (độ sâu + cấp 2 phần), ưu tiên chữ đang xem, còn lại hiện "…"
+2026-11-29  public/js/triple.js  hàng mẫu truyện: tối đa 10 chip đại diện theo kiểu kết hợp (độ sâu + cấp 2 phần), còn lại hiện "…"
+2026-11-29  public/js/triple.js  giữ nguyên thứ tự sample, chỉ highlight chữ đang xem (không đẩy lên đầu)
 2026-11-29  public/style.css  style chip đang xem (.t-chip.is-current) và dấu "…" (.t-chip-more)
 2026-11-29  readme.md  ghi chú giới hạn 10 mẫu sample

@@ -729,14 +729,10 @@ export function createTripleTab(deps) {
   }
 
   // Chỉ lấy tối đa 10 mẫu, mỗi "kiểu kết hợp" (độ sâu + cấp 2 phần) 1 đại diện.
+  // Danh sách giữ thứ tự ổn định — chữ đang xem chỉ được highlight, không đổi chỗ.
   function pickSamples(chars) {
     const selected = [];
     const seen = new Set();
-
-    if (current && chars.includes(current)) {
-      selected.push(current);
-      seen.add(current);
-    }
 
     const byType = new Map();
     for (const ch of chars) {
