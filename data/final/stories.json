@@ -99,6 +99,27 @@
       }
     ]
   },
+  "両": {
+    "parts": [
+      "一",
+      "岡"
+    ],
+    "story": "Một (一) con suối nhỏ chảy qua sườn núi (岡) chia đôi, hai bên bờ đều có lối đi; chữ 両 (Lạng) nghĩa là hai, số 2.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một (一) con suối nhỏ"
+      },
+      {
+        "ref": "part2",
+        "text": "chảy qua sườn núi (岡) chia đôi,"
+      },
+      {
+        "ref": "result",
+        "text": "hai bên bờ đều có lối đi; chữ 両 (Lạng) nghĩa là hai, số 2."
+      }
+    ]
+  },
   "中": {
     "parts": [
       "口",
@@ -167,6 +188,27 @@
       {
         "ref": "result",
         "text": "chữ 九 (Cửu) nghĩa là chín, số 9."
+      }
+    ]
+  },
+  "交": {
+    "parts": [
+      "亠",
+      "父"
+    ],
+    "story": "Đội mũ lên đỉnh đầu (亠), người cha (父) chìa tay trao món quà cho con ngay chỗ hai con đường tiếp giáp; chữ 交 (Giao) nghĩa là trao cho, giao cho, cũng là tiếp giáp.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đội mũ lên đỉnh đầu (亠),"
+      },
+      {
+        "ref": "part2",
+        "text": "người cha (父) chìa tay trao món quà cho con"
+      },
+      {
+        "ref": "result",
+        "text": "ngay chỗ hai con đường tiếp giáp; chữ 交 (Giao) nghĩa là trao cho, giao cho, cũng là tiếp giáp."
       }
     ]
   },
@@ -459,6 +501,27 @@
       }
     ]
   },
+  "全": {
+    "parts": [
+      "人",
+      "玉"
+    ],
+    "story": "Người (人) thợ kim hoàn đặt viên ngọc (玉) lên khay, soi đèn thấy còn nguyên vẹn từng mặt; chữ 全 (Toàn) nghĩa là tất cả, toàn bộ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) thợ kim hoàn"
+      },
+      {
+        "ref": "part2",
+        "text": "đặt viên ngọc (玉) lên khay,"
+      },
+      {
+        "ref": "result",
+        "text": "soi đèn thấy còn nguyên vẹn từng mặt; chữ 全 (Toàn) nghĩa là tất cả, toàn bộ."
+      }
+    ]
+  },
   "公": {
     "parts": [
       "八",
@@ -502,6 +565,48 @@
       {
         "ref": "result",
         "text": "chữ 六 (Lục) nghĩa là sáu, số 6."
+      }
+    ]
+  },
+  "具": {
+    "parts": [
+      "目",
+      "八"
+    ],
+    "story": "Đôi mắt (目) của bác thợ nhìn qua tám (八) món đồ, món nào cũng cần cho chuyến đi; chữ 具 (Cụ) nghĩa là đồ dùng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đôi mắt (目) của bác thợ"
+      },
+      {
+        "ref": "part2",
+        "text": "nhìn qua tám (八) món đồ,"
+      },
+      {
+        "ref": "result",
+        "text": "món nào cũng cần cho chuyến đi; chữ 具 (Cụ) nghĩa là đồ dùng."
+      }
+    ]
+  },
+  "内": {
+    "parts": [
+      "冂",
+      "人"
+    ],
+    "story": "Ngoài đồng (冂) gió thổi, người (人) nép vào trong bức rào tre, ngồi im cho ấm; chữ 内 (Nội) nghĩa là bên trong.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ngoài đồng (冂) gió thổi,"
+      },
+      {
+        "ref": "part2",
+        "text": "người (人) nép vào trong bức rào tre,"
+      },
+      {
+        "ref": "result",
+        "text": "ngồi im cho ấm; chữ 内 (Nội) nghĩa là bên trong."
       }
     ]
   },
@@ -593,6 +698,27 @@
       }
     ]
   },
+  "列": {
+    "parts": [
+      "歹",
+      "刀"
+    ],
+    "story": "Mẩu xương tàn (歹) đặt cạnh con dao (刀), bày la liệt thành hàng ngang trên bàn đá; chữ 列 (Liệt) nghĩa là bày ra, xếp theo hàng ngang.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mẩu xương tàn (歹)"
+      },
+      {
+        "ref": "part2",
+        "text": "đặt cạnh con dao (刀),"
+      },
+      {
+        "ref": "result",
+        "text": "bày la liệt thành hàng ngang trên bàn đá; chữ 列 (Liệt) nghĩa là bày ra, xếp theo hàng ngang."
+      }
+    ]
+  },
   "別": {
     "parts": [
       "句",
@@ -657,6 +783,27 @@
       {
         "ref": "result",
         "text": "cố mãi rồi cũng nên; chữ 勉 (Miễn) nghĩa là cố sức, cố gắng."
+      }
+    ]
+  },
+  "化": {
+    "parts": [
+      "人",
+      "匕"
+    ],
+    "story": "Người (人) đầu bếp khuấy cái thìa (匕) trong nồi, đường tan dần, nước dùng đổi màu; chữ 化 (Hoá) nghĩa là biến hoá, biến đổi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) đầu bếp khuấy"
+      },
+      {
+        "ref": "part2",
+        "text": "cái thìa (匕) trong nồi,"
+      },
+      {
+        "ref": "result",
+        "text": "đường tan dần, nước dùng đổi màu; chữ 化 (Hoá) nghĩa là biến hoá, biến đổi."
       }
     ]
   },
@@ -748,6 +895,48 @@
       }
     ]
   },
+  "反": {
+    "parts": [
+      "厂",
+      "友"
+    ],
+    "story": "Trước cửa xưởng (厂), người bạn (友) quay ngược lại, nhìn con đường vừa đi rồi trả lại chìa khoá; chữ 反 (Phản) nghĩa là ngược, trở lại, trả lại.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trước cửa xưởng (厂),"
+      },
+      {
+        "ref": "part2",
+        "text": "người bạn (友) quay ngược lại,"
+      },
+      {
+        "ref": "result",
+        "text": "nhìn con đường vừa đi rồi trả lại chìa khoá; chữ 反 (Phản) nghĩa là ngược, trở lại, trả lại."
+      }
+    ]
+  },
+  "取": {
+    "parts": [
+      "耳",
+      "友"
+    ],
+    "story": "Áp tai (耳) vào vỏ ốc, hai người bạn (友) nghe tiếng sóng, rồi mỗi người cầm lấy một chiếc; chữ 取 (Thủ) nghĩa là lấy.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Áp tai (耳) vào vỏ ốc,"
+      },
+      {
+        "ref": "part2",
+        "text": "hai người bạn (友) nghe tiếng sóng,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi mỗi người cầm lấy một chiếc; chữ 取 (Thủ) nghĩa là lấy."
+      }
+    ]
+  },
   "古": {
     "parts": [
       "十",
@@ -811,6 +1000,48 @@
       }
     ]
   },
+  "号": {
+    "parts": [
+      "口",
+      "一"
+    ],
+    "story": "Đứa bé há miệng (口) gào lên một (一) tiếng, bác chủ treo tấm biển hiệu ra dỗ; chữ 号 (Hào) nghĩa là gào khóc, biển hiệu, dấu hiệu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đứa bé há miệng (口)"
+      },
+      {
+        "ref": "part2",
+        "text": "gào lên một (一) tiếng,"
+      },
+      {
+        "ref": "result",
+        "text": "bác chủ treo tấm biển hiệu ra dỗ; chữ 号 (Hào) nghĩa là gào khóc, biển hiệu, dấu hiệu."
+      }
+    ]
+  },
+  "合": {
+    "parts": [
+      "人",
+      "号"
+    ],
+    "story": "Người (人) đứng dưới tấm biển hiệu, gọi (号) nhau rồi chui vào cửa ngách, ngồi gộp lại một mâm; chữ 合 (Hợp) nghĩa là hợp lại, gộp lại, cũng là vừa ý.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người (人) đứng dưới tấm biển hiệu,"
+      },
+      {
+        "ref": "part2",
+        "text": "gọi (号) nhau rồi chui vào cửa ngách,"
+      },
+      {
+        "ref": "result",
+        "text": "ngồi gộp lại một mâm; chữ 合 (Hợp) nghĩa là hợp lại, gộp lại, cũng là vừa ý."
+      }
+    ]
+  },
   "同": {
     "parts": [
       "冂",
@@ -857,6 +1088,27 @@
       }
     ]
   },
+  "向": {
+    "parts": [
+      "史",
+      "冂"
+    ],
+    "story": "Trang sử (史) mở ra tấm bản đồ, vẽ vùng đất xa (冂) ngoài cõi nước, mũi tên chỉ về một phía; chữ 向 (Hướng) nghĩa là hướng, phía.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trang sử (史) mở ra tấm bản đồ,"
+      },
+      {
+        "ref": "part2",
+        "text": "vẽ vùng đất xa (冂) ngoài cõi nước,"
+      },
+      {
+        "ref": "result",
+        "text": "mũi tên chỉ về một phía; chữ 向 (Hướng) nghĩa là hướng, phía."
+      }
+    ]
+  },
   "味": {
     "parts": [
       "口",
@@ -875,6 +1127,48 @@
       {
         "ref": "result",
         "text": "nhai thật chậm để nếm hết vị ngọt lẫn chua; chữ 味 (Vị) nghĩa là mùi, hương vị."
+      }
+    ]
+  },
+  "命": {
+    "parts": [
+      "合",
+      "卩"
+    ],
+    "story": "Ông thầy thuốc gộp (合) thang thuốc lại, đóng ấn (卩) lên tờ đơn, rồi dặn giữ mạng cho cẩn thận; chữ 命 (Mệnh) nghĩa là mạng, lời sai khiến.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ông thầy thuốc gộp (合) thang thuốc lại,"
+      },
+      {
+        "ref": "part2",
+        "text": "đóng ấn (卩) lên tờ đơn,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi dặn giữ mạng cho cẩn thận; chữ 命 (Mệnh) nghĩa là mạng, lời sai khiến."
+      }
+    ]
+  },
+  "和": {
+    "parts": [
+      "禾",
+      "口"
+    ],
+    "story": "Cánh đồng lúa (禾) chín vàng, mọi người mở miệng (口) cười nói, rộn ràng bên mâm cơm; chữ 和 (Hoà) nghĩa là cùng, và, hoà theo.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cánh đồng lúa (禾) chín vàng,"
+      },
+      {
+        "ref": "part2",
+        "text": "mọi người mở miệng (口) cười nói,"
+      },
+      {
+        "ref": "result",
+        "text": "rộn ràng bên mâm cơm; chữ 和 (Hoà) nghĩa là cùng, và, hoà theo."
       }
     ]
   },
@@ -942,6 +1236,27 @@
       {
         "ref": "result",
         "text": "chữ 四 (Tứ) nghĩa là bốn, số 4."
+      }
+    ]
+  },
+  "回": {
+    "parts": [
+      "囗",
+      "口"
+    ],
+    "story": "Bức tường (囗) vây quanh sân, miệng giếng (口) tròn xoáy ở giữa, người đi xa nhìn thấy thế là tìm được đường về; chữ 回 (Hồi) nghĩa là về, cũng là đạo Hồi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bức tường (囗) vây quanh sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "miệng giếng (口) tròn xoáy ở giữa,"
+      },
+      {
+        "ref": "result",
+        "text": "người đi xa nhìn thấy thế là tìm được đường về; chữ 回 (Hồi) nghĩa là về, cũng là đạo Hồi."
       }
     ]
   },
@@ -1117,6 +1432,27 @@
       }
     ]
   },
+  "太": {
+    "parts": [
+      "大",
+      "丶"
+    ],
+    "story": "Anh chàng to lớn (大) đứng giữa sân, có người chấm (丶) một dấu đỏ lên ngực áo, đánh dấu xong trông anh càng cao to; chữ 太 (Thái) nghĩa là cao, to, cũng là rất.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Anh chàng to lớn (大) đứng giữa sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "có người chấm (丶) một dấu đỏ lên ngực áo,"
+      },
+      {
+        "ref": "result",
+        "text": "đánh dấu xong trông anh càng cao to; chữ 太 (Thái) nghĩa là cao, to, cũng là rất."
+      }
+    ]
+  },
   "妹": {
     "parts": [
       "女",
@@ -1201,6 +1537,27 @@
       }
     ]
   },
+  "守": {
+    "parts": [
+      "宀",
+      "寸"
+    ],
+    "story": "Dưới mái nhà (宀) tranh, người mẹ ngồi cách con một tấc (寸), trông chừng từng nhịp thở; chữ 守 (Thủ) nghĩa là giữ, coi, đợi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Dưới mái nhà (宀) tranh,"
+      },
+      {
+        "ref": "part2",
+        "text": "người mẹ ngồi cách con một tấc (寸),"
+      },
+      {
+        "ref": "result",
+        "text": "trông chừng từng nhịp thở; chữ 守 (Thủ) nghĩa là giữ, coi, đợi."
+      }
+    ]
+  },
   "安": {
     "parts": [
       "宀",
@@ -1247,6 +1604,27 @@
       }
     ]
   },
+  "定": {
+    "parts": [
+      "宀",
+      "疋"
+    ],
+    "story": "Đêm khuya, mái nhà (宀) im ắng, đôi chân (疋) đứng yên, cả gian phòng lặng như tờ; chữ 定 (Định) nghĩa là định, yên lặng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đêm khuya, mái nhà (宀) im ắng,"
+      },
+      {
+        "ref": "part2",
+        "text": "đôi chân (疋) đứng yên,"
+      },
+      {
+        "ref": "result",
+        "text": "cả gian phòng lặng như tờ; chữ 定 (Định) nghĩa là định, yên lặng."
+      }
+    ]
+  },
   "室": {
     "parts": [
       "宀",
@@ -1290,6 +1668,27 @@
       {
         "ref": "result",
         "text": "chữ 家 (Gia) nghĩa là nhà, cũng là tiếng vợ gọi chồng."
+      }
+    ]
+  },
+  "対": {
+    "parts": [
+      "文",
+      "寸"
+    ],
+    "story": "Trên trang văn (文), cô giáo kẻ hai cột cách nhau một tấc (寸), học trò viết câu trả lời vào từng dòng; chữ 対 (Đối) nghĩa là cặp, đúng, trả lời.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trên trang văn (文),"
+      },
+      {
+        "ref": "part2",
+        "text": "cô giáo kẻ hai cột cách nhau một tấc (寸),"
+      },
+      {
+        "ref": "result",
+        "text": "học trò viết câu trả lời vào từng dòng; chữ 対 (Đối) nghĩa là cặp, đúng, trả lời."
       }
     ]
   },
@@ -1364,6 +1763,27 @@
       }
     ]
   },
+  "市": {
+    "parts": [
+      "亠",
+      "巾"
+    ],
+    "story": "Trên đầu (亠) vấn tóc gọn gàng, chiếc khăn (巾) rằn ri buộc chéo trán, người bán hàng ngồi giữa chợ gọi mời khách khắp thị xã; chữ 市 (Thị) nghĩa là cái chợ, thị xã.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trên đầu (亠) vấn tóc gọn gàng,"
+      },
+      {
+        "ref": "part2",
+        "text": "chiếc khăn (巾) rằn ri buộc chéo trán,"
+      },
+      {
+        "ref": "result",
+        "text": "người bán hàng ngồi giữa chợ gọi mời khách khắp thị xã; chữ 市 (Thị) nghĩa là cái chợ, thị xã."
+      }
+    ]
+  },
   "年": {
     "parts": [
       "丿",
@@ -1386,6 +1806,27 @@
       {
         "ref": "result",
         "text": "chữ 年 (Niên) nghĩa là năm, tuổi, được mùa."
+      }
+    ]
+  },
+  "幸": {
+    "parts": [
+      "土",
+      "平"
+    ],
+    "story": "Mảnh đất (土) sau nhà bằng phẳng (平), cả nhà quây quần, ai cũng thấy may mắn; chữ 幸 (Hạnh) nghĩa là may mắn, yêu dấu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mảnh đất (土) sau nhà"
+      },
+      {
+        "ref": "part2",
+        "text": "bằng phẳng (平), cả nhà quây quần,"
+      },
+      {
+        "ref": "result",
+        "text": "ai cũng thấy may mắn; chữ 幸 (Hạnh) nghĩa là may mắn, yêu dấu."
       }
     ]
   },
@@ -1452,6 +1893,98 @@
       }
     ]
   },
+  "式": {
+    "parts": [
+      "弋",
+      "工"
+    ],
+    "story": "Muốn chiếm lấy (弋) mảnh đất bên kia, người thợ (工) phải đo đúng từng gang, kẻ mực cho thẳng hàng; cách làm ấy là phép tắc, chữ 式 (Thức) nghĩa là phép tắc, cách thức.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Muốn chiếm lấy (弋) mảnh đất bên kia,"
+      },
+      {
+        "ref": "part2",
+        "text": "người thợ (工) phải đo đúng từng gang,"
+      },
+      {
+        "ref": "result",
+        "text": "kẻ mực cho thẳng hàng; cách làm ấy là phép tắc,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 式 (Thức) nghĩa là phép tắc, cách thức."
+      }
+    ]
+  },
+  "引": {
+    "parts": [
+      "弓",
+      "丨"
+    ],
+    "story": "Cây cung (弓) cong như vành trăng, sợi dây thẳng đứng (丨) kéo căng hết cỡ, người thợ săn dắt con theo sau; chữ 引 (Dẫn) nghĩa là dương cung, dẫn dắt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cây cung (弓) cong như vành trăng,"
+      },
+      {
+        "ref": "part2",
+        "text": "sợi dây thẳng đứng (丨) kéo căng hết cỡ,"
+      },
+      {
+        "ref": "result",
+        "text": "người thợ săn dắt con theo sau; chữ 引 (Dẫn) nghĩa là dương cung, dẫn dắt."
+      }
+    ]
+  },
+  "当": {
+    "parts": [
+      "小",
+      "彐"
+    ],
+    "story": "Con nhím nhỏ (小) lú ra khỏi bụi, cái đầu nhím (彐) nghển lên ngang tầm, đứng cạnh chú nhím lớn mà xứng nhau chẳng kém; chữ 当 (Đương) nghĩa là xứng nhau, tương đương. Cũng là đang, đương lúc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con nhím nhỏ (小) lú ra khỏi bụi,"
+      },
+      {
+        "ref": "part2",
+        "text": "cái đầu nhím (彐) nghển lên ngang tầm,"
+      },
+      {
+        "ref": "result",
+        "text": "đứng cạnh chú nhím lớn mà xứng nhau chẳng kém; chữ 当 (Đương) nghĩa là xứng nhau, tương đương."
+      },
+      {
+        "ref": "result",
+        "text": "Cũng là đang, đương lúc."
+      }
+    ]
+  },
+  "役": {
+    "parts": [
+      "彳",
+      "殳"
+    ],
+    "story": "Bước chân trái (彳) đưa ra khỏi cổng làng, vai vác binh khí (殳) nặng trĩu, người lính lên đường ra biên thuỳ; chữ 役 (Dịch) nghĩa là đi thú ngoài biên thuỳ, việc quân.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bước chân trái (彳) đưa ra khỏi cổng làng,"
+      },
+      {
+        "ref": "part2",
+        "text": "vai vác binh khí (殳) nặng trĩu,"
+      },
+      {
+        "ref": "result",
+        "text": "người lính lên đường ra biên thuỳ; chữ 役 (Dịch) nghĩa là đi thú ngoài biên thuỳ, việc quân."
+      }
+    ]
+  },
   "待": {
     "parts": [
       "彳",
@@ -1494,6 +2027,27 @@
       }
     ]
   },
+  "息": {
+    "parts": [
+      "自",
+      "心"
+    ],
+    "story": "Tự mình (自) chạy hết một vòng sân, đứa bé ôm lấy lồng ngực (心) mà thở dốc; chữ 息 (Tức) nghĩa là hơi thở, cũng là tiếng than vãn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tự mình (自) chạy hết một vòng sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "đứa bé ôm lấy lồng ngực (心) mà thở dốc;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 息 (Tức) nghĩa là hơi thở, cũng là tiếng than vãn."
+      }
+    ]
+  },
   "悪": {
     "parts": [
       "亜",
@@ -1512,6 +2066,31 @@
       {
         "ref": "result",
         "text": "khuôn mặt hiện ra xấu xí, độc địa; chữ 悪 (Ác) nghĩa là ác độc, xấu xí."
+      }
+    ]
+  },
+  "悲": {
+    "parts": [
+      "非",
+      "心"
+    ],
+    "story": "Chẳng phải (非) chuyện gì to tát, chỉ là tấm lòng (心) bị bỏ quên lâu ngày, đến khi ngồi nhìn mưa mà nước mắt chảy; nỗi ấy là buồn, chữ 悲 (Bi) nghĩa là buồn, thương cảm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chẳng phải (非) chuyện gì to tát,"
+      },
+      {
+        "ref": "part2",
+        "text": "chỉ là tấm lòng (心) bị bỏ quên lâu ngày,"
+      },
+      {
+        "ref": "result",
+        "text": "đến khi ngồi nhìn mưa mà nước mắt chảy; nỗi ấy là buồn,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 悲 (Bi) nghĩa là buồn, thương cảm."
       }
     ]
   },
@@ -1536,6 +2115,56 @@
       }
     ]
   },
+  "所": {
+    "parts": [
+      "戶",
+      "斤"
+    ],
+    "story": "Khung cửa hộ (戶) mở ra sân, cạnh đó là cái rìu (斤) dựng bên gốc cột, ai cần củi thì tới đúng chỗ ấy; chữ 所 (Sở) nghĩa là nơi, chỗ, cũng chỉ viện, sở, đồn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Khung cửa hộ (戶) mở ra sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "cạnh đó là cái rìu (斤) dựng bên gốc cột,"
+      },
+      {
+        "ref": "result",
+        "text": "ai cần củi thì tới đúng chỗ ấy; chữ 所 (Sở) nghĩa là nơi, chỗ,"
+      },
+      {
+        "ref": "result",
+        "text": "cũng chỉ viện, sở, đồn."
+      }
+    ]
+  },
+  "投": {
+    "parts": [
+      "手",
+      "殳"
+    ],
+    "story": "Bàn tay (手) nắm chặt cán, giơ binh khí (殳) ngang vai, rồi ném mạnh về phía bia; động tác ấy là ném, chữ 投 (Đầu) nghĩa là ném, quẳng, cũng là bỏ vào.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bàn tay (手) nắm chặt cán,"
+      },
+      {
+        "ref": "part2",
+        "text": "giơ binh khí (殳) ngang vai,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi ném mạnh về phía bia; động tác ấy là ném,"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 投 (Đầu) nghĩa là ném, quẳng, cũng là bỏ vào."
+      }
+    ]
+  },
   "持": {
     "parts": [
       "手",
@@ -1554,6 +2183,27 @@
       {
         "ref": "result",
         "text": "giữ mãi vật ấy bên mình; chữ 持 (Trì) nghĩa là cầm, giữ, nắm."
+      }
+    ]
+  },
+  "放": {
+    "parts": [
+      "方",
+      "攴"
+    ],
+    "story": "Chọn đúng một phía (方) con đường, người kỵ mã quất nhẹ (攴) vào hông ngựa, để nó phi nước đại; chữ 放 (Phóng) nghĩa là phóng, phi ngựa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chọn đúng một phía (方) con đường,"
+      },
+      {
+        "ref": "part2",
+        "text": "người kỵ mã quất nhẹ (攴) vào hông ngựa,"
+      },
+      {
+        "ref": "result",
+        "text": "để nó phi nước đại; chữ 放 (Phóng) nghĩa là phóng, phi ngựa."
       }
     ]
   },
@@ -1712,6 +2362,27 @@
       }
     ]
   },
+  "昔": {
+    "parts": [
+      "廾",
+      "日"
+    ],
+    "story": "Chắp tay (廾) đứng trước sân chùa, nhìn mặt trời (日) lặn sau rặng tre, ông kể chuyện của những ngày rất cũ; chữ 昔 (Tích) nghĩa là xưa, cũ, trước kia.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Chắp tay (廾) đứng trước sân chùa,"
+      },
+      {
+        "ref": "part2",
+        "text": "nhìn mặt trời (日) lặn sau rặng tre,"
+      },
+      {
+        "ref": "result",
+        "text": "ông kể chuyện của những ngày rất cũ; chữ 昔 (Tích) nghĩa là xưa, cũ, trước kia."
+      }
+    ]
+  },
   "映": {
     "parts": [
       "日",
@@ -1775,6 +2446,56 @@
       }
     ]
   },
+  "暗": {
+    "parts": [
+      "日",
+      "音"
+    ],
+    "story": "Mặt trời (日) đã tắt, chỉ còn tiếng (音) dế gọi nhau ngoài vườn, gian nhà đóng cửa kín và tối om; chữ 暗 (Ám) nghĩa là tối, mờ, cũng là bóng tối.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mặt trời (日) đã tắt,"
+      },
+      {
+        "ref": "part2",
+        "text": "chỉ còn tiếng (音) dế gọi nhau ngoài vườn,"
+      },
+      {
+        "ref": "result",
+        "text": "gian nhà đóng cửa kín và tối om; chữ 暗 (Ám) nghĩa là tối, mờ,"
+      },
+      {
+        "ref": "result",
+        "text": "cũng là bóng tối."
+      }
+    ]
+  },
+  "曲": {
+    "parts": [
+      "曰",
+      "廾"
+    ],
+    "story": "Mẹ bảo rằng (曰) đường về nhà quanh co, bà chắp tay (廾) cầu cho con về an toàn; những khúc cua in rõ trong đầu; chữ 曲 (Khúc) nghĩa là cong queo, cũng là khúc, đoạn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mẹ bảo rằng (曰) đường về nhà quanh co,"
+      },
+      {
+        "ref": "part2",
+        "text": "bà chắp tay (廾) cầu cho con về an toàn;"
+      },
+      {
+        "ref": "result",
+        "text": "những khúc cua in rõ trong đầu; chữ 曲 (Khúc) nghĩa là cong queo,"
+      },
+      {
+        "ref": "result",
+        "text": "cũng là khúc, đoạn."
+      }
+    ]
+  },
   "書": {
     "parts": [
       "聿",
@@ -1835,6 +2556,77 @@
       {
         "ref": "result",
         "text": "nơi ấy là trường học; chữ 校 (Giáo) nghĩa là trường học, cũng là xét, sửa chữa."
+      }
+    ]
+  },
+  "様": {
+    "parts": [
+      "木",
+      "洋"
+    ],
+    "story": "Cây (木) mọc bên bờ, nghiêng mình soi xuống mặt biển (洋) rộng, bóng in trên nước thành một dáng vẻ riêng; chữ 様 (Dạng) nghĩa là hình dạng, dáng vẻ, cũng là mẫu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cây (木) mọc bên bờ,"
+      },
+      {
+        "ref": "part2",
+        "text": "nghiêng mình soi xuống mặt biển (洋) rộng,"
+      },
+      {
+        "ref": "result",
+        "text": "bóng in trên nước thành một dáng vẻ riêng; chữ 様 (Dạng) nghĩa là hình dạng, dáng vẻ,"
+      },
+      {
+        "ref": "result",
+        "text": "cũng là mẫu."
+      }
+    ]
+  },
+  "横": {
+    "parts": [
+      "木",
+      "黃"
+    ],
+    "story": "Khúc gỗ (木) bắc qua mương, được sơn màu vàng (黃), nằm ngang thành cầu tạm cho cả xóm đi lại; chữ 横 (Hoành) nghĩa là ngang.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Khúc gỗ (木) bắc qua mương,"
+      },
+      {
+        "ref": "part2",
+        "text": "được sơn màu vàng (黃),"
+      },
+      {
+        "ref": "result",
+        "text": "nằm ngang thành cầu tạm cho cả xóm đi lại; chữ 横 (Hoành) nghĩa là ngang."
+      }
+    ]
+  },
+  "次": {
+    "parts": [
+      "二",
+      "欠"
+    ],
+    "story": "Hai (二) người đứng chờ trước cửa, người đứng sau vừa ngáp (欠) vừa ngó đồng hồ, chờ tới lượt mình; chữ 次 (Thứ) nghĩa là tiếp theo, cũng là thứ bậc, lần, lượt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Hai (二) người đứng chờ trước cửa,"
+      },
+      {
+        "ref": "part2",
+        "text": "người đứng sau vừa ngáp (欠) vừa ngó đồng hồ,"
+      },
+      {
+        "ref": "result",
+        "text": "chờ tới lượt mình; chữ 次 (Thứ) nghĩa là tiếp theo,"
+      },
+      {
+        "ref": "result",
+        "text": "cũng là thứ bậc, lần, lượt."
       }
     ]
   },
@@ -1951,6 +2743,31 @@
       }
     ]
   },
+  "決": {
+    "parts": [
+      "水",
+      "大"
+    ],
+    "story": "Nước (水) dâng cao, to (大) quá mức, cả làng phải khơi một lối cho chảy ra, ai cũng một lòng làm tới cùng; chữ 決 (Quyết) nghĩa là khơi, tháo, vỡ đê, cũng là quyết tâm.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nước (水) dâng cao,"
+      },
+      {
+        "ref": "part2",
+        "text": "to (大) quá mức,"
+      },
+      {
+        "ref": "result",
+        "text": "cả làng phải khơi một lối cho chảy ra, ai cũng một lòng làm tới cùng;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 決 (Quyết) nghĩa là khơi, tháo, vỡ đê, cũng là quyết tâm."
+      }
+    ]
+  },
   "注": {
     "parts": [
       "氷",
@@ -1994,6 +2811,27 @@
       {
         "ref": "result",
         "text": "vùng nước ấy là biển, cũng là sự tràn trề, phong phú của chữ 洋 (Dương)."
+      }
+    ]
+  },
+  "活": {
+    "parts": [
+      "水",
+      "舌"
+    ],
+    "story": "Múc gáo nước (水) mát lạnh, đưa lưỡi (舌) liếm vài giọt, cả người bừng tỉnh mà cử động được; chữ 活 (Hoạt) nghĩa là hoạt động.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Múc gáo nước (水) mát lạnh,"
+      },
+      {
+        "ref": "part2",
+        "text": "đưa lưỡi (舌) liếm vài giọt,"
+      },
+      {
+        "ref": "result",
+        "text": "cả người bừng tỉnh mà cử động được; chữ 活 (Hoạt) nghĩa là hoạt động."
       }
     ]
   },
@@ -2131,6 +2969,48 @@
       }
     ]
   },
+  "由": {
+    "parts": [
+      "日",
+      "丨"
+    ],
+    "story": "Mặt trời (日) chiếu xuống, một nét xổ (丨) kéo thẳng từ trên cao xuống, như sợi chỉ nối đất với trời, mọi việc đều có nguồn; chữ 由 (Do) nghĩa là do, bởi vì.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mặt trời (日) chiếu xuống,"
+      },
+      {
+        "ref": "part2",
+        "text": "một nét xổ (丨) kéo thẳng từ trên cao xuống,"
+      },
+      {
+        "ref": "result",
+        "text": "như sợi chỉ nối đất với trời, mọi việc đều có nguồn; chữ 由 (Do) nghĩa là do, bởi vì."
+      }
+    ]
+  },
+  "申": {
+    "parts": [
+      "日",
+      "丨"
+    ],
+    "story": "Đúng giữa ban trưa, mặt trời (日) đứng bóng, một nét thẳng đâm xuyên (丨) qua khung cửa; người dân quỳ đó nói rõ đầu đuôi với quan, chữ 申 (Thân) nghĩa là nói, trình bày.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đúng giữa ban trưa, mặt trời (日) đứng bóng,"
+      },
+      {
+        "ref": "part2",
+        "text": "một nét thẳng đâm xuyên (丨) qua khung cửa;"
+      },
+      {
+        "ref": "result",
+        "text": "người dân quỳ đó nói rõ đầu đuôi với quan, chữ 申 (Thân) nghĩa là nói, trình bày."
+      }
+    ]
+  },
   "男": {
     "parts": [
       "田",
@@ -2219,6 +3099,27 @@
       }
     ]
   },
+  "番": {
+    "parts": [
+      "釆",
+      "田"
+    ],
+    "story": "Người nông dân phân biệt (釆) từng thửa, rồi đánh số khắp ruộng (田) chia nhau cày, mỗi người một phiên, hết lượt này tới lượt khác; chữ 番 (Phiên) nghĩa là phiên, lượt, lần.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người nông dân phân biệt (釆) từng thửa,"
+      },
+      {
+        "ref": "part2",
+        "text": "rồi đánh số khắp ruộng (田) chia nhau cày,"
+      },
+      {
+        "ref": "result",
+        "text": "mỗi người một phiên, hết lượt này tới lượt khác; chữ 番 (Phiên) nghĩa là phiên, lượt, lần."
+      }
+    ]
+  },
   "発": {
     "parts": [
       "癶",
@@ -2266,6 +3167,27 @@
       {
         "ref": "result",
         "text": "chữ 百 (Bách) nghĩa là trăm, 100, rất nhiều."
+      }
+    ]
+  },
+  "直": {
+    "parts": [
+      "十",
+      "目"
+    ],
+    "story": "Đứng đủ mười (十) bước, mắt (目) dán vào cột mốc trước mặt, đi mãi không lệch bên nào, đường ấy thẳng; chữ 直 (Trực) nghĩa là thẳng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đứng đủ mười (十) bước,"
+      },
+      {
+        "ref": "part2",
+        "text": "mắt (目) dán vào cột mốc trước mặt,"
+      },
+      {
+        "ref": "result",
+        "text": "đi mãi không lệch bên nào, đường ấy thẳng; chữ 直 (Trực) nghĩa là thẳng."
       }
     ]
   },
@@ -2453,6 +3375,27 @@
       }
     ]
   },
+  "科": {
+    "parts": [
+      "禾",
+      "斗"
+    ],
+    "story": "Đong lúa (禾) đầy từng đấu, cái đấu (斗) gạt ngang miệng cho vừa, chia thành từng môn, mỗi môn một thầy; chữ 科 (Khoa) nghĩa là khoa, bộ môn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đong lúa (禾) đầy từng đấu,"
+      },
+      {
+        "ref": "part2",
+        "text": "cái đấu (斗) gạt ngang miệng cho vừa,"
+      },
+      {
+        "ref": "result",
+        "text": "chia thành từng môn, mỗi môn một thầy; chữ 科 (Khoa) nghĩa là khoa, bộ môn."
+      }
+    ]
+  },
   "究": {
     "parts": [
       "穴",
@@ -2633,6 +3576,27 @@
       }
     ]
   },
+  "船": {
+    "parts": [
+      "舟",
+      "兄"
+    ],
+    "story": "Con thuyền (舟) gỗ nằm chờ ở bến, anh trai (兄) đẩy mạnh xuống nước, rồi chèo qua khúc sông đục ngầu; chữ 船 (Thuyền) nghĩa là cái thuyền.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Con thuyền (舟) gỗ nằm chờ ở bến,"
+      },
+      {
+        "ref": "part2",
+        "text": "anh trai (兄) đẩy mạnh xuống nước,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi chèo qua khúc sông đục ngầu; chữ 船 (Thuyền) nghĩa là cái thuyền."
+      }
+    ]
+  },
   "花": {
     "parts": [
       "艸",
@@ -2722,6 +3686,27 @@
       {
         "ref": "result",
         "text": "chữ 計 (Kế) nghĩa là mưu kế, kế sách."
+      }
+    ]
+  },
+  "記": {
+    "parts": [
+      "言",
+      "己"
+    ],
+    "story": "Lời nói (言) vừa thốt ra, chính mình (己) chưa kịp quên, đã cầm bút ghi lại vào sổ; chữ 記 (Kí) nghĩa là nhớ, ghi chép, viết.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lời nói (言) vừa thốt ra,"
+      },
+      {
+        "ref": "part2",
+        "text": "chính mình (己) chưa kịp quên,"
+      },
+      {
+        "ref": "result",
+        "text": "đã cầm bút ghi lại vào sổ; chữ 記 (Kí) nghĩa là nhớ, ghi chép, viết."
       }
     ]
   },
@@ -3131,6 +4116,27 @@
       }
     ]
   },
+  "雪": {
+    "parts": [
+      "雨",
+      "彐"
+    ],
+    "story": "Mưa (雨) đông rơi lất phất, bám trên đầu nhím (彐) dưới gốc thông, rồi kết thành lớp trắng xóa; chữ 雪 (Tuyết) nghĩa là tuyết.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mưa (雨) đông rơi lất phất,"
+      },
+      {
+        "ref": "part2",
+        "text": "bám trên đầu nhím (彐) dưới gốc thông,"
+      },
+      {
+        "ref": "result",
+        "text": "rồi kết thành lớp trắng xóa; chữ 雪 (Tuyết) nghĩa là tuyết."
+      }
+    ]
+  },
   "電": {
     "parts": [
       "雨",
@@ -3153,6 +4159,27 @@
       {
         "ref": "result",
         "text": "chữ 電 (Điện) nghĩa là điện, chớp."
+      }
+    ]
+  },
+  "頭": {
+    "parts": [
+      "豆",
+      "頁"
+    ],
+    "story": "Gánh đậu (豆) nặng trĩu, tờ giấy (頁) ghi giá tiền dán bên thúng, người đàn ông đội cả gánh lên đầu; chữ 頭 (Đầu) nghĩa là cái đầu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Gánh đậu (豆) nặng trĩu,"
+      },
+      {
+        "ref": "part2",
+        "text": "tờ giấy (頁) ghi giá tiền dán bên thúng,"
+      },
+      {
+        "ref": "result",
+        "text": "người đàn ông đội cả gánh lên đầu; chữ 頭 (Đầu) nghĩa là cái đầu."
       }
     ]
   },
@@ -3283,6 +4310,27 @@
       {
         "ref": "result",
         "text": "kết quả rõ ràng, ấy là chứng nghiệm; chữ 験 (Nghiệm) nghĩa là chứng nghiệm, kiểm nghiệm."
+      }
+    ]
+  },
+  "鳴": {
+    "parts": [
+      "口",
+      "鳥"
+    ],
+    "story": "Cái mỏ (口) há ra, con chim (鳥) đậu trên cành, cất tiếng hót gọi bình minh; chữ 鳴 (Minh) nghĩa là hót, gáy.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cái mỏ (口) há ra,"
+      },
+      {
+        "ref": "part2",
+        "text": "con chim (鳥) đậu trên cành,"
+      },
+      {
+        "ref": "result",
+        "text": "cất tiếng hót gọi bình minh; chữ 鳴 (Minh) nghĩa là hót, gáy."
       }
     ]
   },
