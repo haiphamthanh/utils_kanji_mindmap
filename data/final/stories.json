@@ -1,4 +1,29 @@
 {
+  "㓁": {
+    "parts": [
+      "冖",
+      "八"
+    ],
+    "story": "Tấm khăn (冖) trùm lên đầu đứa trẻ, tám (八) tua chỉ rủ xuống hai bên vai. Gió thổi, các tua khẽ tung, nhìn như một cái lưới nhỏ phủ trên tóc. Chữ 㓁 (Võng) giữ nguyên dáng ấy và được gọi là bộ thủ Võng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tấm khăn (冖) trùm lên đầu đứa trẻ,"
+      },
+      {
+        "ref": "part2",
+        "text": "tám (八) tua chỉ rủ xuống hai bên vai."
+      },
+      {
+        "ref": "result",
+        "text": "Gió thổi, các tua khẽ tung, nhìn như một cái lưới nhỏ phủ trên tóc."
+      },
+      {
+        "ref": "result",
+        "text": "Chữ 㓁 (Võng) giữ nguyên dáng ấy và được gọi là bộ thủ Võng."
+      }
+    ]
+  },
   "丁": {
     "parts": [
       "一",
@@ -588,6 +613,31 @@
       {
         "ref": "result",
         "text": "con vật ấy là 亀 (Quy), tức con rùa."
+      }
+    ]
+  },
+  "云": {
+    "parts": [
+      "二",
+      "厶"
+    ],
+    "story": "Hai (二) tầng hơi nước chồng lên nhau, cuộn tròn như bộ khư (厶) nằm trên trời. Gió đẩy chúng trôi ngang, che mất nửa vành trăng. Khối trắng bồng bềnh ấy là 云 (Vân), nghĩa là mây; cũng dùng như phụ từ rằng, và để kể mãi còn nhiều thứ khác.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Hai (二) tầng hơi nước chồng lên nhau,"
+      },
+      {
+        "ref": "part2",
+        "text": "cuộn tròn như bộ khư (厶) nằm trên trời."
+      },
+      {
+        "ref": "result",
+        "text": "Gió đẩy chúng trôi ngang, che mất nửa vành trăng."
+      },
+      {
+        "ref": "result",
+        "text": "Khối trắng bồng bềnh ấy là 云 (Vân), nghĩa là mây; cũng dùng như phụ từ rằng, và để kể mãi còn nhiều thứ khác."
       }
     ]
   },
@@ -2635,6 +2685,31 @@
       }
     ]
   },
+  "兀": {
+    "parts": [
+      "一",
+      "八"
+    ],
+    "story": "Một (一) tảng đá dựng đứng giữa sân, tám (八) người đứng dưới ngước nhìn. Mặt đá phẳng lì, cao ngang tầm đầu người cao nhất, không nhọn, không dốc. Dáng đứng ấy là 兀 (Ngột), nghĩa là cao mà bằng đầu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một (一) tảng đá dựng đứng giữa sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "tám (八) người đứng dưới ngước nhìn."
+      },
+      {
+        "ref": "result",
+        "text": "Mặt đá phẳng lì, cao ngang tầm đầu người cao nhất, không nhọn, không dốc."
+      },
+      {
+        "ref": "result",
+        "text": "Dáng đứng ấy là 兀 (Ngột), nghĩa là cao mà bằng đầu."
+      }
+    ]
+  },
   "允": {
     "parts": [
       "厶",
@@ -2895,6 +2970,31 @@
       {
         "ref": "result",
         "text": "người ấy là lính, gươm giáo là vũ khí, chữ 兵 (Binh)."
+      }
+    ]
+  },
+  "其": {
+    "parts": [
+      "甘",
+      "八"
+    ],
+    "story": "Mâm bánh ngọt (甘) bày sẵn trên bàn, tám (八) chiếc xếp thành hai hàng. Đứa trẻ chỉ tay, không gọi tên, chỉ nói: cái ấy, cái đó. Từ chỉ trỏ ấy là 其 (Kì), nghĩa là ấy, đó.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mâm bánh ngọt (甘) bày sẵn trên bàn,"
+      },
+      {
+        "ref": "part2",
+        "text": "tám (八) chiếc xếp thành hai hàng."
+      },
+      {
+        "ref": "result",
+        "text": "Đứa trẻ chỉ tay, không gọi tên, chỉ nói: cái ấy, cái đó."
+      },
+      {
+        "ref": "result",
+        "text": "Từ chỉ trỏ ấy là 其 (Kì), nghĩa là ấy, đó."
       }
     ]
   },
@@ -3933,6 +4033,31 @@
       }
     ]
   },
+  "劵": {
+    "parts": [
+      "仁",
+      "力"
+    ],
+    "story": "Lòng thương người (仁) khiến anh dừng lại, dồn hết sức lực (力) đẩy giúp xe gạo. Xe qua khỏi dốc, anh chỉ cười rồi đi tiếp, không nhận gì. Chữ 劵 (Quyển) vẽ lại cảnh ấy, xếp vào nhóm bộ thủ, đọc là Quyển.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lòng thương người (仁) khiến anh dừng lại,"
+      },
+      {
+        "ref": "part2",
+        "text": "dồn hết sức lực (力) đẩy giúp xe gạo."
+      },
+      {
+        "ref": "result",
+        "text": "Xe qua khỏi dốc, anh chỉ cười rồi đi tiếp, không nhận gì."
+      },
+      {
+        "ref": "result",
+        "text": "Chữ 劵 (Quyển) vẽ lại cảnh ấy, xếp vào nhóm bộ thủ, đọc là Quyển."
+      }
+    ]
+  },
   "効": {
     "parts": [
       "交",
@@ -4321,6 +4446,31 @@
       }
     ]
   },
+  "卅": {
+    "parts": [
+      "廾",
+      "巛"
+    ],
+    "story": "Bên bờ, ông lão chắp tay (廾) đứng đợi, dòng nước (巛) chảy xiết cuốn phăng cầu tre. Ông đếm đủ ba mươi chuyến đò mới dám bước xuống. Số đếm ấy là 卅 (Tạp), nghĩa là ba mươi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bên bờ, ông lão chắp tay (廾) đứng đợi,"
+      },
+      {
+        "ref": "part2",
+        "text": "dòng nước (巛) chảy xiết cuốn phăng cầu tre."
+      },
+      {
+        "ref": "result",
+        "text": "Ông đếm đủ ba mươi chuyến đò mới dám bước xuống."
+      },
+      {
+        "ref": "result",
+        "text": "Số đếm ấy là 卅 (Tạp), nghĩa là ba mươi."
+      }
+    ]
+  },
   "升": {
     "parts": [
       "丿",
@@ -4364,6 +4514,31 @@
       {
         "ref": "result",
         "text": "chữ 午 (Ngọ) nghĩa là buổi trưa, cũng là ngôi Ngọ trong hàng Chi."
+      }
+    ]
+  },
+  "卉": {
+    "parts": [
+      "十",
+      "廾"
+    ],
+    "story": "Mười (十) ngọn cỏ non mọc sau vườn, bà cụ chắp tay (廾) ngắt từng nắm. Cỏ chất đầy rổ, xanh mướt, đủ để nấu nồi canh cho cả nhà. Muôn loại cỏ như thế gọi chung là 卉 (Huỷ), nghĩa là các thứ cỏ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mười (十) ngọn cỏ non mọc sau vườn,"
+      },
+      {
+        "ref": "part2",
+        "text": "bà cụ chắp tay (廾) ngắt từng nắm."
+      },
+      {
+        "ref": "result",
+        "text": "Cỏ chất đầy rổ, xanh mướt, đủ để nấu nồi canh cho cả nhà."
+      },
+      {
+        "ref": "result",
+        "text": "Muôn loại cỏ như thế gọi chung là 卉 (Huỷ), nghĩa là các thứ cỏ."
       }
     ]
   },
@@ -5081,6 +5256,31 @@
       }
     ]
   },
+  "吊": {
+    "parts": [
+      "口",
+      "巾"
+    ],
+    "story": "Căn nhà im, chẳng ai mở miệng (口), tấm khăn trắng (巾) treo trước hiên. Người đến thắp hương, cúi đầu rồi lặng lẽ ra về. Việc ấy là 吊 (Điếu), nghĩa là viếng người chết; cũng có nghĩa treo ngược.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Căn nhà im, chẳng ai mở miệng (口),"
+      },
+      {
+        "ref": "part2",
+        "text": "tấm khăn trắng (巾) treo trước hiên."
+      },
+      {
+        "ref": "result",
+        "text": "Người đến thắp hương, cúi đầu rồi lặng lẽ ra về."
+      },
+      {
+        "ref": "result",
+        "text": "Việc ấy là 吊 (Điếu), nghĩa là viếng người chết; cũng có nghĩa treo ngược."
+      }
+    ]
+  },
   "同": {
     "parts": [
       "冂",
@@ -5395,6 +5595,31 @@
       {
         "ref": "result",
         "text": "chữ 呂 (Lữ) nghĩa là xương sống, cũng là họ Lữ."
+      }
+    ]
+  },
+  "呆": {
+    "parts": [
+      "口",
+      "木"
+    ],
+    "story": "Cậu bé ngồi dưới gốc cây, miệng (口) há ra, mắt dán vào thân gỗ (木) mục. Kiến bò qua chân, nó vẫn không biết, cứ ngồi im nhìn trời. Vẻ ngây ngô ấy là 呆 (Ngốc), nghĩa là ngớ ngẩn, ngu đần.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cậu bé ngồi dưới gốc cây, miệng (口) há ra,"
+      },
+      {
+        "ref": "part2",
+        "text": "mắt dán vào thân gỗ (木) mục."
+      },
+      {
+        "ref": "result",
+        "text": "Kiến bò qua chân, nó vẫn không biết, cứ ngồi im nhìn trời."
+      },
+      {
+        "ref": "result",
+        "text": "Vẻ ngây ngô ấy là 呆 (Ngốc), nghĩa là ngớ ngẩn, ngu đần."
       }
     ]
   },
@@ -6938,6 +7163,31 @@
       }
     ]
   },
+  "复": {
+    "parts": [
+      "日",
+      "麦"
+    ],
+    "story": "Sau trận lũ, mặt trời (日) lên lại, ruộng lúa tẻ (麦) nghiêng mình đứng dậy. Bà con gặt lại từ đầu, cày lại từng luống, cấy lại từng khóm. Việc làm lại như thế là 复 (Phục), nghĩa là khôi phục, trở lại, cũng là lặp lại và áo kép.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Sau trận lũ, mặt trời (日) lên lại,"
+      },
+      {
+        "ref": "part2",
+        "text": "ruộng lúa tẻ (麦) nghiêng mình đứng dậy."
+      },
+      {
+        "ref": "result",
+        "text": "Bà con gặt lại từ đầu, cày lại từng luống, cấy lại từng khóm."
+      },
+      {
+        "ref": "result",
+        "text": "Việc làm lại như thế là 复 (Phục), nghĩa là khôi phục, trở lại, cũng là lặp lại và áo kép."
+      }
+    ]
+  },
   "外": {
     "parts": [
       "夕",
@@ -7002,6 +7252,31 @@
       {
         "ref": "result",
         "text": "đánh dấu xong trông anh càng cao to; chữ 太 (Thái) nghĩa là cao, to, cũng là rất."
+      }
+    ]
+  },
+  "夭": {
+    "parts": [
+      "丿",
+      "大"
+    ],
+    "story": "Một nét phảy (丿) nghiêng xuống thân cây, cành lớn (大) vươn ra đỡ lấy. Chồi non mơn mởn, mềm đến mức gió nhẹ cũng làm nó rung. Dáng mềm ấy là 夭 (Yêu), nghĩa là rờn rờn, mơn mởn; cũng chỉ tai vạ và chết non.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một nét phảy (丿) nghiêng xuống thân cây,"
+      },
+      {
+        "ref": "part2",
+        "text": "cành lớn (大) vươn ra đỡ lấy."
+      },
+      {
+        "ref": "result",
+        "text": "Chồi non mơn mởn, mềm đến mức gió nhẹ cũng làm nó rung."
+      },
+      {
+        "ref": "result",
+        "text": "Dáng mềm ấy là 夭 (Yêu), nghĩa là rờn rờn, mơn mởn; cũng chỉ tai vạ và chết non."
       }
     ]
   },
@@ -8761,6 +9036,31 @@
       }
     ]
   },
+  "尤": {
+    "parts": [
+      "尢",
+      "丶"
+    ],
+    "story": "Người yếu (尢) kiễng chân nhìn qua hàng rào, đầu ngón chân in một chấm (丶) bùn. Anh ta đứng đó rất lâu, miệng lẩm bẩm trách người đã đuổi mình đi. Chữ 尤 (Vưu) mang nghĩa oán trách, cũng là lạ, rất, càng, lại còn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Người yếu (尢) kiễng chân nhìn qua hàng rào,"
+      },
+      {
+        "ref": "part2",
+        "text": "đầu ngón chân in một chấm (丶) bùn."
+      },
+      {
+        "ref": "result",
+        "text": "Anh ta đứng đó rất lâu, miệng lẩm bẩm trách người đã đuổi mình đi."
+      },
+      {
+        "ref": "result",
+        "text": "Chữ 尤 (Vưu) mang nghĩa oán trách, cũng là lạ, rất, càng, lại còn."
+      }
+    ]
+  },
   "就": {
     "parts": [
       "京",
@@ -8783,6 +9083,31 @@
       {
         "ref": "result",
         "text": "chữ 就 (Tựu) nghĩa là nên, hay là, cũng là tới, theo."
+      }
+    ]
+  },
+  "尹": {
+    "parts": [
+      "彐",
+      "尸"
+    ],
+    "story": "Mũ viên quan cắm chùm lông nhím (彐), tấm bia vẽ hình người nằm (尸) đặt trên án. Dân vào huyện thấy hai thứ ấy là biết phải đứng lại, cúi đầu. Ông là 尹 (Duẫn), nghĩa là viên quan, chức trưởng, cũng là ngôi thứ hai.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mũ viên quan cắm chùm lông nhím (彐),"
+      },
+      {
+        "ref": "part2",
+        "text": "tấm bia vẽ hình người nằm (尸) đặt trên án."
+      },
+      {
+        "ref": "result",
+        "text": "Dân vào huyện thấy hai thứ ấy là biết phải đứng lại, cúi đầu."
+      },
+      {
+        "ref": "result",
+        "text": "Ông là 尹 (Duẫn), nghĩa là viên quan, chức trưởng, cũng là ngôi thứ hai."
       }
     ]
   },
@@ -9725,6 +10050,31 @@
       {
         "ref": "result",
         "text": "chữ 年 (Niên) nghĩa là năm, tuổi, được mùa."
+      }
+    ]
+  },
+  "并": {
+    "parts": [
+      "八",
+      "平"
+    ],
+    "story": "Tám (八) thửa ruộng nhỏ cạnh nhau, bờ đất san cho bằng (平) phẳng. Người ta gộp cả tám lại thành một cánh đồng rộng, chia đều cho từng nhà. Việc gộp ấy là 并 (Tịnh), nghĩa là hợp lại, gồm, cũng là bằng nhau.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Tám (八) thửa ruộng nhỏ cạnh nhau,"
+      },
+      {
+        "ref": "part2",
+        "text": "bờ đất san cho bằng (平) phẳng."
+      },
+      {
+        "ref": "result",
+        "text": "Người ta gộp cả tám lại thành một cánh đồng rộng, chia đều cho từng nhà."
+      },
+      {
+        "ref": "result",
+        "text": "Việc gộp ấy là 并 (Tịnh), nghĩa là hợp lại, gồm, cũng là bằng nhau."
       }
     ]
   },
@@ -13555,6 +13905,31 @@
       }
     ]
   },
+  "攸": {
+    "parts": [
+      "俸",
+      "攴"
+    ],
+    "story": "Túi bổng lộc (俸) vừa mở trên bàn, một cái đánh khẽ (攴) vào vai áo. Anh quay lại thì chỉ thấy bóng người khuất sau rặng tre. Khoảnh khắc ấy là 攸 (Du), nghĩa là vụt, thoáng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Túi bổng lộc (俸) vừa mở trên bàn,"
+      },
+      {
+        "ref": "part2",
+        "text": "một cái đánh khẽ (攴) vào vai áo."
+      },
+      {
+        "ref": "result",
+        "text": "Anh quay lại thì chỉ thấy bóng người khuất sau rặng tre."
+      },
+      {
+        "ref": "result",
+        "text": "Khoảnh khắc ấy là 攸 (Du), nghĩa là vụt, thoáng."
+      }
+    ]
+  },
   "改": {
     "parts": [
       "己",
@@ -14908,6 +15283,31 @@
       {
         "ref": "result",
         "text": "chữ 更 (Canh) nghĩa là canh giờ, càng, hơn."
+      }
+    ]
+  },
+  "曷": {
+    "parts": [
+      "曰",
+      "匂"
+    ],
+    "story": "Ông lão nói rằng (曰) sẽ kể chuyện cũ, mùi hương (匂) trà vừa tỏa trong bếp. Đứa cháu nghe dở, ngẩng lên hỏi: cái gì thế, sao chẳng kể tiếp. Tiếng hỏi ấy là 曷 (Hạt), nghĩa là gì, sao chẳng.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Ông lão nói rằng (曰) sẽ kể chuyện cũ,"
+      },
+      {
+        "ref": "part2",
+        "text": "mùi hương (匂) trà vừa tỏa trong bếp."
+      },
+      {
+        "ref": "result",
+        "text": "Đứa cháu nghe dở, ngẩng lên hỏi: cái gì thế, sao chẳng kể tiếp."
+      },
+      {
+        "ref": "result",
+        "text": "Tiếng hỏi ấy là 曷 (Hạt), nghĩa là gì, sao chẳng."
       }
     ]
   },
