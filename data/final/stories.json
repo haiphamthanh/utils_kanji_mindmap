@@ -836,6 +836,31 @@
       }
     ]
   },
+  "処": {
+    "parts": [
+      "麦",
+      "几"
+    ],
+    "story": "Bó lúa tẻ (麦) chất đầy sân, kê lên chiếc ghế tựa (几) ọp ẹp, người ấy ngồi yên một chỗ, tính xem nên xử sự thế nào; chữ 処 (Xử) nghĩa là nơi, chỗ, ở, xử sự, xử phạt.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bó lúa tẻ (麦) chất đầy sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "kê lên chiếc ghế tựa (几) ọp ẹp,"
+      },
+      {
+        "ref": "result",
+        "text": "người ấy ngồi yên một chỗ, tính xem nên xử sự thế nào;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 処 (Xử) nghĩa là nơi, chỗ, ở, xử sự, xử phạt."
+      }
+    ]
+  },
   "出": {
     "parts": [
       "山",
@@ -1184,6 +1209,27 @@
       }
     ]
   },
+  "収": {
+    "parts": [
+      "丨",
+      "友"
+    ],
+    "story": "Một nét sổ (丨) kẻ thẳng xuống sân, mấy người bạn (友) cúi xuống gom thóc, gom xong thì thu dọn sạch sẽ, đem hết về nhà; chữ 収 (Thâu) nghĩa là thu dọn, thu về, lấy về.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Một nét sổ (丨) kẻ thẳng xuống sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "mấy người bạn (友) cúi xuống gom thóc,"
+      },
+      {
+        "ref": "result",
+        "text": "gom xong thì thu dọn sạch sẽ, đem hết về nhà; chữ 収 (Thâu) nghĩa là thu dọn, thu về, lấy về."
+      }
+    ]
+  },
   "取": {
     "parts": [
       "耳",
@@ -1419,6 +1465,27 @@
       }
     ]
   },
+  "呼": {
+    "parts": [
+      "史",
+      "予"
+    ],
+    "story": "Trang sử (史) cũ còn ghi tiếng người xưa, đến lượt ta (予) đứng giữa sân, gọi to một tiếng cho cả xóm nghe thấy; chữ 呼 (Hô) nghĩa là gọi to.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Trang sử (史) cũ còn ghi tiếng người xưa,"
+      },
+      {
+        "ref": "part2",
+        "text": "đến lượt ta (予) đứng giữa sân,"
+      },
+      {
+        "ref": "result",
+        "text": "gọi to một tiếng cho cả xóm nghe thấy; chữ 呼 (Hô) nghĩa là gọi to."
+      }
+    ]
+  },
   "命": {
     "parts": [
       "合",
@@ -1571,6 +1638,31 @@
       {
         "ref": "result",
         "text": "chữ 因 (Nhân) nghĩa là nguyên nhân, nhân tiện, tuỳ theo, phép toán nhân."
+      }
+    ]
+  },
+  "困": {
+    "parts": [
+      "囗",
+      "木"
+    ],
+    "story": "Bốn bức rào (囗) vây kín khoảnh sân, chỉ còn một gốc cây (木) khô đứng giữa, người lữ khách mỏi mệt ngồi tựa gốc, buồn ngủ rồi ngủ thiếp; chữ 困 (Khốn) nghĩa là khốn cùng, khốn khổ, vây hãm, mỏi mệt, buồn ngủ, ngủ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Bốn bức rào (囗) vây kín khoảnh sân,"
+      },
+      {
+        "ref": "part2",
+        "text": "chỉ còn một gốc cây (木) khô đứng giữa,"
+      },
+      {
+        "ref": "result",
+        "text": "người lữ khách mỏi mệt ngồi tựa gốc, buồn ngủ rồi ngủ thiếp;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 困 (Khốn) nghĩa là khốn cùng, khốn khổ, vây hãm, mỏi mệt, buồn ngủ, ngủ."
       }
     ]
   },
@@ -1940,6 +2032,27 @@
       {
         "ref": "result",
         "text": "những nét ấy ghép lại thành chữ; chữ 字 (Tự) nghĩa là chữ, cũng là giấy tờ."
+      }
+    ]
+  },
+  "存": {
+    "parts": [
+      "人",
+      "子"
+    ],
+    "story": "Giữa cơn bão, người (人) mẹ ôm chặt đứa con (子) nhỏ vào lòng, đợi tới khi mưa tắt, cả hai vẫn còn nguyên; chữ 存 (Tồn) nghĩa là còn, xét tới, đang còn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Giữa cơn bão, người (人) mẹ ôm chặt"
+      },
+      {
+        "ref": "part2",
+        "text": "đứa con (子) nhỏ vào lòng,"
+      },
+      {
+        "ref": "result",
+        "text": "đợi tới khi mưa tắt, cả hai vẫn còn nguyên; chữ 存 (Tồn) nghĩa là còn, xét tới, đang còn."
       }
     ]
   },
@@ -3277,6 +3390,27 @@
       }
     ]
   },
+  "暮": {
+    "parts": [
+      "英",
+      "日"
+    ],
+    "story": "Khóm hoa (英) trước sân khép cánh, mặt trời (日) lặn xuống sau rặng tre, cả làng tối dần, khói bếp lên, ấy là buổi chiều tối; chữ 暮 (Mộ) nghĩa là buổi chiều tối.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Khóm hoa (英) trước sân khép cánh,"
+      },
+      {
+        "ref": "part2",
+        "text": "mặt trời (日) lặn xuống sau rặng tre,"
+      },
+      {
+        "ref": "result",
+        "text": "cả làng tối dần, khói bếp lên, ấy là buổi chiều tối; chữ 暮 (Mộ) nghĩa là buổi chiều tối."
+      }
+    ]
+  },
   "曲": {
     "parts": [
       "曰",
@@ -3440,6 +3574,27 @@
       }
     ]
   },
+  "権": {
+    "parts": [
+      "木",
+      "隹"
+    ],
+    "story": "Thanh gỗ (木) cứng làm đòn cân, chú chim đuôi ngắn (隹) đậu lên một đầu, cán cân nghiêng, ai giữ được thăng bằng thì giữ phần hơn; chữ 権 (Quyền) nghĩa là quả cân, quyền lợi.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Thanh gỗ (木) cứng làm đòn cân,"
+      },
+      {
+        "ref": "part2",
+        "text": "chú chim đuôi ngắn (隹) đậu lên một đầu,"
+      },
+      {
+        "ref": "result",
+        "text": "cán cân nghiêng, ai giữ được thăng bằng thì giữ phần hơn; chữ 権 (Quyền) nghĩa là quả cân, quyền lợi."
+      }
+    ]
+  },
   "横": {
     "parts": [
       "木",
@@ -3483,6 +3638,27 @@
       {
         "ref": "result",
         "text": "cũng là thứ bậc, lần, lượt."
+      }
+    ]
+  },
+  "欲": {
+    "parts": [
+      "谷",
+      "欠"
+    ],
+    "story": "Khe núi (谷) sâu hun hút gió, kẻ thiếu nợ (欠) ngồi bên vách đá, mắt nhìn kho thóc nhà người, trong lòng trào lên cơn ham muốn; chữ 欲 (Dục) nghĩa là ham muốn.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Khe núi (谷) sâu hun hút gió,"
+      },
+      {
+        "ref": "part2",
+        "text": "kẻ thiếu nợ (欠) ngồi bên vách đá,"
+      },
+      {
+        "ref": "result",
+        "text": "mắt nhìn kho thóc nhà người, trong lòng trào lên cơn ham muốn; chữ 欲 (Dục) nghĩa là ham muốn."
       }
     ]
   },
@@ -3695,6 +3871,27 @@
       }
     ]
   },
+  "洗": {
+    "parts": [
+      "水",
+      "八"
+    ],
+    "story": "Gáo nước (水) giếng trong veo, đổ đầy tám (八) chậu men, cả nhà ngồi rửa rau, rửa tay cho sạch; chữ 洗 (Tẩy) nghĩa là rửa.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Gáo nước (水) giếng trong veo,"
+      },
+      {
+        "ref": "part2",
+        "text": "đổ đầy tám (八) chậu men,"
+      },
+      {
+        "ref": "result",
+        "text": "cả nhà ngồi rửa rau, rửa tay cho sạch; chữ 洗 (Tẩy) nghĩa là rửa."
+      }
+    ]
+  },
   "活": {
     "parts": [
       "水",
@@ -3734,6 +3931,27 @@
       {
         "ref": "result",
         "text": "đến khi mênh mông tới chân trời; chữ 海 (Hải) nghĩa là biển."
+      }
+    ]
+  },
+  "済": {
+    "parts": [
+      "水",
+      "齊"
+    ],
+    "story": "Nước (水) lũ dâng tới chân đê, cả làng san đều (齊) từng bao gạo, chia cho nhà nghèo trước, ai cũng được giúp đỡ; chữ 済 (Tế) nghĩa là giúp đỡ.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Nước (水) lũ dâng tới chân đê,"
+      },
+      {
+        "ref": "part2",
+        "text": "cả làng san đều (齊) từng bao gạo,"
+      },
+      {
+        "ref": "result",
+        "text": "chia cho nhà nghèo trước, ai cũng được giúp đỡ; chữ 済 (Tế) nghĩa là giúp đỡ."
       }
     ]
   },
@@ -4073,6 +4291,31 @@
       {
         "ref": "result",
         "text": "mỗi người một phiên, hết lượt này tới lượt khác; chữ 番 (Phiên) nghĩa là phiên, lượt, lần."
+      }
+    ]
+  },
+  "痛": {
+    "parts": [
+      "疒",
+      "用"
+    ],
+    "story": "Căn bệnh (疒) làm người ta nằm liệt giường, thầy thuốc dùng (用) hết thang thuốc này, cơn đau vẫn chạy khắp lưng, đau tới mức không ngồi dậy nổi; chữ 痛 (Thống) nghĩa là đau đớn, quá mức.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Căn bệnh (疒) làm người ta nằm liệt giường,"
+      },
+      {
+        "ref": "part2",
+        "text": "thầy thuốc dùng (用) hết thang thuốc này,"
+      },
+      {
+        "ref": "result",
+        "text": "cơn đau vẫn chạy khắp lưng, đau tới mức không ngồi dậy nổi;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 痛 (Thống) nghĩa là đau đớn, quá mức."
       }
     ]
   },
@@ -4695,6 +4938,31 @@
       }
     ]
   },
+  "背": {
+    "parts": [
+      "匕",
+      "肉"
+    ],
+    "story": "Lấy sống muôi (匕) ấn lên vai, miếng thịt (肉) dày nhất nằm ở đó, chỗ ấy rộng và phẳng, người ta gọi là lưng; chữ 背 (Bối) nghĩa là lưng, mặt sau, cõng, đeo.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Lấy sống muôi (匕) ấn lên vai,"
+      },
+      {
+        "ref": "part2",
+        "text": "miếng thịt (肉) dày nhất nằm ở đó,"
+      },
+      {
+        "ref": "result",
+        "text": "chỗ ấy rộng và phẳng, người ta gọi là lưng;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 背 (Bối) nghĩa là lưng, mặt sau, cõng, đeo."
+      }
+    ]
+  },
   "能": {
     "parts": [
       "厶",
@@ -4759,6 +5027,27 @@
       {
         "ref": "result",
         "text": "nở ra những bông hoa; chữ 花 (Hoa) nghĩa là bông hoa."
+      }
+    ]
+  },
+  "若": {
+    "parts": [
+      "艸",
+      "口"
+    ],
+    "story": "Đám cỏ (艸) non mọc kín bờ ao, miệng (口) trẻ con thổi bông cỏ bay tứ tán, cảnh ấy giống như tuyết bay, mà nếu đúng mùa đông thì là tuyết thật; chữ 若 (Nhược) nghĩa là giống như, nếu.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Đám cỏ (艸) non mọc kín bờ ao,"
+      },
+      {
+        "ref": "part2",
+        "text": "miệng (口) trẻ con thổi bông cỏ bay tứ tán,"
+      },
+      {
+        "ref": "result",
+        "text": "cảnh ấy giống như tuyết bay, mà nếu đúng mùa đông thì là tuyết thật; chữ 若 (Nhược) nghĩa là giống như, nếu."
       }
     ]
   },
@@ -4947,6 +5236,27 @@
       {
         "ref": "result",
         "text": "đã cầm bút ghi lại vào sổ; chữ 記 (Kí) nghĩa là nhớ, ghi chép, viết."
+      }
+    ]
+  },
+  "訪": {
+    "parts": [
+      "言",
+      "方"
+    ],
+    "story": "Mang lời nói (言) thăm hỏi trong lòng, rẽ sang phía (方) làng bên kia sông, tới cổng nhà cũ, gõ cửa hỏi thăm sức khoẻ; chữ 訪 (Phóng) nghĩa là thăm viếng, hỏi thăm, dò xét.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Mang lời nói (言) thăm hỏi trong lòng,"
+      },
+      {
+        "ref": "part2",
+        "text": "rẽ sang phía (方) làng bên kia sông,"
+      },
+      {
+        "ref": "result",
+        "text": "tới cổng nhà cũ, gõ cửa hỏi thăm sức khoẻ; chữ 訪 (Phóng) nghĩa là thăm viếng, hỏi thăm, dò xét."
       }
     ]
   },
@@ -5297,6 +5607,27 @@
       }
     ]
   },
+  "退": {
+    "parts": [
+      "艮",
+      "辵"
+    ],
+    "story": "Quẻ Cấn (艮) tượng ngọn núi đứng chắn, bước chân (辵) đành quay ngược trở lại, thấy đường không qua được thì lùi về phía sau; chữ 退 (Thối) nghĩa là lui, lùi lại.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Quẻ Cấn (艮) tượng ngọn núi đứng chắn,"
+      },
+      {
+        "ref": "part2",
+        "text": "bước chân (辵) đành quay ngược trở lại,"
+      },
+      {
+        "ref": "result",
+        "text": "thấy đường không qua được thì lùi về phía sau; chữ 退 (Thối) nghĩa là lui, lùi lại."
+      }
+    ]
+  },
   "通": {
     "parts": [
       "用",
@@ -5512,6 +5843,31 @@
       {
         "ref": "result",
         "text": "thứ ấy là bạc, chữ 銀 (Ngân) nghĩa là bạc, kim loại Ag."
+      }
+    ]
+  },
+  "閉": {
+    "parts": [
+      "門",
+      "手"
+    ],
+    "story": "Cánh cửa (門) gỗ nặng vừa khép, bàn tay (手) đẩy mạnh thêm một cái, then cài sập xuống, cả nhà im như tờ; chữ 閉 (Bế) nghĩa là đóng, khép cửa, nhắm mắt, ngậm, bế tắc.",
+    "beats": [
+      {
+        "ref": "part1",
+        "text": "Cánh cửa (門) gỗ nặng vừa khép,"
+      },
+      {
+        "ref": "part2",
+        "text": "bàn tay (手) đẩy mạnh thêm một cái,"
+      },
+      {
+        "ref": "result",
+        "text": "then cài sập xuống, cả nhà im như tờ;"
+      },
+      {
+        "ref": "result",
+        "text": "chữ 閉 (Bế) nghĩa là đóng, khép cửa, nhắm mắt, ngậm, bế tắc."
       }
     ]
   },
